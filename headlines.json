@@ -1,48 +1,125 @@
 {
-  "updated": "2026-11-28T11:41:18.697307+00:00",
-  "count": 85,
+  "updated": "2026-11-28T19:58:42.649728+00:00",
+  "count": 86,
   "articles": [
+    {
+      "id": "b20385b471383f4dfd68abb9f94b938a409f91ca242615d921827532fc664757",
+      "source": "Met Office - UK Severe Weather Warnings",
+      "title": "Yellow warning of rain affecting Strathclyde",
+      "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-11-30&id=e23db4e3-bcdd-4942-8323-e5b1a252f52b&referrer=rss",
+      "published": "2026-11-28T19:58:19.429342+00:00"
+    },
     {
       "id": "90ae0bf4e3d86ad6778810948c881252c2851795156b51be435f8ccefade91ac",
       "source": "Met Office - UK Severe Weather Warnings",
       "title": "Yellow warning of rain affecting Wales",
       "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-11-30&id=25d92ee0-e05e-47a5-8a0b-455707ea0dc5&referrer=rss",
-      "published": "2026-11-28T11:40:59.777575+00:00"
+      "published": "2026-11-28T19:58:19.429336+00:00"
     },
     {
-      "id": "3953d8b93f75f4995324d01fa436e75397712c20f3e95b00c704f612b4c804dc",
+      "id": "a76a263bca75e883adb5f579874a78a856577524a07e768eda35fd4370e4cef3",
       "source": "BBC News",
-      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-      "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-28T11:35:34+00:00"
+      "title": "DWP confirms confirms cyber attack forced it to take pension and benefits systems offline",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-28T19:51:04+00:00"
     },
     {
-      "id": "679f7caa8a76461d8c4a978ad69750bb35ad0442dbb5433cb3adf0543994045e",
+      "id": "250f6e94c39287b784d3a4e8c389e15d6d863df8e6857fa119bd3989f8a98338",
       "source": "The Guardian",
-      "title": "Manchester United v Brentford buildup, Premier League news and more – matchday live",
-      "url": "https://www.theguardian.com/football/live/2026/nov/28/manchester-united-v-brentford-buildup-premier-league-news-and-more-matchday-live",
-      "published": "2026-11-28T11:26:27+00:00"
+      "title": "Strictly Come Dancing week 10 – live",
+      "url": "https://www.theguardian.com/tv-and-radio/live/2026/nov/28/strictly-come-dancing-week-10-live",
+      "published": "2026-11-28T19:50:29+00:00"
     },
     {
-      "id": "7479e0f80cfc2f0eb8fd8b5f243cfe137588e808878091311a37cc200a3c29a0",
+      "id": "3c37e7ae463754af50f83ce4c6de02621adb06d50faddf29ee3267afb53a09f9",
+      "source": "The Guardian",
+      "title": "George Russell takes F1 Qatar GP pole from Kimi Antonelli, with Lando Norris third",
+      "url": "https://www.theguardian.com/sport/2026/nov/28/george-russell-takes-f1-qatar-gp-pole-from-kimi-antonelli-lando-norris-third-f1",
+      "published": "2026-11-28T19:41:59+00:00"
+    },
+    {
+      "id": "71e54e742b892a9af9aac07f1ecbdb490d3257707828b32a7a972ca85d802917",
       "source": "BBC News",
-      "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-      "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-28T11:18:37+00:00"
+      "title": "Brentford aim for 'special things' after ending 89-year Old Trafford wait",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm782446d9n6o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-28T19:39:15+00:00"
     },
     {
-      "id": "b40213c8f5805349fed541733dfd7fef350540a8e869a3caae718adcec273ddf",
-      "source": "The Guardian",
-      "title": "Spain to vote in election that could put far right in power for first time since Franco",
-      "url": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco",
-      "published": "2026-11-28T11:00:39+00:00"
+      "id": "a0360d747837ed1b359100ac64476591c67230fb6e7cb284e9744a444864ade0",
+      "source": "Deadline",
+      "title": "Los Angeles Shaken With Second Earthquake Of The Day",
+      "url": "https://deadline.com/2026/11/earthquake-los-angeles-1237234661/",
+      "published": "2026-11-28T17:45:05+00:00"
     },
     {
-      "id": "10c0aabe529c4a5fc5c132e6665d4b762d28f09f4c7874373c5389d6f375eb6e",
+      "id": "fbf0c3abf408467f5893a15c8c25b49532d138b26a423a6acaef2bf69003e272",
+      "source": "Sea Shepherd Conservation Society",
+      "title": "Frontlines Update: November 2026",
+      "url": "https://seashepherd.org/2026/11/28/frontlines-update-november-2026/",
+      "published": "2026-11-28T17:36:56+00:00"
+    },
+    {
+      "id": "bd1aa0df2baf233aa01e65055a41ad156d2b63c9d8c50b29eef9965db229a0f1",
+      "source": "Hacker Noon",
+      "title": "I Taught a Small Model To Say No to My Smart Home",
+      "url": "https://hackernoon.com/i-taught-a-small-model-to-say-no-to-my-smart-home?source=rss",
+      "published": "2026-11-28T17:00:52+00:00"
+    },
+    {
+      "id": "6eed013505d262c90ee087fb8dc84e05a93a1896711c238a7e5ff3e54ed56134",
+      "source": "Deadline",
+      "title": "‘Sunrise On The Reaping’ Warming Up $83M+ 5-Day As Thanksgiving Stretch Box Office Sees $220M+ – Update",
+      "url": "https://deadline.com/2026/11/box-office-hunger-games-hexed-focker-in-law-thanksgiving-1237233281/",
+      "published": "2026-11-28T16:58:00+00:00"
+    },
+    {
+      "id": "b738f55829baa2ff2869c91826cec1f1c933c09503b6da9a3289a5b484847b93",
       "source": "Bon Appetit",
-      "title": "Sacha Beef",
-      "url": "https://www.bonappetit.com/recipe/sacha-beef",
-      "published": "2026-11-28T11:00:00+00:00"
+      "title": "Le Creuset Black Friday Deals On Its Iconic Dutch Oven & More",
+      "url": "https://www.bonappetit.com/story/black-friday-le-creuset-deals-11-28-2026",
+      "published": "2026-11-28T16:30:22+00:00"
+    },
+    {
+      "id": "8f8827eca1497a7155a23fa67cf0ad463ed66d7e3a5b6b374613c7ff01a640a8",
+      "source": "Hacker Noon",
+      "title": "The HackerNoon Newsletter: 18 Reports of Jellyfish-Shaped Objects Floating in the Sky (11/28/2026)",
+      "url": "https://hackernoon.com/11-28-2026-newsletter?source=rss",
+      "published": "2026-11-28T16:02:58+00:00"
+    },
+    {
+      "id": "92665357344bc294dfa302e9d32027963edd7b5492e23849bef6820617517961",
+      "source": "Nautilus",
+      "title": "Heat Can Kill. It Can Also Heal",
+      "url": "https://nautil.us/heat-can-kill-it-can-also-heal-1287047/",
+      "published": "2026-11-28T15:00:00+00:00"
+    },
+    {
+      "id": "42665071d6b9bec4de99ed5c304db1655cf5781847d5acede8c3647b2ca170d5",
+      "source": "Bon Appetit",
+      "title": "80+ Black Friday Kitchen Deals (2026): More Than 50% Off Our Faves",
+      "url": "https://www.bonappetit.com/story/black-friday-kitchen-deals-11-28-2026",
+      "published": "2026-11-28T13:47:00+00:00"
+    },
+    {
+      "id": "7a76dd0aaec07b4c8dbc6984eeca038dcb4e363f4547a4f81705ced8086836db",
+      "source": "Nautilus",
+      "title": "Astronomers Have Found a Star System That “Should Not Exist”",
+      "url": "https://nautil.us/astronomers-have-found-a-star-system-that-should-not-exist-1287107/",
+      "published": "2026-11-28T13:00:00+00:00"
+    },
+    {
+      "id": "7bc281502c55e7e941dfb7da2dd29c163051503f948919e2e6910a88c3d09dc9",
+      "source": "Wyrd Britain",
+      "title": "The Silver Voices",
+      "url": "https://wyrdbritain.blogspot.com/2026/11/the-silver-voices.html",
+      "published": "2026-11-28T12:50:29+00:00"
+    },
+    {
+      "id": "abea36543caa503afae7ca9cdfed13537e52ca7a2e469c607136ddee3ea936b0",
+      "source": "Ars Technica",
+      "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
+      "url": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
+      "published": "2026-11-28T12:00:20+00:00"
     },
     {
       "id": "b7abc0e8004ca3f0e01ef52a7544cfd1ec18ec8afa390f0f7e4b5e6619b2d6f9",
@@ -52,20 +129,6 @@
       "published": "2026-11-28T10:44:20+00:00"
     },
     {
-      "id": "509b92f7a701de7ccb2b1c28de32381568730898a4a0d4a1c81d7fee560a8c80",
-      "source": "Deadline",
-      "title": "Channel 4 Defends Huw Edwards Doc After Government Criticism: “There Is Clear Public Interest In Confronting Him With Questions”",
-      "url": "https://deadline.com/2026/11/channel-4-responds-huw-edwards-doc-government-criticism-1237234520/",
-      "published": "2026-11-28T10:07:17+00:00"
-    },
-    {
-      "id": "c281b48f5789f8c1d361d4f158140c2711917d46dccd3926f66295a0bd9272ec",
-      "source": "Hacker Noon",
-      "title": "Moving Proof-of-Assay’s Explanation Layer to Nosana With Ollama and Qwen2.5",
-      "url": "https://hackernoon.com/moving-proof-of-assays-explanation-layer-to-nosana-with-ollama-and-qwen25?source=rss",
-      "published": "2026-11-28T09:00:08+00:00"
-    },
-    {
       "id": "9f9dbf8eef90cffa07ef8c420a7afc8ab69a71c97bf08936ad8a7d1567b51140",
       "source": "New Scientist",
       "title": "CRISPR is now being used to control genes, not just edit them",
@@ -73,46 +136,11 @@
       "published": "2026-11-28T09:00:00+00:00"
     },
     {
-      "id": "c797c50d99332724004a59b5b1cadbd028bc0c71fd4a84e088cee11afe7eef17",
-      "source": "Hacker Noon",
-      "title": "I Tested Google's ARTEMIS: Can AI Agents Really Automate Android Testing?",
-      "url": "https://hackernoon.com/i-tested-googles-artemis-can-ai-agents-really-automate-android-testing?source=rss",
-      "published": "2026-11-28T04:00:03+00:00"
-    },
-    {
-      "id": "9042f1b0129aed044aa48b4c6da7b4fa05c905cc05580be5b0fed23183a555cf",
-      "source": "Deadline",
-      "title": "BET Announces New Chaka Khan Humanitarian Prize At Friday’s Soul Train Awards",
-      "url": "https://deadline.com/2026/11/bet-announces-new-chaka-khan-humanitarian-award-1237234511/",
-      "published": "2026-11-28T03:43:24+00:00"
-    },
-    {
-      "id": "a0797d798a1179304c0d3fe97d26978e6542a4ceb79e1372307cd7b3f579b0a9",
-      "source": "Bon Appetit",
-      "title": "Black Friday Cookware Deals on Our Buy It For Life Pieces (2026)",
-      "url": "https://www.bonappetit.com/story/black-friday-cookware-11-27-2026",
-      "published": "2026-11-28T00:07:00+00:00"
-    },
-    {
       "id": "542d05b19747a2966be677b0ac38126635c2785260f687525255369ce2caf850",
       "source": "The Wild Hunt",
       "title": "The Shining and Spirits of Place",
       "url": "https://wildhunt.org/2026/11/the-shining-and-spirits-of-place.html?utm_source=rss&utm_medium=rss&utm_campaign=the-shining-and-spirits-of-place",
       "published": "2026-11-27T22:00:51+00:00"
-    },
-    {
-      "id": "bf26990048dcdc455feb72bbbd658f43bb190cdd36cc38676d9ede60ba8df2ad",
-      "source": "Nautilus",
-      "title": "The Next Frontier for Cancer Research? Space",
-      "url": "https://nautil.us/the-next-frontier-for-cancer-research-space-1287099/",
-      "published": "2026-11-27T21:00:00+00:00"
-    },
-    {
-      "id": "3a7ec15053e8ca17f7693c20c37a84bcb68b54336a7a3931deb4bf0d9f780564",
-      "source": "Nautilus",
-      "title": "This Ancient Egyptian Curse Ritual Ended Up in a Garbage Heap",
-      "url": "https://nautil.us/this-ancient-egyptian-curse-ritual-ended-up-in-a-garbage-heap-1287114/",
-      "published": "2026-11-27T19:00:00+00:00"
     },
     {
       "id": "3fcab4afb5b4916b8da6f0c3905961b9899bd93543d61f96fa10cf364cd95dd6",
@@ -169,13 +197,6 @@
       "title": "News Briefs 27-11-2026",
       "url": "https://www.dailygrail.com/2026/11/news-briefs-27-11-2026/",
       "published": "2026-11-27T12:05:05+00:00"
-    },
-    {
-      "id": "5967ff458b49c03167198e5ed928aa7e4dfb87dde05c47adf060a316434c15d5",
-      "source": "Ars Technica",
-      "title": "Intel faced a choice: Give Trump 10% or face the consequences",
-      "url": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/",
-      "published": "2026-11-27T12:05:01+00:00"
     },
     {
       "id": "fef7b54bd8480c05fa6a4d76fbfc275fe13f4e2675235af04717872bf9468275",
@@ -346,13 +367,6 @@
       "published": "2026-11-17T15:36:34+00:00"
     },
     {
-      "id": "d7479eac5379038a32dc7dd6e2bb58add54b01e1b7627a136d191dbba8255b09",
-      "source": "Wyrd Britain",
-      "title": "The Rednexorcist",
-      "url": "https://wyrdbritain.blogspot.com/2026/11/the-rednexorcist.html",
-      "published": "2026-11-16T08:00:00+00:00"
-    },
-    {
       "id": "3abe85c7a6f20cad1ee9c52b2ed40df5ac7f06e861a0d6d0b95b2ca30df45a06",
       "source": "Orbific Weblog",
       "title": "Monthnotes: October 2026",
@@ -386,13 +400,6 @@
       "title": "Maple Pumpkin Overnight Oats",
       "url": "https://www.epicurious.com/recipes/food/views/ba-syn-maple-pumpkin-overnight-oats",
       "published": "2026-11-12T13:00:00+00:00"
-    },
-    {
-      "id": "74c47046c9c3877ba8e1c5faef849d7046c6209d7eec1ab2ef67d1a75b72a0ce",
-      "source": "Sea Shepherd Conservation Society",
-      "title": "Ocean Gifts That Give Back: Sea Shepherd’s 2026 Holiday Gift Guide",
-      "url": "https://seashepherd.org/2026/11/11/ocean-gifts-that-give-back/",
-      "published": "2026-11-11T15:57:59+00:00"
     },
     {
       "id": "8f370ffc035addb44c2a7fdf760817bf701374d9b35fd6c0d47b9e3efa2e5a72",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T08:48:32.644519+00:00",
+  "updated": "2026-11-29T17:46:38.467245+00:00",
   "count": 94,
   "articles": [
     {
@@ -7,56 +7,119 @@
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-11-29T08:48:28.338577+00:00"
+      "published": "2026-11-29T17:46:33.691026+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-11-29T08:48:28.338573+00:00"
+      "published": "2026-11-29T17:46:33.691023+00:00"
     },
     {
       "id": "b20385b471383f4dfd68abb9f94b938a409f91ca242615d921827532fc664757",
       "source": "Met Office - UK Severe Weather Warnings",
       "title": "Yellow warning of rain affecting Strathclyde",
       "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-11-30&id=e23db4e3-bcdd-4942-8323-e5b1a252f52b&referrer=rss",
-      "published": "2026-11-29T08:48:09.269305+00:00"
+      "published": "2026-11-29T17:46:16.960793+00:00"
     },
     {
       "id": "90ae0bf4e3d86ad6778810948c881252c2851795156b51be435f8ccefade91ac",
       "source": "Met Office - UK Severe Weather Warnings",
-      "title": "Yellow warning of rain affecting Wales",
+      "title": "Yellow warning of rain affecting Yorkshire & Humber",
       "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-11-30&id=25d92ee0-e05e-47a5-8a0b-455707ea0dc5&referrer=rss",
-      "published": "2026-11-29T08:48:09.269301+00:00"
+      "published": "2026-11-29T17:46:16.960790+00:00"
     },
     {
-      "id": "b6e8717e318af01ee387dd2a9cc035a6ca65c5ab022fe057669f6c06234f60ae",
+      "id": "2ad4204d351705e14e40bf8eade30818c18ac5d02c0558e9429ec7d0b77f80f3",
       "source": "The Guardian",
-      "title": "Australia v England: fourth men’s Twenty20 cricket international – live",
-      "url": "https://www.theguardian.com/sport/live/2026/nov/29/australia-v-england-fourth-cricket-t20-international-live",
-      "published": "2026-11-29T08:37:20+00:00"
+      "title": "South Africa v France: Nations Championship rugby union final – live",
+      "url": "https://www.theguardian.com/sport/live/2026/nov/29/south-africa-v-france-nations-championship-rugby-union-final-live",
+      "published": "2026-11-29T17:37:34+00:00"
     },
     {
-      "id": "b92550c542cae085b79e017b07cc8554d0baa1509738e2d2e399bbd1fd71f7c0",
+      "id": "ecc8dfa1e3b07f28364bd270334f61e20e9d7b8452df5aa31e62941a2aaa7a50",
       "source": "The Guardian",
-      "title": "Merseyside derby buildup and Arsenal face off with Manchester City – matchday live",
-      "url": "https://www.theguardian.com/football/live/2026/nov/29/merseyside-derby-buildup-and-arsenal-face-off-with-manchester-city-matchday-live",
-      "published": "2026-11-29T08:35:33+00:00"
+      "title": "Arsenal v Manchester City: Premier League – live",
+      "url": "https://www.theguardian.com/football/live/2026/nov/29/arsenal-v-manchester-city-premier-league-live-score-updates",
+      "published": "2026-11-29T17:37:09+00:00"
     },
     {
-      "id": "79709eca2daeebb8c8cae1107716b9bb1e4512c1d40f846bed9f4ff6051cc033",
-      "source": "BBC News",
-      "title": "The Beach Boys co-founder Mike Love dies aged 85",
-      "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-29T08:19:37+00:00"
+      "id": "6da6e5b761f1819e2a9399382e90389f34d0cf57dd9e96e7659d310cedabda25",
+      "source": "Deadline",
+      "title": "‘Rocky Horror’s Kevin McHale Revels In MAGA’s “Faux Outrage Spiral” Over Macy’s Thanksgiving Parade Performance: “Losers”",
+      "url": "https://deadline.com/2026/11/rocky-horror-kevin-mchale-maga-faux-outrage-macys-parade-1237234872/",
+      "published": "2026-11-29T17:13:29+00:00"
     },
     {
-      "id": "74fa12b82a96aadd641e1d919e785d341285731b21ea3b579500f9abd6b32a38",
+      "id": "0d35bef6781a50f942d0ce49c5e8dfff296bf339291a5bf96691db8599b2351e",
+      "source": "Hacker Noon",
+      "title": "AI Is Making Programming Faster but Potentially Less Rewarding",
+      "url": "https://hackernoon.com/ai-is-making-programming-faster-but-potentially-less-rewarding?source=rss",
+      "published": "2026-11-29T16:53:27+00:00"
+    },
+    {
+      "id": "c8a36c1cbe9277d789779e221cf608b3e432febf1301f288e03415067232ef27",
+      "source": "Deadline",
+      "title": "Mike Love Tributes: John Stamos Remembers Late Beach Boys Founding Member With Self-Drawn Portrait: “I’ll Cry Myself To Sleep”",
+      "url": "https://deadline.com/2026/11/mike-love-tributes-john-stamos-beach-boys-founding-member-1237234865/",
+      "published": "2026-11-29T16:27:52+00:00"
+    },
+    {
+      "id": "16aec2d6de79741fbb145b51349260151e09c3bffc5da2f11a6e3b18c7833d62",
+      "source": "Atlas Obscura",
+      "title": "Bigfoot Footprint Records Released: Here’s What We Know",
+      "url": "https://www.atlasobscura.com/articles/bigfoot-footprint-records-released-here-s-what-we-know",
+      "published": "2026-11-29T16:21:00+00:00"
+    },
+    {
+      "id": "47672ec07ce9d137d9a28db4740512e74e0c576307ad93fd16660a2a6d151b52",
       "source": "BBC News",
-      "title": "Spaniards vote in general election with PM Sanchez in tight race",
-      "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-29T08:04:28+00:00"
+      "title": "Man charged with 16-year-old girl's murder",
+      "url": "https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-29T16:20:02+00:00"
+    },
+    {
+      "id": "ed01d8ce725454d41bffbca7fc0ce7528d6b89108ab2dbd4f5cb0c98f879e543",
+      "source": "BBC News",
+      "title": "Channel 4 hit with fresh criticism ahead of Huw Edwards documentary",
+      "url": "https://www.bbc.co.uk/news/articles/cw62pqpzz2vzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-29T16:05:05+00:00"
+    },
+    {
+      "id": "c898cb396841c1e1bbbbe98082c8939fc1ee069fc3e881ec0df6dc29fdd51bfd",
+      "source": "Hacker Noon",
+      "title": "The HackerNoon Newsletter: Can Open-Source PII Filters Protect Documents Sent to LLMs? (11/29/2026)",
+      "url": "https://hackernoon.com/11-29-2026-newsletter?source=rss",
+      "published": "2026-11-29T16:02:14+00:00"
+    },
+    {
+      "id": "ee41260adffbf1c614d19e15ece1f84e6c25d40b65b2cf185e1750c5bf8cbb97",
+      "source": "Nautilus",
+      "title": "These are the Hottest Things",
+      "url": "https://nautil.us/these-are-the-hottest-things-1287054/",
+      "published": "2026-11-29T15:00:00+00:00"
+    },
+    {
+      "id": "7b6f67eb099a3b481e1b7017fd18dbd7085a9086ea7645735943e4dc0cfbb20c",
+      "source": "Bon Appetit",
+      "title": "80+ Black Friday Kitchen Deals (2026): More Than 50% Off Our Faves",
+      "url": "https://www.bonappetit.com/story/black-friday-kitchen-deals-11-29-2026",
+      "published": "2026-11-29T12:43:00+00:00"
+    },
+    {
+      "id": "c425edd20ffdf3d0032569367eb9a628413a2c7c20fd8a2731e3b69c2867f454",
+      "source": "Bon Appetit",
+      "title": "23 Easy Weeknight Dinners for December",
+      "url": "https://www.bonappetit.com/gallery/easy-weeknight-dinner-recipes",
+      "published": "2026-11-29T12:03:47+00:00"
+    },
+    {
+      "id": "d3624b700474dc8eb3d9031a723f15844ba0428484e0b52229eb0f0437886ebe",
+      "source": "BigThink",
+      "title": "Be more like “Fat Philippe”",
+      "url": "https://bigthink.com/mini-philosophy/be-more-like-fat-philippe/",
+      "published": "2026-11-29T12:00:00+00:00"
     },
     {
       "id": "45e492cc535af8bf326f82d3f7b9c80726deac8731498f47c99f09d6dfcde017",
@@ -66,39 +129,11 @@
       "published": "2026-11-29T07:36:31+00:00"
     },
     {
-      "id": "d0e3195425674424d99a0eb5f661eb044efd47f2c026f4b76521b7e3208b676e",
-      "source": "Deadline",
-      "title": "Mike Love Dies: Beach Boys Co-Founder Who Sang & Wrote Era-Defining Hits Was 85",
-      "url": "https://deadline.com/2026/11/mike-love-dead-beach-boys-1237234796/",
-      "published": "2026-11-29T04:19:08+00:00"
-    },
-    {
-      "id": "c281e3ca5b09613c5e38cdce1574a3755f676208b3ee4b665914d7fd34f39471",
-      "source": "Deadline",
-      "title": "‘Heated Rivalry’ Gets Season 1 Blooper Reel On Show’s First Anniversary",
-      "url": "https://deadline.com/2026/11/heated-rivalry-season-1-blooper-reel-1237234781/",
-      "published": "2026-11-29T00:01:07+00:00"
-    },
-    {
-      "id": "f41197a39b08fb51fe1886e9c278d128ee78337665c127d16c47da3b6e9c3819",
-      "source": "Hacker Noon",
-      "title": "500 Blog Posts To Learn About Cryptocurrency Investment",
-      "url": "https://hackernoon.com/500-blog-posts-to-learn-about-cryptocurrency-investment?source=rss",
-      "published": "2026-11-28T21:01:58+00:00"
-    },
-    {
       "id": "9328cdad5adb45071740cd4078cd684a4b68bfff3dbbc7eb14c3d7d923da572c",
       "source": "Unique Things",
       "title": "Only one signed copy of The Art of Fantasy Left",
       "url": "https://unquietthings.com/only-one-signed-copy-of-the-art-of-fantasy-left/",
       "published": "2026-11-28T20:45:17+00:00"
-    },
-    {
-      "id": "32d814a80ef49c39b89b56e8be36dea6be0444390c7f6c6868d9dd2855c3979c",
-      "source": "Hacker Noon",
-      "title": "Why Your PyTorch Tensor Changes When You Edit the NumPy Array",
-      "url": "https://hackernoon.com/why-your-pytorch-tensor-changes-when-you-edit-the-numpy-array?source=rss",
-      "published": "2026-11-28T17:55:40+00:00"
     },
     {
       "id": "fbf0c3abf408467f5893a15c8c25b49532d138b26a423a6acaef2bf69003e272",
@@ -108,32 +143,11 @@
       "published": "2026-11-28T17:36:56+00:00"
     },
     {
-      "id": "b738f55829baa2ff2869c91826cec1f1c933c09503b6da9a3289a5b484847b93",
-      "source": "Bon Appetit",
-      "title": "Le Creuset Black Friday Deals On Its Iconic Dutch Oven & More",
-      "url": "https://www.bonappetit.com/story/black-friday-le-creuset-deals-11-28-2026",
-      "published": "2026-11-28T16:30:22+00:00"
-    },
-    {
       "id": "92665357344bc294dfa302e9d32027963edd7b5492e23849bef6820617517961",
       "source": "Nautilus",
       "title": "Heat Can Kill. It Can Also Heal",
       "url": "https://nautil.us/heat-can-kill-it-can-also-heal-1287047/",
       "published": "2026-11-28T15:00:00+00:00"
-    },
-    {
-      "id": "42665071d6b9bec4de99ed5c304db1655cf5781847d5acede8c3647b2ca170d5",
-      "source": "Bon Appetit",
-      "title": "80+ Black Friday Kitchen Deals (2026): More Than 50% Off Our Faves",
-      "url": "https://www.bonappetit.com/story/black-friday-kitchen-deals-11-28-2026",
-      "published": "2026-11-28T13:47:00+00:00"
-    },
-    {
-      "id": "7a76dd0aaec07b4c8dbc6984eeca038dcb4e363f4547a4f81705ced8086836db",
-      "source": "Nautilus",
-      "title": "Astronomers Have Found a Star System That “Should Not Exist”",
-      "url": "https://nautil.us/astronomers-have-found-a-star-system-that-should-not-exist-1287107/",
-      "published": "2026-11-28T13:00:00+00:00"
     },
     {
       "id": "7bc281502c55e7e941dfb7da2dd29c163051503f948919e2e6910a88c3d09dc9",
@@ -234,13 +248,6 @@
       "published": "2026-11-27T09:00:26+00:00"
     },
     {
-      "id": "abbb01bf4a3bd04f8240b2f6da6c4fea5fdbd331716bb6e7575637db61084a1f",
-      "source": "BigThink",
-      "title": "Ask Ethan: What does it mean for atoms to “touch” each other?",
-      "url": "https://bigthink.com/starts-with-a-bang/do-atoms-touch/",
-      "published": "2026-11-27T07:00:00+00:00"
-    },
-    {
       "id": "009cf54ea224b08f26b4a0017d8a1ec8229562f4557d47675be93d21e1fe0f2e",
       "source": "The Wild Hunt",
       "title": "Pagan Community Notes: Week of November 26, 2026",
@@ -295,13 +302,6 @@
       "title": "How Does Owen Wilson Find His Zen?",
       "url": "https://www.esquire.com/entertainment/a74531800/owen-wilson-what-ive-learned-interview-2026/",
       "published": "2026-11-25T19:03:09+00:00"
-    },
-    {
-      "id": "b333eab3a3167391bc4e0a03da6e3cf8fe1ac4de4b30ef016b9b988bd7e8ae23",
-      "source": "Atlas Obscura",
-      "title": "The Hidden Spiegeltent in Chicago, Illinois",
-      "url": "https://www.atlasobscura.com/places/the-hidden-spiegeltent",
-      "published": "2026-11-25T19:00:00+00:00"
     },
     {
       "id": "d4bd0f4707f75dac2a6adb7a51aec0a471dbc300d68bcbc740ca206a797d7d5f",

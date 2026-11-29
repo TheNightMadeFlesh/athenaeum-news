@@ -1,55 +1,97 @@
 {
-  "updated": "2026-11-28T19:58:42.649728+00:00",
-  "count": 86,
+  "updated": "2026-11-29T01:15:30.727979+00:00",
+  "count": 94,
   "articles": [
+    {
+      "id": "f47712807e66e58b152fbc3283b2b80ed8e02f767f2b1bb7733eeaafdea09f5f",
+      "source": "MarLIN News",
+      "title": "Welcome to the new website",
+      "url": "https://www.marlin.ac.uk/news/article/101",
+      "published": "2026-11-29T01:15:26.024591+00:00"
+    },
+    {
+      "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
+      "source": "MarLIN News",
+      "title": "Updates January 2016",
+      "url": "https://www.marlin.ac.uk/news/article/102",
+      "published": "2026-11-29T01:15:26.024587+00:00"
+    },
     {
       "id": "b20385b471383f4dfd68abb9f94b938a409f91ca242615d921827532fc664757",
       "source": "Met Office - UK Severe Weather Warnings",
       "title": "Yellow warning of rain affecting Strathclyde",
       "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-11-30&id=e23db4e3-bcdd-4942-8323-e5b1a252f52b&referrer=rss",
-      "published": "2026-11-28T19:58:19.429342+00:00"
+      "published": "2026-11-29T01:15:01.780384+00:00"
     },
     {
       "id": "90ae0bf4e3d86ad6778810948c881252c2851795156b51be435f8ccefade91ac",
       "source": "Met Office - UK Severe Weather Warnings",
       "title": "Yellow warning of rain affecting Wales",
       "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-11-30&id=25d92ee0-e05e-47a5-8a0b-455707ea0dc5&referrer=rss",
-      "published": "2026-11-28T19:58:19.429336+00:00"
+      "published": "2026-11-29T01:15:01.780380+00:00"
     },
     {
-      "id": "a76a263bca75e883adb5f579874a78a856577524a07e768eda35fd4370e4cef3",
+      "id": "a309d39a79445d9e84deb942dc7940d83ed568be236ea05c22b0e674622b56d3",
       "source": "BBC News",
-      "title": "DWP confirms confirms cyber attack forced it to take pension and benefits systems offline",
-      "url": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-28T19:51:04+00:00"
+      "title": "November to end with heavy rain but drought continues into winter for many",
+      "url": "https://www.bbc.co.uk/weather/articles/c9j3klnnv4kyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-29T00:54:39+00:00"
     },
     {
-      "id": "250f6e94c39287b784d3a4e8c389e15d6d863df8e6857fa119bd3989f8a98338",
-      "source": "The Guardian",
-      "title": "Strictly Come Dancing week 10 – live",
-      "url": "https://www.theguardian.com/tv-and-radio/live/2026/nov/28/strictly-come-dancing-week-10-live",
-      "published": "2026-11-28T19:50:29+00:00"
-    },
-    {
-      "id": "3c37e7ae463754af50f83ce4c6de02621adb06d50faddf29ee3267afb53a09f9",
-      "source": "The Guardian",
-      "title": "George Russell takes F1 Qatar GP pole from Kimi Antonelli, with Lando Norris third",
-      "url": "https://www.theguardian.com/sport/2026/nov/28/george-russell-takes-f1-qatar-gp-pole-from-kimi-antonelli-lando-norris-third-f1",
-      "published": "2026-11-28T19:41:59+00:00"
-    },
-    {
-      "id": "71e54e742b892a9af9aac07f1ecbdb490d3257707828b32a7a972ca85d802917",
+      "id": "de2bba3943267ea12bbfc02d85cc8a4adee4a96bdcc45955841bcdccd86a5a11",
       "source": "BBC News",
-      "title": "Brentford aim for 'special things' after ending 89-year Old Trafford wait",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm782446d9n6o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-28T19:39:15+00:00"
+      "title": "The backlash over 'fake' assistance dogs",
+      "url": "https://www.bbc.co.uk/news/articles/ck1l0e2rdyd1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-29T00:42:38+00:00"
     },
     {
-      "id": "a0360d747837ed1b359100ac64476591c67230fb6e7cb284e9744a444864ade0",
+      "id": "b5d54d8e22d828ef91457c2e7575617975e2cb8db222fc6a45414e4085f112a3",
+      "source": "The Guardian",
+      "title": "Magnitude 5 earthquake hits LA area and triggers more than 40 aftershocks",
+      "url": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
+      "published": "2026-11-29T00:12:00+00:00"
+    },
+    {
+      "id": "c281e3ca5b09613c5e38cdce1574a3755f676208b3ee4b665914d7fd34f39471",
       "source": "Deadline",
-      "title": "Los Angeles Shaken With Second Earthquake Of The Day",
-      "url": "https://deadline.com/2026/11/earthquake-los-angeles-1237234661/",
-      "published": "2026-11-28T17:45:05+00:00"
+      "title": "‘Heated Rivalry’ Gets Season 1 Blooper Reel On Show’s 1-Year Anniversary",
+      "url": "https://deadline.com/2026/11/heated-rivalry-season-1-blooper-reel-1237234781/",
+      "published": "2026-11-29T00:01:07+00:00"
+    },
+    {
+      "id": "c5c8a147b192668f22c036e33940073bb802d3bcf023dd8cd6d164ea4c8ad8b1",
+      "source": "Deadline",
+      "title": "Danny Trejo Claims He “Tried” To Get Out Of Daily Wire’s Pro-ICE Movie: “They’d Sue The Hell Out Of Me”",
+      "url": "https://deadline.com/2026/11/danny-trejo-tried-get-out-daily-wire-pro-ice-movie-1237234761/",
+      "published": "2026-11-28T23:41:16+00:00"
+    },
+    {
+      "id": "8ddac9ee9df47e8d4fa2334122350b003aa716d0da4f1eaac954b40d9509c1f8",
+      "source": "The Guardian",
+      "title": "Bondi hero Ahmed al-Ahmed awarded highest civilian bravery honour",
+      "url": "https://www.theguardian.com/australia-news/2026/nov/29/bondi-hero-ahmed-al-ahmed-civilian-bravery-award-ntwnfb",
+      "published": "2026-11-28T23:36:34+00:00"
+    },
+    {
+      "id": "f41197a39b08fb51fe1886e9c278d128ee78337665c127d16c47da3b6e9c3819",
+      "source": "Hacker Noon",
+      "title": "500 Blog Posts To Learn About Cryptocurrency Investment",
+      "url": "https://hackernoon.com/500-blog-posts-to-learn-about-cryptocurrency-investment?source=rss",
+      "published": "2026-11-28T21:01:58+00:00"
+    },
+    {
+      "id": "9328cdad5adb45071740cd4078cd684a4b68bfff3dbbc7eb14c3d7d923da572c",
+      "source": "Unique Things",
+      "title": "Only one signed copy of The Art of Fantasy Left",
+      "url": "https://unquietthings.com/only-one-signed-copy-of-the-art-of-fantasy-left/",
+      "published": "2026-11-28T20:45:17+00:00"
+    },
+    {
+      "id": "32d814a80ef49c39b89b56e8be36dea6be0444390c7f6c6868d9dd2855c3979c",
+      "source": "Hacker Noon",
+      "title": "Why Your PyTorch Tensor Changes When You Edit the NumPy Array",
+      "url": "https://hackernoon.com/why-your-pytorch-tensor-changes-when-you-edit-the-numpy-array?source=rss",
+      "published": "2026-11-28T17:55:40+00:00"
     },
     {
       "id": "fbf0c3abf408467f5893a15c8c25b49532d138b26a423a6acaef2bf69003e272",
@@ -59,32 +101,11 @@
       "published": "2026-11-28T17:36:56+00:00"
     },
     {
-      "id": "bd1aa0df2baf233aa01e65055a41ad156d2b63c9d8c50b29eef9965db229a0f1",
-      "source": "Hacker Noon",
-      "title": "I Taught a Small Model To Say No to My Smart Home",
-      "url": "https://hackernoon.com/i-taught-a-small-model-to-say-no-to-my-smart-home?source=rss",
-      "published": "2026-11-28T17:00:52+00:00"
-    },
-    {
-      "id": "6eed013505d262c90ee087fb8dc84e05a93a1896711c238a7e5ff3e54ed56134",
-      "source": "Deadline",
-      "title": "‘Sunrise On The Reaping’ Warming Up $83M+ 5-Day As Thanksgiving Stretch Box Office Sees $220M+ – Update",
-      "url": "https://deadline.com/2026/11/box-office-hunger-games-hexed-focker-in-law-thanksgiving-1237233281/",
-      "published": "2026-11-28T16:58:00+00:00"
-    },
-    {
       "id": "b738f55829baa2ff2869c91826cec1f1c933c09503b6da9a3289a5b484847b93",
       "source": "Bon Appetit",
       "title": "Le Creuset Black Friday Deals On Its Iconic Dutch Oven & More",
       "url": "https://www.bonappetit.com/story/black-friday-le-creuset-deals-11-28-2026",
       "published": "2026-11-28T16:30:22+00:00"
-    },
-    {
-      "id": "8f8827eca1497a7155a23fa67cf0ad463ed66d7e3a5b6b374613c7ff01a640a8",
-      "source": "Hacker Noon",
-      "title": "The HackerNoon Newsletter: 18 Reports of Jellyfish-Shaped Objects Floating in the Sky (11/28/2026)",
-      "url": "https://hackernoon.com/11-28-2026-newsletter?source=rss",
-      "published": "2026-11-28T16:02:58+00:00"
     },
     {
       "id": "92665357344bc294dfa302e9d32027963edd7b5492e23849bef6820617517961",
@@ -297,13 +318,6 @@
       "published": "2026-11-25T03:02:55+00:00"
     },
     {
-      "id": "479c57ef62ff12c3a2d92f774c833091c34db3e82896f1fa8fe7e78a56bc2c9b",
-      "source": "Unique Things",
-      "title": "(Not) Witchy (Enough) Women",
-      "url": "https://unquietthings.com/not-witchy-enough-women/",
-      "published": "2026-11-24T20:07:30+00:00"
-    },
-    {
       "id": "d7b7e78c5610ebf4131d0671f4944c893d0d76a56d843f7f91e31a6aa41fbd38",
       "source": "Ocean Noise",
       "title": "Putting the brakes on BAAJA",
@@ -316,6 +330,13 @@
       "title": "When My Body Stopped Working: How I Found Hope Again",
       "url": "https://tinybuddha.com/blog/when-my-body-stopped-working-how-i-found-hope-again/",
       "published": "2026-11-24T16:34:57+00:00"
+    },
+    {
+      "id": "a5e26e5837a0669d8b2870582cfd16485732c8d917e6e063f27204ccf3b6b487",
+      "source": "Hopeless Vendetta",
+      "title": "Men at Work",
+      "url": "https://hopeless-maine.co.uk/2026/11/24/men-at-work/",
+      "published": "2026-11-24T09:00:00+00:00"
     },
     {
       "id": "f759bd24a86811d9c044f407fcaae3ef9a2712e19e031ce6f6c7ea2d170e53d8",
@@ -365,6 +386,13 @@
       "title": "Same Wrong Answer, Different Reasons: Why Student Thinking Matters.",
       "url": "https://blog.khanacademy.org/explain-your-thinking-wrong-answers/",
       "published": "2026-11-17T15:36:34+00:00"
+    },
+    {
+      "id": "ef4a645244e1d7bb5a2939001588b552a7914905d1eca2e91f95104783b530c5",
+      "source": "Hopeless Vendetta",
+      "title": "The Other Shore",
+      "url": "https://hopeless-maine.co.uk/2026/11/17/the-other-shore/",
+      "published": "2026-11-17T09:00:00+00:00"
     },
     {
       "id": "3abe85c7a6f20cad1ee9c52b2ed40df5ac7f06e861a0d6d0b95b2ca30df45a06",
@@ -500,11 +528,25 @@
       "published": "2026-09-09T13:23:02+00:00"
     },
     {
+      "id": "f22741573d2d1ab9dccc0ee3b8ea9498629cc449c084341b4d524860f96c36b0",
+      "source": "Octonation",
+      "title": "Can an Octopus Imagine? Creativity in Deception and Problem-Solving",
+      "url": "https://octonation.com/can-an-octopus-imagine/",
+      "published": "2026-09-08T18:11:07+00:00"
+    },
+    {
       "id": "6fd99d65214da0c9c3c29e18c2cbb438a02a8d3c6af56319f549354d723629bc",
       "source": "Occult Libary - Blog",
       "title": "A Cauldron Conversation with Ben Pitcher",
       "url": "https://www.occultlibrary.org/blog/september-2026-1",
       "published": "2026-09-01T05:00:53+00:00"
+    },
+    {
+      "id": "e30827664d218e5fc7b7c2f0237bc4ff68d9c0bd880283d9e576eb4b0ddc27f9",
+      "source": "Museum of Witchcraft & Magic",
+      "title": "NO PARKING AT MUSEUM",
+      "url": "https://museumofwitchcraftandmagic.co.uk/news/no-parking-at-museum/#utm_source=rss&utm_medium=rss",
+      "published": "2026-07-26T10:45:35+00:00"
     },
     {
       "id": "f72c358a4360e540f98007f292da0c8cd49ee9546c37b38d9dc6f7088ab79866",
@@ -528,6 +570,13 @@
       "published": "2026-05-31T17:06:40+00:00"
     },
     {
+      "id": "0776a6fb19fd6acaf9a4b3b6fdadaa769306acebe15d675f89c41609601b088a",
+      "source": "Octonation",
+      "title": "Octopus Anatomy: External and Internal Body Parts of the Octopus",
+      "url": "https://octonation.com/octopus-anatomy/",
+      "published": "2026-05-01T20:57:14+00:00"
+    },
+    {
       "id": "6305cabc97b3177e5da3f061f49f7919921e7048a85d0d2432bef37a0bb1ea8e",
       "source": "Psychogeographic Review",
       "title": "The Cracker Factory by Joyce Rebeta-Burditt",
@@ -547,6 +596,13 @@
       "title": "Corridor of Life ☀️❄️Solstice Charity Donation 2024❄️☀️",
       "url": "https://folkhorrorrevival.com/2024/12/21/corridor-of-life-%e2%98%80%ef%b8%8f%e2%9d%84%ef%b8%8fsolstice-charity-donation-2024%e2%9d%84%ef%b8%8f%e2%98%80%ef%b8%8f/",
       "published": "2024-12-21T20:40:41+00:00"
+    },
+    {
+      "id": "b036b9d20867b05acaed3bd0ba8c37cbeedda20605c2c3fa4a41f9be87a8e59f",
+      "source": "Museum of Witchcraft & Magic",
+      "title": "Protected: WhiteFeather Hunter",
+      "url": "https://museumofwitchcraftandmagic.co.uk/news/whitefeather/#utm_source=rss&utm_medium=rss",
+      "published": "2022-10-14T12:54:52+00:00"
     },
     {
       "id": "7379228c4ce728f85929655db6b9e6572110065493b4354042400fec0aa4f7af",

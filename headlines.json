@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T17:46:38.467245+00:00",
+  "updated": "2026-11-30T00:09:10.295298+00:00",
   "count": 94,
   "articles": [
     {
@@ -7,63 +7,112 @@
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-11-29T17:46:33.691026+00:00"
+      "published": "2026-11-30T00:09:01.599298+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-11-29T17:46:33.691023+00:00"
+      "published": "2026-11-30T00:09:01.599294+00:00"
     },
     {
       "id": "b20385b471383f4dfd68abb9f94b938a409f91ca242615d921827532fc664757",
       "source": "Met Office - UK Severe Weather Warnings",
       "title": "Yellow warning of rain affecting Strathclyde",
       "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-11-30&id=e23db4e3-bcdd-4942-8323-e5b1a252f52b&referrer=rss",
-      "published": "2026-11-29T17:46:16.960793+00:00"
+      "published": "2026-11-30T00:08:32.235996+00:00"
     },
     {
       "id": "90ae0bf4e3d86ad6778810948c881252c2851795156b51be435f8ccefade91ac",
       "source": "Met Office - UK Severe Weather Warnings",
       "title": "Yellow warning of rain affecting Yorkshire & Humber",
       "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-11-30&id=25d92ee0-e05e-47a5-8a0b-455707ea0dc5&referrer=rss",
-      "published": "2026-11-29T17:46:16.960790+00:00"
+      "published": "2026-11-30T00:08:32.235992+00:00"
     },
     {
-      "id": "2ad4204d351705e14e40bf8eade30818c18ac5d02c0558e9429ec7d0b77f80f3",
+      "id": "d76ae12e8ce8ffebb1c65ab3f5cf8316037e517eafaf4f63073b256ed8d5d6e2",
+      "source": "BBC News",
+      "title": "'For my nation and my friends' - Musetti leads Italy to fourth straight Davis Cup",
+      "url": "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-29T23:53:23+00:00"
+    },
+    {
+      "id": "a56eb67e31feaab46802c31e1812dee677c53eb38bce673683fc1737fa4b3a61",
       "source": "The Guardian",
-      "title": "South Africa v France: Nations Championship rugby union final – live",
-      "url": "https://www.theguardian.com/sport/live/2026/nov/29/south-africa-v-france-nations-championship-rugby-union-final-live",
-      "published": "2026-11-29T17:37:34+00:00"
+      "title": "NFL week 12: Seahawks v 49ers latest, Texans edge Ravens in overtime – live",
+      "url": "https://www.theguardian.com/sport/live/2026/nov/29/nfl-week-12-falcons-v-vikings-ravens-v-texans-saints-v-bengals-and-more-live",
+      "published": "2026-11-29T23:53:12+00:00"
     },
     {
-      "id": "ecc8dfa1e3b07f28364bd270334f61e20e9d7b8452df5aa31e62941a2aaa7a50",
-      "source": "The Guardian",
-      "title": "Arsenal v Manchester City: Premier League – live",
-      "url": "https://www.theguardian.com/football/live/2026/nov/29/arsenal-v-manchester-city-premier-league-live-score-updates",
-      "published": "2026-11-29T17:37:09+00:00"
+      "id": "433a7c9f255d5ffa6e5d7418aae42ce4bf876e8f754dc5ba8730b7e1bc0b70b0",
+      "source": "The Wild Hunt",
+      "title": "The Good, the Bad, and the Ugly: Magic, a Petition, and Horror’s Old Habits",
+      "url": "https://wildhunt.org/2026/11/the-good-the-bad-and-the-ugly-magic-a-petition-and-horrors-old-habits.html?utm_source=rss&utm_medium=rss&utm_campaign=the-good-the-bad-and-the-ugly-magic-a-petition-and-horrors-old-habits",
+      "published": "2026-11-29T23:31:13+00:00"
     },
     {
-      "id": "6da6e5b761f1819e2a9399382e90389f34d0cf57dd9e96e7659d310cedabda25",
+      "id": "ddbbe53d69784b3ffd0a716ce131eff8c584eb181fb075ed7deecf98926ba877",
       "source": "Deadline",
-      "title": "‘Rocky Horror’s Kevin McHale Revels In MAGA’s “Faux Outrage Spiral” Over Macy’s Thanksgiving Parade Performance: “Losers”",
-      "url": "https://deadline.com/2026/11/rocky-horror-kevin-mchale-maga-faux-outrage-macys-parade-1237234872/",
-      "published": "2026-11-29T17:13:29+00:00"
+      "title": "Judi Dench Looks Back On The Pressure Of Being “M” In The James Bond Films",
+      "url": "https://deadline.com/2026/11/judi-dench-the-first-female-m-james-bond-1237234979/",
+      "published": "2026-11-29T23:26:05+00:00"
     },
     {
-      "id": "0d35bef6781a50f942d0ce49c5e8dfff296bf339291a5bf96691db8599b2351e",
+      "id": "e592f66a5662bfffe34488bae515af2d9a00b42f8cb8292c5e6f1b8bbf291b5d",
+      "source": "BBC News",
+      "title": "Has Scotland got another three-team title race on its hands?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6y490y2j0vjo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-29T23:16:23+00:00"
+    },
+    {
+      "id": "65c87804a9fc7fb9325d85f1c682545cb5e4ad318b659f623445411c53fe551b",
+      "source": "The Guardian",
+      "title": "Don’t Forget About Me: The Disappearance of Amy Fitzpatrick review – there just aren’t enough facts in this trashy true-crime show",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/nov/29/dont-forget-about-me-the-disappearance-of-amy-fitzpatrick-review-sky-documentaries",
+      "published": "2026-11-29T22:00:20+00:00"
+    },
+    {
+      "id": "b0a4d1935b8d429a9ff7bb2bb2a8eb7b317acded2efa3b42f4f01cdcdfc353bd",
+      "source": "Deadline",
+      "title": "David Fincher Explains Why Leonardo DiCaprio Turned Down ‘Cliff Booth’ Return As “Chubby” Rick Dalton: “I Think I’m Gonna Sit This One Out”",
+      "url": "https://deadline.com/2026/11/david-fincher-why-leonardo-dicaprio-turned-down-cliff-booth-1237234962/",
+      "published": "2026-11-29T21:16:20+00:00"
+    },
+    {
+      "id": "a90e095a24e654d341151fe4db6a51a84351564bd49d78b60c046c9340f6222f",
       "source": "Hacker Noon",
-      "title": "AI Is Making Programming Faster but Potentially Less Rewarding",
-      "url": "https://hackernoon.com/ai-is-making-programming-faster-but-potentially-less-rewarding?source=rss",
-      "published": "2026-11-29T16:53:27+00:00"
+      "title": "152 Blog Posts To Learn About Cryptocurrency Trading",
+      "url": "https://hackernoon.com/152-blog-posts-to-learn-about-cryptocurrency-trading?source=rss",
+      "published": "2026-11-29T21:00:41+00:00"
     },
     {
-      "id": "c8a36c1cbe9277d789779e221cf608b3e432febf1301f288e03415067232ef27",
-      "source": "Deadline",
-      "title": "Mike Love Tributes: John Stamos Remembers Late Beach Boys Founding Member With Self-Drawn Portrait: “I’ll Cry Myself To Sleep”",
-      "url": "https://deadline.com/2026/11/mike-love-tributes-john-stamos-beach-boys-founding-member-1237234865/",
-      "published": "2026-11-29T16:27:52+00:00"
+      "id": "a54c2ae213324e5dde5a147c670bca1c6eae015f7369c7f7c5e758644d8e0392",
+      "source": "The Daily Grail",
+      "title": "Sunday Funnies: Doomsday Redundancy",
+      "url": "https://www.dailygrail.com/2026/11/sunday-funnies-doomsday-redundancy/",
+      "published": "2026-11-29T20:21:19+00:00"
+    },
+    {
+      "id": "ebb07034aea20818b9b238ff09fa76071ca8890535e0aad5a15e207b80c5553a",
+      "source": "Bon Appetit",
+      "title": "The No. 1 Best Baking Sheet Out of 16 I've Tested (2026)",
+      "url": "https://www.bonappetit.com/story/best-baking-sheets",
+      "published": "2026-11-29T18:37:46+00:00"
+    },
+    {
+      "id": "3a0384b0c40edf597e56a6caa2461386a99357e9528592eeb016d606ab4fa990",
+      "source": "Ars Technica",
+      "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
+      "url": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/",
+      "published": "2026-11-29T18:23:27+00:00"
+    },
+    {
+      "id": "65794afe183ee68f8094a05d5ac4086e06b087caf94876dd4c6785e4e633baf4",
+      "source": "Hacker Noon",
+      "title": "What I Miss About Writing Code by Hand",
+      "url": "https://hackernoon.com/what-i-miss-about-writing-code-by-hand?source=rss",
+      "published": "2026-11-29T17:03:05+00:00"
     },
     {
       "id": "16aec2d6de79741fbb145b51349260151e09c3bffc5da2f11a6e3b18c7833d62",
@@ -71,27 +120,6 @@
       "title": "Bigfoot Footprint Records Released: Here’s What We Know",
       "url": "https://www.atlasobscura.com/articles/bigfoot-footprint-records-released-here-s-what-we-know",
       "published": "2026-11-29T16:21:00+00:00"
-    },
-    {
-      "id": "47672ec07ce9d137d9a28db4740512e74e0c576307ad93fd16660a2a6d151b52",
-      "source": "BBC News",
-      "title": "Man charged with 16-year-old girl's murder",
-      "url": "https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-29T16:20:02+00:00"
-    },
-    {
-      "id": "ed01d8ce725454d41bffbca7fc0ce7528d6b89108ab2dbd4f5cb0c98f879e543",
-      "source": "BBC News",
-      "title": "Channel 4 hit with fresh criticism ahead of Huw Edwards documentary",
-      "url": "https://www.bbc.co.uk/news/articles/cw62pqpzz2vzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-29T16:05:05+00:00"
-    },
-    {
-      "id": "c898cb396841c1e1bbbbe98082c8939fc1ee069fc3e881ec0df6dc29fdd51bfd",
-      "source": "Hacker Noon",
-      "title": "The HackerNoon Newsletter: Can Open-Source PII Filters Protect Documents Sent to LLMs? (11/29/2026)",
-      "url": "https://hackernoon.com/11-29-2026-newsletter?source=rss",
-      "published": "2026-11-29T16:02:14+00:00"
     },
     {
       "id": "ee41260adffbf1c614d19e15ece1f84e6c25d40b65b2cf185e1750c5bf8cbb97",
@@ -106,13 +134,6 @@
       "title": "80+ Black Friday Kitchen Deals (2026): More Than 50% Off Our Faves",
       "url": "https://www.bonappetit.com/story/black-friday-kitchen-deals-11-29-2026",
       "published": "2026-11-29T12:43:00+00:00"
-    },
-    {
-      "id": "c425edd20ffdf3d0032569367eb9a628413a2c7c20fd8a2731e3b69c2867f454",
-      "source": "Bon Appetit",
-      "title": "23 Easy Weeknight Dinners for December",
-      "url": "https://www.bonappetit.com/gallery/easy-weeknight-dinner-recipes",
-      "published": "2026-11-29T12:03:47+00:00"
     },
     {
       "id": "d3624b700474dc8eb3d9031a723f15844ba0428484e0b52229eb0f0437886ebe",
@@ -192,13 +213,6 @@
       "published": "2026-11-27T18:02:50+00:00"
     },
     {
-      "id": "02ae5ce9e9ae4c4c3ec55f5c8d845c3728562a8fd2637b7449acd710b7828470",
-      "source": "Ars Technica",
-      "title": "The best Black Friday deals Ars could find",
-      "url": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/",
-      "published": "2026-11-27T17:05:37+00:00"
-    },
-    {
       "id": "d40077cfa5619c5ea81249904fdc42e17688a5f895e70df65cb10bdf77925a20",
       "source": "BigThink",
       "title": "The invention that changed reading forever (and it wasn’t the Kindle)",
@@ -246,20 +260,6 @@
       "title": "Listen to the Music of the Ancient World: From 40,000-Year-Old Flutes to Ancient Greek Songs",
       "url": "https://www.openculture.com/2026/11/listen-to-the-music-of-the-ancient-world-from-40000-year-old-flutes-to-ancient-greek-songs.html",
       "published": "2026-11-27T09:00:26+00:00"
-    },
-    {
-      "id": "009cf54ea224b08f26b4a0017d8a1ec8229562f4557d47675be93d21e1fe0f2e",
-      "source": "The Wild Hunt",
-      "title": "Pagan Community Notes: Week of November 26, 2026",
-      "url": "https://wildhunt.org/2026/11/pagan-community-notes-week-of-november-26-2026.html?utm_source=rss&utm_medium=rss&utm_campaign=pagan-community-notes-week-of-november-26-2026",
-      "published": "2026-11-26T21:35:21+00:00"
-    },
-    {
-      "id": "d45c597382a4f546bec69d9b07bd3fc4e957cbc8ea4f9021138f5462f02e5ba9",
-      "source": "The Daily Grail",
-      "title": "Russell Targ: Physicist, Parapsychologist, and Remote Viewing Pioneer, Dies at 92 (1934-2026)",
-      "url": "https://www.dailygrail.com/2026/11/russell-targ-physicist-parapsychologist-and-remote-viewing-pioneer-dies-at-92-1934-2026/",
-      "published": "2026-11-26T18:17:08+00:00"
     },
     {
       "id": "c221cc65b40e85efa384805ae9b70b819ebf5c2acdca772dbcd14f4d39cc28e7",

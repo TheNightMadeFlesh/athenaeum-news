@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T00:09:10.295298+00:00",
+  "updated": "2026-11-30T08:13:23.406077+00:00",
   "count": 94,
   "articles": [
     {
@@ -7,42 +7,84 @@
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-11-30T00:09:01.599298+00:00"
+      "published": "2026-11-30T08:13:18.266879+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-11-30T00:09:01.599294+00:00"
+      "published": "2026-11-30T08:13:18.266873+00:00"
     },
     {
       "id": "b20385b471383f4dfd68abb9f94b938a409f91ca242615d921827532fc664757",
       "source": "Met Office - UK Severe Weather Warnings",
       "title": "Yellow warning of rain affecting Strathclyde",
       "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-11-30&id=e23db4e3-bcdd-4942-8323-e5b1a252f52b&referrer=rss",
-      "published": "2026-11-30T00:08:32.235996+00:00"
+      "published": "2026-11-30T08:13:02.217496+00:00"
     },
     {
       "id": "90ae0bf4e3d86ad6778810948c881252c2851795156b51be435f8ccefade91ac",
       "source": "Met Office - UK Severe Weather Warnings",
       "title": "Yellow warning of rain affecting Yorkshire & Humber",
       "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-11-30&id=25d92ee0-e05e-47a5-8a0b-455707ea0dc5&referrer=rss",
-      "published": "2026-11-30T00:08:32.235992+00:00"
+      "published": "2026-11-30T08:13:02.217490+00:00"
     },
     {
-      "id": "d76ae12e8ce8ffebb1c65ab3f5cf8316037e517eafaf4f63073b256ed8d5d6e2",
-      "source": "BBC News",
-      "title": "'For my nation and my friends' - Musetti leads Italy to fourth straight Davis Cup",
-      "url": "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-29T23:53:23+00:00"
-    },
-    {
-      "id": "a56eb67e31feaab46802c31e1812dee677c53eb38bce673683fc1737fa4b3a61",
+      "id": "2515a0ac9a378df8bd021d6555a121fab492e10642ca796ffa101fbbb3cdb005",
       "source": "The Guardian",
-      "title": "NFL week 12: Seahawks v 49ers latest, Texans edge Ravens in overtime – live",
-      "url": "https://www.theguardian.com/sport/live/2026/nov/29/nfl-week-12-falcons-v-vikings-ravens-v-texans-saints-v-bengals-and-more-live",
-      "published": "2026-11-29T23:53:12+00:00"
+      "title": "Stock markets head for worst month since March after tech stock wobble – business live",
+      "url": "https://www.theguardian.com/business/live/2026/nov/30/stock-markets-worst-month-since-march-tech-stocks-nasdaq-ftse100-latest-news-updates",
+      "published": "2026-11-30T08:09:24+00:00"
+    },
+    {
+      "id": "bc2687cc5bbf99a8723ab7fdd6584ff10b888545a99ecd447ddcda287307dae2",
+      "source": "The Guardian",
+      "title": "Train delays and cancellations expected as heavy rain warnings issued across UK",
+      "url": "https://www.theguardian.com/uk-news/2026/nov/30/train-delays-cancellations-heavy-rain-warning-uk-england-scotland-wales",
+      "published": "2026-11-30T08:06:24+00:00"
+    },
+    {
+      "id": "ea3ea848fe90317030d463c892cbed65672343e598ebd2caee32a4c9a36748d6",
+      "source": "BBC News",
+      "title": "'Once-in-a-generation' curriculum overhaul to offer AI as GCSE subject",
+      "url": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T08:05:57+00:00"
+    },
+    {
+      "id": "3a4a7c9ea785e816533b75af0b0b2fdbe44ce21360e6f244e8545bafd404acad",
+      "source": "BBC News",
+      "title": "Flop or fly? How did Nations Championship fare in debut year?",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cw8dvrq9q032o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T07:52:13+00:00"
+    },
+    {
+      "id": "fde5205f533fa4babc2f6fcf20de5845a4a5a994968d20a1afdc94c0804b9357",
+      "source": "BigThink",
+      "title": "Over enough time, even amateurs can see the Universe evolve",
+      "url": "https://bigthink.com/starts-with-a-bang/time-amateurs-see-universe-evolve/",
+      "published": "2026-11-30T07:00:00+00:00"
+    },
+    {
+      "id": "7ca5812bf09c564cbda125429e8e33f9fdf806f4e763d1e036b3d8f1d886d692",
+      "source": "Deadline",
+      "title": "Muayad Alayan Talks Making Of ‘Conversation With The Sea’: “In Gaza, It’s bombs… In Jerusalem, It’s Settlers, Police, Taxation & Laws” – Doha",
+      "url": "https://deadline.com/2026/11/muayad-alayan-conversation-sea-gaza-jerusalem-settlers-tax-1237234292/",
+      "published": "2026-11-30T06:49:31+00:00"
+    },
+    {
+      "id": "cb5304bc5a8bd2a37617694d827366826c5f4fc58c9983f5591f6026a27449d6",
+      "source": "The Daily Grail",
+      "title": "News Briefs 30-11-2026",
+      "url": "https://www.dailygrail.com/2026/11/news-briefs-30-11-2026/",
+      "published": "2026-11-30T06:19:01+00:00"
+    },
+    {
+      "id": "52ae558c791e50113fbb44148f512f2eed3105afdf25e2e1cc93aab76c0fc13c",
+      "source": "Deadline",
+      "title": "‘Outlander’ Star Sam Heughan Cast In ‘The Hunt For Gollum’",
+      "url": "https://deadline.com/2026/11/sam-heughan-cast-in-lotr-hunt-for-gollum-1237235079/",
+      "published": "2026-11-30T06:02:32+00:00"
     },
     {
       "id": "433a7c9f255d5ffa6e5d7418aae42ce4bf876e8f754dc5ba8730b7e1bc0b70b0",
@@ -50,34 +92,6 @@
       "title": "The Good, the Bad, and the Ugly: Magic, a Petition, and Horror’s Old Habits",
       "url": "https://wildhunt.org/2026/11/the-good-the-bad-and-the-ugly-magic-a-petition-and-horrors-old-habits.html?utm_source=rss&utm_medium=rss&utm_campaign=the-good-the-bad-and-the-ugly-magic-a-petition-and-horrors-old-habits",
       "published": "2026-11-29T23:31:13+00:00"
-    },
-    {
-      "id": "ddbbe53d69784b3ffd0a716ce131eff8c584eb181fb075ed7deecf98926ba877",
-      "source": "Deadline",
-      "title": "Judi Dench Looks Back On The Pressure Of Being “M” In The James Bond Films",
-      "url": "https://deadline.com/2026/11/judi-dench-the-first-female-m-james-bond-1237234979/",
-      "published": "2026-11-29T23:26:05+00:00"
-    },
-    {
-      "id": "e592f66a5662bfffe34488bae515af2d9a00b42f8cb8292c5e6f1b8bbf291b5d",
-      "source": "BBC News",
-      "title": "Has Scotland got another three-team title race on its hands?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6y490y2j0vjo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-29T23:16:23+00:00"
-    },
-    {
-      "id": "65c87804a9fc7fb9325d85f1c682545cb5e4ad318b659f623445411c53fe551b",
-      "source": "The Guardian",
-      "title": "Don’t Forget About Me: The Disappearance of Amy Fitzpatrick review – there just aren’t enough facts in this trashy true-crime show",
-      "url": "https://www.theguardian.com/tv-and-radio/2026/nov/29/dont-forget-about-me-the-disappearance-of-amy-fitzpatrick-review-sky-documentaries",
-      "published": "2026-11-29T22:00:20+00:00"
-    },
-    {
-      "id": "b0a4d1935b8d429a9ff7bb2bb2a8eb7b317acded2efa3b42f4f01cdcdfc353bd",
-      "source": "Deadline",
-      "title": "David Fincher Explains Why Leonardo DiCaprio Turned Down ‘Cliff Booth’ Return As “Chubby” Rick Dalton: “I Think I’m Gonna Sit This One Out”",
-      "url": "https://deadline.com/2026/11/david-fincher-why-leonardo-dicaprio-turned-down-cliff-booth-1237234962/",
-      "published": "2026-11-29T21:16:20+00:00"
     },
     {
       "id": "a90e095a24e654d341151fe4db6a51a84351564bd49d78b60c046c9340f6222f",
@@ -213,13 +227,6 @@
       "published": "2026-11-27T18:02:50+00:00"
     },
     {
-      "id": "d40077cfa5619c5ea81249904fdc42e17688a5f895e70df65cb10bdf77925a20",
-      "source": "BigThink",
-      "title": "The invention that changed reading forever (and it wasn’t the Kindle)",
-      "url": "https://bigthink.com/books/history-of-paperback-books/",
-      "published": "2026-11-27T15:30:00+00:00"
-    },
-    {
       "id": "cc6b1f3c94a66008e5b5eef86c10272212e499e620ffaee814788ec2839e93a3",
       "source": "Dark Readings",
       "title": "Matters.AI Lands India’s Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
@@ -246,13 +253,6 @@
       "title": "Orbital Bebop by Reuben “Tihi” Hayslett",
       "url": "https://strangehorizons.com/wordpress/non-fiction/orbital-bebop-by-reuben-tihi-hayslett/",
       "published": "2026-11-27T13:00:37+00:00"
-    },
-    {
-      "id": "ad3291a0ca20adc026869b9aa64fe1ce49c80a0d00bdb96438946e4de1fcb500",
-      "source": "The Daily Grail",
-      "title": "News Briefs 27-11-2026",
-      "url": "https://www.dailygrail.com/2026/11/news-briefs-27-11-2026/",
-      "published": "2026-11-27T12:05:05+00:00"
     },
     {
       "id": "fef7b54bd8480c05fa6a4d76fbfc275fe13f4e2675235af04717872bf9468275",

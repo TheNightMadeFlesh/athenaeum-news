@@ -1,90 +1,244 @@
 {
-  "updated": "2026-12-01T10:52:29.367535+00:00",
-  "count": 94,
+  "updated": "2026-12-02T08:58:58.351616+00:00",
+  "count": 92,
   "articles": [
     {
       "id": "f47712807e66e58b152fbc3283b2b80ed8e02f767f2b1bb7733eeaafdea09f5f",
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-01T10:52:22.073305+00:00"
+      "published": "2026-12-02T08:58:53.948492+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-01T10:52:22.073302+00:00"
+      "published": "2026-12-02T08:58:53.948487+00:00"
     },
     {
-      "id": "b20385b471383f4dfd68abb9f94b938a409f91ca242615d921827532fc664757",
+      "id": "bba16680937d237c41e597f4d390e89318e4f75030206d5c784ae3e345460c4b",
       "source": "Met Office - UK Severe Weather Warnings",
-      "title": "Yellow warning of rain affecting Strathclyde",
-      "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-11-30&id=e23db4e3-bcdd-4942-8323-e5b1a252f52b&referrer=rss",
-      "published": "2026-12-01T10:52:02.941221+00:00"
+      "title": "Yellow warning of rain affecting Wales",
+      "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-11-30&id=90e61feb-3eab-4bca-b62d-c704b74fdc4c&referrer=rss",
+      "published": "2026-12-02T08:58:34.939729+00:00"
     },
     {
-      "id": "90ae0bf4e3d86ad6778810948c881252c2851795156b51be435f8ccefade91ac",
+      "id": "5e6e3dc1e747e2ad7708fce137da16da88ab9d649156599410bf8fb99c0ea85c",
       "source": "Met Office - UK Severe Weather Warnings",
-      "title": "Yellow warning of rain affecting Yorkshire & Humber",
-      "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-11-30&id=25d92ee0-e05e-47a5-8a0b-455707ea0dc5&referrer=rss",
-      "published": "2026-12-01T10:52:02.941217+00:00"
+      "title": "Amber warning of rain affecting Wales",
+      "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-01&id=3891a116-5b44-43c2-a74a-6075ec5c9535&referrer=rss",
+      "published": "2026-12-02T08:58:34.939723+00:00"
     },
     {
-      "id": "9d0347110d12c0dcf1845f8b37eb212ed2ddcbd4b6e4f2f5f55966a224c1586b",
+      "id": "d490212d0ecf645392e6c5e315a8e96114009c0c861b6745a50a4abae89871a1",
       "source": "BBC News",
-      "title": "Thames Water's lenders submit last ditch rescue plan",
-      "url": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-01T10:46:08+00:00"
+      "title": "Judges to be legally required to dispel rape myths under government plans",
+      "url": "https://www.bbc.co.uk/news/articles/cj752v3zvdxpo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-02T08:55:18+00:00"
     },
     {
-      "id": "9cabf9024c2038c9f5db39a18ac4275d012b930ab1f0f3be03f4a90563092540",
+      "id": "c4aabb23e8d6bac74ff82bf4370aa50496b173be0d1f6cd2a833ff90d32eab13",
+      "source": "The Guardian",
+      "title": "Tributes pour in for famed investor Warren Buffett, who dies aged 96 – business live",
+      "url": "https://www.theguardian.com/business/live/2026/dec/02/tributes-warren-buffett-death-oil-prices-climb-berkeley-housebuilders-live-updates",
+      "published": "2026-12-02T08:48:31+00:00"
+    },
+    {
+      "id": "b456ce9bd418691ace7449a7983b167f63411633ecd599139ca3f250fd2aaca3",
+      "source": "The Guardian",
+      "title": "Australia v England: fifth and final men’s T20 cricket international – live",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/02/australia-v-england-fifth-and-final-mens-t20-cricket-international-live",
+      "published": "2026-12-02T08:47:45+00:00"
+    },
+    {
+      "id": "38dd5dc1493987299cdc9195458a0ba0add7e02f57d3923e85be3bdaaae2cd36",
       "source": "BBC News",
-      "title": "Post Office Horizon scandal victim calls for action as inquiry focuses on 15 suspects",
-      "url": "https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-01T10:42:32+00:00"
+      "title": "Amber warning in effect as torrential rain continues for England and Wales",
+      "url": "https://www.bbc.co.uk/weather/articles/cwvg2r4vpjelo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-02T08:30:14+00:00"
     },
     {
-      "id": "08fc895b6b70fbb6e8a1cb9e5e9f2c9f325978ab43ccefe1e965dbe335e78104",
-      "source": "The Guardian",
-      "title": "Estonia closes land border with Russia; four dead in Kyiv after attacks on Ukrainian cities – Europe live",
-      "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
-      "published": "2026-12-01T10:41:12+00:00"
-    },
-    {
-      "id": "1e9a0c710e7411139d4f8e11453a0e2a33ef1a1155720e52d4dad0c179f93265",
-      "source": "The Guardian",
-      "title": "British factories boosted by spending on AI and defence, survey shows - business live",
-      "url": "https://www.theguardian.com/business/live/2026/dec/01/uk-annual-house-price-growth-stalls-november-higher-living-costs-mortgage-rates-bite-thames-water-oil-prices-live-updates",
-      "published": "2026-12-01T10:39:30+00:00"
-    },
-    {
-      "id": "09a2b6394a5fc0ceaa08a5a8d68a0a7ac7109aaa034639e0860c03abcd472f7a",
+      "id": "9a1b98ddd97c46f8e7f8ef435712245cd0c7b72a7c1ae7d7769ac928d022d4ac",
       "source": "Deadline",
-      "title": "U.S. Studios Say Plans To Force Netflix Subscribers To Fund BBC Would “Fundamentally Alter” British TV",
-      "url": "https://deadline.com/2026/12/us-studios-address-bbc-netflix-tax-plans-1237236746/",
-      "published": "2026-12-01T10:38:03+00:00"
+      "title": "‘Rivals’: David Tennant & EP Break Down Season 2 Finale, Talk Season 3 Status & Direction, Building “Slightly Sexually Depraved Marvel Universe”",
+      "url": "https://deadline.com/2026/12/rivals-season-2-ending-explained-season-3-david-tennant-1237233144/",
+      "published": "2026-12-02T08:30:00+00:00"
     },
     {
-      "id": "ed09497d074faf6fd5fbc8c45cccd76be0ad10a0ab317048fb4874ae878eeae0",
-      "source": "The Conversation",
-      "title": "Eating for the gut microbiome could help you stay healthy and prevent chronic diseases",
-      "url": "https://theconversation.com/eating-for-the-gut-microbiome-could-help-you-stay-healthy-and-prevent-chronic-diseases-296845",
-      "published": "2026-12-01T10:29:06+00:00"
-    },
-    {
-      "id": "42abd282da7f44656af746d9894271db7af6bc4ae86d51cf7f02a2ae89308808",
-      "source": "The Conversation",
-      "title": "Exercises that challenge your balance could help keep your brain healthy as you age",
-      "url": "https://theconversation.com/exercises-that-challenge-your-balance-could-help-keep-your-brain-healthy-as-you-age-296764",
-      "published": "2026-12-01T10:28:23+00:00"
-    },
-    {
-      "id": "59d8992840575935ca1bccaa26cd01d1a784b374c2546e04c0af4a3ebe07e172",
+      "id": "9f9d20dc25da0620e90ebdcff7877fcebeb2b23ee05152d2db6af4cd71085710",
       "source": "Deadline",
-      "title": "Jack Lowden Gives Funny Response To Interviewer’s Questions About James Bond Audition",
-      "url": "https://deadline.com/2026/12/jack-lowden-james-bond-audition-question-funny-response-1237236766/",
-      "published": "2026-12-01T10:08:26+00:00"
+      "title": "Nick Reiner Plans To Sue Psychiatrist For Medical Malpractice As Battle For Trust Fund Intensifies",
+      "url": "https://deadline.com/2026/12/nick-reiner-trust-fund-medical-malpractice-lawsuit-1237238109/",
+      "published": "2026-12-02T08:13:05+00:00"
+    },
+    {
+      "id": "7e8d5eab797f8ce9bbcfe40f447b10b01323f6baf19549b8922c528159e974be",
+      "source": "Dark Readings",
+      "title": "API Security Weaknesses Trigger Massive Welfare Fraud in South Africa",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa",
+      "published": "2026-12-02T07:00:00+00:00"
+    },
+    {
+      "id": "f4f136e11c2bede764f1ec0f827f7160bf0db915c609122bda157355f9f4511c",
+      "source": "BigThink",
+      "title": "What “cosmic map” would successfully lead aliens to us?",
+      "url": "https://bigthink.com/starts-with-a-bang/cosmic-map-lead-aliens-to-us/",
+      "published": "2026-12-02T07:00:00+00:00"
+    },
+    {
+      "id": "2094fe20b39c1ad7ecbe49da5de6c3cde16e3ac24f2f5f29dfb2f84e41fa2abc",
+      "source": "The Daily Grail",
+      "title": "Graham Hancock Shares Sobering Health Update After Major Surgery",
+      "url": "https://www.dailygrail.com/2026/12/graham-hancock-shares-sobering-health-update-after-major-surgery/",
+      "published": "2026-12-02T01:22:12+00:00"
+    },
+    {
+      "id": "115ac7f27d238da7ece01ff9c317aeb6099e8eb56b1ed3436e6ff8c483f3975e",
+      "source": "Nautilus",
+      "title": "How Big-Game Fishing Changed Across the Millenia",
+      "url": "https://nautil.us/how-big-game-fishing-changed-across-the-millenia-1287265/",
+      "published": "2026-12-02T00:30:00+00:00"
+    },
+    {
+      "id": "3feedb0b6b4b137716791311bcecb4f2f779e0d5f7724d537b2e93fb08e9c3a0",
+      "source": "Nautilus",
+      "title": "How Babies’ Spines Zip Together Captured for the First Time",
+      "url": "https://nautil.us/how-babies-spines-zip-together-captured-for-the-first-time-1287262/",
+      "published": "2026-12-01T23:30:00+00:00"
+    },
+    {
+      "id": "acc3831f20fdf639fd958d15c6c2e2af5ec1a2e3e7e73688c29a5ca27008a7fb",
+      "source": "Ars Technica",
+      "title": "FAA's root cause analysis of nationwide ground stop may neglect bigger problem",
+      "url": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/",
+      "published": "2026-12-01T22:51:08+00:00"
+    },
+    {
+      "id": "92ba4a09ff36c17edf394e2c6e26807155cf86d5f69c8331b8ab1780694dc4f9",
+      "source": "Bon Appetit",
+      "title": "In Italy, Babysitting Panettone Is a Full-Time Job",
+      "url": "https://www.bonappetit.com/story/in-italy-babysitting-panettone-is-a-full-time-job",
+      "published": "2026-12-01T22:30:00+00:00"
+    },
+    {
+      "id": "00d875acfb390c9230d0eb7c13fc7b300f5ca2910cfc61390b0dc9f0e56c5529",
+      "source": "Hacker Noon",
+      "title": "Frontier Notes From an AI Research Scientist Dr. Mithra K",
+      "url": "https://hackernoon.com/frontier-notes-from-an-ai-research-scientist-dr-mithra-k?source=rss",
+      "published": "2026-12-01T22:04:12+00:00"
+    },
+    {
+      "id": "1cd4aba87c98bdb2480970dd82eb0147c6ffdaf773322c3cd07392dbf2397300",
+      "source": "The Wild Hunt",
+      "title": "A New Museum in Oaxaca Explores the Spiritual Power of Indigenous Ritual Arts",
+      "url": "https://wildhunt.org/2026/12/a-new-museum-in-oaxaca-explores-the-spiritual-power-of-indigenous-ritual-arts.html?utm_source=rss&utm_medium=rss&utm_campaign=a-new-museum-in-oaxaca-explores-the-spiritual-power-of-indigenous-ritual-arts",
+      "published": "2026-12-01T22:00:09+00:00"
+    },
+    {
+      "id": "5efbf07771ef065b572c963f8a21a4c800519a95febffc697083898c10bb755c",
+      "source": "Hacker Noon",
+      "title": "Part 2: Implementation - Building a Retail Backtesting Framework in Python on the M5 Walmart Data",
+      "url": "https://hackernoon.com/part-2-implementation-building-a-retail-backtesting-framework-in-python-on-the-m5-walmart-data?source=rss",
+      "published": "2026-12-01T21:36:41+00:00"
+    },
+    {
+      "id": "3b27b0de8c142ac0942b4606606c6bdd99697c4e75f20891042e3b9ed58f664f",
+      "source": "Dark Readings",
+      "title": "Canada Spots AI Threats to Government Networks",
+      "url": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
+      "published": "2026-12-01T21:33:10+00:00"
+    },
+    {
+      "id": "e2b5b8a52d3a8f81f573474cadd876cf4caa0bd6dfb133826b700eab312b67f2",
+      "source": "Bon Appetit",
+      "title": "89 Christmas Cookies Full of Sparkly Holiday Cheer",
+      "url": "https://www.bonappetit.com/recipes/desserts/slideshow/cookies-cookies-cookies",
+      "published": "2026-12-01T21:32:42+00:00"
+    },
+    {
+      "id": "f1908e986cbef632c850796fccf070f1994a613604dc1627cbf24dcaca51dec9",
+      "source": "Ars Technica",
+      "title": "German company sets its sights on super heavy rocket after historic launch",
+      "url": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
+      "published": "2026-12-01T21:21:33+00:00"
+    },
+    {
+      "id": "f20856620191c72564c966fff8bd149e10f24874941a07804c87399c23bc31eb",
+      "source": "Esquire",
+      "title": "Adam Driver Says His Ben Solo Star Wars Film Is Dead for Good",
+      "url": "https://www.esquire.com/entertainment/movies/a74580111/adam-driver-ben-solo-star-wars-film-dead/",
+      "published": "2026-12-01T21:13:19+00:00"
+    },
+    {
+      "id": "5556323a796821baa8e31bddb6de3874e008c37ee31273fb9d364ccc8838f3eb",
+      "source": "Atlas Obscura",
+      "title": "The Roxy Theater in Muskogee, Oklahoma",
+      "url": "https://www.atlasobscura.com/places/the-roxy-theater-muskogee",
+      "published": "2026-12-01T21:00:00+00:00"
+    },
+    {
+      "id": "23e253fb28c3ca00efeb3f5daf5832ee91c3d488a1c3e38a78859e1d8a5f3eb2",
+      "source": "Atlas Obscura",
+      "title": "Église du Graal (Church of the Grail) in Tréhorenteuc, France",
+      "url": "https://www.atlasobscura.com/places/eglise-du-graal-church-of-the-grail",
+      "published": "2026-12-01T19:00:00+00:00"
+    },
+    {
+      "id": "cd133e8baeeb9e4994b2e586ea3b9c03eb52aee7f6e245dbba1781f994b40ea2",
+      "source": "Esquire",
+      "title": "Remembering Michael Caine: The Master of the Extraordinary Everyman",
+      "url": "https://www.esquire.com/entertainment/movies/a74579466/michael-caine-dead/",
+      "published": "2026-12-01T18:57:49+00:00"
+    },
+    {
+      "id": "88c54ed1bcb4b96e343e924fa688f4c6dd48d739eec7e444f58584c132c2f669",
+      "source": "The Digital Ambler",
+      "title": "The Adocentyn Temple Almanac (TATA) v3 still going for 2027, no v4 until next year",
+      "url": "https://digitalambler.com/2026/12/01/the-adocentyn-temple-almanac-tata-v3-still-going-for-2027-no-v4-until-next-year/",
+      "published": "2026-12-01T18:27:53+00:00"
+    },
+    {
+      "id": "7daf48fc7ee614b624c886110a75b7166797a5ffadbd095d45714dadf38e67a9",
+      "source": "The Conversation",
+      "title": "Cosmetic treatments: England plans tighter rules, but questions remain over training",
+      "url": "https://theconversation.com/cosmetic-treatments-england-plans-tighter-rules-but-questions-remain-over-training-296877",
+      "published": "2026-12-01T16:53:07+00:00"
+    },
+    {
+      "id": "b2e80b73d3b52e7546e0709ad8fa91fb2056a0858ca638cf6fef82527c1a96d4",
+      "source": "The Conversation",
+      "title": "Social media’s AI chatbots can now shape our conversations – but researchers struggle to study what they are saying",
+      "url": "https://theconversation.com/social-medias-ai-chatbots-can-now-shape-our-conversations-but-researchers-struggle-to-study-what-they-are-saying-296883",
+      "published": "2026-12-01T16:51:09+00:00"
+    },
+    {
+      "id": "bc6efff712c6b173597dd8a71efe3ddc664b5b467a41a059f68726ac2cf663da",
+      "source": "Tiny Buddha",
+      "title": "My Fear at 72: Is the World Finished with Me?",
+      "url": "https://tinybuddha.com/blog/my-fear-at-72-is-the-world-finished-with-me/",
+      "published": "2026-12-01T16:23:21+00:00"
+    },
+    {
+      "id": "1c6525118dc1e45eed1316aa63849bf92d3e72b9c407c325ff83de0854a5a295",
+      "source": "BigThink",
+      "title": "The promises of AGI are looking an awful lot like medieval theology",
+      "url": "https://bigthink.com/books/the-promises-of-agi-look-like-medieval-theology/",
+      "published": "2026-12-01T15:30:00+00:00"
+    },
+    {
+      "id": "b5ef4d09a5aa39d27f485d4d3ec57309066a529f5d8e0d0e4fb2482270bb683a",
+      "source": "The Daily Grail",
+      "title": "News Briefs 01-12-2026",
+      "url": "https://www.dailygrail.com/2026/12/news-briefs-01-12-2026/",
+      "published": "2026-12-01T11:04:07+00:00"
+    },
+    {
+      "id": "c15f2de55e6a88dd327941435879bce0fbb2ae08241194229cf37de15d15a12d",
+      "source": "New Scientist",
+      "title": "We could keep CO2 locked up by pumping fizzy water underground",
+      "url": "https://www.newscientist.com/article/2601110-we-could-keep-co2-locked-up-by-pumping-fizzy-water-underground/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
+      "published": "2026-12-01T11:00:00+00:00"
     },
     {
       "id": "82be4c5784aac4d114d5d8c58007bc272e1373d316a409c89188c9c60b7e6ebd",
@@ -115,13 +269,6 @@
       "published": "2026-12-01T07:16:39+00:00"
     },
     {
-      "id": "b651814232e330e6b345b8406eb6a311c822bf8aefb29c6e2ac545d47ec90bf8",
-      "source": "BigThink",
-      "title": "5 “Are there more…” Questions to really make you think",
-      "url": "https://bigthink.com/starts-with-a-bang/5-are-there-more-questions/",
-      "published": "2026-12-01T07:00:00+00:00"
-    },
-    {
       "id": "d3c00252f282fbe58734c58dbd967beb383e4117aa03d7afae00fb58e354be96",
       "source": "New Scientist",
       "title": "November was the first-ever month to breach 2°C warming benchmark",
@@ -129,116 +276,11 @@
       "published": "2026-12-01T06:00:00+00:00"
     },
     {
-      "id": "c425edd20ffdf3d0032569367eb9a628413a2c7c20fd8a2731e3b69c2867f454",
-      "source": "Bon Appetit",
-      "title": "23 Easy Weeknight Dinners for December",
-      "url": "https://www.bonappetit.com/gallery/easy-weeknight-dinner-recipes",
-      "published": "2026-12-01T04:00:00+00:00"
-    },
-    {
-      "id": "288f64017df872db87818c3d7b8b7000740fa7d1d07fd49462ea673050399999",
-      "source": "New Scientist",
-      "title": "AI threat to cryptography revealed as massively impractical",
-      "url": "https://www.newscientist.com/article/2601605-ai-threat-to-cryptography-revealed-as-massively-impractical/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
-      "published": "2026-11-30T23:55:57+00:00"
-    },
-    {
-      "id": "6e17570d85bf2989a2f35a05a12eeea43f9f6a028081c927495a44b7a19c977d",
-      "source": "Ars Technica",
-      "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
-      "url": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
-      "published": "2026-11-30T23:29:26+00:00"
-    },
-    {
-      "id": "08af630a25ecef399d55cc8e79ae78961da3cec3829fd57fe9c2d6eb556af537",
-      "source": "Bon Appetit",
-      "title": "50 Coolest Gifts From the 50 Coolest People in Food",
-      "url": "https://www.bonappetit.com/story/tastemakers-gift-guide",
-      "published": "2026-11-30T23:27:10+00:00"
-    },
-    {
-      "id": "96dc8034a15da97c0d84260a3cf1476a25ed336be75b4bc5a8b842bd759d4994",
-      "source": "Dark Readings",
-      "title": "Proofpoint's Varonis Bet Hinges on Taming AI Agents",
-      "url": "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents",
-      "published": "2026-11-30T23:02:20+00:00"
-    },
-    {
-      "id": "b86d9259ff7e9939cb15a6a48129099dc369429915d206bea2e8cbc4d893ff52",
-      "source": "Nautilus",
-      "title": "How Mammals Evolved Their Signature Strut",
-      "url": "https://nautil.us/how-mammals-evolved-their-signature-strut-1287196/",
-      "published": "2026-11-30T23:00:00+00:00"
-    },
-    {
       "id": "0e5a2976938106b696295e5a1574bcea962d3948a1eb377357377b1f34bd0d72",
       "source": "The Wild Hunt",
       "title": "How Egyptian Priests Cursed a Serpent to Help the Sun Rise",
       "url": "https://wildhunt.org/2026/11/how-egyptian-priests-cursed-a-serpent-to-help-the-sun-rise.html?utm_source=rss&utm_medium=rss&utm_campaign=how-egyptian-priests-cursed-a-serpent-to-help-the-sun-rise",
       "published": "2026-11-30T22:45:48+00:00"
-    },
-    {
-      "id": "c9c73bfea33d2e9f6b3fc27bc1a1da036337abb307405d4f0ee6ff589a585559",
-      "source": "Ars Technica",
-      "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
-      "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
-      "published": "2026-11-30T22:19:21+00:00"
-    },
-    {
-      "id": "9d7c7064bff8b6a7b96e5807e31e248196a3bfa834b20fe84c41232f3852941f",
-      "source": "Dark Readings",
-      "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
-      "url": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
-      "published": "2026-11-30T22:09:52+00:00"
-    },
-    {
-      "id": "3e3650eb3efc0ac0ad6ab3d958823f2e328a836b912a5826bfa96e92ef4486f5",
-      "source": "Nautilus",
-      "title": "Blue Whales at the Bottom of the Earth Are on the Road to Recovery",
-      "url": "https://nautil.us/blue-whales-at-the-bottom-of-the-earth-are-on-the-road-to-recovery-1287193/",
-      "published": "2026-11-30T21:30:00+00:00"
-    },
-    {
-      "id": "926f6659edb4047c08935238001120925f2391bf319b9f22a77d891a689d6fcd",
-      "source": "Hacker Noon",
-      "title": "Who Audits the AI That's Auditing Your AI?",
-      "url": "https://hackernoon.com/who-audits-the-ai-thats-auditing-your-ai?source=rss",
-      "published": "2026-11-30T21:25:27+00:00"
-    },
-    {
-      "id": "9c8ec95a74641f47d8efd444b8e2a6e1e187469aeb8c7f41d2182f1e6a7fcf68",
-      "source": "Hacker Noon",
-      "title": "214 Blog Posts To Learn About Dao",
-      "url": "https://hackernoon.com/214-blog-posts-to-learn-about-dao?source=rss",
-      "published": "2026-11-30T21:01:27+00:00"
-    },
-    {
-      "id": "81211d4e8115cc5323ccf28aeab9eaf0a565244543b2d3fbad751729bffb2620",
-      "source": "Atlas Obscura",
-      "title": "Jelengrad Castle in Katoličko Selišće, Croatia",
-      "url": "https://www.atlasobscura.com/places/jelengrad-castle",
-      "published": "2026-11-30T21:00:00+00:00"
-    },
-    {
-      "id": "511916e75c280b8b36221d829ef73879984667e0ba8edffb978f180e3340b8b1",
-      "source": "Atlas Obscura",
-      "title": "Railway Bridge Abutments of St. Catharines in St. Catharines, Ontario",
-      "url": "https://www.atlasobscura.com/places/forgotten-railway-bridge-abutments-of-st-catharines",
-      "published": "2026-11-30T19:00:00+00:00"
-    },
-    {
-      "id": "2f8debb647ba6dd21f1bb8b5c523946be141d2be856a20d347f4c54d48d1fb1a",
-      "source": "Esquire",
-      "title": "The 13 Best Netflix Movies of 2026",
-      "url": "https://www.esquire.com/entertainment/movies/a74565815/best-netflix-movies-to-watch-2026/",
-      "published": "2026-11-30T18:39:22+00:00"
-    },
-    {
-      "id": "c28abdea232b1f603a3820761dd45eff287e833b8263669807f7f8885c50c909",
-      "source": "Esquire",
-      "title": "Ten Observations About the New <i><em>Star Wars: Starfighter</em></i> Teaser Trailer",
-      "url": "https://www.esquire.com/entertainment/movies/a74567044/star-wars-starfighter-teaser/",
-      "published": "2026-11-30T18:02:28+00:00"
     },
     {
       "id": "6bbed67be9b38754ad0a75a15c20b54c5b60b77e4f36514dddc2c8552c5bb141",
@@ -262,13 +304,6 @@
       "published": "2026-11-30T16:16:47+00:00"
     },
     {
-      "id": "193cf60131508ec3e7704a87cfd55e643e47717f22c7b7889d901685b2cd27a3",
-      "source": "BigThink",
-      "title": "5 books to help you be true to yourself (even as the world pressures you to conform)",
-      "url": "https://bigthink.com/books/5-books-to-help-you-be-true-to-yourself/",
-      "published": "2026-11-30T15:30:00+00:00"
-    },
-    {
       "id": "d49e54922a68bd02f23e3a2ecd1d16e6e4156516be40bc45c336182409fdd99c",
       "source": "Strange Horizons",
       "title": "“Decolonising ... as a form of return”: An Interview with Ibtisam Azem",
@@ -283,25 +318,11 @@
       "published": "2026-11-30T09:00:55+00:00"
     },
     {
-      "id": "cb5304bc5a8bd2a37617694d827366826c5f4fc58c9983f5591f6026a27449d6",
-      "source": "The Daily Grail",
-      "title": "News Briefs 30-11-2026",
-      "url": "https://www.dailygrail.com/2026/11/news-briefs-30-11-2026/",
-      "published": "2026-11-30T06:19:01+00:00"
-    },
-    {
-      "id": "433a7c9f255d5ffa6e5d7418aae42ce4bf876e8f754dc5ba8730b7e1bc0b70b0",
-      "source": "The Wild Hunt",
-      "title": "The Good, the Bad, and the Ugly: Magic, a Petition, and Horror’s Old Habits",
-      "url": "https://wildhunt.org/2026/11/the-good-the-bad-and-the-ugly-magic-a-petition-and-horrors-old-habits.html?utm_source=rss&utm_medium=rss&utm_campaign=the-good-the-bad-and-the-ugly-magic-a-petition-and-horrors-old-habits",
-      "published": "2026-11-29T23:31:13+00:00"
-    },
-    {
-      "id": "a54c2ae213324e5dde5a147c670bca1c6eae015f7369c7f7c5e758644d8e0392",
-      "source": "The Daily Grail",
-      "title": "Sunday Funnies: Doomsday Redundancy",
-      "url": "https://www.dailygrail.com/2026/11/sunday-funnies-doomsday-redundancy/",
-      "published": "2026-11-29T20:21:19+00:00"
+      "id": "3e6cf24c18e5d9cc4f21172a165a6545513487d03bf358403a1b2e9321b91da0",
+      "source": "V&A - Blog",
+      "title": "Saltarroyos and Mariapalitos: Colombian zoomorphic objects at the V&A",
+      "url": "https://www.vam.ac.uk/blog/va-rca-history-of-design-ma/saltarroyos-and-mariapalitos-colombian-zoomorphic-objects-at-the-va",
+      "published": "2026-11-29T13:28:00+00:00"
     },
     {
       "id": "9328cdad5adb45071740cd4078cd684a4b68bfff3dbbc7eb14c3d7d923da572c",
@@ -332,13 +353,6 @@
       "published": "2026-11-26T14:00:00+00:00"
     },
     {
-      "id": "d4bd0f4707f75dac2a6adb7a51aec0a471dbc300d68bcbc740ca206a797d7d5f",
-      "source": "Tiny Buddha",
-      "title": "You’re Not Too Much Just Because Someone Else Needs Less",
-      "url": "https://tinybuddha.com/blog/youre-not-too-much-just-because-someone-else-needs-less/",
-      "published": "2026-11-25T16:19:03+00:00"
-    },
-    {
       "id": "d7b7e78c5610ebf4131d0671f4944c893d0d76a56d843f7f91e31a6aa41fbd38",
       "source": "Ocean Noise",
       "title": "Putting the brakes on BAAJA",
@@ -367,13 +381,6 @@
       "published": "2026-11-23T14:17:04+00:00"
     },
     {
-      "id": "73ae130804bd086a00337f4bba9f346601112356523ce98bbd733056ddb38517",
-      "source": "V&A - Blog",
-      "title": "Curating Abundance: Matt DesLauriers and William Mapan – Part 1",
-      "url": "https://www.vam.ac.uk/blog/museum-life/curating-abundance-matt-deslaurs-and-william-mapan-part-1",
-      "published": "2026-11-23T14:14:38+00:00"
-    },
-    {
       "id": "859f9e96c7c71959b857d29425b2fd35159d5be5548a09f167a2082ff9efa963",
       "source": "The Digital Ambler",
       "title": "A Brief Note about genAI Usage: Don’t.",
@@ -400,13 +407,6 @@
       "title": "Same Wrong Answer, Different Reasons: Why Student Thinking Matters.",
       "url": "https://blog.khanacademy.org/explain-your-thinking-wrong-answers/",
       "published": "2026-11-17T15:36:34+00:00"
-    },
-    {
-      "id": "4f8c1171bb2b0f28db0bb15df52d522031c774c20b6f45f7ed909c36e36792b5",
-      "source": "The Digital Ambler",
-      "title": "Official Release of the Hermetic Synaxis",
-      "url": "https://digitalambler.com/2026/11/13/official-release-of-the-hermetic-synaxis/",
-      "published": "2026-11-13T19:00:02+00:00"
     },
     {
       "id": "d24254761eb240706fe0f7190eb8d5f0345cc94bf2a6dc6cc5c00a3dc61e915e",
@@ -645,20 +645,6 @@
       "title": "Affect and Artificial Intelligence and The Fetish Revisited",
       "url": "https://www.technoccult.net/2020/03/31/affect-and-artificial-intelligence-and-the-fetish-revisited/",
       "published": "2020-03-31T14:42:22+00:00"
-    },
-    {
-      "id": "d169122e5bc0d271dc6ad10874c8152598947ca61793ca73b8f48c5241eaab12",
-      "source": "The National Archives - News",
-      "title": "Jeff James appointed International Forum President",
-      "url": "http://www.nationalarchives.gov.uk/about/news/jeff-james-appointed-international-forum-president/",
-      "published": "2018-09-20T15:26:56+00:00"
-    },
-    {
-      "id": "1db9dd37fb15fabea5f49d4fca9bcf252887d3d4309ece5fa31930cb732258c1",
-      "source": "The National Archives - News",
-      "title": "Shakespeare documents recognised at UNESCO ceremony",
-      "url": "http://www.nationalarchives.gov.uk/about/news/shakespeare-documents-recognised-at-unesco-ceremony/",
-      "published": "2018-09-20T09:38:20+00:00"
     }
   ]
 }

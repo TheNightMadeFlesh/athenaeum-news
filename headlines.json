@@ -1,62 +1,153 @@
 {
-  "updated": "2026-12-04T16:58:21.982417+00:00",
-  "count": 90,
+  "updated": "2026-12-04T23:54:25.965143+00:00",
+  "count": 92,
   "articles": [
     {
       "id": "f47712807e66e58b152fbc3283b2b80ed8e02f767f2b1bb7733eeaafdea09f5f",
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-04T16:58:17.417086+00:00"
+      "published": "2026-12-04T23:54:21.621611+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-04T16:58:17.417065+00:00"
+      "published": "2026-12-04T23:54:21.621608+00:00"
     },
     {
-      "id": "43b371bf751555f39a5da353d9ee74e48511da053369240add584af09d84345f",
-      "source": "BBC News",
-      "title": "Girl dies after Channel small boat crossing attempt",
-      "url": "https://www.bbc.co.uk/news/articles/cx4gn01ypemno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T16:53:34+00:00"
-    },
-    {
-      "id": "f8741e29ccebfb618a21bc553993fbfe6e3c91609713ee03758d0d7e142456da",
+      "id": "b1a3516456aa7f96b520742b45d4b2b50577076c9a7a9be913b6391e98086007",
       "source": "Deadline",
-      "title": "‘Practical Magic 2’ Sets HBO Max Streaming Release Date",
-      "url": "https://deadline.com/2026/12/practical-magic-2-hbo-max-streaming-release-date-1237240682/",
-      "published": "2026-12-04T16:52:02+00:00"
+      "title": "NBC Sets Midseason Return Dates For ‘Chicago’ & ‘Law & Order’ Shows, Comedies & ‘Line Of Fire’",
+      "url": "https://deadline.com/2026/12/nbc-2027-midseason-return-dates-1237241203/",
+      "published": "2026-12-04T23:51:46+00:00"
     },
     {
-      "id": "59fc993263c7dd4ddd1313991596fc2f58a29cc1ce704e1aae9ef76c99b0d6ec",
-      "source": "The Guardian",
-      "title": "Pochettino says United ‘not in the best mental state’; Nyoni signs six-year Liverpool deal: football – live",
-      "url": "https://www.theguardian.com/football/live/2026/dec/04/premier-league-fa-cup-news-tottenham-revival-stalls-and-more-football-live",
-      "published": "2026-12-04T16:50:13+00:00"
-    },
-    {
-      "id": "f4dcdab34f31fc9c2b9bcb40fd6a04d86649b797712b481a33229632c275f5e7",
-      "source": "The Guardian",
-      "title": "Our future is in the hands of maniacal tech bros with God delusions. There is something we can do to restrain them | Jonathan Freedland",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/04/tech-bros-god-delusions-society-nuclear-risks-ai-medicine-airlines-ai",
-      "published": "2026-12-04T16:45:03+00:00"
-    },
-    {
-      "id": "f461694ffb8a7329ba6590647d0ee7e5c60d9ca7e9dd5e6f9777b8188e8f6e2b",
+      "id": "8f1db301eb122564d146bca44ddb4d34a3c01cdbac15cba9a3e9590432961109",
       "source": "BBC News",
-      "title": "Man, 28, denies killing politician Ann Widdecombe",
-      "url": "https://www.bbc.co.uk/news/articles/cmpw4n9wyz2eo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T16:43:44+00:00"
+      "title": "Relax rules on under-16s working to boost Christmas jobs, Tories say",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mrgx1m72o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T23:45:37+00:00"
     },
     {
-      "id": "b6eb384377b866db1d1bc58b1c2d08881666792d6765d38f0d9639004b755b8b",
+      "id": "f75202ed416c3e18fc950eaf74b1a472d501b22b420d0988bbaf751fc527d03c",
+      "source": "Bon Appetit",
+      "title": "Boarderie Makes Holiday Hosting Easy for the Charcuterarily Challenged",
+      "url": "https://www.bonappetit.com/story/boarderie-review",
+      "published": "2026-12-04T23:37:05+00:00"
+    },
+    {
+      "id": "0726d4bc23cda1f2c9082c1e01f5d011067669aa6981da05065518e41d9a9793",
+      "source": "Deadline",
+      "title": "Cynthia Erivo Wants To Perform Next James Bond Title Track: “I Don’t Want To Play Bond”",
+      "url": "https://deadline.com/2026/12/cynthia-erivo-wants-perform-james-bond-title-track-1237241206/",
+      "published": "2026-12-04T23:31:07+00:00"
+    },
+    {
+      "id": "f7219dc6f4346b75ef3a2156da397529a490922d10e8ad2dee2aa998cad5fc1e",
+      "source": "The Guardian",
+      "title": "European football: Bayern scrape past Paderborn as Bologna hand Roma first defeat",
+      "url": "https://www.theguardian.com/football/2026/dec/04/european-football-bayern-munich-paderborn-bologna-roma-psg",
+      "published": "2026-12-04T23:05:26+00:00"
+    },
+    {
+      "id": "08809e1e302bd2692fbce844869a02e828d19c321db05ebaa71738c562e27e63",
+      "source": "The Guardian",
+      "title": "Nvidia delays filing quarterly report amid board investigation of CEO Huang",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/nvidia-delays-filing-quarterly-report",
+      "published": "2026-12-04T22:58:14+00:00"
+    },
+    {
+      "id": "3e76b76587b91522adad55c501b29f54140a0c439bd21d0a81959ca669566764",
+      "source": "Ars Technica",
+      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+      "published": "2026-12-04T22:52:03+00:00"
+    },
+    {
+      "id": "766a1e9ebccb6c7d81746b535123baad9435aadadca763a6a2468f870104d3d3",
+      "source": "BBC News",
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T22:26:29+00:00"
+    },
+    {
+      "id": "117f0e54a1958b21c5ff266ac8e716b9ea7a9f45c96f9c593958b0208a678ba6",
+      "source": "Hacker Noon",
+      "title": "Stop Sending Advisory Alerts to ServiceNow: Architecting Smarter Azure Monitor Action Groups",
+      "url": "https://hackernoon.com/stop-sending-advisory-alerts-to-servicenow-architecting-smarter-azure-monitor-action-groups?source=rss",
+      "published": "2026-12-04T22:18:31+00:00"
+    },
+    {
+      "id": "413f42fa955686eadaacada5cf9dbefda3dff21dc4dd6c6df4c54a82354b90f7",
+      "source": "Ars Technica",
+      "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+      "url": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
+      "published": "2026-12-04T22:14:15+00:00"
+    },
+    {
+      "id": "5eeaa72ea924e382d1af69932b14c66f48eb1f2caa355b4c9bdeea6abb8fb54a",
       "source": "Esquire",
-      "title": "<i><em>Behemoth!</em></i> Is a Beautiful Film About Fatherhood Without Any Actual Parenting",
-      "url": "https://www.esquire.com/entertainment/movies/a74604198/behemoth-review/",
-      "published": "2026-12-04T16:41:19+00:00"
+      "title": "A Whole New Star Wars Trilogy Is Launching After Shawn Levy’s <i><em>Starfighter</em></i>",
+      "url": "https://www.esquire.com/entertainment/movies/a74614977/new-star-wars-trilogy/",
+      "published": "2026-12-04T22:08:27+00:00"
+    },
+    {
+      "id": "e262010f6ecb5866777b2e0362178ea3917ad689191752661ec6b3867eb0eb99",
+      "source": "Hacker Noon",
+      "title": "5 Open-Source & Free Virtual Reality Projects to Support via Kivach",
+      "url": "https://hackernoon.com/5-open-source-and-free-virtual-reality-projects-to-support-via-kivach?source=rss",
+      "published": "2026-12-04T21:55:34+00:00"
+    },
+    {
+      "id": "7845708b93e0d3853482d3258b4f63d9d0878b9ade636180d8f2ff9bfffd316f",
+      "source": "Bon Appetit",
+      "title": "All the Recipes From the Holiday Issue of 'Bon Appétit'",
+      "url": "https://www.bonappetit.com/gallery/bon-appetit-december-2026-issue",
+      "published": "2026-12-04T21:00:00+00:00"
+    },
+    {
+      "id": "e5a8d2ebb31b7a3c21f3dd6c465b8169659dac9b169635780f2be13f0bb8b07c",
+      "source": "Nautilus",
+      "title": "Scientists Freeze a Ship into an Ice Floe to Find Out How Life Survives the Polar Night",
+      "url": "https://nautil.us/scientists-freeze-a-ship-into-an-ice-floe-to-find-out-how-life-survives-the-polar-night-1287371/",
+      "published": "2026-12-04T21:00:00+00:00"
+    },
+    {
+      "id": "7af3c2058c0ab835e70e830852f1f141aaac5eb90ee2aab0ba828fa19b767c88",
+      "source": "Atlas Obscura",
+      "title": "Crypt of St. Sophrony in Tolleshunt Knights, England",
+      "url": "https://www.atlasobscura.com/places/crypt-of-st-sophrony",
+      "published": "2026-12-04T21:00:00+00:00"
+    },
+    {
+      "id": "5124b6785ac17cf01c9be9ba1e52f903cb669f736980ee2f5f8e2ac15f460deb",
+      "source": "Dark Readings",
+      "title": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
+      "url": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
+      "published": "2026-12-04T20:39:25+00:00"
+    },
+    {
+      "id": "ec3367ec9554acc8f378ccc661a217bb6385df0fe7fd144b363ff6bb5eb57de3",
+      "source": "Nautilus",
+      "title": "Super El Niño’s Monstrous Kelvin Waves Roil the Pacific in NASA Satellite Images",
+      "url": "https://nautil.us/super-el-ninos-monstrous-kelvin-waves-roil-the-pacific-in-nasa-satellite-images-1287357/",
+      "published": "2026-12-04T20:00:00+00:00"
+    },
+    {
+      "id": "78000e0a75b49cf836510bc80aa2be7c03351ab3922b760cc6c53cfcf76ac62a",
+      "source": "Atlas Obscura",
+      "title": "Son Long Pagoda in Quy Nhơn, Vietnam",
+      "url": "https://www.atlasobscura.com/places/son-long-pagoda",
+      "published": "2026-12-04T19:00:00+00:00"
+    },
+    {
+      "id": "9430ac4e5aa7b6db3ae87536bbbfdf11a83055a7bf36cf0bdd0e78780d429ef8",
+      "source": "Esquire",
+      "title": "Idris Elba Said Goodbye to the James Bond He Never Was",
+      "url": "https://www.esquire.com/entertainment/movies/a74614797/idris-elba-james-bond-2026/",
+      "published": "2026-12-04T18:08:38+00:00"
     },
     {
       "id": "b87df515f90bd0bed2166d3440cb17dbea12f75c60ef3f86d98e794197a593ea",
@@ -66,25 +157,11 @@
       "published": "2026-12-04T16:36:32+00:00"
     },
     {
-      "id": "5ed48401f9e2b8c4cacc4ba4a0d55f4aada61c2b8c796f528c7d2e2cfbc4db01",
-      "source": "Deadline",
-      "title": "HBO’s ‘The Chain’ Casts Tom Sturridge & Théodore Pellerin",
-      "url": "https://deadline.com/2026/12/the-chain-tv-series-hbo-tom-sturridge-theodore-pellerin-1237240261/",
-      "published": "2026-12-04T16:30:00+00:00"
-    },
-    {
       "id": "1a7c66caa54029a84ed7f1cc8e5a32ee839b49bbbe69959f282c4616ca61abdd",
       "source": "Dark Readings",
-      "title": "November's Outages Are a Resilience Wake-Up Call",
+      "title": "November's Outages Are a Resilience Wake-up Call",
       "url": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
       "published": "2026-12-04T16:25:19+00:00"
-    },
-    {
-      "id": "9bc78e826de42435b29bba444d32fdd519a7999d1837c95258d289e5e01fc2ed",
-      "source": "Ars Technica",
-      "title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
-      "url": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/",
-      "published": "2026-12-04T16:16:49+00:00"
     },
     {
       "id": "06a09cc56b94cc082da5ddfe7f4381eaa527dfc4d92032630549d972830f26f6",
@@ -115,27 +192,6 @@
       "published": "2026-12-04T15:00:00+00:00"
     },
     {
-      "id": "ff7299a6206c7f6c60c816ebce39bc52941760cd2765f5a2b1b943c697f302c2",
-      "source": "Dark Readings",
-      "title": "Who's Responsible for the AI Agents Running in Your Network?",
-      "url": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
-      "published": "2026-12-04T15:00:00+00:00"
-    },
-    {
-      "id": "4d8387ebfe9cddbf59318a0ba74c1084c98ce1fbe546ba74ca1724f93bbdb04d",
-      "source": "Nautilus",
-      "title": "The Best Photos of Mars from NASA’s Pathfinder Mission",
-      "url": "https://nautil.us/the-best-photos-of-mars-taken-during-the-pathfinder-mission-1287336/",
-      "published": "2026-12-04T15:00:00+00:00"
-    },
-    {
-      "id": "08d8e5f8e69a683d189abb827d5ab5edb30d11f20bee62bbe33990e5f2f2f3b3",
-      "source": "Ars Technica",
-      "title": "An unprecedented El Niño is making a bad climate situation worse",
-      "url": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/",
-      "published": "2026-12-04T14:59:01+00:00"
-    },
-    {
       "id": "f3ecb5f9fd4731a8abf865cb85d1f7e5367e58011666825f1528f89e35584ab0",
       "source": "New Scientist",
       "title": "OpenAI solved a huge problem in computer science and didn’t even notice",
@@ -143,11 +199,11 @@
       "published": "2026-12-04T14:00:00+00:00"
     },
     {
-      "id": "12cdc8e0880f1e67cb5dc3796ef79febcd537714872c0c4f59c6995b94067c2d",
-      "source": "Nautilus",
-      "title": "Gift These Science Books This Holiday Season",
-      "url": "https://nautil.us/gift-these-science-books-this-year-1287323/",
-      "published": "2026-12-04T13:00:00+00:00"
+      "id": "44eca79f72020c9a3cb0e7af04325adfa5690610daf1672f1d6e8ab5d4ce61cd",
+      "source": "Strange Horizons",
+      "title": "It’s Hard to Be an Animal by Robert Isaacs",
+      "url": "https://strangehorizons.com/wordpress/non-fiction/its-hard-to-be-an-animal-by-robert-isaacs/",
+      "published": "2026-12-04T13:00:55+00:00"
     },
     {
       "id": "b0c87586cceb9efb11a66df3521b4aa45e7855796ecb52f6d7b6c2539a34d0a3",
@@ -169,34 +225,6 @@
       "title": "Rib Roast Au Poivre",
       "url": "https://www.epicurious.com/recipes/food/views/ba-syn-rib-roast-au-poivre",
       "published": "2026-12-04T11:00:00+00:00"
-    },
-    {
-      "id": "4a9cc6f569a3f7c9fbbc78329c586f510636d555634f8dae7bca75503c3f922a",
-      "source": "Bon Appetit",
-      "title": "Hot Honey Ham",
-      "url": "https://www.bonappetit.com/recipe/hot-honey-ham",
-      "published": "2026-12-04T11:00:00+00:00"
-    },
-    {
-      "id": "dd5d5e48275fa6e2d32b9d13a1490c3f72eaad2f90bf32512d4c44e66a10958f",
-      "source": "Bon Appetit",
-      "title": "Roast Duck With Crispy Potatoes (Canard Rôti)",
-      "url": "https://www.bonappetit.com/recipe/roast-duck-crispy-potatoes-canard-roti",
-      "published": "2026-12-04T11:00:00+00:00"
-    },
-    {
-      "id": "7f4b389e2c9f55ab572bf60a6e2b52149a717b6dfcdf3127ef8900b772be6363",
-      "source": "Hacker Noon",
-      "title": "Stress-Testing a Proof-of-Time Blockchain With 100,000 Simulated Miners",
-      "url": "https://hackernoon.com/stress-testing-a-proof-of-time-blockchain-with-100000-simulated-miners?source=rss",
-      "published": "2026-12-04T09:30:18+00:00"
-    },
-    {
-      "id": "dce146919d8953df78bca22b690145d9588ab1d36674c981c7b82a2c365baf1a",
-      "source": "Hacker Noon",
-      "title": "How to Test Android State Restoration After Process Death With ADB",
-      "url": "https://hackernoon.com/how-to-test-android-state-restoration-after-process-death-with-adb?source=rss",
-      "published": "2026-12-04T09:30:02+00:00"
     },
     {
       "id": "1aea0dc298e0e5a7253ad732c11188c2f76d60d25e0a032e88203aff427781b0",
@@ -225,27 +253,6 @@
       "title": "Pagan Community Notes: Week of December 3, 2026",
       "url": "https://wildhunt.org/2026/12/pagan-community-notes-week-of-december-3-2026.html?utm_source=rss&utm_medium=rss&utm_campaign=pagan-community-notes-week-of-december-3-2026",
       "published": "2026-12-04T00:01:51+00:00"
-    },
-    {
-      "id": "d2cc842dc6d10d68c0a33cbfd2e03d2a5335086eb5d28c79a3a8cbd8ef1f9637",
-      "source": "Atlas Obscura",
-      "title": "Julian’s Bower Medieval Labyrinth in Alkborough, England",
-      "url": "https://www.atlasobscura.com/places/julian-s-bower-medieval-labyrinth",
-      "published": "2026-12-03T21:00:00+00:00"
-    },
-    {
-      "id": "35be7c5bb1a3dcadd586399a0da0e90b59262096efe24093536603dd27145c28",
-      "source": "Esquire",
-      "title": "Arnold Schwarzenegger Thinks Alan Ritchson Could Beat Him at Bodybuilding",
-      "url": "https://www.esquire.com/entertainment/movies/a74588353/arnold-schwarzenegger-alan-ritchson-interview/",
-      "published": "2026-12-03T19:06:54+00:00"
-    },
-    {
-      "id": "b38467f27c4abae6e7ae345642036d219f10daf37f662a8c4bdb364653a2a5b3",
-      "source": "Atlas Obscura",
-      "title": "Dolly’s House in Ketchikan, Alaska",
-      "url": "https://www.atlasobscura.com/places/dollys-house",
-      "published": "2026-12-03T19:00:00+00:00"
     },
     {
       "id": "314d457583bea0a8a5a2dd218119bcbf56162ea940a42b6e226db1c431e9a1b7",
@@ -337,13 +344,6 @@
       "title": "31 Days of Horror, Day 32: BPAL’s 2026 Halloween Collection",
       "url": "https://unquietthings.com/31-days-of-horror-day-32-bpals-2026-halloween-collection/",
       "published": "2026-11-30T17:10:57+00:00"
-    },
-    {
-      "id": "d49e54922a68bd02f23e3a2ecd1d16e6e4156516be40bc45c336182409fdd99c",
-      "source": "Strange Horizons",
-      "title": "“Decolonising ... as a form of return”: An Interview with Ibtisam Azem",
-      "url": "https://strangehorizons.com/wordpress/non-fiction/decolonising-as-a-form-of-return-an-interview-with-ibtisam-azem/",
-      "published": "2026-11-30T09:00:55+00:00"
     },
     {
       "id": "3e6cf24c18e5d9cc4f21172a165a6545513487d03bf358403a1b2e9321b91da0",
@@ -444,6 +444,13 @@
       "published": "2026-11-08T13:33:24+00:00"
     },
     {
+      "id": "cb374e166f5f13b02465d7cef578e1abf62c899d1cc60d85e6ac7ec073a1cdb8",
+      "source": "British Museum - Blog",
+      "title": "<a href=\"https://www.britishmuseum.org/blog/morocco-coast-england-secrets-sunken-treasure-ship-revealed\" hreflang=\"en\"><span>From Morocco to the coast of England: the secrets of a sunken treasure ship revealed</span></a>",
+      "url": "https://www.britishmuseum.org/blog/morocco-coast-england-secrets-sunken-treasure-ship-revealed",
+      "published": "2026-10-30T12:00:00+00:00"
+    },
+    {
       "id": "5d98b0a53df3415219faf07ea2b4f75adfff844b6f51ddc86e410afb1b7466e5",
       "source": "Marine Conservation Institute",
       "title": "The UN can decide next week to end bottom trawling on high-seas seamounts. Will it?",
@@ -498,6 +505,13 @@
       "title": "The Cult of The Silent Woman",
       "url": "https://verityholloway.com/?p=7542",
       "published": "2026-09-30T16:47:51+00:00"
+    },
+    {
+      "id": "ec128b3d943821080d99dd9a251b5551087650b1ef75070c83c659bb772f3883",
+      "source": "British Museum - Blog",
+      "title": "<a href=\"https://www.britishmuseum.org/blog/1066-and-beyond-norman-conquest-eight-buildings\" hreflang=\"en\"><span>1066 and beyond: the Norman Conquest in eight buildings</span></a>",
+      "url": "https://www.britishmuseum.org/blog/1066-and-beyond-norman-conquest-eight-buildings",
+      "published": "2026-09-18T01:00:00+00:00"
     },
     {
       "id": "f983cfb1dcece254b9a94656dd7dc2540c0945b97d8151875ea752addebd7aa7",

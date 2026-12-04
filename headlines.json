@@ -1,69 +1,251 @@
 {
-  "updated": "2026-12-03T11:31:43.697564+00:00",
-  "count": 90,
+  "updated": "2026-12-04T07:53:49.616769+00:00",
+  "count": 88,
   "articles": [
     {
       "id": "f47712807e66e58b152fbc3283b2b80ed8e02f767f2b1bb7733eeaafdea09f5f",
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-03T11:31:39.787627+00:00"
+      "published": "2026-12-04T07:53:43.007499+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-03T11:31:39.787623+00:00"
+      "published": "2026-12-04T07:53:43.007494+00:00"
     },
     {
-      "id": "12f3ee77ec44f2e9b6bd9ad7e67076d3840e7ead1b3951103b8e49403f4b0ef5",
-      "source": "BBC News",
-      "title": "Got the winter itch? Here's why - and how to treat it",
-      "url": "https://www.bbc.co.uk/news/articles/cv5y12pelzkro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-03T11:22:38+00:00"
-    },
-    {
-      "id": "780d393cf492752cd364f9b6529a53ee3413de880e1e8541263c164590efaa06",
+      "id": "b5d84d72fb83d26eabdd8ab8aff8e6bada504145f1d57e972415a980400cfe1c",
       "source": "The Guardian",
-      "title": "Hospital flu cases in England at record level for this time of year, NHS says – UK politics live",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/03/uk-politics-latest-news-updates-labour-andy-burnham-bbc-licence-fee",
-      "published": "2026-12-03T11:22:20+00:00"
+      "title": "Stocks hit as OpenAI ‘missing revenue targets’, and encryption fears hurt bitcoin – business live",
+      "url": "https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates",
+      "published": "2026-12-04T07:49:43+00:00"
     },
     {
-      "id": "d147fab2566064a74b021097ebef721030053e0911c76a9cd7b7b4b61180cc15",
+      "id": "832660188153288c1efe683e8bbdd6540923cf635bd5b84ace34adab3f0bccce",
+      "source": "BBC News",
+      "title": "Bitcoin hits two-year low over AI encryption fears",
+      "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T07:45:17+00:00"
+    },
+    {
+      "id": "921e191983c0c0df75394d3132aab064579f24d728655ba366275fbcd37fef25",
       "source": "Deadline",
-      "title": "Jack Champion, Percy Hynes White, Isaac Kragten, Romy Weltman, Dani Kind & Steven Ogg Cast In ‘Letting Go’, Filming Underway",
-      "url": "https://deadline.com/2026/12/jack-champion-percy-hynes-white-cast-letting-go-canada-1237239392/",
-      "published": "2026-12-03T11:14:33+00:00"
+      "title": "Russell Brand Lodges Appeal Against Rape & Sexual Assault Convictions",
+      "url": "https://deadline.com/2026/12/russell-brand-appeal-rape-sexual-assault-convictions-1237240497/",
+      "published": "2026-12-04T07:24:22+00:00"
     },
     {
-      "id": "31b1a4d8a927e477e51fa82d23f4054ade71a652a65b0d1f3a81aa6acd6ea273",
+      "id": "45661b8941e1b12706b6f60bddd46add7425ab487d6d873e3e65af51b25bfdd4",
       "source": "BBC News",
-      "title": "Pro Ref admits VAR error over Gyokeres handball",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwq6ev29m383o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-03T11:08:51+00:00"
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T07:16:32+00:00"
     },
     {
-      "id": "be9c4fccff2581b392e11e3b96504916aa06aa3e1d9d6a931fc809859766b10a",
+      "id": "19d4ab5853421accc1a26ffac484258fe2e7623b5fd5de1958f82b8c4d722a95",
       "source": "The Guardian",
-      "title": "Muslim peer decries decision to hide women behind screens at university Islamic society talk",
-      "url": "https://www.theguardian.com/society/2026/dec/03/muslim-peer-decries-decision-to-hide-women-behind-screens-at-university-islamic-society-talk",
-      "published": "2026-12-03T11:07:41+00:00"
+      "title": "Second federal judge blocks Trump’s proposed triumphal arch",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/second-federal-judge-blocks-trumps-proposed-arch",
+      "published": "2026-12-04T07:02:46+00:00"
     },
     {
-      "id": "cebf711b5db7068d44c915bdce3ca7e4ee87702e91266985b4cef1a227927fd9",
+      "id": "dfefaeabfdf0371d6b46e3b7a20c620775701ae0bc8639870d75c3b25c503cd2",
+      "source": "BigThink",
+      "title": "Ask Ethan: Did the Universe begin with inflation or the Big Bang?",
+      "url": "https://bigthink.com/starts-with-a-bang/universe-begin-inflation-big-bang/",
+      "published": "2026-12-04T07:00:00+00:00"
+    },
+    {
+      "id": "310a0c7d1b5404178379bd97a4c31e2778126045be39793c25d31fcd485443a9",
+      "source": "Deadline",
+      "title": "MS NOW And WGAE Reach Tentative Agreement On New Contract",
+      "url": "https://deadline.com/2026/12/ms-now-wgae-agreement-four-year-contract-1237240469/",
+      "published": "2026-12-04T04:28:42+00:00"
+    },
+    {
+      "id": "5727c7e41a52e10c92b951aa1516b161aff9748caad00bbd2d011141a18ce45a",
+      "source": "The Daily Grail",
+      "title": "Elon Musk Doesn’t Understand ‘Blade Runner’, Apparently",
+      "url": "https://www.dailygrail.com/2026/12/elon-musk-doesnt-understand-blade-runner-apparently/",
+      "published": "2026-12-04T01:07:38+00:00"
+    },
+    {
+      "id": "4a18425238512eaef4de56d81f1261e3d803d0695afc3b4e45bcada6d3efed63",
+      "source": "Nautilus",
+      "title": "Mathematicians Take on the Siege Warfare Strategies of Alexander the Great",
+      "url": "https://nautil.us/mathematicians-take-on-the-siege-warfare-strategies-of-alexander-the-great-1287320/",
+      "published": "2026-12-04T00:30:00+00:00"
+    },
+    {
+      "id": "c529da944c309d63404b5f227a417d424a3f4ef6f0422c5f458ff90e9f63cd49",
+      "source": "The Wild Hunt",
+      "title": "Pagan Community Notes: Week of December 3, 2026",
+      "url": "https://wildhunt.org/2026/12/pagan-community-notes-week-of-december-3-2026.html?utm_source=rss&utm_medium=rss&utm_campaign=pagan-community-notes-week-of-december-3-2026",
+      "published": "2026-12-04T00:01:51+00:00"
+    },
+    {
+      "id": "fb55b085b7cd51ae6e259fd605149b54c7aade569830982ccf87fe9c6815f93f",
+      "source": "Dark Readings",
+      "title": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
+      "url": "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought",
+      "published": "2026-12-03T22:51:31+00:00"
+    },
+    {
+      "id": "02df77fabb526fca800b38dda073e2d09d6b6365da5cae00a4c972218e3e9fbf",
+      "source": "Hacker Noon",
+      "title": "We Replaced 85 Brittle RBAC UI Tests With One 60-Line Permission Matrix",
+      "url": "https://hackernoon.com/we-replaced-85-brittle-rbac-ui-tests-with-one-60-line-permission-matrix?source=rss",
+      "published": "2026-12-03T22:46:40+00:00"
+    },
+    {
+      "id": "06ce48c0daf7cfd6c129a5208bd191db852fb4ad9140d9f9db7951383a7c8819",
+      "source": "Ars Technica",
+      "title": "The NSA's six steps to prepare for post-quantum cryptography",
+      "url": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
+      "published": "2026-12-03T22:46:16+00:00"
+    },
+    {
+      "id": "b8f7a972e4045d26ce908de518662ae2dc9d62a0e9a09e50c84359ba3fa1cde9",
+      "source": "Hacker Noon",
+      "title": "From a Telegram Bot to an MCP Connector: Five Years of the Same Two Questions",
+      "url": "https://hackernoon.com/from-a-telegram-bot-to-an-mcp-connector-five-years-of-the-same-two-questions?source=rss",
+      "published": "2026-12-03T22:40:54+00:00"
+    },
+    {
+      "id": "54c78b55e348204ea293ced076b103c11b8131b91055e4e1bdc86e7697bb51b3",
+      "source": "Dark Readings",
+      "title": "Game Consoles, Smartwatches Lurk on Critical Networks",
+      "url": "https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks",
+      "published": "2026-12-03T22:27:31+00:00"
+    },
+    {
+      "id": "3c957b4b80ed4b88dd491c792aa772bebd8ddc9845430eb9155cd29d81026ab0",
+      "source": "Ars Technica",
+      "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
+      "url": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
+      "published": "2026-12-03T22:27:30+00:00"
+    },
+    {
+      "id": "cd7151f258ce8ea53daa0dfb1a76605dfd0d7a15b859db2385d411cc3f6d57e6",
+      "source": "Nautilus",
+      "title": "Can “Beginner’s Mind” Help AI with Creativity?",
+      "url": "https://nautil.us/can-beginners-mind-help-ai-with-creativity-1287316/",
+      "published": "2026-12-03T22:00:00+00:00"
+    },
+    {
+      "id": "d2cc842dc6d10d68c0a33cbfd2e03d2a5335086eb5d28c79a3a8cbd8ef1f9637",
+      "source": "Atlas Obscura",
+      "title": "Julian’s Bower Medieval Labyrinth in Alkborough, England",
+      "url": "https://www.atlasobscura.com/places/julian-s-bower-medieval-labyrinth",
+      "published": "2026-12-03T21:00:00+00:00"
+    },
+    {
+      "id": "58e4b82efb84106e6d885fc92fcb42d4366ae49bcc62ff40ddd85181d1a858dd",
+      "source": "Bon Appetit",
+      "title": "What Is a Spice Bag? Inside Ireland’s Viral Late-Night Chinese Takeaway Staple",
+      "url": "https://www.bonappetit.com/story/irish-spice-bags-are-taking-over-the-world",
+      "published": "2026-12-03T20:04:08+00:00"
+    },
+    {
+      "id": "f55904c80b84561c4304750260e1e78ba1d29907d9e1e48ce8faea22ec6cfc6f",
+      "source": "BigThink",
+      "title": "The cosmos are about to answer our most important question",
+      "url": "https://bigthink.com/series/the-big-think-interview/fermi-paradox-civilizations/",
+      "published": "2026-12-03T19:23:18+00:00"
+    },
+    {
+      "id": "35be7c5bb1a3dcadd586399a0da0e90b59262096efe24093536603dd27145c28",
+      "source": "Esquire",
+      "title": "Arnold Schwarzenegger Thinks Alan Ritchson Could Beat Him at Bodybuilding",
+      "url": "https://www.esquire.com/entertainment/movies/a74588353/arnold-schwarzenegger-alan-ritchson-interview/",
+      "published": "2026-12-03T19:06:54+00:00"
+    },
+    {
+      "id": "4209b8eae18d9e89b6fc9e4fa884f34bbd2ca2ea6f9b3be669d5c53db0f10925",
       "source": "New Scientist",
-      "title": "What is post-quantum cryptography and why does it matter?",
-      "url": "https://www.newscientist.com/article/2602229-what-is-post-quantum-cryptography-and-why-does-it-matter/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
-      "published": "2026-12-03T11:06:56+00:00"
+      "title": "Oldest evidence of humans relocating animals found on remote island",
+      "url": "https://www.newscientist.com/article/2601615-oldest-evidence-of-humans-relocating-animals-found-on-remote-island/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
+      "published": "2026-12-03T19:00:00+00:00"
     },
     {
-      "id": "6d8d78e72c23a50307a3d84f424be22a2f6e98ca3ee6c73067463b67a3ddbbb9",
+      "id": "b38467f27c4abae6e7ae345642036d219f10daf37f662a8c4bdb364653a2a5b3",
+      "source": "Atlas Obscura",
+      "title": "Dolly’s House in Ketchikan, Alaska",
+      "url": "https://www.atlasobscura.com/places/dollys-house",
+      "published": "2026-12-03T19:00:00+00:00"
+    },
+    {
+      "id": "314d457583bea0a8a5a2dd218119bcbf56162ea940a42b6e226db1c431e9a1b7",
+      "source": "Khan Academy",
+      "title": "Free Winter Coloring Pages for Kids",
+      "url": "https://blog.khanacademy.org/khan-kids-free-winter-coloring-pages-for-kids/",
+      "published": "2026-12-03T18:00:00+00:00"
+    },
+    {
+      "id": "e0ad7e34c9abb0f4abfd317e96c6bdd3d9576754d9d65b244ba188c61f489c1b",
+      "source": "Esquire",
+      "title": "So What Will Quentin Tarantino Make as His Tenth Movie Now?",
+      "url": "https://www.esquire.com/entertainment/movies/a74600407/quentin-tarantino-tenth-movie-rumors-news/",
+      "published": "2026-12-03T17:55:26+00:00"
+    },
+    {
+      "id": "18ff38ce606f4d3a87dc41773d552bd2b07de2c401ece5df1a4f705e67cd3ade",
+      "source": "The Daily Grail",
+      "title": "Exploring the Larger Earth in Keith Thompson’s ‘Anomalous Phenomena’ (Illustrated Review)",
+      "url": "https://www.dailygrail.com/2026/12/exploring-the-larger-earth-in-keith-thompsons-anomalous-phenomena-illustrated-review/",
+      "published": "2026-12-03T17:17:43+00:00"
+    },
+    {
+      "id": "8769799d17a97e7319a1903586c8375cf103f4d5834e2a1e24a403815b861122",
       "source": "The Conversation",
-      "title": "Tooth repair: from Stone Age fillings to fluoride toothpaste",
-      "url": "https://theconversation.com/tooth-repair-from-stone-age-fillings-to-fluoride-toothpaste-295795",
-      "published": "2026-12-03T11:05:14+00:00"
+      "title": "Tech companies call for urgent upgrade to advanced encryption – how worried should people be?",
+      "url": "https://theconversation.com/tech-companies-call-for-urgent-upgrade-to-advanced-encryption-how-worried-should-people-be-298278",
+      "published": "2026-12-03T17:03:19+00:00"
+    },
+    {
+      "id": "f1e60bd62d9e6857149e335d2ead77c74e5f017b129695afe81a90fd2bc5ad77",
+      "source": "Epicurious",
+      "title": "Granola Biscotti",
+      "url": "https://www.epicurious.com/recipes/food/views/ba-syn-granola-biscotti",
+      "published": "2026-12-03T17:00:00+00:00"
+    },
+    {
+      "id": "76dfcd12a0e43eb6b2f74b2f038d2d59811952fd7f6edfe72130f84eaadb806e",
+      "source": "Bon Appetit",
+      "title": "Granola Biscotti",
+      "url": "https://www.bonappetit.com/recipe/granola-biscotti",
+      "published": "2026-12-03T17:00:00+00:00"
+    },
+    {
+      "id": "f52052754ce7fe50ab53a6b057db3041147a51c5ae27c8866fc73da50b205239",
+      "source": "Unique Things",
+      "title": "Like a chump, I am back on TikTok. And other news.",
+      "url": "https://unquietthings.com/like-a-chump-i-am-back-on-tiktok-and-other-news/",
+      "published": "2026-12-03T16:54:55+00:00"
+    },
+    {
+      "id": "6c525184d3219bc38b00ff9300edf9b0d5e2f7e559fece3ad5435ec4a288964d",
+      "source": "Tiny Buddha",
+      "title": "What Happened When I Stopped Running from My Pain",
+      "url": "https://tinybuddha.com/blog/what-happened-when-i-stopped-running-from-my-pain/",
+      "published": "2026-12-03T16:38:51+00:00"
+    },
+    {
+      "id": "91612617d8d3b180b6e5a7fd3069c3f1ee39c4b57c6f8c0a913237ade95cf506",
+      "source": "The Conversation",
+      "title": "AI breakthroughs in maths and science are posing existential questions for scientists",
+      "url": "https://theconversation.com/ai-breakthroughs-in-maths-and-science-are-posing-existential-questions-for-scientists-298030",
+      "published": "2026-12-03T16:02:17+00:00"
+    },
+    {
+      "id": "a3d2ea231c901e4d63c79df1361e1daf78f90765f77c05a8a1918adbbfea6b4b",
+      "source": "New Scientist",
+      "title": "What are the different ways that AI could break encryption?",
+      "url": "https://www.newscientist.com/article/2602143-what-are-the-different-ways-that-ai-could-break-encryption/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
+      "published": "2026-12-03T15:50:24+00:00"
     },
     {
       "id": "f64260f82c82e66ecd500cef86509ed166a6c26aaaec3e98e3195a9cb923d8e3",
@@ -73,74 +255,11 @@
       "published": "2026-12-03T11:00:00+00:00"
     },
     {
-      "id": "ea93798306f5ac957699c197d5500e82056d5f7fed1a9068646a928b8771dd8c",
-      "source": "Epicurious",
-      "title": "30-Minute Chorizo Chili",
-      "url": "https://www.epicurious.com/recipes/food/views/ba-syn-30-minute-chorizo-chili",
-      "published": "2026-12-03T11:00:00+00:00"
-    },
-    {
-      "id": "233b996d94dc87ad2678ee5e4bbe7b6a17076a2d1ef3a8f314ca44c55c319b14",
-      "source": "Bon Appetit",
-      "title": "Tortellini in Green Brodo",
-      "url": "https://www.bonappetit.com/recipe/tortellini-in-green-brodo",
-      "published": "2026-12-03T11:00:00+00:00"
-    },
-    {
-      "id": "38016016580dfea061a108a4e816e1ff49c1a0a2ffa334a8f6772baa6f5d2304",
-      "source": "Bon Appetit",
-      "title": "Weeknight Panang Chicken Curry",
-      "url": "https://www.bonappetit.com/recipe/weeknight-panang-chicken-curry",
-      "published": "2026-12-03T11:00:00+00:00"
-    },
-    {
-      "id": "b18a56d8743ee7250c771a781b16cb69e5d3f8d48fcda796f9435c3c2589f799",
-      "source": "Hacker Noon",
-      "title": "5 Best ETL Tools for Real-Time Data Integration",
-      "url": "https://hackernoon.com/5-best-etl-tools-for-real-time-data-integration?source=rss",
-      "published": "2026-12-03T10:55:48+00:00"
-    },
-    {
-      "id": "e9eaaa7053727ce08008e8bc178702fae4271938f26e2bb8ceaa15e21986cebf",
-      "source": "Hacker Noon",
-      "title": "The Top Insider Risk and DLP Solutions for 2026: How Next-Gen Tools Stack Up Against Legacy Vendors",
-      "url": "https://hackernoon.com/the-top-insider-risk-and-dlp-solutions-for-2026-how-next-gen-tools-stack-up-against-legacy-vendors?source=rss",
-      "published": "2026-12-03T10:54:11+00:00"
-    },
-    {
-      "id": "7f19b97822519a775bdcc40087d77c111ca8b30fe86a3cfb6a74522478fea26f",
-      "source": "The Conversation",
-      "title": "Spanish election: how did the far-right Vox get this far and what happens next?",
-      "url": "https://theconversation.com/spanish-election-how-did-the-far-right-vox-get-this-far-and-what-happens-next-298200",
-      "published": "2026-12-03T10:46:10+00:00"
-    },
-    {
-      "id": "d40814c05e1a47414d4ecdc435cf7b5773294957103025bd8b50d580a50f1f0e",
-      "source": "Ars Technica",
-      "title": "Amazon just broke its own record for the largest launch contract in history",
-      "url": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/",
-      "published": "2026-12-03T10:31:08+00:00"
-    },
-    {
-      "id": "8789e669d32bea0ae8258f4766e7e60973dcc5df82da3bd136886b3efeee4a73",
-      "source": "Deadline",
-      "title": "Oliver Rawlins Exits Netflix After Seven Years As EMEA Comms Chief",
-      "url": "https://deadline.com/2026/12/netflix-oliver-rawlins-exits-emea-comms-chief-1237239361/",
-      "published": "2026-12-03T10:15:31+00:00"
-    },
-    {
       "id": "a3d3ec13359a8ef0eff3c083bad32c757cddad5952aa473798c6f8c27173da2b",
       "source": "Open Culture",
       "title": "Was Atlantis Real? Plato’s Lost Civilization and the Search for Its Ruins",
       "url": "https://www.openculture.com/2026/12/was-atlantis-real-platos-lost-civilization-and-the-search-for-its-ruins.html",
       "published": "2026-12-03T10:01:45+00:00"
-    },
-    {
-      "id": "0f641bd8c04c23f69351921584ab6f6e7f501e03c2fe6e6a71e8866f82625991",
-      "source": "New Scientist",
-      "title": "Humans ventured further than ever from Earth in 2026",
-      "url": "https://www.newscientist.com/article/2598126-humans-ventured-further-than-ever-from-earth-in-2026/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
-      "published": "2026-12-03T10:00:00+00:00"
     },
     {
       "id": "6bb3653bd65dc25b19fc41d25d208e2612a6eba095004d9c6057fe9f28f77942",
@@ -150,46 +269,11 @@
       "published": "2026-12-03T09:00:22+00:00"
     },
     {
-      "id": "f68477cfd957f9bc7c7b428a127e0db8cdbd0af5958551ab7d4ad3daa61caffd",
-      "source": "Dark Readings",
-      "title": "Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
-      "published": "2026-12-03T09:00:00+00:00"
-    },
-    {
-      "id": "b55f3f099a75869035d0dd3c7f4867d4d33e7a1488c6089f90a4cc9ccfd97ba2",
-      "source": "Esquire",
-      "title": "The Mysterious Mr. Pattinson and His Very Big Year",
-      "url": "https://www.esquire.com/entertainment/movies/a74566994/robert-pattinson-interview-2026/",
-      "published": "2026-12-03T08:30:00+00:00"
-    },
-    {
       "id": "f338db30dc66a50c3604725313ec926e8af400691cd3cfb1a942e78740d10509",
       "source": "Orbific Weblog",
       "title": "Monthnotes: November 2026",
       "url": "https://orbific.com/monthnotes-november-2026/",
       "published": "2026-12-03T07:11:45+00:00"
-    },
-    {
-      "id": "2b32b72122df86734aa5dcc44173c584a14900808e61fbbf30a8e63caae8012d",
-      "source": "BigThink",
-      "title": "Why are there only 8 types of gluon?",
-      "url": "https://bigthink.com/starts-with-a-bang/why-8-types-gluon/",
-      "published": "2026-12-03T07:00:00+00:00"
-    },
-    {
-      "id": "a98508e0cd693004cec14de9dfff4517899707fd59120643b910ae978a30e9ba",
-      "source": "The Daily Grail",
-      "title": "News Briefs 03-12-26",
-      "url": "https://www.dailygrail.com/2026/12/news-briefs-03-12-26/",
-      "published": "2026-12-03T06:00:00+00:00"
-    },
-    {
-      "id": "1538b60c307e334b9ab74d2447f695fb72a3770a05d5a361f31fd305919b0729",
-      "source": "Ars Technica",
-      "title": "Here's what we know about China's recent test of a space weapon",
-      "url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
-      "published": "2026-12-03T00:54:35+00:00"
     },
     {
       "id": "2a1b489e4ab79f644c7fdf952156bf70ca544cdfbc7bc02e9a89e909501cdc52",
@@ -199,53 +283,11 @@
       "published": "2026-12-02T22:14:09+00:00"
     },
     {
-      "id": "f25b016665c9cedc17e4da99849dd4ac9789ee8981b1c8be20bd5a05285fd786",
-      "source": "Nautilus",
-      "title": "Can Physics Help You Avoid Getting Sick From Long Holiday Shopping Lines?",
-      "url": "https://nautil.us/can-physics-help-you-avoid-getting-sick-from-long-holiday-shopping-lines-1287290/",
-      "published": "2026-12-02T22:00:00+00:00"
-    },
-    {
-      "id": "3766fce6da35048fbcd243ab11742b13a21048cf7dfb40e8b8efbb71ff2082e8",
-      "source": "Dark Readings",
-      "title": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats",
-      "url": "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats",
-      "published": "2026-12-02T21:57:23+00:00"
-    },
-    {
       "id": "f076e66c1b92f9e36d13160e523d434cdc320ea5c56b9efa44898b5abaaf7569",
       "source": "Ocean Noise",
       "title": "Smash and Grab Governance",
       "url": "https://ocean-noise.com/2026/12/smash-and-grab-governance/",
       "published": "2026-12-02T21:32:34+00:00"
-    },
-    {
-      "id": "2051e25a5a4605fd1b68e1f6140d66dc761c9680c76b9b0acae76bdefc59f52d",
-      "source": "Nautilus",
-      "title": "How Made-Up Words Help Us Understand Each Other",
-      "url": "https://nautil.us/how-made-up-words-help-us-understand-each-other-1287287/",
-      "published": "2026-12-02T21:00:00+00:00"
-    },
-    {
-      "id": "debb3865611f0c2632b5cafec9bda08a89a93c63184e1c8d19585d52cadaeaa8",
-      "source": "Atlas Obscura",
-      "title": "Yates Mill in Raleigh, North Carolina",
-      "url": "https://www.atlasobscura.com/places/yates-mill",
-      "published": "2026-12-02T21:00:00+00:00"
-    },
-    {
-      "id": "de90436f9892e2270a7996ec4ee209237ec017d7d89cb46974367d91ba0ce66a",
-      "source": "Atlas Obscura",
-      "title": "Orrido di Bellano in Bellano, Italy",
-      "url": "https://www.atlasobscura.com/places/orrido-di-bellano",
-      "published": "2026-12-02T19:00:00+00:00"
-    },
-    {
-      "id": "9ac5af24a33c9159692f2fa24f8ec42e266ca0d171714816a75dc718331be37b",
-      "source": "Esquire",
-      "title": "The 15 Best TV Performances of 2026",
-      "url": "https://www.esquire.com/entertainment/tv/a74589377/best-performances-tv-2026/",
-      "published": "2026-12-02T18:26:23+00:00"
     },
     {
       "id": "fe3f02cb58a1787d35dd24a0d354472863cadb891bed4c568e24aa756927a70a",
@@ -255,25 +297,11 @@
       "published": "2026-12-02T16:25:27+00:00"
     },
     {
-      "id": "e343ce21dac16cbba5aa9b0b361f2a3f033a5b0cea0a81752374c13c2b5242dd",
-      "source": "BigThink",
-      "title": "The bitter rivalry that set the stage for modern physics",
-      "url": "https://bigthink.com/books/the-great-atom-debate/",
-      "published": "2026-12-02T15:30:00+00:00"
-    },
-    {
-      "id": "2e21121d44fe94ff9ef98913c98b95da9ff7773b31f8135a8c3ba6a663fab80f",
-      "source": "The Daily Grail",
-      "title": "News Briefs 02-12-2026",
-      "url": "https://www.dailygrail.com/2026/12/news-briefs-02-12-2026/",
-      "published": "2026-12-02T11:31:57+00:00"
-    },
-    {
-      "id": "1cd4aba87c98bdb2480970dd82eb0147c6ffdaf773322c3cd07392dbf2397300",
-      "source": "The Wild Hunt",
-      "title": "A New Museum in Oaxaca Explores the Spiritual Power of Indigenous Ritual Arts",
-      "url": "https://wildhunt.org/2026/12/a-new-museum-in-oaxaca-explores-the-spiritual-power-of-indigenous-ritual-arts.html?utm_source=rss&utm_medium=rss&utm_campaign=a-new-museum-in-oaxaca-explores-the-spiritual-power-of-indigenous-ritual-arts",
-      "published": "2026-12-01T22:00:09+00:00"
+      "id": "639a69a4bdba1c2b1849e818895212aad4f4256f5fbbf016d81ada110bb2a492",
+      "source": "Strange Horizons",
+      "title": "Villain by Natalie Zina Walschots",
+      "url": "https://strangehorizons.com/wordpress/non-fiction/villain-by-natalie-zina-walschots/",
+      "published": "2026-12-02T13:00:55+00:00"
     },
     {
       "id": "88c54ed1bcb4b96e343e924fa688f4c6dd48d739eec7e444f58584c132c2f669",
@@ -281,13 +309,6 @@
       "title": "The Adocentyn Temple Almanac (TATA) v3 still going for 2027, no v4 until next year",
       "url": "https://digitalambler.com/2026/12/01/the-adocentyn-temple-almanac-tata-v3-still-going-for-2027-no-v4-until-next-year/",
       "published": "2026-12-01T18:27:53+00:00"
-    },
-    {
-      "id": "bc6efff712c6b173597dd8a71efe3ddc664b5b467a41a059f68726ac2cf663da",
-      "source": "Tiny Buddha",
-      "title": "My Fear at 72: Is the World Finished with Me?",
-      "url": "https://tinybuddha.com/blog/my-fear-at-72-is-the-world-finished-with-me/",
-      "published": "2026-12-01T16:23:21+00:00"
     },
     {
       "id": "54136b68a394c3d8ddbbe12ae5b3a0812ae4a6464326471e778cb919e7995f2d",
@@ -318,25 +339,11 @@
       "published": "2026-11-30T09:00:55+00:00"
     },
     {
-      "id": "ea6919264b95442f228b075cb17f46b3af497060582269ee0bd13de742631dff",
-      "source": "Strange Horizons",
-      "title": "Beyond the Burning Field",
-      "url": "https://strangehorizons.com/wordpress/poetry/beyond-the-burning-field/",
-      "published": "2026-11-30T09:00:55+00:00"
-    },
-    {
       "id": "3e6cf24c18e5d9cc4f21172a165a6545513487d03bf358403a1b2e9321b91da0",
       "source": "V&A - Blog",
       "title": "Saltarroyos and Mariapalitos: Colombian zoomorphic objects at the V&A",
       "url": "https://www.vam.ac.uk/blog/va-rca-history-of-design-ma/saltarroyos-and-mariapalitos-colombian-zoomorphic-objects-at-the-va",
       "published": "2026-11-29T13:28:00+00:00"
-    },
-    {
-      "id": "9328cdad5adb45071740cd4078cd684a4b68bfff3dbbc7eb14c3d7d923da572c",
-      "source": "Unique Things",
-      "title": "Only one signed copy of The Art of Fantasy Left",
-      "url": "https://unquietthings.com/only-one-signed-copy-of-the-art-of-fantasy-left/",
-      "published": "2026-11-28T20:45:17+00:00"
     },
     {
       "id": "fbf0c3abf408467f5893a15c8c25b49532d138b26a423a6acaef2bf69003e272",
@@ -407,13 +414,6 @@
       "title": "All Booked Up",
       "url": "https://verityholloway.com/?p=7553",
       "published": "2026-11-19T15:33:10+00:00"
-    },
-    {
-      "id": "1f0366f9f806b3c086258ba8c24bcc7ff964ca2850f2d1f802f11a19793ec45e",
-      "source": "Khan Academy",
-      "title": "Same Wrong Answer, Different Reasons: Why Student Thinking Matters.",
-      "url": "https://blog.khanacademy.org/explain-your-thinking-wrong-answers/",
-      "published": "2026-11-17T15:36:34+00:00"
     },
     {
       "id": "d24254761eb240706fe0f7190eb8d5f0345cc94bf2a6dc6cc5c00a3dc61e915e",
@@ -612,25 +612,11 @@
       "published": "2022-05-27T09:15:42+00:00"
     },
     {
-      "id": "5869ecd271c8883510de29c0e958958a35ede19b7cefc7343ae7e56fa8938f38",
-      "source": "Technoccult",
-      "title": "Review: Hurts So Good: The Science and Culture of Pain on Purpose, by Leigh Cowart",
-      "url": "https://www.technoccult.net/2021/11/13/review-hurts-so-good-leigh-cowart/",
-      "published": "2021-11-13T23:38:09+00:00"
-    },
-    {
       "id": "2c973977b6506b102b36eabb2b649692f68f649b67814924719929e2045b78e0",
       "source": "The Old Weird Albion",
       "title": "News & Events",
       "url": "https://oldweirdalbion.wordpress.com/2021/05/20/news-events/",
       "published": "2021-05-20T09:32:16+00:00"
-    },
-    {
-      "id": "1f024d0ed1b17eb81d067ef650db96696ebd710b6299f580afa7b6800fa2334a",
-      "source": "Technoccult",
-      "title": "Affect and Artificial Intelligence and The Fetish Revisited",
-      "url": "https://www.technoccult.net/2020/03/31/affect-and-artificial-intelligence-and-the-fetish-revisited/",
-      "published": "2020-03-31T14:42:22+00:00"
     }
   ]
 }

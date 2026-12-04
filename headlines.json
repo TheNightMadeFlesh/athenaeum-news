@@ -1,55 +1,209 @@
 {
-  "updated": "2026-12-04T07:53:49.616769+00:00",
-  "count": 88,
+  "updated": "2026-12-04T16:58:21.982417+00:00",
+  "count": 90,
   "articles": [
     {
       "id": "f47712807e66e58b152fbc3283b2b80ed8e02f767f2b1bb7733eeaafdea09f5f",
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-04T07:53:43.007499+00:00"
+      "published": "2026-12-04T16:58:17.417086+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-04T07:53:43.007494+00:00"
+      "published": "2026-12-04T16:58:17.417065+00:00"
     },
     {
-      "id": "b5d84d72fb83d26eabdd8ab8aff8e6bada504145f1d57e972415a980400cfe1c",
-      "source": "The Guardian",
-      "title": "Stocks hit as OpenAI ‘missing revenue targets’, and encryption fears hurt bitcoin – business live",
-      "url": "https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates",
-      "published": "2026-12-04T07:49:43+00:00"
-    },
-    {
-      "id": "832660188153288c1efe683e8bbdd6540923cf635bd5b84ace34adab3f0bccce",
+      "id": "43b371bf751555f39a5da353d9ee74e48511da053369240add584af09d84345f",
       "source": "BBC News",
-      "title": "Bitcoin hits two-year low over AI encryption fears",
-      "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T07:45:17+00:00"
+      "title": "Girl dies after Channel small boat crossing attempt",
+      "url": "https://www.bbc.co.uk/news/articles/cx4gn01ypemno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T16:53:34+00:00"
     },
     {
-      "id": "921e191983c0c0df75394d3132aab064579f24d728655ba366275fbcd37fef25",
+      "id": "f8741e29ccebfb618a21bc553993fbfe6e3c91609713ee03758d0d7e142456da",
       "source": "Deadline",
-      "title": "Russell Brand Lodges Appeal Against Rape & Sexual Assault Convictions",
-      "url": "https://deadline.com/2026/12/russell-brand-appeal-rape-sexual-assault-convictions-1237240497/",
-      "published": "2026-12-04T07:24:22+00:00"
+      "title": "‘Practical Magic 2’ Sets HBO Max Streaming Release Date",
+      "url": "https://deadline.com/2026/12/practical-magic-2-hbo-max-streaming-release-date-1237240682/",
+      "published": "2026-12-04T16:52:02+00:00"
     },
     {
-      "id": "45661b8941e1b12706b6f60bddd46add7425ab487d6d873e3e65af51b25bfdd4",
-      "source": "BBC News",
-      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T07:16:32+00:00"
-    },
-    {
-      "id": "19d4ab5853421accc1a26ffac484258fe2e7623b5fd5de1958f82b8c4d722a95",
+      "id": "59fc993263c7dd4ddd1313991596fc2f58a29cc1ce704e1aae9ef76c99b0d6ec",
       "source": "The Guardian",
-      "title": "Second federal judge blocks Trump’s proposed triumphal arch",
-      "url": "https://www.theguardian.com/us-news/2026/dec/04/second-federal-judge-blocks-trumps-proposed-arch",
-      "published": "2026-12-04T07:02:46+00:00"
+      "title": "Pochettino says United ‘not in the best mental state’; Nyoni signs six-year Liverpool deal: football – live",
+      "url": "https://www.theguardian.com/football/live/2026/dec/04/premier-league-fa-cup-news-tottenham-revival-stalls-and-more-football-live",
+      "published": "2026-12-04T16:50:13+00:00"
+    },
+    {
+      "id": "f4dcdab34f31fc9c2b9bcb40fd6a04d86649b797712b481a33229632c275f5e7",
+      "source": "The Guardian",
+      "title": "Our future is in the hands of maniacal tech bros with God delusions. There is something we can do to restrain them | Jonathan Freedland",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/04/tech-bros-god-delusions-society-nuclear-risks-ai-medicine-airlines-ai",
+      "published": "2026-12-04T16:45:03+00:00"
+    },
+    {
+      "id": "f461694ffb8a7329ba6590647d0ee7e5c60d9ca7e9dd5e6f9777b8188e8f6e2b",
+      "source": "BBC News",
+      "title": "Man, 28, denies killing politician Ann Widdecombe",
+      "url": "https://www.bbc.co.uk/news/articles/cmpw4n9wyz2eo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T16:43:44+00:00"
+    },
+    {
+      "id": "b6eb384377b866db1d1bc58b1c2d08881666792d6765d38f0d9639004b755b8b",
+      "source": "Esquire",
+      "title": "<i><em>Behemoth!</em></i> Is a Beautiful Film About Fatherhood Without Any Actual Parenting",
+      "url": "https://www.esquire.com/entertainment/movies/a74604198/behemoth-review/",
+      "published": "2026-12-04T16:41:19+00:00"
+    },
+    {
+      "id": "b87df515f90bd0bed2166d3440cb17dbea12f75c60ef3f86d98e794197a593ea",
+      "source": "The Digital Ambler",
+      "title": "Gathering on the Way: Past Work and Other Influences that Matters",
+      "url": "https://digitalambler.com/2026/12/04/gathering-on-the-way-past-work-and-other-influences-that-matters/",
+      "published": "2026-12-04T16:36:32+00:00"
+    },
+    {
+      "id": "5ed48401f9e2b8c4cacc4ba4a0d55f4aada61c2b8c796f528c7d2e2cfbc4db01",
+      "source": "Deadline",
+      "title": "HBO’s ‘The Chain’ Casts Tom Sturridge & Théodore Pellerin",
+      "url": "https://deadline.com/2026/12/the-chain-tv-series-hbo-tom-sturridge-theodore-pellerin-1237240261/",
+      "published": "2026-12-04T16:30:00+00:00"
+    },
+    {
+      "id": "1a7c66caa54029a84ed7f1cc8e5a32ee839b49bbbe69959f282c4616ca61abdd",
+      "source": "Dark Readings",
+      "title": "November's Outages Are a Resilience Wake-Up Call",
+      "url": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
+      "published": "2026-12-04T16:25:19+00:00"
+    },
+    {
+      "id": "9bc78e826de42435b29bba444d32fdd519a7999d1837c95258d289e5e01fc2ed",
+      "source": "Ars Technica",
+      "title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
+      "url": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/",
+      "published": "2026-12-04T16:16:49+00:00"
+    },
+    {
+      "id": "06a09cc56b94cc082da5ddfe7f4381eaa527dfc4d92032630549d972830f26f6",
+      "source": "BigThink",
+      "title": "The Nazis gave him two hours to surrender. Gen. McAuliffe gave them one defiant word.",
+      "url": "https://bigthink.com/books/nuts-battle-of-the-bulge/",
+      "published": "2026-12-04T15:30:00+00:00"
+    },
+    {
+      "id": "9b0f97ceed40d1dab44b46916f8e83648c2ec4af257276c253f72832838208d3",
+      "source": "The Conversation",
+      "title": "UK’s China strategy: how ‘citizen diplomacy’ could play a crucial role",
+      "url": "https://theconversation.com/uks-china-strategy-how-citizen-diplomacy-could-play-a-crucial-role-297195",
+      "published": "2026-12-04T15:25:32+00:00"
+    },
+    {
+      "id": "10de4a49f4d582373072767c9caeccf0cce53e2cece30aeec0979517d58c5896",
+      "source": "The Conversation",
+      "title": "The bitter truth: why medicines often taste so bad",
+      "url": "https://theconversation.com/the-bitter-truth-why-medicines-often-taste-so-bad-296611",
+      "published": "2026-12-04T15:17:07+00:00"
+    },
+    {
+      "id": "0b1227e774ca80228222b6c14841a8e9d9b8ef90ab347d07b0deb333a6b3ca71",
+      "source": "New Scientist",
+      "title": "Your gut microbiome may be unique enough to single you out in a crowd",
+      "url": "https://www.newscientist.com/article/2602609-your-gut-microbiome-may-be-unique-enough-to-single-you-out-in-a-crowd/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
+      "published": "2026-12-04T15:00:00+00:00"
+    },
+    {
+      "id": "ff7299a6206c7f6c60c816ebce39bc52941760cd2765f5a2b1b943c697f302c2",
+      "source": "Dark Readings",
+      "title": "Who's Responsible for the AI Agents Running in Your Network?",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
+      "published": "2026-12-04T15:00:00+00:00"
+    },
+    {
+      "id": "4d8387ebfe9cddbf59318a0ba74c1084c98ce1fbe546ba74ca1724f93bbdb04d",
+      "source": "Nautilus",
+      "title": "The Best Photos of Mars from NASA’s Pathfinder Mission",
+      "url": "https://nautil.us/the-best-photos-of-mars-taken-during-the-pathfinder-mission-1287336/",
+      "published": "2026-12-04T15:00:00+00:00"
+    },
+    {
+      "id": "08d8e5f8e69a683d189abb827d5ab5edb30d11f20bee62bbe33990e5f2f2f3b3",
+      "source": "Ars Technica",
+      "title": "An unprecedented El Niño is making a bad climate situation worse",
+      "url": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/",
+      "published": "2026-12-04T14:59:01+00:00"
+    },
+    {
+      "id": "f3ecb5f9fd4731a8abf865cb85d1f7e5367e58011666825f1528f89e35584ab0",
+      "source": "New Scientist",
+      "title": "OpenAI solved a huge problem in computer science and didn’t even notice",
+      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
+      "published": "2026-12-04T14:00:00+00:00"
+    },
+    {
+      "id": "12cdc8e0880f1e67cb5dc3796ef79febcd537714872c0c4f59c6995b94067c2d",
+      "source": "Nautilus",
+      "title": "Gift These Science Books This Holiday Season",
+      "url": "https://nautil.us/gift-these-science-books-this-year-1287323/",
+      "published": "2026-12-04T13:00:00+00:00"
+    },
+    {
+      "id": "b0c87586cceb9efb11a66df3521b4aa45e7855796ecb52f6d7b6c2539a34d0a3",
+      "source": "The Daily Grail",
+      "title": "News Briefs 04-12-2026",
+      "url": "https://www.dailygrail.com/2026/12/news-briefs-04-12-2026/",
+      "published": "2026-12-04T12:08:29+00:00"
+    },
+    {
+      "id": "5c37f439fb5c57ab09c48260486d011f9582d05fc4d564def696b43bb73c883f",
+      "source": "Epicurious",
+      "title": "Roast Duck With Crispy Potatoes (Canard Rôti)",
+      "url": "https://www.epicurious.com/recipes/food/views/ba-syn-roast-duck-crispy-potatoes-canard-roti",
+      "published": "2026-12-04T11:00:00+00:00"
+    },
+    {
+      "id": "f83754812dd23d0aa0d4a11d3bc4e8d3efdd0969f0ac9b7b1ad1f531417f8346",
+      "source": "Epicurious",
+      "title": "Rib Roast Au Poivre",
+      "url": "https://www.epicurious.com/recipes/food/views/ba-syn-rib-roast-au-poivre",
+      "published": "2026-12-04T11:00:00+00:00"
+    },
+    {
+      "id": "4a9cc6f569a3f7c9fbbc78329c586f510636d555634f8dae7bca75503c3f922a",
+      "source": "Bon Appetit",
+      "title": "Hot Honey Ham",
+      "url": "https://www.bonappetit.com/recipe/hot-honey-ham",
+      "published": "2026-12-04T11:00:00+00:00"
+    },
+    {
+      "id": "dd5d5e48275fa6e2d32b9d13a1490c3f72eaad2f90bf32512d4c44e66a10958f",
+      "source": "Bon Appetit",
+      "title": "Roast Duck With Crispy Potatoes (Canard Rôti)",
+      "url": "https://www.bonappetit.com/recipe/roast-duck-crispy-potatoes-canard-roti",
+      "published": "2026-12-04T11:00:00+00:00"
+    },
+    {
+      "id": "7f4b389e2c9f55ab572bf60a6e2b52149a717b6dfcdf3127ef8900b772be6363",
+      "source": "Hacker Noon",
+      "title": "Stress-Testing a Proof-of-Time Blockchain With 100,000 Simulated Miners",
+      "url": "https://hackernoon.com/stress-testing-a-proof-of-time-blockchain-with-100000-simulated-miners?source=rss",
+      "published": "2026-12-04T09:30:18+00:00"
+    },
+    {
+      "id": "dce146919d8953df78bca22b690145d9588ab1d36674c981c7b82a2c365baf1a",
+      "source": "Hacker Noon",
+      "title": "How to Test Android State Restoration After Process Death With ADB",
+      "url": "https://hackernoon.com/how-to-test-android-state-restoration-after-process-death-with-adb?source=rss",
+      "published": "2026-12-04T09:30:02+00:00"
+    },
+    {
+      "id": "1aea0dc298e0e5a7253ad732c11188c2f76d60d25e0a032e88203aff427781b0",
+      "source": "Open Culture",
+      "title": "The Strange World of Soviet Animated Propaganda Films: When Cartoons Became Tools of Communist Propaganda",
+      "url": "https://www.openculture.com/2026/12/the-strange-world-of-soviet-animated-propaganda-films.html",
+      "published": "2026-12-04T09:00:34+00:00"
     },
     {
       "id": "dfefaeabfdf0371d6b46e3b7a20c620775701ae0bc8639870d75c3b25c503cd2",
@@ -59,25 +213,11 @@
       "published": "2026-12-04T07:00:00+00:00"
     },
     {
-      "id": "310a0c7d1b5404178379bd97a4c31e2778126045be39793c25d31fcd485443a9",
-      "source": "Deadline",
-      "title": "MS NOW And WGAE Reach Tentative Agreement On New Contract",
-      "url": "https://deadline.com/2026/12/ms-now-wgae-agreement-four-year-contract-1237240469/",
-      "published": "2026-12-04T04:28:42+00:00"
-    },
-    {
       "id": "5727c7e41a52e10c92b951aa1516b161aff9748caad00bbd2d011141a18ce45a",
       "source": "The Daily Grail",
       "title": "Elon Musk Doesn’t Understand ‘Blade Runner’, Apparently",
       "url": "https://www.dailygrail.com/2026/12/elon-musk-doesnt-understand-blade-runner-apparently/",
       "published": "2026-12-04T01:07:38+00:00"
-    },
-    {
-      "id": "4a18425238512eaef4de56d81f1261e3d803d0695afc3b4e45bcada6d3efed63",
-      "source": "Nautilus",
-      "title": "Mathematicians Take on the Siege Warfare Strategies of Alexander the Great",
-      "url": "https://nautil.us/mathematicians-take-on-the-siege-warfare-strategies-of-alexander-the-great-1287320/",
-      "published": "2026-12-04T00:30:00+00:00"
     },
     {
       "id": "c529da944c309d63404b5f227a417d424a3f4ef6f0422c5f458ff90e9f63cd49",
@@ -87,55 +227,6 @@
       "published": "2026-12-04T00:01:51+00:00"
     },
     {
-      "id": "fb55b085b7cd51ae6e259fd605149b54c7aade569830982ccf87fe9c6815f93f",
-      "source": "Dark Readings",
-      "title": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
-      "url": "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought",
-      "published": "2026-12-03T22:51:31+00:00"
-    },
-    {
-      "id": "02df77fabb526fca800b38dda073e2d09d6b6365da5cae00a4c972218e3e9fbf",
-      "source": "Hacker Noon",
-      "title": "We Replaced 85 Brittle RBAC UI Tests With One 60-Line Permission Matrix",
-      "url": "https://hackernoon.com/we-replaced-85-brittle-rbac-ui-tests-with-one-60-line-permission-matrix?source=rss",
-      "published": "2026-12-03T22:46:40+00:00"
-    },
-    {
-      "id": "06ce48c0daf7cfd6c129a5208bd191db852fb4ad9140d9f9db7951383a7c8819",
-      "source": "Ars Technica",
-      "title": "The NSA's six steps to prepare for post-quantum cryptography",
-      "url": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
-      "published": "2026-12-03T22:46:16+00:00"
-    },
-    {
-      "id": "b8f7a972e4045d26ce908de518662ae2dc9d62a0e9a09e50c84359ba3fa1cde9",
-      "source": "Hacker Noon",
-      "title": "From a Telegram Bot to an MCP Connector: Five Years of the Same Two Questions",
-      "url": "https://hackernoon.com/from-a-telegram-bot-to-an-mcp-connector-five-years-of-the-same-two-questions?source=rss",
-      "published": "2026-12-03T22:40:54+00:00"
-    },
-    {
-      "id": "54c78b55e348204ea293ced076b103c11b8131b91055e4e1bdc86e7697bb51b3",
-      "source": "Dark Readings",
-      "title": "Game Consoles, Smartwatches Lurk on Critical Networks",
-      "url": "https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks",
-      "published": "2026-12-03T22:27:31+00:00"
-    },
-    {
-      "id": "3c957b4b80ed4b88dd491c792aa772bebd8ddc9845430eb9155cd29d81026ab0",
-      "source": "Ars Technica",
-      "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
-      "url": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
-      "published": "2026-12-03T22:27:30+00:00"
-    },
-    {
-      "id": "cd7151f258ce8ea53daa0dfb1a76605dfd0d7a15b859db2385d411cc3f6d57e6",
-      "source": "Nautilus",
-      "title": "Can “Beginner’s Mind” Help AI with Creativity?",
-      "url": "https://nautil.us/can-beginners-mind-help-ai-with-creativity-1287316/",
-      "published": "2026-12-03T22:00:00+00:00"
-    },
-    {
       "id": "d2cc842dc6d10d68c0a33cbfd2e03d2a5335086eb5d28c79a3a8cbd8ef1f9637",
       "source": "Atlas Obscura",
       "title": "Julian’s Bower Medieval Labyrinth in Alkborough, England",
@@ -143,32 +234,11 @@
       "published": "2026-12-03T21:00:00+00:00"
     },
     {
-      "id": "58e4b82efb84106e6d885fc92fcb42d4366ae49bcc62ff40ddd85181d1a858dd",
-      "source": "Bon Appetit",
-      "title": "What Is a Spice Bag? Inside Ireland’s Viral Late-Night Chinese Takeaway Staple",
-      "url": "https://www.bonappetit.com/story/irish-spice-bags-are-taking-over-the-world",
-      "published": "2026-12-03T20:04:08+00:00"
-    },
-    {
-      "id": "f55904c80b84561c4304750260e1e78ba1d29907d9e1e48ce8faea22ec6cfc6f",
-      "source": "BigThink",
-      "title": "The cosmos are about to answer our most important question",
-      "url": "https://bigthink.com/series/the-big-think-interview/fermi-paradox-civilizations/",
-      "published": "2026-12-03T19:23:18+00:00"
-    },
-    {
       "id": "35be7c5bb1a3dcadd586399a0da0e90b59262096efe24093536603dd27145c28",
       "source": "Esquire",
       "title": "Arnold Schwarzenegger Thinks Alan Ritchson Could Beat Him at Bodybuilding",
       "url": "https://www.esquire.com/entertainment/movies/a74588353/arnold-schwarzenegger-alan-ritchson-interview/",
       "published": "2026-12-03T19:06:54+00:00"
-    },
-    {
-      "id": "4209b8eae18d9e89b6fc9e4fa884f34bbd2ca2ea6f9b3be669d5c53db0f10925",
-      "source": "New Scientist",
-      "title": "Oldest evidence of humans relocating animals found on remote island",
-      "url": "https://www.newscientist.com/article/2601615-oldest-evidence-of-humans-relocating-animals-found-on-remote-island/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
-      "published": "2026-12-03T19:00:00+00:00"
     },
     {
       "id": "b38467f27c4abae6e7ae345642036d219f10daf37f662a8c4bdb364653a2a5b3",
@@ -185,41 +255,6 @@
       "published": "2026-12-03T18:00:00+00:00"
     },
     {
-      "id": "e0ad7e34c9abb0f4abfd317e96c6bdd3d9576754d9d65b244ba188c61f489c1b",
-      "source": "Esquire",
-      "title": "So What Will Quentin Tarantino Make as His Tenth Movie Now?",
-      "url": "https://www.esquire.com/entertainment/movies/a74600407/quentin-tarantino-tenth-movie-rumors-news/",
-      "published": "2026-12-03T17:55:26+00:00"
-    },
-    {
-      "id": "18ff38ce606f4d3a87dc41773d552bd2b07de2c401ece5df1a4f705e67cd3ade",
-      "source": "The Daily Grail",
-      "title": "Exploring the Larger Earth in Keith Thompson’s ‘Anomalous Phenomena’ (Illustrated Review)",
-      "url": "https://www.dailygrail.com/2026/12/exploring-the-larger-earth-in-keith-thompsons-anomalous-phenomena-illustrated-review/",
-      "published": "2026-12-03T17:17:43+00:00"
-    },
-    {
-      "id": "8769799d17a97e7319a1903586c8375cf103f4d5834e2a1e24a403815b861122",
-      "source": "The Conversation",
-      "title": "Tech companies call for urgent upgrade to advanced encryption – how worried should people be?",
-      "url": "https://theconversation.com/tech-companies-call-for-urgent-upgrade-to-advanced-encryption-how-worried-should-people-be-298278",
-      "published": "2026-12-03T17:03:19+00:00"
-    },
-    {
-      "id": "f1e60bd62d9e6857149e335d2ead77c74e5f017b129695afe81a90fd2bc5ad77",
-      "source": "Epicurious",
-      "title": "Granola Biscotti",
-      "url": "https://www.epicurious.com/recipes/food/views/ba-syn-granola-biscotti",
-      "published": "2026-12-03T17:00:00+00:00"
-    },
-    {
-      "id": "76dfcd12a0e43eb6b2f74b2f038d2d59811952fd7f6edfe72130f84eaadb806e",
-      "source": "Bon Appetit",
-      "title": "Granola Biscotti",
-      "url": "https://www.bonappetit.com/recipe/granola-biscotti",
-      "published": "2026-12-03T17:00:00+00:00"
-    },
-    {
       "id": "f52052754ce7fe50ab53a6b057db3041147a51c5ae27c8866fc73da50b205239",
       "source": "Unique Things",
       "title": "Like a chump, I am back on TikTok. And other news.",
@@ -234,39 +269,11 @@
       "published": "2026-12-03T16:38:51+00:00"
     },
     {
-      "id": "91612617d8d3b180b6e5a7fd3069c3f1ee39c4b57c6f8c0a913237ade95cf506",
-      "source": "The Conversation",
-      "title": "AI breakthroughs in maths and science are posing existential questions for scientists",
-      "url": "https://theconversation.com/ai-breakthroughs-in-maths-and-science-are-posing-existential-questions-for-scientists-298030",
-      "published": "2026-12-03T16:02:17+00:00"
-    },
-    {
-      "id": "a3d2ea231c901e4d63c79df1361e1daf78f90765f77c05a8a1918adbbfea6b4b",
-      "source": "New Scientist",
-      "title": "What are the different ways that AI could break encryption?",
-      "url": "https://www.newscientist.com/article/2602143-what-are-the-different-ways-that-ai-could-break-encryption/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
-      "published": "2026-12-03T15:50:24+00:00"
-    },
-    {
-      "id": "f64260f82c82e66ecd500cef86509ed166a6c26aaaec3e98e3195a9cb923d8e3",
-      "source": "Epicurious",
-      "title": "Pumpkin Pasta e Fagioli",
-      "url": "https://www.epicurious.com/recipes/food/views/ba-syn-pumpkin-pasta-e-fagioli",
-      "published": "2026-12-03T11:00:00+00:00"
-    },
-    {
       "id": "a3d3ec13359a8ef0eff3c083bad32c757cddad5952aa473798c6f8c27173da2b",
       "source": "Open Culture",
       "title": "Was Atlantis Real? Plato’s Lost Civilization and the Search for Its Ruins",
       "url": "https://www.openculture.com/2026/12/was-atlantis-real-platos-lost-civilization-and-the-search-for-its-ruins.html",
       "published": "2026-12-03T10:01:45+00:00"
-    },
-    {
-      "id": "6bb3653bd65dc25b19fc41d25d208e2612a6eba095004d9c6057fe9f28f77942",
-      "source": "Open Culture",
-      "title": "The Revolution Has Been Digitized: View 2,400 Radical Political Posters Online",
-      "url": "https://www.openculture.com/2026/12/view-2400-radical-political-posters-online.html",
-      "published": "2026-12-03T09:00:22+00:00"
     },
     {
       "id": "f338db30dc66a50c3604725313ec926e8af400691cd3cfb1a942e78740d10509",
@@ -393,13 +400,6 @@
       "title": "Curating Abundance: Matt DesLauriers and William Mapan – Part 2",
       "url": "https://www.vam.ac.uk/blog/museum-life/curating-abundance-matt-deslaurs-and-william-mapan-part-2",
       "published": "2026-11-23T14:17:04+00:00"
-    },
-    {
-      "id": "859f9e96c7c71959b857d29425b2fd35159d5be5548a09f167a2082ff9efa963",
-      "source": "The Digital Ambler",
-      "title": "A Brief Note about genAI Usage: Don’t.",
-      "url": "https://digitalambler.com/2026/11/21/a-brief-note-about-genai-usage-dont/",
-      "published": "2026-11-21T18:10:46+00:00"
     },
     {
       "id": "4f1011413f0c46abfb8c77e5442f44356f98851fa5f551dce7bd012dc7e6692b",
@@ -612,11 +612,25 @@
       "published": "2022-05-27T09:15:42+00:00"
     },
     {
+      "id": "5869ecd271c8883510de29c0e958958a35ede19b7cefc7343ae7e56fa8938f38",
+      "source": "Technoccult",
+      "title": "Review: Hurts So Good: The Science and Culture of Pain on Purpose, by Leigh Cowart",
+      "url": "https://www.technoccult.net/2021/11/13/review-hurts-so-good-leigh-cowart/",
+      "published": "2021-11-13T23:38:09+00:00"
+    },
+    {
       "id": "2c973977b6506b102b36eabb2b649692f68f649b67814924719929e2045b78e0",
       "source": "The Old Weird Albion",
       "title": "News & Events",
       "url": "https://oldweirdalbion.wordpress.com/2021/05/20/news-events/",
       "published": "2021-05-20T09:32:16+00:00"
+    },
+    {
+      "id": "1f024d0ed1b17eb81d067ef650db96696ebd710b6299f580afa7b6800fa2334a",
+      "source": "Technoccult",
+      "title": "Affect and Artificial Intelligence and The Fetish Revisited",
+      "url": "https://www.technoccult.net/2020/03/31/affect-and-artificial-intelligence-and-the-fetish-revisited/",
+      "published": "2020-03-31T14:42:22+00:00"
     }
   ]
 }

@@ -1,62 +1,97 @@
 {
-  "updated": "2026-12-05T17:11:40.090382+00:00",
-  "count": 90,
+  "updated": "2026-12-05T23:15:12.747544+00:00",
+  "count": 88,
   "articles": [
     {
       "id": "f47712807e66e58b152fbc3283b2b80ed8e02f767f2b1bb7733eeaafdea09f5f",
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-05T17:11:35.520028+00:00"
+      "published": "2026-12-05T23:15:03.997688+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-05T17:11:35.520022+00:00"
+      "published": "2026-12-05T23:15:03.997683+00:00"
     },
     {
-      "id": "1e0d36d30702679d7743708ee84f26c20efc63bba744f17cf4507aba4860410a",
-      "source": "The Guardian",
-      "title": "Manchester United face Coventry after protest delay; Aston Villa 3-3 Crystal Palace: football - live",
-      "url": "https://www.theguardian.com/football/live/2026/dec/05/manchester-united-v-coventry-aston-villa-v-crystal-palace-and-more-football-live",
-      "published": "2026-12-05T16:58:25+00:00"
-    },
-    {
-      "id": "f5c0219da601cb3b6feda987851301951c5936956628413d0864f2b9c1f1fcb5",
+      "id": "05290616bcfba774ee49f470972b464a31d83ddcfb83b6c60b5f9099e3a79494",
       "source": "Deadline",
-      "title": "Viola Davis Exits Paramount+ Series ‘Ascent’",
-      "url": "https://deadline.com/2026/12/viola-davis-drops-out-ascent-paramount-plus-series-exit-1237241410/",
-      "published": "2026-12-05T16:57:35+00:00"
+      "title": "Laurence Rosenthal Dies: Oscar-Nominated Composer Of ‘Clash of the Titans’ & ‘Man of La Mancha’ Was 100",
+      "url": "https://deadline.com/2026/12/laurence-rosenthal-dies-oscar-nominated-composer-1237241736/",
+      "published": "2026-12-05T23:14:16+00:00"
     },
     {
-      "id": "ae25fc4b967f324df8ddc44668d97b950480a78ce3f3c8af8fd39cb138b27bc8",
-      "source": "The Guardian",
-      "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
-      "url": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
-      "published": "2026-12-05T16:51:44+00:00"
+      "id": "29736c0cc5db0efa560527f15f60973688471f05ff822c196ff142d02154d0c7",
+      "source": "BBC News",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T23:09:51+00:00"
     },
     {
-      "id": "3e1006d09b8a51b08eef3280ad356d4baee99c5c4a79eab0a6768c6ce7716f47",
+      "id": "12df6f0558138f69fa3bde691b071f40218759286795d36237f6ae2eedf3813d",
       "source": "Deadline",
-      "title": "Contenders Film International Underway With 14 Movies In The Global Spotlight",
-      "url": "https://deadline.com/2026/12/contenders-film-international-2026-movies-1237238523/",
-      "published": "2026-12-05T16:45:00+00:00"
+      "title": "‘Road House 2’ Gets Release Date Ahead Of Teaser, Plus First Look At Jake Gyllenhaal’s Bloody, Shirtless Return — CCXP Brazil",
+      "url": "https://deadline.com/2026/12/road-house-2-release-date-teaser-trailer-first-look-jake-gyllenhaal-1237241742/",
+      "published": "2026-12-05T23:08:28+00:00"
     },
     {
-      "id": "d2304ef39a93cab96e72ef65c16f4a4182cf2de57449c86af00353f1dcd18a34",
+      "id": "044a0095a0aa83ee805d3f5d70fa121c28585957b04a78a2a6f3ecc7e0a94f8c",
       "source": "BBC News",
-      "title": "Lethargic Liverpool struggle to maintain Iraola intensity",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2w4jwkvv1o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T16:39:43+00:00"
+      "title": "Chaos, confusion and a game that nearly didn't happen",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T22:58:35+00:00"
     },
     {
-      "id": "7ff7108271b4ec98da811ab2abcc06c654e425db02b6f0f52a1b36458a8d271e",
-      "source": "BBC News",
-      "title": "Man Utd v Coventry kicks off 95 minutes late after fan blockade",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T16:38:39+00:00"
+      "id": "644d065a005bd5eee645fbbe4664cf8fcbcf22cc49029b752427ddf56da99d4f",
+      "source": "The Guardian",
+      "title": "‘His life was not cheap’: New York City march honors chef slain in subway attack",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/new-york-city-chef-subway-attack-march",
+      "published": "2026-12-05T22:36:01+00:00"
+    },
+    {
+      "id": "943b0e4282850da27893f42bbaf6d1863b3347d31c2ace82facb1ab152513fbb",
+      "source": "The Wild Hunt",
+      "title": "Classics of Pagan Cinema: Eyes of Fire (1983)",
+      "url": "https://wildhunt.org/2026/12/classics-of-pagan-cinema-eyes-of-fire-1983.html?utm_source=rss&utm_medium=rss&utm_campaign=classics-of-pagan-cinema-eyes-of-fire-1983",
+      "published": "2026-12-05T22:35:27+00:00"
+    },
+    {
+      "id": "318eabacd7228d3d9cd7fff7436a43a6d274b96ee33a30c2f0201ae76f85e75b",
+      "source": "The Guardian",
+      "title": "Igor Thiago strikes to earn late point for Brentford and frustrate Manchester City",
+      "url": "https://www.theguardian.com/football/2026/dec/05/brentford-manchester-city-premier-league-match-report",
+      "published": "2026-12-05T22:23:55+00:00"
+    },
+    {
+      "id": "f26e82e70007adcc1515ad7da6cf347d30f0c828dfe827b792623a93d7e39fae",
+      "source": "Ars Technica",
+      "title": "US official: China tested a new kind of space weapon nobody else has",
+      "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+      "published": "2026-12-05T20:24:32+00:00"
+    },
+    {
+      "id": "412d810c1d3bdeedc4e169c3f4a20f929bd4f29973bc1c4534b492815db0fedb",
+      "source": "Atlas Obscura",
+      "title": "The Top 10 New Place Pages of 2026",
+      "url": "https://www.atlasobscura.com/articles/the-top-10-new-place-pages-of-2026",
+      "published": "2026-12-05T17:55:00+00:00"
+    },
+    {
+      "id": "f1cf5d764aac9b17657d7d096ae9b71a7cc54eac36bf590ce5afdf90925d8c1c",
+      "source": "Hacker Noon",
+      "title": "How I Use AI Interviews With Dynamic Follow-Up Questions",
+      "url": "https://hackernoon.com/how-i-use-ai-interviews-with-dynamic-follow-up-questions?source=rss",
+      "published": "2026-12-05T16:19:19+00:00"
+    },
+    {
+      "id": "02667c64598aba370291972a299c4c610a62f07cd1c7207b2272c07e982869d0",
+      "source": "Hacker Noon",
+      "title": "The 2027 Software Stack: What Should Be Human, Deterministic, or AI-Driven?",
+      "url": "https://hackernoon.com/the-2027-software-stack-what-should-be-human-deterministic-or-ai-driven?source=rss",
+      "published": "2026-12-05T16:13:15+00:00"
     },
     {
       "id": "7906abf90ce152456f9be9efbc44a7d49bfc3e3e25e21a45455560d94275a404",
@@ -75,7 +110,7 @@
     {
       "id": "202fd79d315ecc8427582926a7e4cdf729ee42ed1453a03765f4c1883d47345e",
       "source": "Ars Technica",
-      "title": "TikTok pushed looksmaxxing, self-harm videos to fake teen accounts",
+      "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
       "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
       "published": "2026-12-05T12:00:40+00:00"
     },
@@ -87,32 +122,11 @@
       "published": "2026-12-05T11:00:00+00:00"
     },
     {
-      "id": "f49b3e14baeede6530ec23c8a1ca3738a7a4428b6fdd461e7c7290e71dac8df7",
-      "source": "Hacker Noon",
-      "title": "Building an Idempotent Async Task Scheduler with MiniMax Code (mcode): Full Implementation & Review",
-      "url": "https://hackernoon.com/building-an-idempotent-async-task-scheduler-with-minimax-code-mcode-full-implementation-and-review?source=rss",
-      "published": "2026-12-05T10:00:02+00:00"
-    },
-    {
-      "id": "5c466f3b4285395dc2a1587d9814cbdbbfa86566504563919cb78a92cf87c562",
-      "source": "Hacker Noon",
-      "title": "How to Reconstruct a Portfolio From Broker Statements: Lots, FX and Corporate Actions",
-      "url": "https://hackernoon.com/how-to-reconstruct-a-portfolio-from-broker-statements-lots-fx-and-corporate-actions?source=rss",
-      "published": "2026-12-05T09:00:03+00:00"
-    },
-    {
       "id": "f75202ed416c3e18fc950eaf74b1a472d501b22b420d0988bbaf751fc527d03c",
       "source": "Bon Appetit",
       "title": "Boarderie Makes Holiday Hosting Easy for the Charcuterarily Challenged",
       "url": "https://www.bonappetit.com/story/boarderie-review",
       "published": "2026-12-04T23:37:05+00:00"
-    },
-    {
-      "id": "3e76b76587b91522adad55c501b29f54140a0c439bd21d0a81959ca669566764",
-      "source": "Ars Technica",
-      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
-      "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
-      "published": "2026-12-04T22:52:03+00:00"
     },
     {
       "id": "5eeaa72ea924e382d1af69932b14c66f48eb1f2caa355b4c9bdeea6abb8fb54a",
@@ -136,11 +150,11 @@
       "published": "2026-12-04T20:39:25+00:00"
     },
     {
-      "id": "78000e0a75b49cf836510bc80aa2be7c03351ab3922b760cc6c53cfcf76ac62a",
-      "source": "Atlas Obscura",
-      "title": "Son Long Pagoda in Quy Nhơn, Vietnam",
-      "url": "https://www.atlasobscura.com/places/son-long-pagoda",
-      "published": "2026-12-04T19:00:00+00:00"
+      "id": "298b72143006360a364171af5e6e4d8046f69431cf41a1d1a6b7059aa4c6455d",
+      "source": "Dark Readings",
+      "title": "How Frontier Models Change Everything &amp; Nothing About Cybersecurity",
+      "url": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
+      "published": "2026-12-04T18:59:17+00:00"
     },
     {
       "id": "9430ac4e5aa7b6db3ae87536bbbfdf11a83055a7bf36cf0bdd0e78780d429ef8",
@@ -162,13 +176,6 @@
       "title": "Call for Papers: V&A Bowie Conference",
       "url": "https://www.vam.ac.uk/blog/museum-life/call-for-papers-va-bowie-conference",
       "published": "2026-12-04T16:26:23+00:00"
-    },
-    {
-      "id": "1a7c66caa54029a84ed7f1cc8e5a32ee839b49bbbe69959f282c4616ca61abdd",
-      "source": "Dark Readings",
-      "title": "November's Outages Are a Resilience Wake-up Call",
-      "url": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
-      "published": "2026-12-04T16:25:19+00:00"
     },
     {
       "id": "06a09cc56b94cc082da5ddfe7f4381eaa527dfc4d92032630549d972830f26f6",
@@ -302,13 +309,6 @@
       "title": "Monthnotes: November 2026",
       "url": "https://orbific.com/monthnotes-november-2026/",
       "published": "2026-12-03T07:11:45+00:00"
-    },
-    {
-      "id": "2a1b489e4ab79f644c7fdf952156bf70ca544cdfbc7bc02e9a89e909501cdc52",
-      "source": "The Wild Hunt",
-      "title": "Congress Passes Permitting Overhaul Amid Warnings Over Sacred Sites and the Environment",
-      "url": "https://wildhunt.org/2026/12/congress-passes-permitting-overhaul-amid-warnings-over-sacred-sites-and-the-environment.html?utm_source=rss&utm_medium=rss&utm_campaign=congress-passes-permitting-overhaul-amid-warnings-over-sacred-sites-and-the-environment",
-      "published": "2026-12-02T22:14:09+00:00"
     },
     {
       "id": "f076e66c1b92f9e36d13160e523d434cdc320ea5c56b9efa44898b5abaaf7569",
@@ -612,25 +612,11 @@
       "published": "2022-05-27T09:15:42+00:00"
     },
     {
-      "id": "5869ecd271c8883510de29c0e958958a35ede19b7cefc7343ae7e56fa8938f38",
-      "source": "Technoccult",
-      "title": "Review: Hurts So Good: The Science and Culture of Pain on Purpose, by Leigh Cowart",
-      "url": "https://www.technoccult.net/2021/11/13/review-hurts-so-good-leigh-cowart/",
-      "published": "2021-11-13T23:38:09+00:00"
-    },
-    {
       "id": "2c973977b6506b102b36eabb2b649692f68f649b67814924719929e2045b78e0",
       "source": "The Old Weird Albion",
       "title": "News & Events",
       "url": "https://oldweirdalbion.wordpress.com/2021/05/20/news-events/",
       "published": "2021-05-20T09:32:16+00:00"
-    },
-    {
-      "id": "1f024d0ed1b17eb81d067ef650db96696ebd710b6299f580afa7b6800fa2334a",
-      "source": "Technoccult",
-      "title": "Affect and Artificial Intelligence and The Fetish Revisited",
-      "url": "https://www.technoccult.net/2020/03/31/affect-and-artificial-intelligence-and-the-fetish-revisited/",
-      "published": "2020-03-31T14:42:22+00:00"
     }
   ]
 }

@@ -1,34 +1,62 @@
 {
-  "updated": "2026-12-04T23:54:25.965143+00:00",
-  "count": 92,
+  "updated": "2026-12-05T07:40:44.914052+00:00",
+  "count": 90,
   "articles": [
     {
       "id": "f47712807e66e58b152fbc3283b2b80ed8e02f767f2b1bb7733eeaafdea09f5f",
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-04T23:54:21.621611+00:00"
+      "published": "2026-12-05T07:40:40.327816+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-04T23:54:21.621608+00:00"
+      "published": "2026-12-05T07:40:40.327812+00:00"
     },
     {
-      "id": "b1a3516456aa7f96b520742b45d4b2b50577076c9a7a9be913b6391e98086007",
-      "source": "Deadline",
-      "title": "NBC Sets Midseason Return Dates For ‘Chicago’ & ‘Law & Order’ Shows, Comedies & ‘Line Of Fire’",
-      "url": "https://deadline.com/2026/12/nbc-2027-midseason-return-dates-1237241203/",
-      "published": "2026-12-04T23:51:46+00:00"
+      "id": "28d462df1467d07d77bf8c4bc31766001001340fd7743d7756611a0a5ad8bacf",
+      "source": "The Guardian",
+      "title": "US F-16 fighter jet pilot rescued after crashing near strait of Hormuz",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz",
+      "published": "2026-12-05T07:24:13+00:00"
     },
     {
-      "id": "8f1db301eb122564d146bca44ddb4d34a3c01cdbac15cba9a3e9590432961109",
+      "id": "29736c0cc5db0efa560527f15f60973688471f05ff822c196ff142d02154d0c7",
       "source": "BBC News",
-      "title": "Relax rules on under-16s working to boost Christmas jobs, Tories say",
-      "url": "https://www.bbc.co.uk/news/articles/c6j9mrgx1m72o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T23:45:37+00:00"
+      "title": "Militants attack Pakistan mine and seize dozens of hostages including Australians",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T07:13:38+00:00"
+    },
+    {
+      "id": "80afa9a7496f340c6a57291da133912f382db37fbb10b621232ec3b1b2585d9c",
+      "source": "The Guardian",
+      "title": "Snowed-in solitude in Finnish Lapland: we had a cabin on our very own island",
+      "url": "https://www.theguardian.com/travel/2026/dec/05/finland-lapland-winter-cabin-holiday",
+      "published": "2026-12-05T07:00:21+00:00"
+    },
+    {
+      "id": "bf7e44cba3785cad0ec756ea4c90cf8bc8596f7c59b690e9ef45a26ebb1f4e3d",
+      "source": "BBC News",
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T06:57:02+00:00"
+    },
+    {
+      "id": "27baf961c81c7bb70f9f0833c972139224fa1e69dc4aada2948f67c9adcac9ec",
+      "source": "Deadline",
+      "title": "IDA Documentary Awards: ‘Concrete Land’ Takes Top Award; ‘A Fox Under A Pink Moon,’ ‘American Doctor,’ ‘Rehearsals For A Revolution’ Claim Prizes",
+      "url": "https://deadline.com/2026/12/2026-ida-documentary-awards-winners-list-1237241392/",
+      "published": "2026-12-05T05:46:00+00:00"
+    },
+    {
+      "id": "4566456f35561a43e7081c0104923fbaffd77dd62ed409f3e415c959dbf9d204",
+      "source": "Deadline",
+      "title": "Donald Trump Names Mike Waltz As Next White House Press Secretary",
+      "url": "https://deadline.com/2026/12/trump-mike-waltz-white-house-press-secretary-1237241421/",
+      "published": "2026-12-05T05:17:40+00:00"
     },
     {
       "id": "f75202ed416c3e18fc950eaf74b1a472d501b22b420d0988bbaf751fc527d03c",
@@ -38,39 +66,11 @@
       "published": "2026-12-04T23:37:05+00:00"
     },
     {
-      "id": "0726d4bc23cda1f2c9082c1e01f5d011067669aa6981da05065518e41d9a9793",
-      "source": "Deadline",
-      "title": "Cynthia Erivo Wants To Perform Next James Bond Title Track: “I Don’t Want To Play Bond”",
-      "url": "https://deadline.com/2026/12/cynthia-erivo-wants-perform-james-bond-title-track-1237241206/",
-      "published": "2026-12-04T23:31:07+00:00"
-    },
-    {
-      "id": "f7219dc6f4346b75ef3a2156da397529a490922d10e8ad2dee2aa998cad5fc1e",
-      "source": "The Guardian",
-      "title": "European football: Bayern scrape past Paderborn as Bologna hand Roma first defeat",
-      "url": "https://www.theguardian.com/football/2026/dec/04/european-football-bayern-munich-paderborn-bologna-roma-psg",
-      "published": "2026-12-04T23:05:26+00:00"
-    },
-    {
-      "id": "08809e1e302bd2692fbce844869a02e828d19c321db05ebaa71738c562e27e63",
-      "source": "The Guardian",
-      "title": "Nvidia delays filing quarterly report amid board investigation of CEO Huang",
-      "url": "https://www.theguardian.com/technology/2026/dec/04/nvidia-delays-filing-quarterly-report",
-      "published": "2026-12-04T22:58:14+00:00"
-    },
-    {
       "id": "3e76b76587b91522adad55c501b29f54140a0c439bd21d0a81959ca669566764",
       "source": "Ars Technica",
       "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
       "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
       "published": "2026-12-04T22:52:03+00:00"
-    },
-    {
-      "id": "766a1e9ebccb6c7d81746b535123baad9435aadadca763a6a2468f870104d3d3",
-      "source": "BBC News",
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T22:26:29+00:00"
     },
     {
       "id": "117f0e54a1958b21c5ff266ac8e716b9ea7a9f45c96f9c593958b0208a678ba6",
@@ -444,13 +444,6 @@
       "published": "2026-11-08T13:33:24+00:00"
     },
     {
-      "id": "cb374e166f5f13b02465d7cef578e1abf62c899d1cc60d85e6ac7ec073a1cdb8",
-      "source": "British Museum - Blog",
-      "title": "<a href=\"https://www.britishmuseum.org/blog/morocco-coast-england-secrets-sunken-treasure-ship-revealed\" hreflang=\"en\"><span>From Morocco to the coast of England: the secrets of a sunken treasure ship revealed</span></a>",
-      "url": "https://www.britishmuseum.org/blog/morocco-coast-england-secrets-sunken-treasure-ship-revealed",
-      "published": "2026-10-30T12:00:00+00:00"
-    },
-    {
       "id": "5d98b0a53df3415219faf07ea2b4f75adfff844b6f51ddc86e410afb1b7466e5",
       "source": "Marine Conservation Institute",
       "title": "The UN can decide next week to end bottom trawling on high-seas seamounts. Will it?",
@@ -505,13 +498,6 @@
       "title": "The Cult of The Silent Woman",
       "url": "https://verityholloway.com/?p=7542",
       "published": "2026-09-30T16:47:51+00:00"
-    },
-    {
-      "id": "ec128b3d943821080d99dd9a251b5551087650b1ef75070c83c659bb772f3883",
-      "source": "British Museum - Blog",
-      "title": "<a href=\"https://www.britishmuseum.org/blog/1066-and-beyond-norman-conquest-eight-buildings\" hreflang=\"en\"><span>1066 and beyond: the Norman Conquest in eight buildings</span></a>",
-      "url": "https://www.britishmuseum.org/blog/1066-and-beyond-norman-conquest-eight-buildings",
-      "published": "2026-09-18T01:00:00+00:00"
     },
     {
       "id": "f983cfb1dcece254b9a94656dd7dc2540c0945b97d8151875ea752addebd7aa7",

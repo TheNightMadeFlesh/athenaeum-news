@@ -1,55 +1,62 @@
 {
-  "updated": "2026-12-05T23:15:12.747544+00:00",
-  "count": 88,
+  "updated": "2026-12-06T03:58:25.525393+00:00",
+  "count": 90,
   "articles": [
     {
       "id": "f47712807e66e58b152fbc3283b2b80ed8e02f767f2b1bb7733eeaafdea09f5f",
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-05T23:15:03.997688+00:00"
+      "published": "2026-12-06T03:58:21.501046+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-05T23:15:03.997683+00:00"
+      "published": "2026-12-06T03:58:21.501042+00:00"
     },
     {
-      "id": "05290616bcfba774ee49f470972b464a31d83ddcfb83b6c60b5f9099e3a79494",
-      "source": "Deadline",
-      "title": "Laurence Rosenthal Dies: Oscar-Nominated Composer Of ‘Clash of the Titans’ & ‘Man of La Mancha’ Was 100",
-      "url": "https://deadline.com/2026/12/laurence-rosenthal-dies-oscar-nominated-composer-1237241736/",
-      "published": "2026-12-05T23:14:16+00:00"
-    },
-    {
-      "id": "29736c0cc5db0efa560527f15f60973688471f05ff822c196ff142d02154d0c7",
-      "source": "BBC News",
-      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T23:09:51+00:00"
-    },
-    {
-      "id": "12df6f0558138f69fa3bde691b071f40218759286795d36237f6ae2eedf3813d",
-      "source": "Deadline",
-      "title": "‘Road House 2’ Gets Release Date Ahead Of Teaser, Plus First Look At Jake Gyllenhaal’s Bloody, Shirtless Return — CCXP Brazil",
-      "url": "https://deadline.com/2026/12/road-house-2-release-date-teaser-trailer-first-look-jake-gyllenhaal-1237241742/",
-      "published": "2026-12-05T23:08:28+00:00"
-    },
-    {
-      "id": "044a0095a0aa83ee805d3f5d70fa121c28585957b04a78a2a6f3ecc7e0a94f8c",
-      "source": "BBC News",
-      "title": "Chaos, confusion and a game that nearly didn't happen",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T22:58:35+00:00"
-    },
-    {
-      "id": "644d065a005bd5eee645fbbe4664cf8fcbcf22cc49029b752427ddf56da99d4f",
+      "id": "b1df9eba043efe7527779ee5964e01ab2d07d354b499202c7c8c717856855522",
       "source": "The Guardian",
-      "title": "‘His life was not cheap’: New York City march honors chef slain in subway attack",
-      "url": "https://www.theguardian.com/us-news/2026/dec/05/new-york-city-chef-subway-attack-march",
-      "published": "2026-12-05T22:36:01+00:00"
+      "title": "Tiger’s zoo escape in India prompts search using drones, commandos … and goats",
+      "url": "https://www.theguardian.com/world/2026/dec/06/india-tiger-zoo-escape-search-drones-commandos-goats-tamil-nadu-arignar-anna",
+      "published": "2026-12-06T03:26:31+00:00"
+    },
+    {
+      "id": "e9a93f064953895a90f616cd11460dbeae9540c68bcf34146f8395bfdfe22f6c",
+      "source": "Deadline",
+      "title": "Suge Knight Thinks ‘Tupac Tapes’ Interview Would Have Made Hip-Hop “Way Better Today” If Released In 1996",
+      "url": "https://deadline.com/2026/12/suge-knight-tupac-tapes-interview-would-made-hip-hop-way-better-1237241792/",
+      "published": "2026-12-06T03:19:17+00:00"
+    },
+    {
+      "id": "9d250f0c64fef8b3e1147335942ba8fbd8e1adf48166e3c05a09368c909d6f72",
+      "source": "BBC News",
+      "title": "Surfer dies in shark attack in eastern Australia",
+      "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-06T03:04:45+00:00"
+    },
+    {
+      "id": "1849e07970a78533165bda04a37fd27349b5cd762e2734a5c694dbdedbc45206",
+      "source": "Deadline",
+      "title": "Meghan McCain Apologizes For Comments About Savannah Guthrie’s Thanksgiving Parade Coverage, Promises To “Do Better”",
+      "url": "https://deadline.com/2026/12/meghan-mccain-apologizes-savannah-guthrie-thanksgiving-parade-1237241788/",
+      "published": "2026-12-06T02:44:47+00:00"
+    },
+    {
+      "id": "50fb741a5f0be0586b4a1344640998daaf33fe28d86f87e85c983acfaf71a361",
+      "source": "BBC News",
+      "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+      "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-06T02:39:16+00:00"
+    },
+    {
+      "id": "3649ba812c44ce6828164d695c37beaa2fa5d68c0b02e57d16849f00ab0c12e8",
+      "source": "The Guardian",
+      "title": "Human remains found in search for missing surfer after suspected shark attack on NSW south coast",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
+      "published": "2026-12-06T02:05:51+00:00"
     },
     {
       "id": "943b0e4282850da27893f42bbaf6d1863b3347d31c2ace82facb1ab152513fbb",
@@ -59,11 +66,18 @@
       "published": "2026-12-05T22:35:27+00:00"
     },
     {
-      "id": "318eabacd7228d3d9cd7fff7436a43a6d274b96ee33a30c2f0201ae76f85e75b",
-      "source": "The Guardian",
-      "title": "Igor Thiago strikes to earn late point for Brentford and frustrate Manchester City",
-      "url": "https://www.theguardian.com/football/2026/dec/05/brentford-manchester-city-premier-league-match-report",
-      "published": "2026-12-05T22:23:55+00:00"
+      "id": "89a1394b12e9cea9c78b6577a606b56746f84af66a072e2ee83a7a211c0be5a5",
+      "source": "Hacker Noon",
+      "title": "I Am the Phoenix",
+      "url": "https://hackernoon.com/i-am-the-phoenix?source=rss",
+      "published": "2026-12-05T21:45:02+00:00"
+    },
+    {
+      "id": "e2a11d5223b895e08768a278d842bdb4bd9dadbd2df0ab1cc609ff9a56a0c35d",
+      "source": "Hacker Noon",
+      "title": "87 Blog Posts To Learn About Eth",
+      "url": "https://hackernoon.com/87-blog-posts-to-learn-about-eth?source=rss",
+      "published": "2026-12-05T21:00:38+00:00"
     },
     {
       "id": "f26e82e70007adcc1515ad7da6cf347d30f0c828dfe827b792623a93d7e39fae",
@@ -78,20 +92,6 @@
       "title": "The Top 10 New Place Pages of 2026",
       "url": "https://www.atlasobscura.com/articles/the-top-10-new-place-pages-of-2026",
       "published": "2026-12-05T17:55:00+00:00"
-    },
-    {
-      "id": "f1cf5d764aac9b17657d7d096ae9b71a7cc54eac36bf590ce5afdf90925d8c1c",
-      "source": "Hacker Noon",
-      "title": "How I Use AI Interviews With Dynamic Follow-Up Questions",
-      "url": "https://hackernoon.com/how-i-use-ai-interviews-with-dynamic-follow-up-questions?source=rss",
-      "published": "2026-12-05T16:19:19+00:00"
-    },
-    {
-      "id": "02667c64598aba370291972a299c4c610a62f07cd1c7207b2272c07e982869d0",
-      "source": "Hacker Noon",
-      "title": "The 2027 Software Stack: What Should Be Human, Deterministic, or AI-Driven?",
-      "url": "https://hackernoon.com/the-2027-software-stack-what-should-be-human-deterministic-or-ai-driven?source=rss",
-      "published": "2026-12-05T16:13:15+00:00"
     },
     {
       "id": "7906abf90ce152456f9be9efbc44a7d49bfc3e3e25e21a45455560d94275a404",
@@ -444,11 +444,11 @@
       "published": "2026-11-08T13:33:24+00:00"
     },
     {
-      "id": "5d98b0a53df3415219faf07ea2b4f75adfff844b6f51ddc86e410afb1b7466e5",
-      "source": "Marine Conservation Institute",
-      "title": "The UN can decide next week to end bottom trawling on high-seas seamounts. Will it?",
-      "url": "https://marine-conservation.org/on-the-tide/unga-end-trawling-seamounts/",
-      "published": "2026-10-28T15:55:35+00:00"
+      "id": "cb374e166f5f13b02465d7cef578e1abf62c899d1cc60d85e6ac7ec073a1cdb8",
+      "source": "British Museum - Blog",
+      "title": "<a href=\"https://www.britishmuseum.org/blog/morocco-coast-england-secrets-sunken-treasure-ship-revealed\" hreflang=\"en\"><span>From Morocco to the coast of England: the secrets of a sunken treasure ship revealed</span></a>",
+      "url": "https://www.britishmuseum.org/blog/morocco-coast-england-secrets-sunken-treasure-ship-revealed",
+      "published": "2026-10-30T12:00:00+00:00"
     },
     {
       "id": "55d725d636395de2af5b0d57d89d14e51542f6803a030a3d9ef0602574fdbe9a",
@@ -472,13 +472,6 @@
       "published": "2026-10-25T06:06:28+00:00"
     },
     {
-      "id": "76c77525b5416e1c70d497d86c5b1b98535609f920892fdb2071ffa1ac78cae1",
-      "source": "Marine Conservation Institute",
-      "title": "Building Effective Communication and Engagement Capacity for Blue Parks",
-      "url": "https://marine-conservation.org/on-the-tide/supporting-blue-parks-compass/",
-      "published": "2026-10-22T18:26:08+00:00"
-    },
-    {
       "id": "a74995bd88a9ace4293d3ccf0444c38f3de3f97bd01fcb7938d80729a8655f3a",
       "source": "Octopus Foundation",
       "title": "Scientific article: Terrestrial Locomotion in Extant Marine Tetrapods with Flippers",
@@ -498,6 +491,13 @@
       "title": "The Cult of The Silent Woman",
       "url": "https://verityholloway.com/?p=7542",
       "published": "2026-09-30T16:47:51+00:00"
+    },
+    {
+      "id": "ec128b3d943821080d99dd9a251b5551087650b1ef75070c83c659bb772f3883",
+      "source": "British Museum - Blog",
+      "title": "<a href=\"https://www.britishmuseum.org/blog/1066-and-beyond-norman-conquest-eight-buildings\" hreflang=\"en\"><span>1066 and beyond: the Norman Conquest in eight buildings</span></a>",
+      "url": "https://www.britishmuseum.org/blog/1066-and-beyond-norman-conquest-eight-buildings",
+      "published": "2026-09-18T01:00:00+00:00"
     },
     {
       "id": "f983cfb1dcece254b9a94656dd7dc2540c0945b97d8151875ea752addebd7aa7",
@@ -612,11 +612,25 @@
       "published": "2022-05-27T09:15:42+00:00"
     },
     {
+      "id": "5869ecd271c8883510de29c0e958958a35ede19b7cefc7343ae7e56fa8938f38",
+      "source": "Technoccult",
+      "title": "Review: Hurts So Good: The Science and Culture of Pain on Purpose, by Leigh Cowart",
+      "url": "https://www.technoccult.net/2021/11/13/review-hurts-so-good-leigh-cowart/",
+      "published": "2021-11-13T23:38:09+00:00"
+    },
+    {
       "id": "2c973977b6506b102b36eabb2b649692f68f649b67814924719929e2045b78e0",
       "source": "The Old Weird Albion",
       "title": "News & Events",
       "url": "https://oldweirdalbion.wordpress.com/2021/05/20/news-events/",
       "published": "2021-05-20T09:32:16+00:00"
+    },
+    {
+      "id": "1f024d0ed1b17eb81d067ef650db96696ebd710b6299f580afa7b6800fa2334a",
+      "source": "Technoccult",
+      "title": "Affect and Artificial Intelligence and The Fetish Revisited",
+      "url": "https://www.technoccult.net/2020/03/31/affect-and-artificial-intelligence-and-the-fetish-revisited/",
+      "published": "2020-03-31T14:42:22+00:00"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T13:25:42.274161+00:00",
+  "updated": "2026-12-06T21:51:12.148156+00:00",
   "count": 90,
   "articles": [
     {
@@ -7,42 +7,112 @@
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-06T13:25:36.422574+00:00"
+      "published": "2026-12-06T21:51:08.215017+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-06T13:25:36.422568+00:00"
+      "published": "2026-12-06T21:51:08.215012+00:00"
     },
     {
-      "id": "68b14fd2d679f9f2d35209a4300976f45719f589ee81a8ad655276b30edbf4b1",
-      "source": "BBC News",
-      "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
-      "url": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-06T13:17:16+00:00"
+      "id": "74a77679e10f9f926db9d068fe781a6f39f910da0f1c95881564cb59b28ce13e",
+      "source": "Deadline",
+      "title": "Luke Grimes Says ‘Marshals’ Was “Very Daunting” Without Kelsey Asbille, Though It Handled Monica’s Death In “Really Beautiful Way”",
+      "url": "https://deadline.com/2026/12/luke-grimes-marshals-very-daunting-without-kelsey-asbille-1237242105/",
+      "published": "2026-12-06T21:42:48+00:00"
     },
     {
-      "id": "4535f426028badc8c12b561c6e782afc5da3414a0e1d511934cc2ae5b7081ced",
+      "id": "e0025b2abc0184fba8dc003bdb6adfe5fd144473fb459de2026ffed2d181b683",
       "source": "The Guardian",
-      "title": "Abu Dhabi Grand Prix: Formula One 2026 – live",
-      "url": "https://www.theguardian.com/sport/live/2026/dec/06/abu-dhabi-grand-prix-formula-one-2026-live",
-      "published": "2026-12-06T13:15:11+00:00"
+      "title": "NFL week 13: Bears fightback floors Jags, Browns beat Bengals, Bills v Patriots and more – live",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/06/nfl-week-13-bengals-v-browns-49ers-v-giants-and-more-live",
+      "published": "2026-12-06T21:40:16+00:00"
     },
     {
-      "id": "acacb56cd59fd15a676ab41126244d69e2c97935e76a1cf357bbebd69463eddf",
-      "source": "The Guardian",
-      "title": "Newcastle v Sunderland: Premier League – live",
-      "url": "https://www.theguardian.com/football/live/2026/dec/06/newcastle-v-sunderland-premier-league-live",
-      "published": "2026-12-06T13:15:01+00:00"
-    },
-    {
-      "id": "05dfc9c5994350dfdc29acdffad68cd3ca0ad5a85c28a0ed1e890a05ceb6125f",
+      "id": "e457a114b7643c1bcab0bea4500867b5f8b2239942bbabb773c7bed00cde0c91",
       "source": "BBC News",
-      "title": "One year on from Bondi Beach shooting, Australia remembers",
-      "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-06T13:04:25+00:00"
+      "title": "Extraordinary era is over - but Arsenal set pace in throwback season",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crx20epv4p14o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-06T21:31:26+00:00"
+    },
+    {
+      "id": "7e9ce858201a7d7fb9bde26dc137b718a31ee22d5ce7ff64b6791dad89fa6774",
+      "source": "Deadline",
+      "title": "Phoebe Bridgers On Doing Double Duty In ‘Primetime’ With Songwriting & Acting, And Advice To Younger Self – Crew Call Podcast",
+      "url": "https://deadline.com/2026/12/phoebe-bridgers-primetime-song-in-video-1237242040/",
+      "published": "2026-12-06T21:30:00+00:00"
+    },
+    {
+      "id": "80bf4c7063065c99211f023b958dc431a6019a35b88bcfd1953c3b3b33619af7",
+      "source": "The Guardian",
+      "title": "Fighting Gukesh lets winning chance slip as Sindarov holds lead with Game 10 draw",
+      "url": "https://www.theguardian.com/sport/2026/dec/06/gukesh-sindarov-world-chess-championship-game-10-draw",
+      "published": "2026-12-06T21:10:40+00:00"
+    },
+    {
+      "id": "7559a604e9a2c321126e4d8cac907ceff7f9b3fd9df0abe0aad1d4d66bee9fd8",
+      "source": "BBC News",
+      "title": "Body of missing child found in pond, say police",
+      "url": "https://www.bbc.co.uk/news/articles/c98r74lknvmgo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-06T20:36:16+00:00"
+    },
+    {
+      "id": "06f38186000dc5ea4d6809238413a91dfe597186709bf851242ddbfc2616acf7",
+      "source": "Ars Technica",
+      "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+      "url": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
+      "published": "2026-12-06T17:29:12+00:00"
+    },
+    {
+      "id": "d25b31c30aa93854ee53708b00f5f668a491e7cb89e576a7ea399b28d2f0da54",
+      "source": "The Digital Ambler",
+      "title": "Check out this talk by Ana about Hermeticism and the Hermetic Synaxis!",
+      "url": "https://digitalambler.com/2026/12/06/check-out-this-talk-by-ana-about-hermeticism-and-the-hermetic-synaxis/",
+      "published": "2026-12-06T17:17:33+00:00"
+    },
+    {
+      "id": "1fd7ed7ec216a89069d7e03e13d4b1fb46a2d5ed2344c6a42017232218453829",
+      "source": "Hacker Noon",
+      "title": "Modernising COBOL Banking Systems Without Rewriting Everything",
+      "url": "https://hackernoon.com/modernising-cobol-banking-systems-without-rewriting-everything?source=rss",
+      "published": "2026-12-06T16:19:50+00:00"
+    },
+    {
+      "id": "c098e0140d555bb2b8da39971409f4e447b73259f6ea62f2f89e447ed8b94fb1",
+      "source": "Hacker Noon",
+      "title": "Managing GitHub Copilot Capacity With Spec-Driven Development",
+      "url": "https://hackernoon.com/managing-github-copilot-capacity-with-spec-driven-development?source=rss",
+      "published": "2026-12-06T16:16:18+00:00"
+    },
+    {
+      "id": "6c9e43779a2ff825398ea135398ea3d906d55a298bec4a294c697dd71b920598",
+      "source": "The Daily Grail",
+      "title": "Sunday Funnies: Huang in There!",
+      "url": "https://www.dailygrail.com/2026/12/sunday-funnies-huang-in-there/",
+      "published": "2026-12-06T16:05:39+00:00"
+    },
+    {
+      "id": "c349eef01457f1759232f96caa88f35d22587ff6f5d6176aca9a6f98c3224629",
+      "source": "Nautilus",
+      "title": "20 Years Ago, NASA Announced Strong Evidence of Water on Mars",
+      "url": "https://nautil.us/20-years-ago-nasa-announced-strong-evidence-of-water-on-mars-1287391/",
+      "published": "2026-12-06T15:00:00+00:00"
+    },
+    {
+      "id": "d30b8b644399c13168c5576def8754c3dc4b71578cfe21d1de51bf401e272e85",
+      "source": "Esquire",
+      "title": "Esquire First Look: Jake Gyllenhaal Takes the Brawl Around the World in <i><em>Road House 2</em></i>",
+      "url": "https://www.esquire.com/entertainment/movies/a74612357/road-house-2-jake-gyllenhaal/",
+      "published": "2026-12-06T14:00:00+00:00"
+    },
+    {
+      "id": "feba1416191fade97b65d1cb095ced07e20b6f0a541d001165759e2a06cf6b50",
+      "source": "BigThink",
+      "title": "How to be happy twice",
+      "url": "https://bigthink.com/mini-philosophy/how-to-be-happy-twice/",
+      "published": "2026-12-06T14:00:00+00:00"
     },
     {
       "id": "d2905d3faafd80b9f4e2ccfd955cfda7225b564e402f247da4d832726d24d464",
@@ -87,34 +157,6 @@
       "published": "2026-12-06T11:00:00+00:00"
     },
     {
-      "id": "3745599977b3c983bc77b45bde62df6e07553a586249a32774cd6ecf46ad27e0",
-      "source": "Hacker Noon",
-      "title": "Always Ask for Gross Revenue Retention Before Net Revenue Retention",
-      "url": "https://hackernoon.com/always-ask-for-gross-revenue-retention-before-net-revenue-retention?source=rss",
-      "published": "2026-12-06T08:15:02+00:00"
-    },
-    {
-      "id": "6aee06f69de56d4dd9ff38a12c0c1a5b9eee37828c79917911f2f3967c3d58d2",
-      "source": "Hacker Noon",
-      "title": "What AI Has Actually Broken in Cryptography So Far",
-      "url": "https://hackernoon.com/what-ai-has-actually-broken-in-cryptography-so-far?source=rss",
-      "published": "2026-12-06T06:00:03+00:00"
-    },
-    {
-      "id": "0a765288d18cfb25cc363b8f54a05a07544565552a2ae3c2488671cee4786868",
-      "source": "Deadline",
-      "title": "‘Heated Rivalry’ Author Reveals Seasons 2 & 3 Have “Finished Filming”",
-      "url": "https://deadline.com/2026/12/heated-rivalry-author-reveals-seasons-2-3-finished-filming-1237241807/",
-      "published": "2026-12-06T05:25:16+00:00"
-    },
-    {
-      "id": "f6871675cf5667a7cbf63420b68b2bd9858b577d60e60d44518f8395eeed9fad",
-      "source": "Deadline",
-      "title": "Amanda Seyfried Kicks Off ‘SNL’ Debut With “Mamma Mia” Performance, Pitches Third Movie & Does Elizabeth Holmes’ ‘Mean Girls’ Audition",
-      "url": "https://deadline.com/2026/12/amanda-seyfried-snl-debut-mamma-mia-3-pitch-1237241809/",
-      "published": "2026-12-06T04:58:07+00:00"
-    },
-    {
       "id": "943b0e4282850da27893f42bbaf6d1863b3347d31c2ace82facb1ab152513fbb",
       "source": "The Wild Hunt",
       "title": "Classics of Pagan Cinema: Eyes of Fire (1983)",
@@ -122,25 +164,11 @@
       "published": "2026-12-05T22:35:27+00:00"
     },
     {
-      "id": "f26e82e70007adcc1515ad7da6cf347d30f0c828dfe827b792623a93d7e39fae",
-      "source": "Ars Technica",
-      "title": "US official: China tested a new kind of space weapon nobody else has",
-      "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
-      "published": "2026-12-05T20:24:32+00:00"
-    },
-    {
       "id": "412d810c1d3bdeedc4e169c3f4a20f929bd4f29973bc1c4534b492815db0fedb",
       "source": "Atlas Obscura",
       "title": "The Top 10 New Place Pages of 2026",
       "url": "https://www.atlasobscura.com/articles/the-top-10-new-place-pages-of-2026",
       "published": "2026-12-05T17:55:00+00:00"
-    },
-    {
-      "id": "7906abf90ce152456f9be9efbc44a7d49bfc3e3e25e21a45455560d94275a404",
-      "source": "Nautilus",
-      "title": "Chemical Bonds Crucial for Life Discovered on the Asteroid Bennu",
-      "url": "https://nautil.us/chemical-bonds-crucial-for-life-discovered-on-the-asteroid-bennu-1287381/",
-      "published": "2026-12-05T15:00:00+00:00"
     },
     {
       "id": "5eeaa72ea924e382d1af69932b14c66f48eb1f2caa355b4c9bdeea6abb8fb54a",
@@ -169,13 +197,6 @@
       "title": "How Frontier Models Change Everything &amp; Nothing About Cybersecurity",
       "url": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
       "published": "2026-12-04T18:59:17+00:00"
-    },
-    {
-      "id": "9430ac4e5aa7b6db3ae87536bbbfdf11a83055a7bf36cf0bdd0e78780d429ef8",
-      "source": "Esquire",
-      "title": "Idris Elba Said Goodbye to the James Bond He Never Was",
-      "url": "https://www.esquire.com/entertainment/movies/a74614797/idris-elba-james-bond-2026/",
-      "published": "2026-12-04T18:08:38+00:00"
     },
     {
       "id": "b87df515f90bd0bed2166d3440cb17dbea12f75c60ef3f86d98e794197a593ea",
@@ -255,20 +276,6 @@
       "published": "2026-12-04T09:00:34+00:00"
     },
     {
-      "id": "dfefaeabfdf0371d6b46e3b7a20c620775701ae0bc8639870d75c3b25c503cd2",
-      "source": "BigThink",
-      "title": "Ask Ethan: Did the Universe begin with inflation or the Big Bang?",
-      "url": "https://bigthink.com/starts-with-a-bang/universe-begin-inflation-big-bang/",
-      "published": "2026-12-04T07:00:00+00:00"
-    },
-    {
-      "id": "5727c7e41a52e10c92b951aa1516b161aff9748caad00bbd2d011141a18ce45a",
-      "source": "The Daily Grail",
-      "title": "Elon Musk Doesn’t Understand ‘Blade Runner’, Apparently",
-      "url": "https://www.dailygrail.com/2026/12/elon-musk-doesnt-understand-blade-runner-apparently/",
-      "published": "2026-12-04T01:07:38+00:00"
-    },
-    {
       "id": "c529da944c309d63404b5f227a417d424a3f4ef6f0422c5f458ff90e9f63cd49",
       "source": "The Wild Hunt",
       "title": "Pagan Community Notes: Week of December 3, 2026",
@@ -337,13 +344,6 @@
       "title": "Villain by Natalie Zina Walschots",
       "url": "https://strangehorizons.com/wordpress/non-fiction/villain-by-natalie-zina-walschots/",
       "published": "2026-12-02T13:00:55+00:00"
-    },
-    {
-      "id": "88c54ed1bcb4b96e343e924fa688f4c6dd48d739eec7e444f58584c132c2f669",
-      "source": "The Digital Ambler",
-      "title": "The Adocentyn Temple Almanac (TATA) v3 still going for 2027, no v4 until next year",
-      "url": "https://digitalambler.com/2026/12/01/the-adocentyn-temple-almanac-tata-v3-still-going-for-2027-no-v4-until-next-year/",
-      "published": "2026-12-01T18:27:53+00:00"
     },
     {
       "id": "54136b68a394c3d8ddbbe12ae5b3a0812ae4a6464326471e778cb919e7995f2d",

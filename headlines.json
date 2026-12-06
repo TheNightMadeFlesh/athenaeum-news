@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T03:58:25.525393+00:00",
+  "updated": "2026-12-06T13:25:42.274161+00:00",
   "count": 90,
   "articles": [
     {
@@ -7,56 +7,112 @@
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-06T03:58:21.501046+00:00"
+      "published": "2026-12-06T13:25:36.422574+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-06T03:58:21.501042+00:00"
+      "published": "2026-12-06T13:25:36.422568+00:00"
     },
     {
-      "id": "b1df9eba043efe7527779ee5964e01ab2d07d354b499202c7c8c717856855522",
-      "source": "The Guardian",
-      "title": "Tiger’s zoo escape in India prompts search using drones, commandos … and goats",
-      "url": "https://www.theguardian.com/world/2026/dec/06/india-tiger-zoo-escape-search-drones-commandos-goats-tamil-nadu-arignar-anna",
-      "published": "2026-12-06T03:26:31+00:00"
-    },
-    {
-      "id": "e9a93f064953895a90f616cd11460dbeae9540c68bcf34146f8395bfdfe22f6c",
-      "source": "Deadline",
-      "title": "Suge Knight Thinks ‘Tupac Tapes’ Interview Would Have Made Hip-Hop “Way Better Today” If Released In 1996",
-      "url": "https://deadline.com/2026/12/suge-knight-tupac-tapes-interview-would-made-hip-hop-way-better-1237241792/",
-      "published": "2026-12-06T03:19:17+00:00"
-    },
-    {
-      "id": "9d250f0c64fef8b3e1147335942ba8fbd8e1adf48166e3c05a09368c909d6f72",
+      "id": "68b14fd2d679f9f2d35209a4300976f45719f589ee81a8ad655276b30edbf4b1",
       "source": "BBC News",
-      "title": "Surfer dies in shark attack in eastern Australia",
-      "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-06T03:04:45+00:00"
+      "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
+      "url": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-06T13:17:16+00:00"
     },
     {
-      "id": "1849e07970a78533165bda04a37fd27349b5cd762e2734a5c694dbdedbc45206",
-      "source": "Deadline",
-      "title": "Meghan McCain Apologizes For Comments About Savannah Guthrie’s Thanksgiving Parade Coverage, Promises To “Do Better”",
-      "url": "https://deadline.com/2026/12/meghan-mccain-apologizes-savannah-guthrie-thanksgiving-parade-1237241788/",
-      "published": "2026-12-06T02:44:47+00:00"
-    },
-    {
-      "id": "50fb741a5f0be0586b4a1344640998daaf33fe28d86f87e85c983acfaf71a361",
-      "source": "BBC News",
-      "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
-      "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-06T02:39:16+00:00"
-    },
-    {
-      "id": "3649ba812c44ce6828164d695c37beaa2fa5d68c0b02e57d16849f00ab0c12e8",
+      "id": "4535f426028badc8c12b561c6e782afc5da3414a0e1d511934cc2ae5b7081ced",
       "source": "The Guardian",
-      "title": "Human remains found in search for missing surfer after suspected shark attack on NSW south coast",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
-      "published": "2026-12-06T02:05:51+00:00"
+      "title": "Abu Dhabi Grand Prix: Formula One 2026 – live",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/06/abu-dhabi-grand-prix-formula-one-2026-live",
+      "published": "2026-12-06T13:15:11+00:00"
+    },
+    {
+      "id": "acacb56cd59fd15a676ab41126244d69e2c97935e76a1cf357bbebd69463eddf",
+      "source": "The Guardian",
+      "title": "Newcastle v Sunderland: Premier League – live",
+      "url": "https://www.theguardian.com/football/live/2026/dec/06/newcastle-v-sunderland-premier-league-live",
+      "published": "2026-12-06T13:15:01+00:00"
+    },
+    {
+      "id": "05dfc9c5994350dfdc29acdffad68cd3ca0ad5a85c28a0ed1e890a05ceb6125f",
+      "source": "BBC News",
+      "title": "One year on from Bondi Beach shooting, Australia remembers",
+      "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-06T13:04:25+00:00"
+    },
+    {
+      "id": "d2905d3faafd80b9f4e2ccfd955cfda7225b564e402f247da4d832726d24d464",
+      "source": "Nautilus",
+      "title": "Brains Keep Time with Thousands of Cellular Clocks",
+      "url": "https://nautil.us/brains-keep-time-with-thousands-of-cellular-clocks-1287384/",
+      "published": "2026-12-06T13:00:00+00:00"
+    },
+    {
+      "id": "5211b32952c28a8174f8ab1711fb2512bc41fb35eca50a51a5f715d9f80c6b66",
+      "source": "Ars Technica",
+      "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+      "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+      "published": "2026-12-06T12:15:42+00:00"
+    },
+    {
+      "id": "c83727a66757affc9a0077c5dc788d86e35a1e24b6d4cd399e10230518aae56e",
+      "source": "Wyrd Britain",
+      "title": "Dutch Schlitz's Shoes",
+      "url": "https://wyrdbritain.blogspot.com/2026/12/dutch-schlitzs-shoes.html",
+      "published": "2026-12-06T11:34:13+00:00"
+    },
+    {
+      "id": "b4e8f93cc6dbd1e51e12b5ac8b52c161ece164d5f46c8f35f6486584f20c1c8a",
+      "source": "Epicurious",
+      "title": "3-Ingredient Olive Oil Fudge",
+      "url": "https://www.epicurious.com/recipes/food/views/ba-syn-olive-oil-fudge",
+      "published": "2026-12-06T11:00:00+00:00"
+    },
+    {
+      "id": "fbb4da7b3223b4121b92c9f8c3ca26d5126bedf4f61ea29e6523fb716b240ad3",
+      "source": "Bon Appetit",
+      "title": "This 3-Ingredient Olive Oil Fudge Is the Easiest Party Dessert",
+      "url": "https://www.bonappetit.com/story/3-ingredient-olive-oil-fudge-is-the-easiest-party-dessert",
+      "published": "2026-12-06T11:00:00+00:00"
+    },
+    {
+      "id": "8a63cecb40a29f0a931559a6e8bcc7e2da9c8d674a02bb1ce7e22ebc9daf0386",
+      "source": "Bon Appetit",
+      "title": "3-Ingredient Olive Oil Fudge",
+      "url": "https://www.bonappetit.com/recipe/olive-oil-fudge",
+      "published": "2026-12-06T11:00:00+00:00"
+    },
+    {
+      "id": "3745599977b3c983bc77b45bde62df6e07553a586249a32774cd6ecf46ad27e0",
+      "source": "Hacker Noon",
+      "title": "Always Ask for Gross Revenue Retention Before Net Revenue Retention",
+      "url": "https://hackernoon.com/always-ask-for-gross-revenue-retention-before-net-revenue-retention?source=rss",
+      "published": "2026-12-06T08:15:02+00:00"
+    },
+    {
+      "id": "6aee06f69de56d4dd9ff38a12c0c1a5b9eee37828c79917911f2f3967c3d58d2",
+      "source": "Hacker Noon",
+      "title": "What AI Has Actually Broken in Cryptography So Far",
+      "url": "https://hackernoon.com/what-ai-has-actually-broken-in-cryptography-so-far?source=rss",
+      "published": "2026-12-06T06:00:03+00:00"
+    },
+    {
+      "id": "0a765288d18cfb25cc363b8f54a05a07544565552a2ae3c2488671cee4786868",
+      "source": "Deadline",
+      "title": "‘Heated Rivalry’ Author Reveals Seasons 2 & 3 Have “Finished Filming”",
+      "url": "https://deadline.com/2026/12/heated-rivalry-author-reveals-seasons-2-3-finished-filming-1237241807/",
+      "published": "2026-12-06T05:25:16+00:00"
+    },
+    {
+      "id": "f6871675cf5667a7cbf63420b68b2bd9858b577d60e60d44518f8395eeed9fad",
+      "source": "Deadline",
+      "title": "Amanda Seyfried Kicks Off ‘SNL’ Debut With “Mamma Mia” Performance, Pitches Third Movie & Does Elizabeth Holmes’ ‘Mean Girls’ Audition",
+      "url": "https://deadline.com/2026/12/amanda-seyfried-snl-debut-mamma-mia-3-pitch-1237241809/",
+      "published": "2026-12-06T04:58:07+00:00"
     },
     {
       "id": "943b0e4282850da27893f42bbaf6d1863b3347d31c2ace82facb1ab152513fbb",
@@ -64,20 +120,6 @@
       "title": "Classics of Pagan Cinema: Eyes of Fire (1983)",
       "url": "https://wildhunt.org/2026/12/classics-of-pagan-cinema-eyes-of-fire-1983.html?utm_source=rss&utm_medium=rss&utm_campaign=classics-of-pagan-cinema-eyes-of-fire-1983",
       "published": "2026-12-05T22:35:27+00:00"
-    },
-    {
-      "id": "89a1394b12e9cea9c78b6577a606b56746f84af66a072e2ee83a7a211c0be5a5",
-      "source": "Hacker Noon",
-      "title": "I Am the Phoenix",
-      "url": "https://hackernoon.com/i-am-the-phoenix?source=rss",
-      "published": "2026-12-05T21:45:02+00:00"
-    },
-    {
-      "id": "e2a11d5223b895e08768a278d842bdb4bd9dadbd2df0ab1cc609ff9a56a0c35d",
-      "source": "Hacker Noon",
-      "title": "87 Blog Posts To Learn About Eth",
-      "url": "https://hackernoon.com/87-blog-posts-to-learn-about-eth?source=rss",
-      "published": "2026-12-05T21:00:38+00:00"
     },
     {
       "id": "f26e82e70007adcc1515ad7da6cf347d30f0c828dfe827b792623a93d7e39fae",
@@ -99,34 +141,6 @@
       "title": "Chemical Bonds Crucial for Life Discovered on the Asteroid Bennu",
       "url": "https://nautil.us/chemical-bonds-crucial-for-life-discovered-on-the-asteroid-bennu-1287381/",
       "published": "2026-12-05T15:00:00+00:00"
-    },
-    {
-      "id": "7deb1de5fc07210a3d857131f6eec9ba450fa52aee5cb535f25aadf2bc338681",
-      "source": "Nautilus",
-      "title": "How Artificial Intelligence Got Its Name",
-      "url": "https://nautil.us/how-artificial-intelligence-got-its-name-1287374/",
-      "published": "2026-12-05T13:00:00+00:00"
-    },
-    {
-      "id": "202fd79d315ecc8427582926a7e4cdf729ee42ed1453a03765f4c1883d47345e",
-      "source": "Ars Technica",
-      "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
-      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
-      "published": "2026-12-05T12:00:40+00:00"
-    },
-    {
-      "id": "c7cb69e8c066d749b448ea0355b871c528dd77dbbe0ad572558488c37bfc0f79",
-      "source": "Bon Appetit",
-      "title": "41 Winter Recipes To Distract You From 4:30 Sunsets",
-      "url": "https://www.bonappetit.com/recipes/slideshow/winter-recipes",
-      "published": "2026-12-05T11:00:00+00:00"
-    },
-    {
-      "id": "f75202ed416c3e18fc950eaf74b1a472d501b22b420d0988bbaf751fc527d03c",
-      "source": "Bon Appetit",
-      "title": "Boarderie Makes Holiday Hosting Easy for the Charcuterarily Challenged",
-      "url": "https://www.bonappetit.com/story/boarderie-review",
-      "published": "2026-12-04T23:37:05+00:00"
     },
     {
       "id": "5eeaa72ea924e382d1af69932b14c66f48eb1f2caa355b4c9bdeea6abb8fb54a",
@@ -231,13 +245,6 @@
       "source": "Epicurious",
       "title": "Roast Duck With Crispy Potatoes (Canard Rôti)",
       "url": "https://www.epicurious.com/recipes/food/views/ba-syn-roast-duck-crispy-potatoes-canard-roti",
-      "published": "2026-12-04T11:00:00+00:00"
-    },
-    {
-      "id": "f83754812dd23d0aa0d4a11d3bc4e8d3efdd0969f0ac9b7b1ad1f531417f8346",
-      "source": "Epicurious",
-      "title": "Rib Roast Au Poivre",
-      "url": "https://www.epicurious.com/recipes/food/views/ba-syn-rib-roast-au-poivre",
       "published": "2026-12-04T11:00:00+00:00"
     },
     {
@@ -402,13 +409,6 @@
       "published": "2026-11-23T18:32:35+00:00"
     },
     {
-      "id": "4f1011413f0c46abfb8c77e5442f44356f98851fa5f551dce7bd012dc7e6692b",
-      "source": "Wyrd Britain",
-      "title": "Netherwood",
-      "url": "https://wyrdbritain.blogspot.com/2026/11/netherwood.html",
-      "published": "2026-11-19T21:20:27+00:00"
-    },
-    {
       "id": "66663ede284578506cc028fef92a9687b23aa5bf4bb1e684d0887e6421614519",
       "source": "Somewhere Without Horizons",
       "title": "All Booked Up",
@@ -444,11 +444,11 @@
       "published": "2026-11-08T13:33:24+00:00"
     },
     {
-      "id": "cb374e166f5f13b02465d7cef578e1abf62c899d1cc60d85e6ac7ec073a1cdb8",
-      "source": "British Museum - Blog",
-      "title": "<a href=\"https://www.britishmuseum.org/blog/morocco-coast-england-secrets-sunken-treasure-ship-revealed\" hreflang=\"en\"><span>From Morocco to the coast of England: the secrets of a sunken treasure ship revealed</span></a>",
-      "url": "https://www.britishmuseum.org/blog/morocco-coast-england-secrets-sunken-treasure-ship-revealed",
-      "published": "2026-10-30T12:00:00+00:00"
+      "id": "5d98b0a53df3415219faf07ea2b4f75adfff844b6f51ddc86e410afb1b7466e5",
+      "source": "Marine Conservation Institute",
+      "title": "The UN can decide next week to end bottom trawling on high-seas seamounts. Will it?",
+      "url": "https://marine-conservation.org/on-the-tide/unga-end-trawling-seamounts/",
+      "published": "2026-10-28T15:55:35+00:00"
     },
     {
       "id": "55d725d636395de2af5b0d57d89d14e51542f6803a030a3d9ef0602574fdbe9a",
@@ -472,6 +472,13 @@
       "published": "2026-10-25T06:06:28+00:00"
     },
     {
+      "id": "76c77525b5416e1c70d497d86c5b1b98535609f920892fdb2071ffa1ac78cae1",
+      "source": "Marine Conservation Institute",
+      "title": "Building Effective Communication and Engagement Capacity for Blue Parks",
+      "url": "https://marine-conservation.org/on-the-tide/supporting-blue-parks-compass/",
+      "published": "2026-10-22T18:26:08+00:00"
+    },
+    {
       "id": "a74995bd88a9ace4293d3ccf0444c38f3de3f97bd01fcb7938d80729a8655f3a",
       "source": "Octopus Foundation",
       "title": "Scientific article: Terrestrial Locomotion in Extant Marine Tetrapods with Flippers",
@@ -491,13 +498,6 @@
       "title": "The Cult of The Silent Woman",
       "url": "https://verityholloway.com/?p=7542",
       "published": "2026-09-30T16:47:51+00:00"
-    },
-    {
-      "id": "ec128b3d943821080d99dd9a251b5551087650b1ef75070c83c659bb772f3883",
-      "source": "British Museum - Blog",
-      "title": "<a href=\"https://www.britishmuseum.org/blog/1066-and-beyond-norman-conquest-eight-buildings\" hreflang=\"en\"><span>1066 and beyond: the Norman Conquest in eight buildings</span></a>",
-      "url": "https://www.britishmuseum.org/blog/1066-and-beyond-norman-conquest-eight-buildings",
-      "published": "2026-09-18T01:00:00+00:00"
     },
     {
       "id": "f983cfb1dcece254b9a94656dd7dc2540c0945b97d8151875ea752addebd7aa7",

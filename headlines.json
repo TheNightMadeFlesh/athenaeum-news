@@ -1,62 +1,181 @@
 {
-  "updated": "2026-12-07T03:27:38.669111+00:00",
-  "count": 90,
+  "updated": "2026-12-07T15:13:56.253467+00:00",
+  "count": 82,
   "articles": [
     {
-      "id": "f47712807e66e58b152fbc3283b2b80ed8e02f767f2b1bb7733eeaafdea09f5f",
-      "source": "MarLIN News",
-      "title": "Welcome to the new website",
-      "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-07T03:27:34.050587+00:00"
-    },
-    {
-      "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
-      "source": "MarLIN News",
-      "title": "Updates January 2016",
-      "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-07T03:27:34.050583+00:00"
-    },
-    {
-      "id": "2493ae1767e2d73c60b15d518b85ac921ab804ec146da0412bfd64c6236f83ef",
-      "source": "Deadline",
-      "title": "‘The Gilded Age’ Star Ben Ahlers Hopes Jack Trotter Can Represent “A New Sort Of Wealth” While Maintaining “Center We All Love Him For”",
-      "url": "https://deadline.com/2026/12/the-gilded-age-jack-trotter-wealth-season-4-ben-ahlers-1237242160/",
-      "published": "2026-12-07T03:05:00+00:00"
-    },
-    {
-      "id": "423c82f667c90a750c7378116e9e12fa258cc9dc8e6b751cbbc88747d420cdc7",
-      "source": "BBC News",
-      "title": "Wall Street's new 23-hour-a-day trading kicks off in Asia",
-      "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-07T02:50:03+00:00"
-    },
-    {
-      "id": "322c6dd484f4825da8f23cfb102b8090eaf5d2b91e4126dc86aa565fdc37e067",
-      "source": "BBC News",
-      "title": "The Papers: 'Putin hates Britain' and 'Red and blue murder'",
-      "url": "https://www.bbc.co.uk/news/articles/cqgkl0m82n5ko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-07T02:49:47+00:00"
-    },
-    {
-      "id": "4e32857d64188de0edf3023a94e7a08438e57679e809b9f993631df509ca970e",
+      "id": "a86dff05c8527c4baf7b2d7002a23993a48d4725bd43e4c77f956410558119b2",
       "source": "The Guardian",
-      "title": "Ukraine war briefing: Zelenskyy looks to ‘strengthen’ cooperation with UK ahead of meeting with Burnham",
-      "url": "https://www.theguardian.com/world/2026/dec/07/ukraine-war-briefing-kyiv-and-moscow-in-strategic-stalemate-but-putin-poised-to-fight-through-winter-says-cia-chief",
-      "published": "2026-12-07T01:49:19+00:00"
+      "title": "Seven-day countdown for Israel’s parliament to vote on Eisenkot government officially under way – live",
+      "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
+      "published": "2026-12-07T15:03:15+00:00"
     },
     {
-      "id": "70594fc46f814fbc5973cc8efb821308f80f0c2ed18ded811f3c0a87b9986587",
-      "source": "Deadline",
-      "title": "Denis Villeneuve Responds To Florence Pugh’s Pitch To Play A Bond Villain",
-      "url": "https://deadline.com/2026/12/denis-villeneuve-florence-pugh-bond-villain-1237242153/",
-      "published": "2026-12-07T01:35:09+00:00"
-    },
-    {
-      "id": "60376254b7a26626ac31c4e912d8ada17df6682c50437153ef038afaf4cabc6f",
+      "id": "768c78f390eccb0f90a09f2c6f4424c722f18201244aed2bce7e7a93cea78e62",
       "source": "The Guardian",
-      "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
-      "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
-      "published": "2026-12-07T01:05:11+00:00"
+      "title": "Dyson Airsmooth review: a hot brush that finally tamed my hair – but does it beat cheaper rivals?",
+      "url": "https://www.theguardian.com/thefilter/2026/dec/07/dyson-airsmooth-review-tested-uk",
+      "published": "2026-12-07T15:00:27+00:00"
+    },
+    {
+      "id": "a4820f57cf9861c364ce15e975c6aa4feba2233f4e4fdee446e71f5a359b9417",
+      "source": "New Scientist",
+      "title": "Quantum and classical physics may not be that different, after all",
+      "url": "https://www.newscientist.com/article/2602523-quantum-and-classical-physics-may-not-be-that-different-after-all/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
+      "published": "2026-12-07T15:00:00+00:00"
+    },
+    {
+      "id": "6e4750e4e196cbe482b57466be37f1f268843ec9de2ac163e41a315a480a1170",
+      "source": "Nautilus",
+      "title": "Dog-Faced Bat Species Hiding in Plain Sight",
+      "url": "https://nautil.us/dog-faced-bat-species-hiding-in-plain-sight-1287410/",
+      "published": "2026-12-07T15:00:00+00:00"
+    },
+    {
+      "id": "9206c59c698b583faa785ff984889d7c59edbfafb523456ef74c2722f2cd4747",
+      "source": "Atlas Obscura",
+      "title": "Monument to the Capa de Honras in Miranda do Douro, Portugal",
+      "url": "https://www.atlasobscura.com/places/monument-to-the-capa-de-honras",
+      "published": "2026-12-07T15:00:00+00:00"
+    },
+    {
+      "id": "22a44c7e4b3e9543f5679c8ccad662a956df0844c4a3154512d9b9e4e71e16b7",
+      "source": "Deadline",
+      "title": "A24 Raises To $5B Valuation After XN Investment On Golden Globe Noms AM; Studio Worth More Than Lionsgate",
+      "url": "https://deadline.com/2026/12/a24-investment-valuation-golden-globes-1237242622/",
+      "published": "2026-12-07T14:59:54+00:00"
+    },
+    {
+      "id": "fe8ef557ef9eb38a027994ab80706fdd6b1391972eb8b55e0eea1c898b1a4c24",
+      "source": "Deadline",
+      "title": "How AI Slop & Content Creators Are Fueling A Backlash Against BBC Funding",
+      "url": "https://deadline.com/2026/12/bbc-how-ai-slop-content-creators-fueled-backlash-funding-1237242426/",
+      "published": "2026-12-07T14:57:51+00:00"
+    },
+    {
+      "id": "b43be6396292c5c94c39940dab57ce59ae60f1e2a81841db6d64389484b614a2",
+      "source": "Tiny Buddha",
+      "title": "How Awe Can Help Us Unlock Deeply Buried Emotions",
+      "url": "https://tinybuddha.com/blog/how-awe-can-help-us-unlock-deeply-buried-emotions/",
+      "published": "2026-12-07T14:55:42+00:00"
+    },
+    {
+      "id": "3b3aa87e4d121b79cae1262f33b0183191e3d868a066eb07cab0ce5016279ad0",
+      "source": "BBC News",
+      "title": "UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets PM and Prince William",
+      "url": "https://www.bbc.co.uk/news/articles/cwm2m90e470zo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-07T14:50:49+00:00"
+    },
+    {
+      "id": "36eb103e08f0e90d9f779316b48d110a44a0f9b2dd77a49bf36a9f908bc7da37",
+      "source": "BBC News",
+      "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+      "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-07T14:50:45+00:00"
+    },
+    {
+      "id": "4020c0287527fd75849636715e33d2270be52337e87946be10a02830abb2010a",
+      "source": "Ars Technica",
+      "title": "A love letter to arcades: How I helped make Arcade Dreams",
+      "url": "https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/",
+      "published": "2026-12-07T14:37:31+00:00"
+    },
+    {
+      "id": "c600d248489b5dcecec3c0a12e6d52c212743f8a223b297ce8dd6f95a38de50e",
+      "source": "Ars Technica",
+      "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
+      "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+      "published": "2026-12-07T14:27:44+00:00"
+    },
+    {
+      "id": "8371aca2c8b03463e08e26b65ce0efdea91b153d1a462e6ac6a3c64bbc39e5f2",
+      "source": "New Scientist",
+      "title": "We made startling discoveries about Stonehenge and ancient Britons in 2026",
+      "url": "https://www.newscientist.com/article/2597264-we-made-startling-discoveries-about-stonehenge-and-ancient-britons-in-2026/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
+      "published": "2026-12-07T13:00:00+00:00"
+    },
+    {
+      "id": "76eb9a375e133167f5a4f44197ec8e472bc3d3f8fd23d8bbab525566c390f73f",
+      "source": "Nautilus",
+      "title": "Scientists Find Hidden Traces of an Ancient Mountain Range Bigger Than Anything on Earth Today",
+      "url": "https://nautil.us/scientists-find-hidden-traces-of-an-ancient-mountain-range-bigger-than-anything-on-earth-today-1287403/",
+      "published": "2026-12-07T13:00:00+00:00"
+    },
+    {
+      "id": "ddaa2e038cec7e1b7de654d7bd1c1c02836747e9df20429f307775785468f7a4",
+      "source": "The Conversation",
+      "title": "The new London Museum offers a thought-provoking portrait of the city across time",
+      "url": "https://theconversation.com/the-new-london-museum-offers-a-thought-provoking-portrait-of-the-city-across-time-298308",
+      "published": "2026-12-07T11:54:57+00:00"
+    },
+    {
+      "id": "1b09749f61463b9c9d8bf56896851a81c6bd56ab231232bf99b6df1071565fa7",
+      "source": "The Conversation",
+      "title": "Five lessons from the past that could help Europe adapt to a hotter, more extreme future",
+      "url": "https://theconversation.com/five-lessons-from-the-past-that-could-help-europe-adapt-to-a-hotter-more-extreme-future-294003",
+      "published": "2026-12-07T11:40:38+00:00"
+    },
+    {
+      "id": "f97e3295b603e4e3b5ce0d28968196849007ce5c743626c8392268d1041be0ee",
+      "source": "Epicurious",
+      "title": "Hot Pot for One",
+      "url": "https://www.epicurious.com/recipes/food/views/ba-syn-hot-pot-for-one",
+      "published": "2026-12-07T11:00:00+00:00"
+    },
+    {
+      "id": "7d47027bd9a202e95fd652b29689054688308802cf63a7d6fd9239f5e01fd0d0",
+      "source": "Bon Appetit",
+      "title": "Hot Pot for One",
+      "url": "https://www.bonappetit.com/recipe/hot-pot-for-one",
+      "published": "2026-12-07T11:00:00+00:00"
+    },
+    {
+      "id": "f1910374e7df2c6113848252ce73888aa71c77a5b042cc853a5d1199a8022c3a",
+      "source": "Bon Appetit",
+      "title": "Hot Pot Is the Fast Dinner That Helps Me Slow Down",
+      "url": "https://www.bonappetit.com/story/me-myself-and-dinner-hot-pot",
+      "published": "2026-12-07T11:00:00+00:00"
+    },
+    {
+      "id": "75311888797fcb449bd01d2017366de53ccc1db2d3907acf844e2822d1450144",
+      "source": "Open Culture",
+      "title": "When a “Reading Plague” Swept Across 18th-Century Europe: The Strange Moral Panic Over Novel-Reading",
+      "url": "https://www.openculture.com/2026/12/when-a-reading-plague-swept-across-18th-century-europe.html",
+      "published": "2026-12-07T10:00:39+00:00"
+    },
+    {
+      "id": "e40c88655e5e319984fce416e7265fbd95e308707d19509f94ed5598d4cb295c",
+      "source": "Hacker Noon",
+      "title": "Why Digital Consent Is Failing Consumers",
+      "url": "https://hackernoon.com/why-digital-consent-is-failing-consumers?source=rss",
+      "published": "2026-12-07T10:00:02+00:00"
+    },
+    {
+      "id": "178d434b7b202e90f99889b184789f1ee0f5d664ceebdf1779826ec8ee86fb4e",
+      "source": "Hacker Noon",
+      "title": "What Happens When You Hit “Swap” on a Non-Custodial Aggregator in 2026",
+      "url": "https://hackernoon.com/what-happens-when-you-hit-swap-on-a-non-custodial-aggregator-in-2026?source=rss",
+      "published": "2026-12-07T09:45:02+00:00"
+    },
+    {
+      "id": "b682ea28116cb9914912140745ab814bbf9bc5c388b88054cb96f416df07ad9b",
+      "source": "Open Culture",
+      "title": "Leo Tolstoy’s Masochistic Diary: I Am Guilty of “Sloth,” “Cowardice” & “Sissiness” (1851)",
+      "url": "https://www.openculture.com/2026/12/leo-tolstoys-masochistic-diary-i-am-guilty-of-sloth-cowardice-sissiness-1851.html",
+      "published": "2026-12-07T09:00:54+00:00"
+    },
+    {
+      "id": "d3fa1fb0bd5a36ec2b705f89cfdce5ccdbb2331dfcae3d663b9c5a9ad5eb1c8d",
+      "source": "BigThink",
+      "title": "Gaia delivers our first accurate, external view of the Milky Way",
+      "url": "https://bigthink.com/starts-with-a-bang/gaia-accurate-external-view-milky-way/",
+      "published": "2026-12-07T07:00:00+00:00"
+    },
+    {
+      "id": "3a9179085a89c8c38c542f306cabfbb601aab3b52fec460e7c574911f25ba00b",
+      "source": "The Daily Grail",
+      "title": "News Briefs 07-12-2026",
+      "url": "https://www.dailygrail.com/2026/12/news-briefs-07-12-2026/",
+      "published": "2026-12-07T05:43:37+00:00"
     },
     {
       "id": "c66311d3dd4d2051f5edcd27f7c8a1b293fc3e522187cd247f8f5fcf6c154d57",
@@ -64,27 +183,6 @@
       "title": "Building New Structures While Breaking Free from Old Limits",
       "url": "https://wildhunt.org/2026/12/building-new-structures-while-breaking-free-from-old-limits.html?utm_source=rss&utm_medium=rss&utm_campaign=building-new-structures-while-breaking-free-from-old-limits",
       "published": "2026-12-06T22:00:41+00:00"
-    },
-    {
-      "id": "6f9bb8b4848a5c2e33d4d3e65bb13437eb0f446440c1932911b58736044e26db",
-      "source": "Hacker Noon",
-      "title": "500 Blog Posts To Learn About Ethereum",
-      "url": "https://hackernoon.com/500-blog-posts-to-learn-about-ethereum?source=rss",
-      "published": "2026-12-06T21:01:59+00:00"
-    },
-    {
-      "id": "d9993e4705d31a11d05d6cbba9fbd89d9efffb071b1c2c28e65a3962dfb8f352",
-      "source": "Hacker Noon",
-      "title": "Deconstructing the Attention Mechanism: How Queries, Keys, and Values (Q, K, V) Work",
-      "url": "https://hackernoon.com/deconstructing-the-attention-mechanism-how-queries-keys-and-values-q-k-v-work?source=rss",
-      "published": "2026-12-06T19:16:08+00:00"
-    },
-    {
-      "id": "06f38186000dc5ea4d6809238413a91dfe597186709bf851242ddbfc2616acf7",
-      "source": "Ars Technica",
-      "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
-      "url": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
-      "published": "2026-12-06T17:29:12+00:00"
     },
     {
       "id": "d25b31c30aa93854ee53708b00f5f668a491e7cb89e576a7ea399b28d2f0da54",
@@ -101,13 +199,6 @@
       "published": "2026-12-06T16:05:39+00:00"
     },
     {
-      "id": "c349eef01457f1759232f96caa88f35d22587ff6f5d6176aca9a6f98c3224629",
-      "source": "Nautilus",
-      "title": "20 Years Ago, NASA Announced Strong Evidence of Water on Mars",
-      "url": "https://nautil.us/20-years-ago-nasa-announced-strong-evidence-of-water-on-mars-1287391/",
-      "published": "2026-12-06T15:00:00+00:00"
-    },
-    {
       "id": "d30b8b644399c13168c5576def8754c3dc4b71578cfe21d1de51bf401e272e85",
       "source": "Esquire",
       "title": "Esquire First Look: Jake Gyllenhaal Takes the Brawl Around the World in <i><em>Road House 2</em></i>",
@@ -122,20 +213,6 @@
       "published": "2026-12-06T14:00:00+00:00"
     },
     {
-      "id": "d2905d3faafd80b9f4e2ccfd955cfda7225b564e402f247da4d832726d24d464",
-      "source": "Nautilus",
-      "title": "Brains Keep Time with Thousands of Cellular Clocks",
-      "url": "https://nautil.us/brains-keep-time-with-thousands-of-cellular-clocks-1287384/",
-      "published": "2026-12-06T13:00:00+00:00"
-    },
-    {
-      "id": "5211b32952c28a8174f8ab1711fb2512bc41fb35eca50a51a5f715d9f80c6b66",
-      "source": "Ars Technica",
-      "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
-      "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
-      "published": "2026-12-06T12:15:42+00:00"
-    },
-    {
       "id": "c83727a66757affc9a0077c5dc788d86e35a1e24b6d4cd399e10230518aae56e",
       "source": "Wyrd Britain",
       "title": "Dutch Schlitz's Shoes",
@@ -147,20 +224,6 @@
       "source": "Epicurious",
       "title": "3-Ingredient Olive Oil Fudge",
       "url": "https://www.epicurious.com/recipes/food/views/ba-syn-olive-oil-fudge",
-      "published": "2026-12-06T11:00:00+00:00"
-    },
-    {
-      "id": "fbb4da7b3223b4121b92c9f8c3ca26d5126bedf4f61ea29e6523fb716b240ad3",
-      "source": "Bon Appetit",
-      "title": "This 3-Ingredient Olive Oil Fudge Is the Easiest Party Dessert",
-      "url": "https://www.bonappetit.com/story/3-ingredient-olive-oil-fudge-is-the-easiest-party-dessert",
-      "published": "2026-12-06T11:00:00+00:00"
-    },
-    {
-      "id": "8a63cecb40a29f0a931559a6e8bcc7e2da9c8d674a02bb1ce7e22ebc9daf0386",
-      "source": "Bon Appetit",
-      "title": "3-Ingredient Olive Oil Fudge",
-      "url": "https://www.bonappetit.com/recipe/olive-oil-fudge",
       "published": "2026-12-06T11:00:00+00:00"
     },
     {
@@ -183,13 +246,6 @@
       "title": "A Whole New Star Wars Trilogy Is Launching After Shawn Levy’s <i><em>Starfighter</em></i>",
       "url": "https://www.esquire.com/entertainment/movies/a74614977/new-star-wars-trilogy/",
       "published": "2026-12-04T22:08:27+00:00"
-    },
-    {
-      "id": "7af3c2058c0ab835e70e830852f1f141aaac5eb90ee2aab0ba828fa19b767c88",
-      "source": "Atlas Obscura",
-      "title": "Crypt of St. Sophrony in Tolleshunt Knights, England",
-      "url": "https://www.atlasobscura.com/places/crypt-of-st-sophrony",
-      "published": "2026-12-04T21:00:00+00:00"
     },
     {
       "id": "5124b6785ac17cf01c9be9ba1e52f903cb669f736980ee2f5f8e2ac15f460deb",
@@ -220,67 +276,11 @@
       "published": "2026-12-04T16:26:23+00:00"
     },
     {
-      "id": "06a09cc56b94cc082da5ddfe7f4381eaa527dfc4d92032630549d972830f26f6",
-      "source": "BigThink",
-      "title": "The Nazis gave him two hours to surrender. Gen. McAuliffe gave them one defiant word.",
-      "url": "https://bigthink.com/books/nuts-battle-of-the-bulge/",
-      "published": "2026-12-04T15:30:00+00:00"
-    },
-    {
-      "id": "9b0f97ceed40d1dab44b46916f8e83648c2ec4af257276c253f72832838208d3",
-      "source": "The Conversation",
-      "title": "UK’s China strategy: how ‘citizen diplomacy’ could play a crucial role",
-      "url": "https://theconversation.com/uks-china-strategy-how-citizen-diplomacy-could-play-a-crucial-role-297195",
-      "published": "2026-12-04T15:25:32+00:00"
-    },
-    {
-      "id": "10de4a49f4d582373072767c9caeccf0cce53e2cece30aeec0979517d58c5896",
-      "source": "The Conversation",
-      "title": "The bitter truth: why medicines often taste so bad",
-      "url": "https://theconversation.com/the-bitter-truth-why-medicines-often-taste-so-bad-296611",
-      "published": "2026-12-04T15:17:07+00:00"
-    },
-    {
-      "id": "0b1227e774ca80228222b6c14841a8e9d9b8ef90ab347d07b0deb333a6b3ca71",
-      "source": "New Scientist",
-      "title": "Your gut microbiome may be unique enough to single you out in a crowd",
-      "url": "https://www.newscientist.com/article/2602609-your-gut-microbiome-may-be-unique-enough-to-single-you-out-in-a-crowd/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
-      "published": "2026-12-04T15:00:00+00:00"
-    },
-    {
-      "id": "f3ecb5f9fd4731a8abf865cb85d1f7e5367e58011666825f1528f89e35584ab0",
-      "source": "New Scientist",
-      "title": "OpenAI solved a huge problem in computer science and didn’t even notice",
-      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
-      "published": "2026-12-04T14:00:00+00:00"
-    },
-    {
       "id": "44eca79f72020c9a3cb0e7af04325adfa5690610daf1672f1d6e8ab5d4ce61cd",
       "source": "Strange Horizons",
       "title": "It’s Hard to Be an Animal by Robert Isaacs",
       "url": "https://strangehorizons.com/wordpress/non-fiction/its-hard-to-be-an-animal-by-robert-isaacs/",
       "published": "2026-12-04T13:00:55+00:00"
-    },
-    {
-      "id": "b0c87586cceb9efb11a66df3521b4aa45e7855796ecb52f6d7b6c2539a34d0a3",
-      "source": "The Daily Grail",
-      "title": "News Briefs 04-12-2026",
-      "url": "https://www.dailygrail.com/2026/12/news-briefs-04-12-2026/",
-      "published": "2026-12-04T12:08:29+00:00"
-    },
-    {
-      "id": "5c37f439fb5c57ab09c48260486d011f9582d05fc4d564def696b43bb73c883f",
-      "source": "Epicurious",
-      "title": "Roast Duck With Crispy Potatoes (Canard Rôti)",
-      "url": "https://www.epicurious.com/recipes/food/views/ba-syn-roast-duck-crispy-potatoes-canard-roti",
-      "published": "2026-12-04T11:00:00+00:00"
-    },
-    {
-      "id": "1aea0dc298e0e5a7253ad732c11188c2f76d60d25e0a032e88203aff427781b0",
-      "source": "Open Culture",
-      "title": "The Strange World of Soviet Animated Propaganda Films: When Cartoons Became Tools of Communist Propaganda",
-      "url": "https://www.openculture.com/2026/12/the-strange-world-of-soviet-animated-propaganda-films.html",
-      "published": "2026-12-04T09:00:34+00:00"
     },
     {
       "id": "314d457583bea0a8a5a2dd218119bcbf56162ea940a42b6e226db1c431e9a1b7",
@@ -311,13 +311,6 @@
       "published": "2026-12-03T16:38:51+00:00"
     },
     {
-      "id": "a3d3ec13359a8ef0eff3c083bad32c757cddad5952aa473798c6f8c27173da2b",
-      "source": "Open Culture",
-      "title": "Was Atlantis Real? Plato’s Lost Civilization and the Search for Its Ruins",
-      "url": "https://www.openculture.com/2026/12/was-atlantis-real-platos-lost-civilization-and-the-search-for-its-ruins.html",
-      "published": "2026-12-03T10:01:45+00:00"
-    },
-    {
       "id": "f338db30dc66a50c3604725313ec926e8af400691cd3cfb1a942e78740d10509",
       "source": "Orbific Weblog",
       "title": "Monthnotes: November 2026",
@@ -332,25 +325,11 @@
       "published": "2026-12-02T21:32:34+00:00"
     },
     {
-      "id": "fe3f02cb58a1787d35dd24a0d354472863cadb891bed4c568e24aa756927a70a",
-      "source": "Tiny Buddha",
-      "title": "How I Stopped Losing Myself Trying to Save People I Love",
-      "url": "https://tinybuddha.com/blog/how-i-stopped-losing-myself-trying-to-save-people-i-love/",
-      "published": "2026-12-02T16:25:27+00:00"
-    },
-    {
       "id": "639a69a4bdba1c2b1849e818895212aad4f4256f5fbbf016d81ada110bb2a492",
       "source": "Strange Horizons",
       "title": "Villain by Natalie Zina Walschots",
       "url": "https://strangehorizons.com/wordpress/non-fiction/villain-by-natalie-zina-walschots/",
       "published": "2026-12-02T13:00:55+00:00"
-    },
-    {
-      "id": "54136b68a394c3d8ddbbe12ae5b3a0812ae4a6464326471e778cb919e7995f2d",
-      "source": "Hopeless Vendetta",
-      "title": "Better Late Than Never",
-      "url": "https://hopeless-maine.co.uk/2026/12/01/better-late-than-never/",
-      "published": "2026-12-01T09:00:00+00:00"
     },
     {
       "id": "8363f2bc8253d5a7028ef22b03a657b1e1b85eee965af5d6fde4d7f5db5fa531",
@@ -393,13 +372,6 @@
       "title": "Putting the brakes on BAAJA",
       "url": "https://ocean-noise.com/2026/11/5269/",
       "published": "2026-11-24T18:54:39+00:00"
-    },
-    {
-      "id": "a5e26e5837a0669d8b2870582cfd16485732c8d917e6e063f27204ccf3b6b487",
-      "source": "Hopeless Vendetta",
-      "title": "Men at Work",
-      "url": "https://hopeless-maine.co.uk/2026/11/24/men-at-work/",
-      "published": "2026-11-24T09:00:00+00:00"
     },
     {
       "id": "f759bd24a86811d9c044f407fcaae3ef9a2712e19e031ce6f6c7ea2d170e53d8",
@@ -514,25 +486,11 @@
       "published": "2026-09-09T13:23:02+00:00"
     },
     {
-      "id": "f22741573d2d1ab9dccc0ee3b8ea9498629cc449c084341b4d524860f96c36b0",
-      "source": "Octonation",
-      "title": "Can an Octopus Imagine? Creativity in Deception and Problem-Solving",
-      "url": "https://octonation.com/can-an-octopus-imagine/",
-      "published": "2026-09-08T18:11:07+00:00"
-    },
-    {
       "id": "6fd99d65214da0c9c3c29e18c2cbb438a02a8d3c6af56319f549354d723629bc",
       "source": "Occult Libary - Blog",
       "title": "A Cauldron Conversation with Ben Pitcher",
       "url": "https://www.occultlibrary.org/blog/september-2026-1",
       "published": "2026-09-01T05:00:53+00:00"
-    },
-    {
-      "id": "e30827664d218e5fc7b7c2f0237bc4ff68d9c0bd880283d9e576eb4b0ddc27f9",
-      "source": "Museum of Witchcraft & Magic",
-      "title": "NO PARKING AT MUSEUM",
-      "url": "https://museumofwitchcraftandmagic.co.uk/news/no-parking-at-museum/#utm_source=rss&utm_medium=rss",
-      "published": "2026-07-26T10:45:35+00:00"
     },
     {
       "id": "f72c358a4360e540f98007f292da0c8cd49ee9546c37b38d9dc6f7088ab79866",
@@ -556,13 +514,6 @@
       "published": "2026-05-31T17:06:40+00:00"
     },
     {
-      "id": "0776a6fb19fd6acaf9a4b3b6fdadaa769306acebe15d675f89c41609601b088a",
-      "source": "Octonation",
-      "title": "Octopus Anatomy: External and Internal Body Parts of the Octopus",
-      "url": "https://octonation.com/octopus-anatomy/",
-      "published": "2026-05-01T20:57:14+00:00"
-    },
-    {
       "id": "6305cabc97b3177e5da3f061f49f7919921e7048a85d0d2432bef37a0bb1ea8e",
       "source": "Psychogeographic Review",
       "title": "The Cracker Factory by Joyce Rebeta-Burditt",
@@ -582,13 +533,6 @@
       "title": "Corridor of Life ☀️❄️Solstice Charity Donation 2024❄️☀️",
       "url": "https://folkhorrorrevival.com/2024/12/21/corridor-of-life-%e2%98%80%ef%b8%8f%e2%9d%84%ef%b8%8fsolstice-charity-donation-2024%e2%9d%84%ef%b8%8f%e2%98%80%ef%b8%8f/",
       "published": "2024-12-21T20:40:41+00:00"
-    },
-    {
-      "id": "b036b9d20867b05acaed3bd0ba8c37cbeedda20605c2c3fa4a41f9be87a8e59f",
-      "source": "Museum of Witchcraft & Magic",
-      "title": "Protected: WhiteFeather Hunter",
-      "url": "https://museumofwitchcraftandmagic.co.uk/news/whitefeather/#utm_source=rss&utm_medium=rss",
-      "published": "2022-10-14T12:54:52+00:00"
     },
     {
       "id": "7379228c4ce728f85929655db6b9e6572110065493b4354042400fec0aa4f7af",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T21:51:12.148156+00:00",
+  "updated": "2026-12-07T03:27:38.669111+00:00",
   "count": 90,
   "articles": [
     {
@@ -7,56 +7,77 @@
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-06T21:51:08.215017+00:00"
+      "published": "2026-12-07T03:27:34.050587+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-06T21:51:08.215012+00:00"
+      "published": "2026-12-07T03:27:34.050583+00:00"
     },
     {
-      "id": "74a77679e10f9f926db9d068fe781a6f39f910da0f1c95881564cb59b28ce13e",
+      "id": "2493ae1767e2d73c60b15d518b85ac921ab804ec146da0412bfd64c6236f83ef",
       "source": "Deadline",
-      "title": "Luke Grimes Says ‘Marshals’ Was “Very Daunting” Without Kelsey Asbille, Though It Handled Monica’s Death In “Really Beautiful Way”",
-      "url": "https://deadline.com/2026/12/luke-grimes-marshals-very-daunting-without-kelsey-asbille-1237242105/",
-      "published": "2026-12-06T21:42:48+00:00"
+      "title": "‘The Gilded Age’ Star Ben Ahlers Hopes Jack Trotter Can Represent “A New Sort Of Wealth” While Maintaining “Center We All Love Him For”",
+      "url": "https://deadline.com/2026/12/the-gilded-age-jack-trotter-wealth-season-4-ben-ahlers-1237242160/",
+      "published": "2026-12-07T03:05:00+00:00"
     },
     {
-      "id": "e0025b2abc0184fba8dc003bdb6adfe5fd144473fb459de2026ffed2d181b683",
-      "source": "The Guardian",
-      "title": "NFL week 13: Bears fightback floors Jags, Browns beat Bengals, Bills v Patriots and more – live",
-      "url": "https://www.theguardian.com/sport/live/2026/dec/06/nfl-week-13-bengals-v-browns-49ers-v-giants-and-more-live",
-      "published": "2026-12-06T21:40:16+00:00"
-    },
-    {
-      "id": "e457a114b7643c1bcab0bea4500867b5f8b2239942bbabb773c7bed00cde0c91",
+      "id": "423c82f667c90a750c7378116e9e12fa258cc9dc8e6b751cbbc88747d420cdc7",
       "source": "BBC News",
-      "title": "Extraordinary era is over - but Arsenal set pace in throwback season",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crx20epv4p14o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-06T21:31:26+00:00"
+      "title": "Wall Street's new 23-hour-a-day trading kicks off in Asia",
+      "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-07T02:50:03+00:00"
     },
     {
-      "id": "7e9ce858201a7d7fb9bde26dc137b718a31ee22d5ce7ff64b6791dad89fa6774",
+      "id": "322c6dd484f4825da8f23cfb102b8090eaf5d2b91e4126dc86aa565fdc37e067",
+      "source": "BBC News",
+      "title": "The Papers: 'Putin hates Britain' and 'Red and blue murder'",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkl0m82n5ko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-07T02:49:47+00:00"
+    },
+    {
+      "id": "4e32857d64188de0edf3023a94e7a08438e57679e809b9f993631df509ca970e",
+      "source": "The Guardian",
+      "title": "Ukraine war briefing: Zelenskyy looks to ‘strengthen’ cooperation with UK ahead of meeting with Burnham",
+      "url": "https://www.theguardian.com/world/2026/dec/07/ukraine-war-briefing-kyiv-and-moscow-in-strategic-stalemate-but-putin-poised-to-fight-through-winter-says-cia-chief",
+      "published": "2026-12-07T01:49:19+00:00"
+    },
+    {
+      "id": "70594fc46f814fbc5973cc8efb821308f80f0c2ed18ded811f3c0a87b9986587",
       "source": "Deadline",
-      "title": "Phoebe Bridgers On Doing Double Duty In ‘Primetime’ With Songwriting & Acting, And Advice To Younger Self – Crew Call Podcast",
-      "url": "https://deadline.com/2026/12/phoebe-bridgers-primetime-song-in-video-1237242040/",
-      "published": "2026-12-06T21:30:00+00:00"
+      "title": "Denis Villeneuve Responds To Florence Pugh’s Pitch To Play A Bond Villain",
+      "url": "https://deadline.com/2026/12/denis-villeneuve-florence-pugh-bond-villain-1237242153/",
+      "published": "2026-12-07T01:35:09+00:00"
     },
     {
-      "id": "80bf4c7063065c99211f023b958dc431a6019a35b88bcfd1953c3b3b33619af7",
+      "id": "60376254b7a26626ac31c4e912d8ada17df6682c50437153ef038afaf4cabc6f",
       "source": "The Guardian",
-      "title": "Fighting Gukesh lets winning chance slip as Sindarov holds lead with Game 10 draw",
-      "url": "https://www.theguardian.com/sport/2026/dec/06/gukesh-sindarov-world-chess-championship-game-10-draw",
-      "published": "2026-12-06T21:10:40+00:00"
+      "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+      "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+      "published": "2026-12-07T01:05:11+00:00"
     },
     {
-      "id": "7559a604e9a2c321126e4d8cac907ceff7f9b3fd9df0abe0aad1d4d66bee9fd8",
-      "source": "BBC News",
-      "title": "Body of missing child found in pond, say police",
-      "url": "https://www.bbc.co.uk/news/articles/c98r74lknvmgo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-06T20:36:16+00:00"
+      "id": "c66311d3dd4d2051f5edcd27f7c8a1b293fc3e522187cd247f8f5fcf6c154d57",
+      "source": "The Wild Hunt",
+      "title": "Building New Structures While Breaking Free from Old Limits",
+      "url": "https://wildhunt.org/2026/12/building-new-structures-while-breaking-free-from-old-limits.html?utm_source=rss&utm_medium=rss&utm_campaign=building-new-structures-while-breaking-free-from-old-limits",
+      "published": "2026-12-06T22:00:41+00:00"
+    },
+    {
+      "id": "6f9bb8b4848a5c2e33d4d3e65bb13437eb0f446440c1932911b58736044e26db",
+      "source": "Hacker Noon",
+      "title": "500 Blog Posts To Learn About Ethereum",
+      "url": "https://hackernoon.com/500-blog-posts-to-learn-about-ethereum?source=rss",
+      "published": "2026-12-06T21:01:59+00:00"
+    },
+    {
+      "id": "d9993e4705d31a11d05d6cbba9fbd89d9efffb071b1c2c28e65a3962dfb8f352",
+      "source": "Hacker Noon",
+      "title": "Deconstructing the Attention Mechanism: How Queries, Keys, and Values (Q, K, V) Work",
+      "url": "https://hackernoon.com/deconstructing-the-attention-mechanism-how-queries-keys-and-values-q-k-v-work?source=rss",
+      "published": "2026-12-06T19:16:08+00:00"
     },
     {
       "id": "06f38186000dc5ea4d6809238413a91dfe597186709bf851242ddbfc2616acf7",
@@ -71,20 +92,6 @@
       "title": "Check out this talk by Ana about Hermeticism and the Hermetic Synaxis!",
       "url": "https://digitalambler.com/2026/12/06/check-out-this-talk-by-ana-about-hermeticism-and-the-hermetic-synaxis/",
       "published": "2026-12-06T17:17:33+00:00"
-    },
-    {
-      "id": "1fd7ed7ec216a89069d7e03e13d4b1fb46a2d5ed2344c6a42017232218453829",
-      "source": "Hacker Noon",
-      "title": "Modernising COBOL Banking Systems Without Rewriting Everything",
-      "url": "https://hackernoon.com/modernising-cobol-banking-systems-without-rewriting-everything?source=rss",
-      "published": "2026-12-06T16:19:50+00:00"
-    },
-    {
-      "id": "c098e0140d555bb2b8da39971409f4e447b73259f6ea62f2f89e447ed8b94fb1",
-      "source": "Hacker Noon",
-      "title": "Managing GitHub Copilot Capacity With Spec-Driven Development",
-      "url": "https://hackernoon.com/managing-github-copilot-capacity-with-spec-driven-development?source=rss",
-      "published": "2026-12-06T16:16:18+00:00"
     },
     {
       "id": "6c9e43779a2ff825398ea135398ea3d906d55a298bec4a294c697dd71b920598",
@@ -274,13 +281,6 @@
       "title": "The Strange World of Soviet Animated Propaganda Films: When Cartoons Became Tools of Communist Propaganda",
       "url": "https://www.openculture.com/2026/12/the-strange-world-of-soviet-animated-propaganda-films.html",
       "published": "2026-12-04T09:00:34+00:00"
-    },
-    {
-      "id": "c529da944c309d63404b5f227a417d424a3f4ef6f0422c5f458ff90e9f63cd49",
-      "source": "The Wild Hunt",
-      "title": "Pagan Community Notes: Week of December 3, 2026",
-      "url": "https://wildhunt.org/2026/12/pagan-community-notes-week-of-december-3-2026.html?utm_source=rss&utm_medium=rss&utm_campaign=pagan-community-notes-week-of-december-3-2026",
-      "published": "2026-12-04T00:01:51+00:00"
     },
     {
       "id": "314d457583bea0a8a5a2dd218119bcbf56162ea940a42b6e226db1c431e9a1b7",

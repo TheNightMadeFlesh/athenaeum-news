@@ -1,76 +1,230 @@
 {
-  "updated": "2026-12-08T04:23:40.624327+00:00",
-  "count": 88,
+  "updated": "2026-12-08T16:40:18.273448+00:00",
+  "count": 90,
   "articles": [
     {
       "id": "f47712807e66e58b152fbc3283b2b80ed8e02f767f2b1bb7733eeaafdea09f5f",
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-08T04:23:37.015319+00:00"
+      "published": "2026-12-08T16:40:12.721771+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-08T04:23:37.015314+00:00"
+      "published": "2026-12-08T16:40:12.721768+00:00"
     },
     {
-      "id": "a547a800e2c4e701022ca4a90b73ae3bc41d276ce123a444f0bd0d8fcba65318",
+      "id": "34c7e667c25954912dd656fdd9eb0d5bf1a1e1aafcdacb37054ad5eeeac756e4",
+      "source": "Deadline",
+      "title": "Elisabeth Röhm & Mario Van Peebles Join Jason Louder In Indie Feature ‘The Jesus Broker’",
+      "url": "https://deadline.com/2026/12/elisabeth-rohm-mario-van-peebles-cast-the-jesus-broker-1237244063/",
+      "published": "2026-12-08T16:40:00+00:00"
+    },
+    {
+      "id": "144ac74a5b878465d1f7841db70ca49e6dd8bb233f927d1085491061ff76b70d",
+      "source": "Deadline",
+      "title": "‘Allegiance’ Season 4: CBC’s Cops Face Fresh Challenges As Marci T. House Joins Show As Task Force Chief",
+      "url": "https://deadline.com/2026/12/allegiance-season-4-cbc-marci-t-house-joins-1237244186/",
+      "published": "2026-12-08T16:38:16+00:00"
+    },
+    {
+      "id": "daeb6117c27d4ddbddffce2ddcc409600f1feaca0231a16f5e1d8a7cd9f63259",
+      "source": "Esquire",
+      "title": "Samuel L. Jackson Wants to Join <i><em>Landman </em></i>and <i><em>Lioness</em></i>",
+      "url": "https://www.esquire.com/entertainment/tv/a74640221/samuel-l-jackson-sheridan-verse-crossover/",
+      "published": "2026-12-08T16:38:02+00:00"
+    },
+    {
+      "id": "c4e72ce9e8a580818a6b17ac01f6b57be9f3b179fa9c76b2e2a73ba838dedef8",
       "source": "The Guardian",
-      "title": "Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb",
-      "published": "2026-12-08T04:06:58+00:00"
+      "title": "Badenoch hits back at ‘ridiculous’ criticism of her ‘when a woman says no’ consent joke about Labour MPs – UK politics live",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates",
+      "published": "2026-12-08T16:29:54+00:00"
     },
     {
-      "id": "92145b8d00cbdb39760ed5c33cc42f4afc5319136c29ddf850176f7e67841e80",
-      "source": "Deadline",
-      "title": "Harrison Ford On Leaving Acting: “When I’m Gone, I’ll Be Retired”",
-      "url": "https://deadline.com/2026/12/harrison-ford-retiring-acting-1237243936/",
-      "published": "2026-12-08T04:03:36+00:00"
-    },
-    {
-      "id": "5abc0bb485108db65166355f781c17040689e5bce8f35d59e7415a5e24e3323d",
-      "source": "Deadline",
-      "title": "Super Bowl LXI: Mariah Carey To Perform National Anthem With Lainey Wilson & John Legend Also Joining Performance Lineup",
-      "url": "https://deadline.com/2026/12/super-bowl-lxi-mariah-carey-national-anthem-lainey-wilson-john-legend-1237243873/",
-      "published": "2026-12-08T03:36:09+00:00"
-    },
-    {
-      "id": "1454dfc4228d1b0bae432373535232e5cbfaca37820437ab72fa018874ecc03d",
+      "id": "baebecd5c441ea59a061abc36f2bf6893d83e989a9d42f9bf906df64382ad0ef",
       "source": "BBC News",
-      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-08T03:23:34+00:00"
+      "title": "Household levy being considered for BBC funding, minister confirms",
+      "url": "https://www.bbc.co.uk/news/articles/cj93r6y2gkgyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-08T16:29:45+00:00"
     },
     {
-      "id": "a5550f37582519a29470ec8a4dbb21a24fe877a2063a3cc784fa18c0012b63e9",
+      "id": "f1ec0469cab84159e0cf52c4678f57e496e1b76a1fa681b76d5e158d5edca7ed",
+      "source": "The Guardian",
+      "title": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – Europe live",
+      "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
+      "published": "2026-12-08T16:27:37+00:00"
+    },
+    {
+      "id": "88a8386716a45ad9463f25283d19ba09bfc2e8d610ebd75b8f6771667ec4b4be",
       "source": "BBC News",
-      "title": "Australia police arrest accountant accused of spying for China",
-      "url": "https://www.bbc.co.uk/news/articles/c6qx5ln2prvno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-08T02:43:26+00:00"
+      "title": "Men plead guilty to arson over mosque fire",
+      "url": "https://www.bbc.co.uk/news/articles/cq0k62g8v6l6o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-08T16:23:54+00:00"
     },
     {
-      "id": "d27af4922f422251f99c048065af197a41f39ceaa3823ce10fd8de9f4c49719e",
+      "id": "a43d4d78c0690b1399e657f05cdcdf7f9a06b0f30840df08ac50950cd25a21fc",
+      "source": "The Conversation",
+      "title": "Man Utd protests: what angry fans can learn from football’s food bank movement",
+      "url": "https://theconversation.com/man-utd-protests-what-angry-fans-can-learn-from-footballs-food-bank-movement-298553",
+      "published": "2026-12-08T15:48:54+00:00"
+    },
+    {
+      "id": "92128a8e1343f5a45753c4542ba9a1eca71007cc3ad0240898c32f4a39afa471",
+      "source": "The Conversation",
+      "title": "Manchester City scandal shows why English football has the wrong owners",
+      "url": "https://theconversation.com/manchester-city-scandal-shows-why-english-football-has-the-wrong-owners-294423",
+      "published": "2026-12-08T15:44:52+00:00"
+    },
+    {
+      "id": "40bf3e8d81564c4d7821c2ec41e6b33f37db236f8a18971c70406ba493b03459",
+      "source": "Dark Readings",
+      "title": "Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps",
+      "url": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
+      "published": "2026-12-08T15:35:21+00:00"
+    },
+    {
+      "id": "cb32d4fb043b5829c2f24185645354e66aadb73af39ed54a3cc4022306bf384e",
+      "source": "BigThink",
+      "title": "5 books that offer a window into modern China — without the cliches",
+      "url": "https://bigthink.com/books/5-books-on-china/",
+      "published": "2026-12-08T15:30:00+00:00"
+    },
+    {
+      "id": "6d3bda9f48ad37d67b3bf87bc107706296d2f043b9b15b6db913a5a3461c6f9a",
       "source": "Ars Technica",
-      "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
-      "url": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
-      "published": "2026-12-08T02:25:21+00:00"
+      "title": "The EV market isn't getting a fair shake in America",
+      "url": "https://arstechnica.com/cars/2026/12/automakers-say-ev-demand-is-weak-but-are-they-making-enough-to-find-out/",
+      "published": "2026-12-08T15:00:12+00:00"
     },
     {
-      "id": "3b7b30bcde4cd19a21b17f8de31e1bcdb30e84203ee1bd9e7e273fc859a3c813",
-      "source": "The Guardian",
-      "title": "Burnham’s first-time buyers scheme ‘will mostly benefit those already able to get on ladder’",
-      "url": "https://www.theguardian.com/money/2026/dec/08/andy-burnham-first-time-buyers-scheme-your-first-home-resolution-foundation",
-      "published": "2026-12-08T00:01:44+00:00"
+      "id": "17b2fd45807d69ae4ea6c10ec52af159fd3454444c3e2fe1499bc87954e2753b",
+      "source": "Esquire",
+      "title": "Esquire Exclusive: Michael Waldron Will Launch Marvel Back into Space as the Director of <i><em>Nova</em></i>",
+      "url": "https://www.esquire.com/entertainment/movies/a74633258/marvel-nova-michael-waldron/",
+      "published": "2026-12-08T15:00:00+00:00"
     },
     {
-      "id": "63117762ce694d3fb291e50c1617f9929d40154c648944141195dcaa2beeacee",
+      "id": "1d37d25301e7bb449c77d85971fc3b2e9ff5245ab3418b6c0ae1ce6b42512baf",
+      "source": "Nautilus",
+      "title": "Witness the Wonder of the First Gelatinous, Semi-transparent Glass Salp to Live Exclusively in the Deep Sea",
+      "url": "https://nautil.us/witness-the-wonder-of-the-first-gelatinous-semi-transparent-glass-salp-to-live-exclusively-in-the-deep-sea-1287436/",
+      "published": "2026-12-08T15:00:00+00:00"
+    },
+    {
+      "id": "c388a8e48d04417f8df967d204f342a8eaf626da338a70bfe67f19ce65932bfc",
+      "source": "Atlas Obscura",
+      "title": "Domus Municipalis in Bragança, Portugal",
+      "url": "https://www.atlasobscura.com/places/domus-municipalis",
+      "published": "2026-12-08T15:00:00+00:00"
+    },
+    {
+      "id": "f89178fc7ef483cfbfc791b1d6685a6fdacb2622f72ab0af0b42e550b1f3c9ca",
+      "source": "Atlas Obscura",
+      "title": "7 Real-Life Christmas Movie Locations You Can Visit",
+      "url": "https://www.atlasobscura.com/articles/real-life-chrismas-movie-locations-to-visit",
+      "published": "2026-12-08T14:40:00+00:00"
+    },
+    {
+      "id": "f2210d108895ddbade9913391449145c7f4519c01a5a417fc1750b478d229f57",
+      "source": "Ars Technica",
+      "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
+      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "published": "2026-12-08T14:30:39+00:00"
+    },
+    {
+      "id": "7e4747b2ba6bb92d0979b61b6b1bf6757028c23973d6184bbc7f9a876f208d7d",
       "source": "New Scientist",
-      "title": "Extend 14-day limit on embryo research to 30 days, says ethics body",
-      "url": "https://www.newscientist.com/article/2602919-extend-14-day-limit-on-embryo-research-to-30-days-says-ethics-body/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
-      "published": "2026-12-08T00:01:00+00:00"
+      "title": "AI doomerism has gone mainstream but often overlooks the real risks",
+      "url": "https://www.newscientist.com/article/2595449-ai-doomerism-has-gone-mainstream-but-often-overlooks-the-real-risks/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
+      "published": "2026-12-08T14:00:00+00:00"
+    },
+    {
+      "id": "33a1f23cdec63f1df47594a51118afee37407fb5d9295ba1875e8b44100b753e",
+      "source": "BigThink",
+      "title": "Treating rare diseases is a funding problem, not a science problem",
+      "url": "https://bigthink.com/sponsored/treating-rare-diseases-is-a-funding-problem-not-a-science-problem/",
+      "published": "2026-12-08T14:00:00+00:00"
+    },
+    {
+      "id": "935d03208f4c72fc09085e11c6fa7d8c36d490348130c4a97a1a9a8207a73522",
+      "source": "Tiny Buddha",
+      "title": "When You Miss Someone Who Is Still in Your Life",
+      "url": "https://tinybuddha.com/blog/when-you-miss-someone-who-is-still-in-your-life/",
+      "published": "2026-12-08T13:49:56+00:00"
+    },
+    {
+      "id": "83c84e0ab27a45bc8bee1160819e1346da77db8b18943dd0f734a41266eceae5",
+      "source": "New Scientist",
+      "title": "UK social media ban may force tech companies to drop infinite scrolling",
+      "url": "https://www.newscientist.com/article/2603084-uk-social-media-ban-may-force-tech-companies-to-drop-infinite-scrolling/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
+      "published": "2026-12-08T13:14:14+00:00"
+    },
+    {
+      "id": "cd0a9c755acc142f5a48180b0ea1b2958f527c273b05ea0182585816a5a8d432",
+      "source": "Nautilus",
+      "title": "Researchers Crack the Code of a Brass Padlock from 400-Year-Old Shipwreck",
+      "url": "https://nautil.us/researchers-crack-the-code-of-a-brass-padlock-from-400-year-old-shipwreck-1287433/",
+      "published": "2026-12-08T13:00:00+00:00"
+    },
+    {
+      "id": "a1167c20c6a946cace74ef5fb8ea22a886b767541994d3be7e1bf6d505d9a25f",
+      "source": "Epicurious",
+      "title": "Sheet-Pan Sausage, Greens, and Croutons",
+      "url": "https://www.epicurious.com/recipes/food/views/ba-syn-sheet-pan-sausage-greens-croutons",
+      "published": "2026-12-08T11:00:00+00:00"
+    },
+    {
+      "id": "f0bc5b4e2352af20baa9aab82dc5e335abd069d98252f37a19b5c1a122881a5e",
+      "source": "Bon Appetit",
+      "title": "Sheet-Pan Sausage, Greens, and Croutons",
+      "url": "https://www.bonappetit.com/recipe/sheet-pan-sausage-greens-croutons",
+      "published": "2026-12-08T11:00:00+00:00"
+    },
+    {
+      "id": "34e734a80f702977fcacdc2ec1952067c4e7ea36b6590fa33f590e450aec78e9",
+      "source": "Hacker Noon",
+      "title": "Google Rolls Out Its December 2026 Spam Update, the Fifth This Year",
+      "url": "https://hackernoon.com/google-rolls-out-its-december-2026-spam-update-the-fifth-this-year?source=rss",
+      "published": "2026-12-08T10:51:49+00:00"
+    },
+    {
+      "id": "0a9d458a9b7c7992943325bcad5a1977b0a54cbd649f9994ee70154ea53a308e",
+      "source": "Hacker Noon",
+      "title": "Anthropic (ANT) Stock Is Live: Here's Where to Trade It",
+      "url": "https://hackernoon.com/anthropic-ant-stock-is-live-heres-where-to-trade-it?source=rss",
+      "published": "2026-12-08T10:48:31+00:00"
+    },
+    {
+      "id": "16eb22f77badaeeb542d92c250a1833637ddde7fb237bfde833d965725a1fcd8",
+      "source": "Open Culture",
+      "title": "When Walter Benjamin Expanded His Mind With Opium, Hashish & Mescaline (1927–1935)",
+      "url": "https://www.openculture.com/2026/12/when-walter-benjamin-expanded-his-mind-with-opium-hashish-mescaline-1927-1935.html",
+      "published": "2026-12-08T10:00:29+00:00"
+    },
+    {
+      "id": "c3bd8b906ea16607954215b5fce51d574117f70b9b656ad5d27d9427276bc8b3",
+      "source": "Hopeless Vendetta",
+      "title": "A Question of Judgement",
+      "url": "https://hopeless-maine.co.uk/2026/12/08/a-question-of-judgement/",
+      "published": "2026-12-08T09:05:00+00:00"
+    },
+    {
+      "id": "d2569e9c666c29bc0daa7a6d01138fe0e0253b92ecb433c40ab330e849538be3",
+      "source": "Open Culture",
+      "title": "Watch the First Film Adaptation of Mary Shelley’s Frankenstein (1910): It’s Now Restored by the Library of Congress",
+      "url": "https://www.openculture.com/2026/12/the-first-film-adaptation-of-mary-shelleys-frankenstein-restored.html",
+      "published": "2026-12-08T09:00:17+00:00"
+    },
+    {
+      "id": "c760c936c1ba9cc082dae2f97d37c33bb91501606f544a31868146b24d1f9dde",
+      "source": "The Daily Grail",
+      "title": "News Briefs 08-12-2026",
+      "url": "https://www.dailygrail.com/2026/12/news-briefs-08-12-2026/",
+      "published": "2026-12-08T08:36:20+00:00"
     },
     {
       "id": "7448ef6d5f475bc29bf424994512d95ce492fa49c9e8049a4c926c6bd3caf437",
@@ -80,81 +234,11 @@
       "published": "2026-12-07T23:05:54+00:00"
     },
     {
-      "id": "ed2b7849e4e1d1d72dcd2ae5469b177bc18d272f5da6bb34ac90bf893e7f4e32",
-      "source": "Nautilus",
-      "title": "Did Galileo Secretly Invent a Four-Lens Telescope?",
-      "url": "https://nautil.us/did-galileo-secretly-invent-a-four-lens-telescope-1287427/",
-      "published": "2026-12-07T23:00:00+00:00"
-    },
-    {
       "id": "844d5a02c4c4828b620445567c196ba59af6f2848e7d2547203180b6cc469e06",
       "source": "Dark Readings",
       "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
       "url": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
       "published": "2026-12-07T22:53:21+00:00"
-    },
-    {
-      "id": "6e5bfd246f8d4a049a241181ab6d647d301135a15d299be10099dc12cdc25207",
-      "source": "Hacker Noon",
-      "title": "94% of Enterprises Still Have Vendors Exposed to PHP2Shell One Month After Disclosure",
-      "url": "https://hackernoon.com/94percent-of-enterprises-still-have-vendors-exposed-to-php2shell-one-month-after-disclosure?source=rss",
-      "published": "2026-12-07T22:48:35+00:00"
-    },
-    {
-      "id": "2a53a863649cf7b31bbf70b63ed8ce1d981759dfa58facca87aa7adf2347fcf7",
-      "source": "Hacker Noon",
-      "title": "Kafka Beyond the Basics: Surviving Hot Partitions, Rebalance Storms, and Consumer Lag",
-      "url": "https://hackernoon.com/kafka-beyond-the-basics-surviving-hot-partitions-rebalance-storms-and-consumer-lag?source=rss",
-      "published": "2026-12-07T22:45:27+00:00"
-    },
-    {
-      "id": "c0922a344408869ae367310d16b3fa6a9c5c0db1ba4b82aaee13293d59437a7a",
-      "source": "Ars Technica",
-      "title": "Recovered files expose years of bar exam tampering in Arkansas",
-      "url": "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/",
-      "published": "2026-12-07T22:30:19+00:00"
-    },
-    {
-      "id": "c1cc16fbbec540609b77ddb18c92e8be68bd1fc73624e03c1d97b07fae1ec855",
-      "source": "Nautilus",
-      "title": "Check Out the First Stage of “Alpenglow” as Captured by an iPhone from Space",
-      "url": "https://nautil.us/check-out-the-first-stage-of-alpenglow-as-captured-by-an-iphone-from-space-1287424/",
-      "published": "2026-12-07T22:00:00+00:00"
-    },
-    {
-      "id": "44ee3f238f3fcdfd3382276221aacbbaf0f6487f34230eea2fd55e9160833572",
-      "source": "Atlas Obscura",
-      "title": "East Buxton Lime Kilns in Millers Dale, England",
-      "url": "https://www.atlasobscura.com/places/east-buxton-lime-kilns",
-      "published": "2026-12-07T21:52:00+00:00"
-    },
-    {
-      "id": "4802aabcbfd823e3dea49738602548338123328a7a54843f5faf33c35810fa34",
-      "source": "Atlas Obscura",
-      "title": "Colbar in Singapore, Singapore",
-      "url": "https://www.atlasobscura.com/places/colbar",
-      "published": "2026-12-07T21:52:00+00:00"
-    },
-    {
-      "id": "e925b63703b4e1b072d7b0e87d1539f3e34fe451f60a1d064142f31994887ff2",
-      "source": "Dark Readings",
-      "title": "FBI: Artex Won't Wait for Human-Speed Containment Measures",
-      "url": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
-      "published": "2026-12-07T21:35:47+00:00"
-    },
-    {
-      "id": "0f0bdfd3ce5dd2b33400baadab67b0108d0dc5b39b5d7037cd84687bd769b031",
-      "source": "BigThink",
-      "title": "The top 5 philosophical songs",
-      "url": "https://bigthink.com/mini-philosophy/the-top-5-philosophical-songs/",
-      "published": "2026-12-07T21:23:43+00:00"
-    },
-    {
-      "id": "c8909d10e259c73771869843cf5980fce88f87be5c95cb45ad07ec4d49e9a36e",
-      "source": "Esquire",
-      "title": "I Can’t Believe an Awards-Voting Body Has Finally Returned to Recognizing Taylor Sheridan",
-      "url": "https://www.esquire.com/entertainment/tv/a74632602/taylor-sheridan-golden-globes-michelle-pfeiffer/",
-      "published": "2026-12-07T20:55:21+00:00"
     },
     {
       "id": "c03cd36f519d6dd02bbbf82f776bf004be8f317592a0291f7ebeff5be8a96130",
@@ -164,13 +248,6 @@
       "published": "2026-12-07T20:54:16+00:00"
     },
     {
-      "id": "65de31281ae001099c3448ccac2539889441f1d8eafdc3dfe959ba6935d7f6f2",
-      "source": "New Scientist",
-      "title": "The Roman space telescope has released astounding first images",
-      "url": "https://www.newscientist.com/article/2603044-the-roman-space-telescope-has-released-astounding-first-images/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
-      "published": "2026-12-07T20:51:08+00:00"
-    },
-    {
       "id": "6844d6692041e1df68019abdc6bf72657c7dbfa6c2c3b86638b4fe1a4d05cadc",
       "source": "Unique Things",
       "title": "Here Is My Face, Next to a Lemon Tree!",
@@ -178,25 +255,11 @@
       "published": "2026-12-07T20:12:37+00:00"
     },
     {
-      "id": "8fababc9d6d5a909baa122a2db219a8f415389e58e395cc6c69dbf33f12f99c8",
-      "source": "Esquire",
-      "title": "15 Snubs and Surprises from the 2026 Golden Globes Nominations",
-      "url": "https://www.esquire.com/entertainment/a74630054/golden-globes-nominations-2026-snubs-and-surprises/",
-      "published": "2026-12-07T17:55:27+00:00"
-    },
-    {
-      "id": "5024a7203d448fa1fa8eb719816e13b69b998695197fbd0af51911b164a8ca3e",
-      "source": "The Conversation",
-      "title": "Lung cancer stigma reveals the dangers of blaming people for their illness",
-      "url": "https://theconversation.com/lung-cancer-stigma-reveals-the-dangers-of-blaming-people-for-their-illness-297573",
-      "published": "2026-12-07T16:18:18+00:00"
-    },
-    {
-      "id": "766b3c4091fdf1c6942da0e54279d902d30aa110529d03e7d584dd5956997a10",
-      "source": "The Conversation",
-      "title": "How soon should you eat after exercising? Here’s what a fitness expert wants you to know",
-      "url": "https://theconversation.com/how-soon-should-you-eat-after-exercising-heres-what-a-fitness-expert-wants-you-to-know-297671",
-      "published": "2026-12-07T16:17:40+00:00"
+      "id": "0147f9050cf5c9ab82b047e0d8aa6a5e6734b6317fd4b2a392a99c492bee053b",
+      "source": "V&A - Blog",
+      "title": "Sediment Nodes: a new acquisition on creativity and technology",
+      "url": "https://www.vam.ac.uk/blog/digital/sediment-nodes-a-new-acquisition-on-creativity-and-technology",
+      "published": "2026-12-07T17:18:07+00:00"
     },
     {
       "id": "b43be6396292c5c94c39940dab57ce59ae60f1e2a81841db6d64389484b614a2",
@@ -206,6 +269,20 @@
       "published": "2026-12-07T14:55:42+00:00"
     },
     {
+      "id": "6580f67cf7499d4bea73eb3e477405a002ce0adb5520be22bef3fc88cee604a8",
+      "source": "Strange Horizons",
+      "title": "The Age of Calamities by Senaa Ahmad",
+      "url": "https://strangehorizons.com/wordpress/non-fiction/the-age-of-calamities-by-senaa-ahmad/",
+      "published": "2026-12-07T13:00:34+00:00"
+    },
+    {
+      "id": "9b3b3070d706d0cba599c55d234853c03b8fa106fb3b2b2865c65b3cca194873",
+      "source": "V&A - Blog",
+      "title": "Meet the Designers",
+      "url": "https://www.vam.ac.uk/blog/young/meet-the-designers",
+      "published": "2026-12-07T11:09:28+00:00"
+    },
+    {
       "id": "f97e3295b603e4e3b5ce0d28968196849007ce5c743626c8392268d1041be0ee",
       "source": "Epicurious",
       "title": "Hot Pot for One",
@@ -213,32 +290,11 @@
       "published": "2026-12-07T11:00:00+00:00"
     },
     {
-      "id": "7d47027bd9a202e95fd652b29689054688308802cf63a7d6fd9239f5e01fd0d0",
-      "source": "Bon Appetit",
-      "title": "Hot Pot for One",
-      "url": "https://www.bonappetit.com/recipe/hot-pot-for-one",
-      "published": "2026-12-07T11:00:00+00:00"
-    },
-    {
-      "id": "75311888797fcb449bd01d2017366de53ccc1db2d3907acf844e2822d1450144",
-      "source": "Open Culture",
-      "title": "When a “Reading Plague” Swept Across 18th-Century Europe: The Strange Moral Panic Over Novel-Reading",
-      "url": "https://www.openculture.com/2026/12/when-a-reading-plague-swept-across-18th-century-europe.html",
-      "published": "2026-12-07T10:00:39+00:00"
-    },
-    {
-      "id": "b682ea28116cb9914912140745ab814bbf9bc5c388b88054cb96f416df07ad9b",
-      "source": "Open Culture",
-      "title": "Leo Tolstoy’s Masochistic Diary: I Am Guilty of “Sloth,” “Cowardice” & “Sissiness” (1851)",
-      "url": "https://www.openculture.com/2026/12/leo-tolstoys-masochistic-diary-i-am-guilty-of-sloth-cowardice-sissiness-1851.html",
-      "published": "2026-12-07T09:00:54+00:00"
-    },
-    {
-      "id": "d3fa1fb0bd5a36ec2b705f89cfdce5ccdbb2331dfcae3d663b9c5a9ad5eb1c8d",
-      "source": "BigThink",
-      "title": "Gaia delivers our first accurate, external view of the Milky Way",
-      "url": "https://bigthink.com/starts-with-a-bang/gaia-accurate-external-view-milky-way/",
-      "published": "2026-12-07T07:00:00+00:00"
+      "id": "a7f17cc17d6a5f3ad3466bdc150a7100a882111af5560d25d7dee1b1fd809098",
+      "source": "Strange Horizons",
+      "title": "The Keening Stars",
+      "url": "https://strangehorizons.com/wordpress/poetry/the-keening-stars/",
+      "published": "2026-12-07T06:02:34+00:00"
     },
     {
       "id": "3a9179085a89c8c38c542f306cabfbb601aab3b52fec460e7c574911f25ba00b",
@@ -262,25 +318,11 @@
       "published": "2026-12-06T17:17:33+00:00"
     },
     {
-      "id": "6c9e43779a2ff825398ea135398ea3d906d55a298bec4a294c697dd71b920598",
-      "source": "The Daily Grail",
-      "title": "Sunday Funnies: Huang in There!",
-      "url": "https://www.dailygrail.com/2026/12/sunday-funnies-huang-in-there/",
-      "published": "2026-12-06T16:05:39+00:00"
-    },
-    {
       "id": "c83727a66757affc9a0077c5dc788d86e35a1e24b6d4cd399e10230518aae56e",
       "source": "Wyrd Britain",
       "title": "Dutch Schlitz's Shoes",
       "url": "https://wyrdbritain.blogspot.com/2026/12/dutch-schlitzs-shoes.html",
       "published": "2026-12-06T11:34:13+00:00"
-    },
-    {
-      "id": "b4e8f93cc6dbd1e51e12b5ac8b52c161ece164d5f46c8f35f6486584f20c1c8a",
-      "source": "Epicurious",
-      "title": "3-Ingredient Olive Oil Fudge",
-      "url": "https://www.epicurious.com/recipes/food/views/ba-syn-olive-oil-fudge",
-      "published": "2026-12-06T11:00:00+00:00"
     },
     {
       "id": "b87df515f90bd0bed2166d3440cb17dbea12f75c60ef3f86d98e794197a593ea",
@@ -290,20 +332,6 @@
       "published": "2026-12-04T16:36:32+00:00"
     },
     {
-      "id": "5fb6fbd8ad7266c33b5f74dede307a89524a54c6bb6c28b56bba99b6b18badee",
-      "source": "V&A - Blog",
-      "title": "Call for Papers: V&A Bowie Conference",
-      "url": "https://www.vam.ac.uk/blog/museum-life/call-for-papers-va-bowie-conference",
-      "published": "2026-12-04T16:26:23+00:00"
-    },
-    {
-      "id": "44eca79f72020c9a3cb0e7af04325adfa5690610daf1672f1d6e8ab5d4ce61cd",
-      "source": "Strange Horizons",
-      "title": "It’s Hard to Be an Animal by Robert Isaacs",
-      "url": "https://strangehorizons.com/wordpress/non-fiction/its-hard-to-be-an-animal-by-robert-isaacs/",
-      "published": "2026-12-04T13:00:55+00:00"
-    },
-    {
       "id": "314d457583bea0a8a5a2dd218119bcbf56162ea940a42b6e226db1c431e9a1b7",
       "source": "Khan Academy",
       "title": "Free Winter Coloring Pages for Kids",
@@ -311,25 +339,11 @@
       "published": "2026-12-03T18:00:00+00:00"
     },
     {
-      "id": "0fbd07ca21331a632b15a375642994a6112209d8764c712ccbb99080b8cd0db1",
-      "source": "V&A - Blog",
-      "title": "Starface: a new addition to the Design 1900–Now Gallery",
-      "url": "https://www.vam.ac.uk/blog/museum-life/starface-a-new-addition-to-the-design-1900-now-gallery",
-      "published": "2026-12-03T17:52:30+00:00"
-    },
-    {
       "id": "f52052754ce7fe50ab53a6b057db3041147a51c5ae27c8866fc73da50b205239",
       "source": "Unique Things",
       "title": "Like a chump, I am back on TikTok. And other news.",
       "url": "https://unquietthings.com/like-a-chump-i-am-back-on-tiktok-and-other-news/",
       "published": "2026-12-03T16:54:55+00:00"
-    },
-    {
-      "id": "6c525184d3219bc38b00ff9300edf9b0d5e2f7e559fece3ad5435ec4a288964d",
-      "source": "Tiny Buddha",
-      "title": "What Happened When I Stopped Running from My Pain",
-      "url": "https://tinybuddha.com/blog/what-happened-when-i-stopped-running-from-my-pain/",
-      "published": "2026-12-03T16:38:51+00:00"
     },
     {
       "id": "f338db30dc66a50c3604725313ec926e8af400691cd3cfb1a942e78740d10509",
@@ -344,13 +358,6 @@
       "title": "Smash and Grab Governance",
       "url": "https://ocean-noise.com/2026/12/smash-and-grab-governance/",
       "published": "2026-12-02T21:32:34+00:00"
-    },
-    {
-      "id": "639a69a4bdba1c2b1849e818895212aad4f4256f5fbbf016d81ada110bb2a492",
-      "source": "Strange Horizons",
-      "title": "Villain by Natalie Zina Walschots",
-      "url": "https://strangehorizons.com/wordpress/non-fiction/villain-by-natalie-zina-walschots/",
-      "published": "2026-12-02T13:00:55+00:00"
     },
     {
       "id": "54136b68a394c3d8ddbbe12ae5b3a0812ae4a6464326471e778cb919e7995f2d",
@@ -393,13 +400,6 @@
       "title": "Putting the brakes on BAAJA",
       "url": "https://ocean-noise.com/2026/11/5269/",
       "published": "2026-11-24T18:54:39+00:00"
-    },
-    {
-      "id": "a5e26e5837a0669d8b2870582cfd16485732c8d917e6e063f27204ccf3b6b487",
-      "source": "Hopeless Vendetta",
-      "title": "Men at Work",
-      "url": "https://hopeless-maine.co.uk/2026/11/24/men-at-work/",
-      "published": "2026-11-24T09:00:00+00:00"
     },
     {
       "id": "f759bd24a86811d9c044f407fcaae3ef9a2712e19e031ce6f6c7ea2d170e53d8",
@@ -528,6 +528,13 @@
       "published": "2026-09-01T05:00:53+00:00"
     },
     {
+      "id": "e30827664d218e5fc7b7c2f0237bc4ff68d9c0bd880283d9e576eb4b0ddc27f9",
+      "source": "Museum of Witchcraft & Magic",
+      "title": "NO PARKING AT MUSEUM",
+      "url": "https://museumofwitchcraftandmagic.co.uk/news/no-parking-at-museum/#utm_source=rss&utm_medium=rss",
+      "published": "2026-07-26T10:45:35+00:00"
+    },
+    {
       "id": "f72c358a4360e540f98007f292da0c8cd49ee9546c37b38d9dc6f7088ab79866",
       "source": "Occult Libary - Blog",
       "title": "In Conversation with Benjamin A. Vierling",
@@ -575,6 +582,13 @@
       "title": "Corridor of Life ☀️❄️Solstice Charity Donation 2024❄️☀️",
       "url": "https://folkhorrorrevival.com/2024/12/21/corridor-of-life-%e2%98%80%ef%b8%8f%e2%9d%84%ef%b8%8fsolstice-charity-donation-2024%e2%9d%84%ef%b8%8f%e2%98%80%ef%b8%8f/",
       "published": "2024-12-21T20:40:41+00:00"
+    },
+    {
+      "id": "b036b9d20867b05acaed3bd0ba8c37cbeedda20605c2c3fa4a41f9be87a8e59f",
+      "source": "Museum of Witchcraft & Magic",
+      "title": "Protected: WhiteFeather Hunter",
+      "url": "https://museumofwitchcraftandmagic.co.uk/news/whitefeather/#utm_source=rss&utm_medium=rss",
+      "published": "2022-10-14T12:54:52+00:00"
     },
     {
       "id": "7379228c4ce728f85929655db6b9e6572110065493b4354042400fec0aa4f7af",

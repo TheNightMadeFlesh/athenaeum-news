@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T02:35:22.674228+00:00",
+  "updated": "2026-12-09T16:35:23.698413+00:00",
   "count": 90,
   "articles": [
     {
@@ -7,21 +7,203 @@
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-09T02:35:17.126172+00:00"
+      "published": "2026-12-09T16:35:17.458786+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-09T02:35:17.126168+00:00"
+      "published": "2026-12-09T16:35:17.458773+00:00"
     },
     {
-      "id": "732f73afb5517b0833ffff2f91be5a5d228dc1ade6afacac92e342dc9364d901",
+      "id": "65969006315616916195215680c61a861667e0260b1f2c67d8646e99a9de30b2",
+      "source": "Deadline",
+      "title": "Russell Crowe & Jason Segel To Star In High Seas Adventure Comedy ‘Salty Dogs’",
+      "url": "https://deadline.com/2026/12/russell-crowe-jason-segel-cast-comedy-salty-dogs-1237245385/",
+      "published": "2026-12-09T16:30:00+00:00"
+    },
+    {
+      "id": "2fcd3e979585be483028e12c80b57aca31b40166a329af6fef1b0c2f991b4d77",
+      "source": "BBC News",
+      "title": "Councils warn adding BBC levy to council tax could see non-payment rise",
+      "url": "https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-09T16:21:59+00:00"
+    },
+    {
+      "id": "4559c728ead05dee5e264ddef711b8e7077a431393e130d7d78dd58ae4e6c1c2",
+      "source": "Deadline",
+      "title": "‘Birdwatchers’: Production Wraps On CBC’s Canadian Dramedy Starring Brett Dier & Greta Onieogou",
+      "url": "https://deadline.com/2026/12/birdwatchers-production-wraps-cbc-brett-dier-greta-onieogou-1237245561/",
+      "published": "2026-12-09T16:20:44+00:00"
+    },
+    {
+      "id": "43100708d8c3bd41439f296754740027c7d890cd08023c009b9680a51f693f13",
       "source": "The Guardian",
-      "title": "Australia v New Zealand: first men’s Test, day one – live",
-      "url": "https://www.theguardian.com/sport/live/2026/dec/09/australia-v-new-zealand-first-test-day-one-cricket-optus-stadium-perth-live-updates",
-      "published": "2026-12-09T02:21:25+00:00"
+      "title": "‘It’s not special any more!’ Is Strictly’s Craig Revel Horwood right to be so stingy with his 10s?",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/09/strictly-come-dancing-craig-revel-horwood-ten-scores",
+      "published": "2026-12-09T16:20:31+00:00"
+    },
+    {
+      "id": "917d53fb74f4d76c3a6674ba1a361bd40fc7f1b239837e5debe69009c4c5b86d",
+      "source": "BBC News",
+      "title": "Mother of Henry Nowak's killer refused bail",
+      "url": "https://www.bbc.co.uk/news/articles/ck7v299nvee0o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-09T16:15:15+00:00"
+    },
+    {
+      "id": "c34d37efce2aa00c7dff4ff6664760b456b4b0afb5541c70f12632c305e6d599",
+      "source": "The Guardian",
+      "title": "You’ve been sleighed! The RSC’s merry Three Musketeers goes all in for glam rock",
+      "url": "https://www.theguardian.com/stage/2026/dec/09/the-three-musketeers-review-royal-shakespeare-theatre-stratford-upon-avon-told-by-an-idiot",
+      "published": "2026-12-09T16:08:39+00:00"
+    },
+    {
+      "id": "6e7a24167570d0dc659b4f5772a70587944533c95da597d975c760607ab6cbfc",
+      "source": "New Scientist",
+      "title": "Early humans may have feasted on elephants 2.6 million years ago",
+      "url": "https://www.newscientist.com/article/2603075-ancient-hominins-may-have-been-feasting-on-elephants-2-6-million-years-ago/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
+      "published": "2026-12-09T16:00:00+00:00"
+    },
+    {
+      "id": "861cf9d32fd279233cdd9f3e7d69ef4ad8b0ff6065d3b18148369fe3c513b9ec",
+      "source": "Tiny Buddha",
+      "title": "Why I Stayed in a Relationship That Made Me Miserable",
+      "url": "https://tinybuddha.com/blog/why-i-stayed-in-a-relationship-that-made-me-miserable/",
+      "published": "2026-12-09T15:48:42+00:00"
+    },
+    {
+      "id": "48157a1323c17d64c99ff61a502f8410ad716945a4bb9169f5c78c664a556b86",
+      "source": "The Conversation",
+      "title": "Offloading memories into technology can delete them from your brain: why this might help with your to-do list",
+      "url": "https://theconversation.com/offloading-memories-into-technology-can-delete-them-from-your-brain-why-this-might-help-with-your-to-do-list-297258",
+      "published": "2026-12-09T15:45:29+00:00"
+    },
+    {
+      "id": "fe2405863c50d2a53ce51ab6db006c1556e63e23fb36029a40561ecc0994619a",
+      "source": "Dark Readings",
+      "title": "Linux Bug Enables Sandbox Escape in Claude Cowork",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
+      "published": "2026-12-09T15:41:45+00:00"
+    },
+    {
+      "id": "2e78f1cd3874b0b496bc2a4ec56d41a4564e56694238de4399aa1cc477c3b64f",
+      "source": "BigThink",
+      "title": "How music rewires your brain — and potentially helps it heal",
+      "url": "https://bigthink.com/books/how-music-rewires-your-brain/",
+      "published": "2026-12-09T15:30:00+00:00"
+    },
+    {
+      "id": "d8aa2dbaafb508de78111cea17963cd0f3df3f0405e0a3faf10d9dd80f90ed87",
+      "source": "New Scientist",
+      "title": "Birds that sing before dawn tend to be more promiscuous",
+      "url": "https://www.newscientist.com/article/2603502-birds-that-sing-before-dawn-tend-to-be-more-promiscuous/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
+      "published": "2026-12-09T15:26:41+00:00"
+    },
+    {
+      "id": "e90aa0984f498748e45cde51f8fbd46b67904bea99b0f15411c9e180c8b9a412",
+      "source": "Ars Technica",
+      "title": "Chiding EPA, scientists say it’s clear climate change impacts health",
+      "url": "https://arstechnica.com/science/2026/12/chiding-epa-scientists-say-its-clear-climate-change-impacts-health/",
+      "published": "2026-12-09T15:13:00+00:00"
+    },
+    {
+      "id": "5860a087cb48a1041d8360386dc719096e4a585381106ba3cbb7d6653130009b",
+      "source": "The Conversation",
+      "title": "Jane Austen’s Christmas celebrations included tongue-filled mince pies, dangerous games and endless visitors",
+      "url": "https://theconversation.com/jane-austens-christmas-celebrations-included-tongue-filled-mince-pies-dangerous-games-and-endless-visitors-298051",
+      "published": "2026-12-09T15:10:18+00:00"
+    },
+    {
+      "id": "40d0cf0043fc36ea7e13d6b93e2ee94af794c381ecfab188631f4be029bc54f3",
+      "source": "Nautilus",
+      "title": "“Puffy” Moons and Flaring Planets: Strange Things are Afoot in the Orion Nebula",
+      "url": "https://nautil.us/puffy-moons-and-flaring-planets-strange-things-are-afoot-in-the-orion-nebula-1287481/",
+      "published": "2026-12-09T15:00:00+00:00"
+    },
+    {
+      "id": "bf0c639434eb33b400c0a3e9bf6fb3d8f2e9b7015120144630577ab70b063269",
+      "source": "Atlas Obscura",
+      "title": "Twin Champa Towers (Tháp Đôi) in Quy Nhon, Vietnam",
+      "url": "https://www.atlasobscura.com/places/twin-champa-towers-thap-doi",
+      "published": "2026-12-09T15:00:00+00:00"
+    },
+    {
+      "id": "5c280a03d140e54c096df655bf4fc136d723dfcd4e011aa71758d926fe2a2e98",
+      "source": "Ars Technica",
+      "title": "A soldier made $400,000 betting on Maduro raid. Now he’s going on trial.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/soldier-who-made-400k-betting-on-the-maduro-raid-is-going-on-trial/",
+      "published": "2026-12-09T14:58:49+00:00"
+    },
+    {
+      "id": "90a69aebd54bcabcc5d8d25cc3ce8ea3d3bdfab842e5f7d0324bfcf25b7c3287",
+      "source": "Esquire",
+      "title": "Exclusive: Post Malone Is Finally Dropping into <i><em>Fortnite</em></i>",
+      "url": "https://www.esquire.com/entertainment/music/a74630286/post-malone-fortnite/",
+      "published": "2026-12-09T14:00:00+00:00"
+    },
+    {
+      "id": "01dac38b6aa78fc49c2d5b41332d5d5fa8b655cea5b08ac26a657f327583985b",
+      "source": "The Daily Grail",
+      "title": "News Briefs 09-12-2026",
+      "url": "https://www.dailygrail.com/2026/12/news-briefs-09-12-2026/",
+      "published": "2026-12-09T13:28:04+00:00"
+    },
+    {
+      "id": "e6776e543956f6597b9e10eb5ae62ea95b4d93afc71c77635ccae0981ed9bebc",
+      "source": "Nautilus",
+      "title": "Volcanism Occurs Deeper in the Ocean Than We Thought Possible",
+      "url": "https://nautil.us/volcanism-occurs-deeper-in-the-ocean-than-we-thought-possible-1287489/",
+      "published": "2026-12-09T13:00:00+00:00"
+    },
+    {
+      "id": "4b5af7503385303f3db072637667e9a11cb99ebf7f6d8c321f92199317d69b6b",
+      "source": "Bon Appetit",
+      "title": "Happy Birthday to the BA Bake Club!",
+      "url": "https://www.bonappetit.com/story/bake-club-second-anniversary",
+      "published": "2026-12-09T12:00:00+00:00"
+    },
+    {
+      "id": "050ed9e87f554d71b9d9770927c428dd305e16c4417377330c474f36138854de",
+      "source": "Bon Appetit",
+      "title": "This Year's Biggest Food Trend Is Watching a Stranger Eat Alone",
+      "url": "https://www.bonappetit.com/story/asian-cozy-content-food-trend",
+      "published": "2026-12-09T12:00:00+00:00"
+    },
+    {
+      "id": "87bbfab41daf5faf5e0c94ed6e1eb25c3e6f4f854d61e61ddbfa2770fe9cec4f",
+      "source": "Hacker Noon",
+      "title": "7 Git Mistakes Beginners Make (and How to Fix Each One in Two Minutes)",
+      "url": "https://hackernoon.com/7-git-mistakes-beginners-make-and-how-to-fix-each-one-in-two-minutes?source=rss",
+      "published": "2026-12-09T10:58:24+00:00"
+    },
+    {
+      "id": "abfa957854eb9d334dfaeab72bfb2e3fa41cf8d5459b85064b472b0afb6cf5e5",
+      "source": "Hacker Noon",
+      "title": "Who Governs Autonomous AI When a Human Is Asleep?",
+      "url": "https://hackernoon.com/who-governs-autonomous-ai-when-a-human-is-asleep?source=rss",
+      "published": "2026-12-09T10:31:01+00:00"
+    },
+    {
+      "id": "f3bcc41e2d4e3de2a6fe8394f1498a291814700fe6bd3fd7b87df7d5654d44ab",
+      "source": "Open Culture",
+      "title": "Bill Murray Reads Walt Whitman, Hemingway & Other Writers at the Acropolis in Athens",
+      "url": "https://www.openculture.com/2026/12/bill-murray-reads-walt-whitman-hemingway-other-writers-at-the-acropolis-in-athens.html",
+      "published": "2026-12-09T10:00:22+00:00"
+    },
+    {
+      "id": "840fdf7ac1bf609e110cffaa0163f1358d3d2a6fab145d0514bfe3b8a756c43f",
+      "source": "Open Culture",
+      "title": "Watch the Completely Unsafe, Vertigo-Inducing Footage of Workers Building New York’s Iconic Skyscrapers",
+      "url": "https://www.openculture.com/2026/12/completely-unsafe-vertigo-inducing-footage-of-workers-building-new-yorks-iconic-skyscrapers.html",
+      "published": "2026-12-09T09:00:42+00:00"
+    },
+    {
+      "id": "279240c51d68f1e46c34ff03a73b3e68380dabc402332aa43ec4d1e2d2d2489c",
+      "source": "BigThink",
+      "title": "5 science lessons and future hopes from Roman’s first images",
+      "url": "https://bigthink.com/starts-with-a-bang/5-science-lessons-future-hopes-roman-images/",
+      "published": "2026-12-09T07:00:00+00:00"
     },
     {
       "id": "20f50174401aada84cafdc65e3061a56ec874ba65f670c2fb01c430a4d7a58f3",
@@ -31,95 +213,11 @@
       "published": "2026-12-09T02:08:59+00:00"
     },
     {
-      "id": "b2e836060b2d3534a6a43bcfa72a4bbf0fab411ad06d32d6feb4ba7e53680753",
-      "source": "BBC News",
-      "title": "'It took over my brain': The hidden impact of neighbour noise",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y5y1y70wko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-09T02:08:18+00:00"
-    },
-    {
-      "id": "df6ebe13072f3d78a443a4451e0f766735b29c95fbe3ed244cb126d4c19db233",
-      "source": "BBC News",
-      "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
-      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-09T01:52:49+00:00"
-    },
-    {
-      "id": "7aeb31ec2589d02e47cca9ae8cc658d629a3fa8aa37f07e4e340938fd8885f11",
-      "source": "Deadline",
-      "title": "‘You Can See Everything’s Nathan Fielder Named Time’s 2026 Entertainer Of The Year",
-      "url": "https://deadline.com/2026/12/nathan-fielder-time-entertainer-of-the-year-2026-1237245049/",
-      "published": "2026-12-09T01:48:40+00:00"
-    },
-    {
-      "id": "bc78e56f2dc877484c994ba09d68ee2eca97fa9f8162d9f3caefb725e15a6b08",
-      "source": "Deadline",
-      "title": "V And Soledad O’Brien Join Oscar Contender ‘Comparsa’ As Executive Producers",
-      "url": "https://deadline.com/2026/12/comparsa-executive-producers-v-soledad-obrien-rose-arce-1237244973/",
-      "published": "2026-12-09T00:57:58+00:00"
-    },
-    {
-      "id": "415450d0837e7781eeceb31224c88b77649f6d2a6e11d504b61ec5e5120875ed",
-      "source": "The Guardian",
-      "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
-      "url": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
-      "published": "2026-12-09T00:37:21+00:00"
-    },
-    {
-      "id": "4387293b9473d02acc9029e518ec2e047847accb14c9733e303b2be1ab93b316",
-      "source": "Nautilus",
-      "title": "Physicist “Squeeze” Largest Object Yet Into a Quantum State",
-      "url": "https://nautil.us/physicist-squeeze-largest-object-yet-into-a-quantum-state-1287475/",
-      "published": "2026-12-08T23:30:00+00:00"
-    },
-    {
-      "id": "ca0eafd2e08868a82eceecb53c85912202fd403848566acbdc7522cd13b55b4c",
-      "source": "Ars Technica",
-      "title": "Man lands in ICU after eating bear meat salad riddled with sinister worms",
-      "url": "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/",
-      "published": "2026-12-08T23:27:28+00:00"
-    },
-    {
-      "id": "176f8f92eb0bc63c386fd35661616cc34017d41e02bdcc6897487dad91c1feb4",
-      "source": "Ars Technica",
-      "title": "Outlook classic users will dodge a 2027 forced migration bullet",
-      "url": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/",
-      "published": "2026-12-08T23:09:00+00:00"
-    },
-    {
-      "id": "466f8486f41873cd3eb089ffb1b3023bb9e4d3a943edddf07268a84ccb37bec9",
+      "id": "6f0082e300f13c5107d31c4c1769d657efd87177235e40085ece50c6f431b021",
       "source": "Dark Readings",
-      "title": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
-      "url": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
-      "published": "2026-12-08T22:35:06+00:00"
-    },
-    {
-      "id": "6fcfc7fc8c35b1fddcb96bd296cbb92c6ae4bdf43bc4c519a6383b5056d3323e",
-      "source": "Nautilus",
-      "title": "The Science of Selective Light: How Great Sunglasses Do More Than Darken Your Vision",
-      "url": "https://nautil.us/the-science-of-selective-light-how-great-sunglasses-do-more-than-darken-your-vision-1286995/",
-      "published": "2026-12-08T22:32:11+00:00"
-    },
-    {
-      "id": "b385d0c6a45efdd4a066f4980e0222ccb3328b2a4630d7eeab4eebf957f16dc9",
-      "source": "Bon Appetit",
-      "title": "Dish by Blue Apron Review 2026",
-      "url": "https://www.bonappetit.com/story/dish-by-blue-apron-review",
-      "published": "2026-12-08T21:53:17+00:00"
-    },
-    {
-      "id": "1140079e590bbc830db62c56627d6902cfc6ab053a3438dcecd30460a41f8ea4",
-      "source": "Dark Readings",
-      "title": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
-      "url": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
-      "published": "2026-12-08T21:38:32+00:00"
-    },
-    {
-      "id": "3a447c3be2291d28cafb95aa3d417d2140edc45c209fd72ef1622df98b69ea6e",
-      "source": "Hacker Noon",
-      "title": "78 Blog Posts To Learn About Ico",
-      "url": "https://hackernoon.com/78-blog-posts-to-learn-about-ico?source=rss",
-      "published": "2026-12-08T21:00:45+00:00"
+      "title": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
+      "published": "2026-12-09T02:00:00+00:00"
     },
     {
       "id": "4ebac8c3c760ee5e0a3c06b91382baa13f155f6667185d2e33cc87f4f9c729e8",
@@ -129,46 +227,11 @@
       "published": "2026-12-08T21:00:00+00:00"
     },
     {
-      "id": "96135cb11f4b06b263cdade7d5cddf1e6ab3275755be705414f5dce083b2786e",
-      "source": "Bon Appetit",
-      "title": "The Alta Is the First Keurig Machine We Recommend",
-      "url": "https://www.bonappetit.com/story/keurig-alta-review",
-      "published": "2026-12-08T20:49:24+00:00"
-    },
-    {
-      "id": "533827546a1504d2d64ff0da3e36f4e704b853676055cce1d9cc23388069798d",
-      "source": "Esquire",
-      "title": "Death Finally Caught Up with Frank Miller",
-      "url": "https://www.esquire.com/entertainment/a74642193/frank-miller-dead/",
-      "published": "2026-12-08T19:35:41+00:00"
-    },
-    {
       "id": "071cfa0891d57d5424523e99e61252086732d367139f120fe6abf5d3358de11d",
       "source": "Unique Things",
       "title": "Knit Of The Living Dead",
       "url": "https://unquietthings.com/knit-of-the-living-dead/",
       "published": "2026-12-08T19:02:25+00:00"
-    },
-    {
-      "id": "6b525fcca62b4367aed32c951839ae89740f5578dc8a4237999c1ef520303b17",
-      "source": "New Scientist",
-      "title": "Covid variants like perijove emerge in people with persistent infections",
-      "url": "https://www.newscientist.com/article/2603239-covid-variants-like-perijove-emerge-in-people-with-persistent-infections/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
-      "published": "2026-12-08T19:00:00+00:00"
-    },
-    {
-      "id": "40da4669e0cb96cd507551deaeb0004d35b857118bff1c147b9aa54bcb007ec0",
-      "source": "Atlas Obscura",
-      "title": "Giant Novelty Adirondack Chairs in Bar Harbor, Maine",
-      "url": "https://www.atlasobscura.com/places/giant-novelty-adirondack-chairs-of-bar-harbor",
-      "published": "2026-12-08T19:00:00+00:00"
-    },
-    {
-      "id": "241921e2fd07b04f2e11df4cd97c57cebd39fedb826fae201af6fc4aa3f45fc8",
-      "source": "Hacker Noon",
-      "title": "Risk disclosure belongs on the screen, not in the small print",
-      "url": "https://hackernoon.com/risk-disclosure-belongs-on-the-screen-not-in-the-small-print?source=rss",
-      "published": "2026-12-08T18:53:43+00:00"
     },
     {
       "id": "95bfad2a745152846c72bd87bdc327dbdce8d0d1994f7edecb552d8337a92a9e",
@@ -178,46 +241,11 @@
       "published": "2026-12-08T18:20:39+00:00"
     },
     {
-      "id": "be6658b54dc528461641ec64780d91aad11e376e6941c2e5f24341c9982d47e6",
-      "source": "New Scientist",
-      "title": "Artificial hibernation could ‘reboot’ the brain to prevent epilepsy",
-      "url": "https://www.newscientist.com/article/2603288-artificial-hibernation-could-reboot-the-brain-to-prevent-epilepsy/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
-      "published": "2026-12-08T18:00:00+00:00"
-    },
-    {
       "id": "34fcc72a46f276cbbdca037b825266fee43db4b2433b17ac9efc6db1e51b3277",
       "source": "The Wild Hunt",
       "title": "Editorial:  How Would Cissie Graham Lynch Defend Religious Freedom for Wiccans and Witches? The Senate Should Ask.",
       "url": "https://wildhunt.org/2026/12/editorial-how-would-cissie-graham-lynch-defend-religious-freedom-for-wiccans-and-witches-the-senate-should-ask.html?utm_source=rss&utm_medium=rss&utm_campaign=editorial-how-would-cissie-graham-lynch-defend-religious-freedom-for-wiccans-and-witches-the-senate-should-ask",
       "published": "2026-12-08T17:22:32+00:00"
-    },
-    {
-      "id": "867927c438620a3f51a210c5f2559162f15c3f640cd867e60c5c2e9375dbe2b5",
-      "source": "The Conversation",
-      "title": "Four injuries avid pickleball players should watch out for",
-      "url": "https://theconversation.com/four-injuries-avid-pickleball-players-should-watch-out-for-297715",
-      "published": "2026-12-08T16:55:23+00:00"
-    },
-    {
-      "id": "a38c6da2977ce5ca6c3c8501da0b15463270da614bfcf5aa14a9a1e9e81aaf0d",
-      "source": "The Conversation",
-      "title": "Recent arrests suggest far-right terrorism may be on the rise in Northern Ireland",
-      "url": "https://theconversation.com/recent-arrests-suggest-far-right-terrorism-may-be-on-the-rise-in-northern-ireland-298314",
-      "published": "2026-12-08T16:54:44+00:00"
-    },
-    {
-      "id": "cb32d4fb043b5829c2f24185645354e66aadb73af39ed54a3cc4022306bf384e",
-      "source": "BigThink",
-      "title": "5 books that offer a window into modern China — without the cliches",
-      "url": "https://bigthink.com/books/5-books-on-china/",
-      "published": "2026-12-08T15:30:00+00:00"
-    },
-    {
-      "id": "33a1f23cdec63f1df47594a51118afee37407fb5d9295ba1875e8b44100b753e",
-      "source": "BigThink",
-      "title": "Treating rare diseases is a funding problem, not a science problem",
-      "url": "https://bigthink.com/sponsored/treating-rare-diseases-is-a-funding-problem-not-a-science-problem/",
-      "published": "2026-12-08T14:00:00+00:00"
     },
     {
       "id": "935d03208f4c72fc09085e11c6fa7d8c36d490348130c4a97a1a9a8207a73522",
@@ -234,25 +262,11 @@
       "published": "2026-12-08T11:00:00+00:00"
     },
     {
-      "id": "16eb22f77badaeeb542d92c250a1833637ddde7fb237bfde833d965725a1fcd8",
-      "source": "Open Culture",
-      "title": "When Walter Benjamin Expanded His Mind With Opium, Hashish & Mescaline (1927–1935)",
-      "url": "https://www.openculture.com/2026/12/when-walter-benjamin-expanded-his-mind-with-opium-hashish-mescaline-1927-1935.html",
-      "published": "2026-12-08T10:00:29+00:00"
-    },
-    {
       "id": "c3bd8b906ea16607954215b5fce51d574117f70b9b656ad5d27d9427276bc8b3",
       "source": "Hopeless Vendetta",
       "title": "A Question of Judgement",
       "url": "https://hopeless-maine.co.uk/2026/12/08/a-question-of-judgement/",
       "published": "2026-12-08T09:05:00+00:00"
-    },
-    {
-      "id": "d2569e9c666c29bc0daa7a6d01138fe0e0253b92ecb433c40ab330e849538be3",
-      "source": "Open Culture",
-      "title": "Watch the First Film Adaptation of Mary Shelley’s Frankenstein (1910): It’s Now Restored by the Library of Congress",
-      "url": "https://www.openculture.com/2026/12/the-first-film-adaptation-of-mary-shelleys-frankenstein-restored.html",
-      "published": "2026-12-08T09:00:17+00:00"
     },
     {
       "id": "c760c936c1ba9cc082dae2f97d37c33bb91501606f544a31868146b24d1f9dde",
@@ -283,13 +297,6 @@
       "published": "2026-12-07T17:18:07+00:00"
     },
     {
-      "id": "b43be6396292c5c94c39940dab57ce59ae60f1e2a81841db6d64389484b614a2",
-      "source": "Tiny Buddha",
-      "title": "How Awe Can Help Us Unlock Deeply Buried Emotions",
-      "url": "https://tinybuddha.com/blog/how-awe-can-help-us-unlock-deeply-buried-emotions/",
-      "published": "2026-12-07T14:55:42+00:00"
-    },
-    {
       "id": "6580f67cf7499d4bea73eb3e477405a002ce0adb5520be22bef3fc88cee604a8",
       "source": "Strange Horizons",
       "title": "The Age of Calamities by Senaa Ahmad",
@@ -316,13 +323,6 @@
       "title": "The Keening Stars",
       "url": "https://strangehorizons.com/wordpress/poetry/the-keening-stars/",
       "published": "2026-12-07T06:02:34+00:00"
-    },
-    {
-      "id": "3a9179085a89c8c38c542f306cabfbb601aab3b52fec460e7c574911f25ba00b",
-      "source": "The Daily Grail",
-      "title": "News Briefs 07-12-2026",
-      "url": "https://www.dailygrail.com/2026/12/news-briefs-07-12-2026/",
-      "published": "2026-12-07T05:43:37+00:00"
     },
     {
       "id": "d25b31c30aa93854ee53708b00f5f668a491e7cb89e576a7ea399b28d2f0da54",

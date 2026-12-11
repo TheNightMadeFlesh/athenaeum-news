@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T00:06:07.851200+00:00",
+  "updated": "2026-12-11T14:59:29.904933+00:00",
   "count": 90,
   "articles": [
     {
@@ -7,56 +7,168 @@
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-11T00:06:00.672207+00:00"
+      "published": "2026-12-11T14:59:24.170409+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-11T00:06:00.672204+00:00"
+      "published": "2026-12-11T14:59:24.170406+00:00"
     },
     {
-      "id": "a17d3310256ec73a814a2b3dfbaafe666affb64707fbfc4374ad01ba2641654d",
+      "id": "8e6f22dc0d238e262f11bfc540521ce3532ed1d131551dcc94b3e6e3762b6c1d",
       "source": "BBC News",
-      "title": "Could Fury-AJ superfight signal new era for boxing?",
-      "url": "https://www.bbc.co.uk/sport/boxing/articles/cw62p18q0mzjo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-11T00:00:15+00:00"
+      "title": "Fury v Joshua superfight sees atmosphere build in Cardiff as crowds arrive",
+      "url": "https://www.bbc.co.uk/news/articles/cv5y1xy407x5o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T14:54:20+00:00"
     },
     {
-      "id": "95cd1cee75745d9459bea94d71150a911e7ba97b05180f1834d970424e94fa2f",
-      "source": "Deadline",
-      "title": "‘Tenzing’: Read The Screenplay That Reframes The Historic First Ascent Of Mount Everest",
-      "url": "https://deadline.com/2026/12/tenzing-script-luke-davies-read-the-screenplay-1237247006/",
-      "published": "2026-12-11T00:00:00+00:00"
+      "id": "725f43475673a285c2a6e98b9d240262ed6e9a8c4c9d0c95ef9dcdf5137b8308",
+      "source": "The Guardian",
+      "title": "Hargreaves Lansdown may face class action over cyber-attack; markets hit by AI and rate rise fears – business live",
+      "url": "https://www.theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates",
+      "published": "2026-12-11T14:52:04+00:00"
     },
     {
-      "id": "4a51cf1f5951f920df2160ffbb9e4398f7ecbcf59fefea6a987dd7b26bcb15ba",
+      "id": "2710b95a935c4f73029cf5749da04547e68a8260bc9d6dbc68a24f74f5de0c5f",
       "source": "BBC News",
-      "title": "San Siro day out turns into nightmare, but Sunderland 'still growing'",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cxr5gjzg5jp6o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10T23:55:41+00:00"
+      "title": "Man Utd 'on a race to believe' - Pochettino",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmly797zdpy9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T14:49:35+00:00"
     },
     {
-      "id": "43ec023b2a6ce9621024573f755fef33a3011c4fb1c2de85f206f7ce51e46166",
+      "id": "c16a751ed449cb2d29625aa6b3b418a498425be77bda9378d2a528b78c372f8a",
+      "source": "The Guardian",
+      "title": "Coventry compiling Manchester United delay dossier; Women’s World Cup draw: football news – live",
+      "url": "https://www.theguardian.com/football/live/2026/dec/11/womens-world-cup-draw-premier-league-latest-and-more-football-news-live",
+      "published": "2026-12-11T14:48:39+00:00"
+    },
+    {
+      "id": "50a997814cafac9886326fe35be40eff206f1673be8bc655c36b3209a3d7a32f",
+      "source": "Bon Appetit",
+      "title": "Everything You Need to Get Into Bread Baking From One of the Internet’s Foremost Breadheads",
+      "url": "https://www.bonappetit.com/story/breaducation-baking-tools",
+      "published": "2026-12-11T14:37:00+00:00"
+    },
+    {
+      "id": "686965362f4fd790a06f493e4a67c5a9d72e524ed8e6b2fa818118cbea9a3db4",
       "source": "Deadline",
-      "title": "Robert Pattinson Found Out About James Bond Casting “20 Minutes” Before It Was Announced: “Oh Ok, It’s Happening”",
-      "url": "https://deadline.com/2026/12/robert-pattinson-james-bond-casting-20-minutes-before-announced-1237247389/",
-      "published": "2026-12-10T23:52:40+00:00"
+      "title": "BBC Chart Show Refuses To Play “Tasteless” AI Song Protesting Against “Netflix Tax”",
+      "url": "https://deadline.com/2026/12/bbc-chart-show-refuses-to-play-touched-by-the-bbc-1237248102/",
+      "published": "2026-12-11T14:07:38+00:00"
     },
     {
-      "id": "abcca09d19ff02100962531b00bed5e27f107d5b8adff59616bfa1e1877629fb",
-      "source": "The Guardian",
-      "title": "House passes war powers act directing Trump to withdraw US forces from Iran conflict – US politics live",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
-      "published": "2026-12-10T23:46:50+00:00"
+      "id": "a0c05653f23c19c9c6a37df15348057e2b941f13d15e4a9b0d6dd915f1d193c9",
+      "source": "Deadline",
+      "title": "Netflix Sets ‘Malbaie’ As First French-Canadian Scripted Series",
+      "url": "https://deadline.com/2026/12/netflix-malbaie-first-french-canadian-scripted-series-1237246595/",
+      "published": "2026-12-11T14:00:00+00:00"
     },
     {
-      "id": "a1a9f6e0417cfd1be90e89a1f8caa3370d039004dda5fe4584dbb106cc506d4c",
-      "source": "The Guardian",
-      "title": "Boxing robots and Putin phones it in: photos of the day – Thursday",
-      "url": "https://www.theguardian.com/news/gallery/2026/dec/10/photos-of-the-day-thursday",
-      "published": "2026-12-10T23:05:20+00:00"
+      "id": "4d90c5641de0eab464753aa8f5edc3506bc01508d82bfe0f6177ba697b1a5ee9",
+      "source": "Ars Technica",
+      "title": "Rocket Report: Starlink no longer relies on Falcon 9; Super Heavy heads to KSC",
+      "url": "https://arstechnica.com/space/2026/12/rocket-report-super-heavy-on-the-way-to-florida-lockheed-to-test-kill-vehicle/",
+      "published": "2026-12-11T13:34:23+00:00"
+    },
+    {
+      "id": "d0e1a10e92420baac428507ebf4102fbabbfb4c4f014332c4892482cb0749de6",
+      "source": "Nautilus",
+      "title": "Here’s What Solar Wind Sounds Like",
+      "url": "https://nautil.us/heres-what-solar-wind-sounds-like-1287547/",
+      "published": "2026-12-11T13:00:00+00:00"
+    },
+    {
+      "id": "6bacf97254bfe6e142648a55a3c5ab6dd4a506229dcbc21937a67b5c2fc9c66c",
+      "source": "The Conversation",
+      "title": "Christmas ads: in an AI age, big brands are promoting the human touch to signal authenticity",
+      "url": "https://theconversation.com/christmas-ads-in-an-ai-age-big-brands-are-promoting-the-human-touch-to-signal-authenticity-298071",
+      "published": "2026-12-11T12:48:14+00:00"
+    },
+    {
+      "id": "345eb1ea37b0f6108cdbd6ec237735add4195d0d6425afccadabfe2b9c2912c3",
+      "source": "The Conversation",
+      "title": "American investigative journalist Bob Woodward unveils his secret sources in new book",
+      "url": "https://theconversation.com/american-investigative-journalist-bob-woodward-unveils-his-secret-sources-in-new-book-298296",
+      "published": "2026-12-11T12:02:15+00:00"
+    },
+    {
+      "id": "d688f9a1f84ecee914d35b600148d436cf31f65f32eb4b5421401b52828e5397",
+      "source": "Esquire",
+      "title": "What I’ve Learned: Brandon Flowers",
+      "url": "https://www.esquire.com/entertainment/music/a74663306/brandon-flowers-what-ive-learned/",
+      "published": "2026-12-11T12:00:00+00:00"
+    },
+    {
+      "id": "643a723f1d4f3d84d3578a6ff09fa4dfdb4f424e233cbb3d7cc5d137da9fce5d",
+      "source": "Bon Appetit",
+      "title": "The Nine Best Jamaican Patties in New York",
+      "url": "https://www.bonappetit.com/story/best-jamaican-patties-nyc",
+      "published": "2026-12-11T12:00:00+00:00"
+    },
+    {
+      "id": "415b801ce566f9f52399591b6b7bada9db0f81d40a552f227fae49fd6fee68b3",
+      "source": "The Daily Grail",
+      "title": "News Briefs 11-12-2026",
+      "url": "https://www.dailygrail.com/2026/12/news-briefs-11-12-2026/",
+      "published": "2026-12-11T11:22:30+00:00"
+    },
+    {
+      "id": "3087069858687facca5e81425bc0903cb7fa31d07fee63f625ad02b062c7636f",
+      "source": "Ars Technica",
+      "title": "The passport data of world leaders was exposed by flaws in border systems",
+      "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
+      "published": "2026-12-11T11:00:59+00:00"
+    },
+    {
+      "id": "34ba1ba394a4767b65819d73cd1984f18cfb8441f32a1823477866461eb1400d",
+      "source": "Open Culture",
+      "title": "The Most Famous Killing in History: How Julius Caesar Was Actually Assassinated, Re-Created in 3D Animation",
+      "url": "https://www.openculture.com/2026/12/how-julius-caesar-was-actually-assassinated.html",
+      "published": "2026-12-11T09:00:40+00:00"
+    },
+    {
+      "id": "9ba27236b91e337e46d2194b0de9bcb0c4742598a4468317d1780944cd7c52e9",
+      "source": "Hacker Noon",
+      "title": "Five Security Lessons From OpenAI's DNS Sandbox Escape",
+      "url": "https://hackernoon.com/five-security-lessons-from-openais-dns-sandbox-escape?source=rss",
+      "published": "2026-12-11T09:00:02+00:00"
+    },
+    {
+      "id": "7a03a24f58e307eb6d0f30b2627bd5545e6e87fdb2c9ba959eb585d011a49494",
+      "source": "Hacker Noon",
+      "title": "Insignary Launches Clarity RX to Show Which Vulnerable Software Is Running and Exposed",
+      "url": "https://hackernoon.com/insignary-launches-clarity-rx-to-show-which-vulnerable-software-is-running-and-exposed?source=rss",
+      "published": "2026-12-11T08:30:53+00:00"
+    },
+    {
+      "id": "b8775392ff93e007cac129702124bca0347ce303644a19bd27267e4791fcff5a",
+      "source": "New Scientist",
+      "title": "Dark matter may have finally been detected this year",
+      "url": "https://www.newscientist.com/article/2593996-dark-matter-may-have-finally-been-detected-this-year/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
+      "published": "2026-12-11T07:00:00+00:00"
+    },
+    {
+      "id": "c2d4ad8f5ba9423726c0ee2112bd6943a49ee3b0b12b2fa295783d13a03ea732",
+      "source": "BigThink",
+      "title": "Ask Ethan: Why did you join the US’s scientific brain drain?",
+      "url": "https://bigthink.com/starts-with-a-bang/why-join-us-brain-drain/",
+      "published": "2026-12-11T07:00:00+00:00"
+    },
+    {
+      "id": "b0135a49aeeceed78c801da2b26dc0b8ed238d56a05eb83f855dac2738569bf4",
+      "source": "Strange Horizons",
+      "title": "Star Rider by Doris Piserchia",
+      "url": "https://strangehorizons.com/wordpress/non-fiction/star-rider-by-doris-piserchia/",
+      "published": "2026-12-11T06:02:34+00:00"
+    },
+    {
+      "id": "941c9e03cbdcb9933beaeae2eebe6e6de1c10d6420c112467254975c03bda96e",
+      "source": "New Scientist",
+      "title": "Spectacular Geminid meteor shower will peak in intensity this weekend",
+      "url": "https://www.newscientist.com/article/2603658-spectacular-geminid-meteor-shower-will-peak-in-intensity-this-weekend/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
+      "published": "2026-12-11T06:00:00+00:00"
     },
     {
       "id": "fe9609f7ba45fd1c6d7d91fe00c07b106432929bc75da9a8f535eddb51fab5cf",
@@ -66,13 +178,6 @@
       "published": "2026-12-10T23:05:18+00:00"
     },
     {
-      "id": "8a6c7142a5789fbf131b9b6c07222ddbf70448ab6540cf69e6e1f8ac37b54537",
-      "source": "New Scientist",
-      "title": "Humpback whales use their huge fins as radiators to avoid overheating",
-      "url": "https://www.newscientist.com/article/2603452-humpback-whales-use-their-huge-fins-as-radiators-to-avoid-overheating/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
-      "published": "2026-12-10T23:00:00+00:00"
-    },
-    {
       "id": "580f210413435ccd7c4c889545b03402e7450194eae98ed715cfaf67b50970c3",
       "source": "Nautilus",
       "title": "How Humpback Whale Fins Act Like Radiators",
@@ -80,46 +185,11 @@
       "published": "2026-12-10T23:00:00+00:00"
     },
     {
-      "id": "129e9f649e351220c277ec5e580ddeaf73daa7fb4a0049142d8176fcfa9f2e9a",
-      "source": "Hacker Noon",
-      "title": "How a Bank Connection Powers Everything VANSi Does",
-      "url": "https://hackernoon.com/how-a-bank-connection-powers-everything-vansi-does?source=rss",
-      "published": "2026-12-10T22:54:01+00:00"
-    },
-    {
-      "id": "681c5148919b0e9eaf2c5fc118f26b72a6807a22eab132f9b88594af43b23c79",
-      "source": "Ars Technica",
-      "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
-      "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
-      "published": "2026-12-10T22:31:22+00:00"
-    },
-    {
-      "id": "2fbc42e4d690ca641eb6c6cef2113c87ae9aee95555b41878ae68e97a80c21bb",
-      "source": "Hacker Noon",
-      "title": "Beyond Data Pipelines: What You Need to Know",
-      "url": "https://hackernoon.com/beyond-data-pipelines-what-you-need-to-know?source=rss",
-      "published": "2026-12-10T22:29:01+00:00"
-    },
-    {
       "id": "058f590ad89f31c5eaba3216e422bde8f507e93a66322114dc35128b1c00ba27",
       "source": "Dark Readings",
       "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
       "url": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
       "published": "2026-12-10T21:43:49+00:00"
-    },
-    {
-      "id": "298dab46f33e680a31dd626930a5e8d785e18ee6d8d09c64d1915d776fca09d4",
-      "source": "Ars Technica",
-      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-      "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-      "published": "2026-12-10T21:02:53+00:00"
-    },
-    {
-      "id": "953529b789dad623fe30b1f3073975d6efccb59534f16a725e29ec7386fd569c",
-      "source": "Nautilus",
-      "title": "The Genetic Secrets of the Immortal Jellyfish",
-      "url": "https://nautil.us/the-genetic-secrets-of-the-immortal-jellyfish-1287532/",
-      "published": "2026-12-10T21:00:00+00:00"
     },
     {
       "id": "8b0c5354cec512c8efd0e2cff95f9d2805ab407afe829f1a72538fc9689c2413",
@@ -136,13 +206,6 @@
       "published": "2026-12-10T20:56:20+00:00"
     },
     {
-      "id": "6764ece425354e766e3a58617cc7e7f2feae2821fc602370ba3bed69bfaa0394",
-      "source": "Bon Appetit",
-      "title": "The Best Boning Knife Will Have You Butchering Meat Like a Pro (2027)",
-      "url": "https://www.bonappetit.com/story/best-boning-knife",
-      "published": "2026-12-10T20:51:17+00:00"
-    },
-    {
       "id": "a7217cf8e0bda1d4e8e52657dc4f5176ad224714ac4f464c56ee4a10855996db",
       "source": "Dark Readings",
       "title": "Who Knew DNA Could Secure Data Storage?",
@@ -155,13 +218,6 @@
       "title": "The 10 Best Anime of 2026",
       "url": "https://www.esquire.com/entertainment/tv/a74666776/best-anime-series-2026/",
       "published": "2026-12-10T19:57:34+00:00"
-    },
-    {
-      "id": "295ae01eadaeb21546ea8dc909f48985098c6196166e692dcf41d6e9e8e55d25",
-      "source": "Bon Appetit",
-      "title": "A Food Newsletter Downturn Is Looming",
-      "url": "https://www.bonappetit.com/story/a-food-newsletter-downturn-is-looming",
-      "published": "2026-12-10T19:30:00+00:00"
     },
     {
       "id": "e295f026278d228df8350125867965332c7cd0cb903896ad4d4516ccfd37c658",
@@ -178,20 +234,6 @@
       "published": "2026-12-10T18:39:02+00:00"
     },
     {
-      "id": "4225a0bad4aab0e005dfbb5cdca7342a2ae3523bb9ee2791ee464e5211eb8215",
-      "source": "New Scientist",
-      "title": "The Milky Way might not collide with the Andromeda galaxy, after all",
-      "url": "https://www.newscientist.com/article/2603862-the-milky-way-might-not-collide-with-the-andromeda-galaxy-after-all/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
-      "published": "2026-12-10T18:00:00+00:00"
-    },
-    {
-      "id": "1eba4c1b163fd4c66a62b083a386811a075d6424decb858be4d9dbefe4f08e59",
-      "source": "Esquire",
-      "title": "Thank the Gods! <i><em>A Knight of the Seven Kingdoms </em></i>Season 2’s Trailer Is Here.",
-      "url": "https://www.esquire.com/entertainment/tv/a74665286/a-knight-of-the-seven-kingdoms-season-2-trailer/",
-      "published": "2026-12-10T17:37:55+00:00"
-    },
-    {
       "id": "618124aeb906f9a2becb4afc532ea331f2ea0eedd773ffb5b68bca9daa278858",
       "source": "The Digital Ambler",
       "title": "Gathering on the Way: The Importance of Working in Groups",
@@ -206,39 +248,11 @@
       "published": "2026-12-10T16:04:49+00:00"
     },
     {
-      "id": "0202479ecc169b5b37d99a8d7836f6f622e0bcaa807c626141ec09fc504cc045",
-      "source": "The Conversation",
-      "title": "Nobel laureate Francis Halzen on turning Antarctic ice into a cosmic telescope",
-      "url": "https://theconversation.com/nobel-laureate-francis-halzen-on-turning-antarctic-ice-into-a-cosmic-telescope-298629",
-      "published": "2026-12-10T16:00:39+00:00"
-    },
-    {
-      "id": "00da6903143576afd42e222cf75a194a72307ce233f58e46b41a31da8a11d6c0",
-      "source": "The Conversation",
-      "title": "How long does it take for a tree to become ‘native’? Nature restoration in Devon pushes boundaries",
-      "url": "https://theconversation.com/how-long-does-it-take-for-a-tree-to-become-native-nature-restoration-in-devon-pushes-boundaries-296761",
-      "published": "2026-12-10T15:25:50+00:00"
-    },
-    {
-      "id": "8156f87013317ed2e7e21c2d428e8b744d400a571bd46e94fdc87f6c2e59dd54",
-      "source": "BigThink",
-      "title": "99% of your mind is busy – let the sublime break it open",
-      "url": "https://bigthink.com/series/conversations/robert-greene-sublime/",
-      "published": "2026-12-10T14:00:00+00:00"
-    },
-    {
       "id": "c77f6d50fdda8fc150e013550edf0758dea8fa6257660a9b387234985a60c24a",
       "source": "Open Culture",
       "title": "What Really Happened to the Library of Alexandria? A Historian Sets the Record Straight",
       "url": "https://www.openculture.com/2026/12/what-really-happened-to-the-library-of-alexandria.html",
       "published": "2026-12-10T10:00:21+00:00"
-    },
-    {
-      "id": "e68c3a1347d2925baca6c246f6ca8cc2d66109bea3c00f89665ff97011791ed4",
-      "source": "Open Culture",
-      "title": "Wearable Books: In Medieval Times, They Took Old Manuscripts & Turned Them into Clothes",
-      "url": "https://www.openculture.com/2026/12/wearable-books-in-medieval-times.html",
-      "published": "2026-12-10T09:00:12+00:00"
     },
     {
       "id": "9fa979a53e895e7d35c9a75db2722506bfd0f55471a4f90f486ce0594878f5a0",
@@ -253,13 +267,6 @@
       "title": "Truck Crash Scatters Rare Occult Books Across a California Freeway",
       "url": "https://wildhunt.org/2026/12/truck-crash-scatters-rare-occult-books-across-a-california-freeway.html?utm_source=rss&utm_medium=rss&utm_campaign=truck-crash-scatters-rare-occult-books-across-a-california-freeway",
       "published": "2026-12-10T02:17:31+00:00"
-    },
-    {
-      "id": "2ed799a082453c6b00ec60e9dd86f251157df3e692fcad2ed750f201a265dc64",
-      "source": "The Daily Grail",
-      "title": "News Briefs 10-12-2026",
-      "url": "https://www.dailygrail.com/2026/12/news-briefs-10-12-2026/",
-      "published": "2026-12-09T18:00:00+00:00"
     },
     {
       "id": "861cf9d32fd279233cdd9f3e7d69ef4ad8b0ff6065d3b18148369fe3c513b9ec",
@@ -316,13 +323,6 @@
       "title": "Sediment Nodes: a new acquisition on creativity and technology",
       "url": "https://www.vam.ac.uk/blog/digital/sediment-nodes-a-new-acquisition-on-creativity-and-technology",
       "published": "2026-12-07T17:18:07+00:00"
-    },
-    {
-      "id": "6580f67cf7499d4bea73eb3e477405a002ce0adb5520be22bef3fc88cee604a8",
-      "source": "Strange Horizons",
-      "title": "The Age of Calamities by Senaa Ahmad",
-      "url": "https://strangehorizons.com/wordpress/non-fiction/the-age-of-calamities-by-senaa-ahmad/",
-      "published": "2026-12-07T13:00:34+00:00"
     },
     {
       "id": "9b3b3070d706d0cba599c55d234853c03b8fa106fb3b2b2865c65b3cca194873",

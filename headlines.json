@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T07:42:30.819874+00:00",
+  "updated": "2026-12-13T00:03:34.130420+00:00",
   "count": 90,
   "articles": [
     {
@@ -7,42 +7,126 @@
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-12T07:42:26.451987+00:00"
+      "published": "2026-12-13T00:03:29.727770+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-12T07:42:26.451983+00:00"
+      "published": "2026-12-13T00:03:29.727765+00:00"
     },
     {
-      "id": "d3d12ce9908fa365c220fe84e8161aed6ac4088f18c047817c7251083f63fdc9",
+      "id": "a0594b9169496c889847df0f5720f5d40506c91dd415ed7195dc29d0d3cb9729",
       "source": "BBC News",
-      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-12T07:37:42+00:00"
+      "title": "More glory for Greaves with dominant win over Wade",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/crq5v600x54zo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-12T23:25:19+00:00"
     },
     {
-      "id": "a0f626635a29b0385960ac882710640a427465f1d68f89178fd52181918e2e8d",
+      "id": "19bc1501153085516af1b5a2032711a0ce0e84b14cc0e5a2cd61ab800dae27e0",
       "source": "BBC News",
-      "title": "Busy schedule exposes Liverpool squad - will they act in January?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c3ewvqjdznvyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-12T07:33:23+00:00"
+      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+      "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-12T23:17:00+00:00"
     },
     {
-      "id": "d0cb3738ce41cc44f7af4d21af97ed6cb177410379d29c73b5a5dc24dcdfa848",
+      "id": "df2ac9e656811b1040423eb6bb574dddd1d8fe6c0e623e42944a7df0a4a34fcf",
       "source": "The Guardian",
-      "title": "Australia v New Zealand: first men’s cricket Test, day four – live",
-      "url": "https://www.theguardian.com/sport/live/2026/dec/12/australia-v-new-zealand-first-test-day-four-cricket-optus-stadium-perth-live-updates",
-      "published": "2026-12-12T07:25:26+00:00"
+      "title": "Two dead and three others critical after Epik dance music festival in Sydney",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney",
+      "published": "2026-12-12T22:48:08+00:00"
     },
     {
-      "id": "3889d5e8d12060816456737ca2982de52fb1abce28af3eb9481066b362a09634",
+      "id": "0f07cb96cfd844c29cd23a25428f0caac59e2a492ac8f223d45107a23c849a8e",
+      "source": "The Wild Hunt",
+      "title": "“We are standing with you”: Heathens Against Hate urges Heathens to confront white nationalism after Milwaukee mosque shooting",
+      "url": "https://wildhunt.org/2026/12/we-are-standing-with-you-heathens-against-hate-urges-heathens-to-confront-white-nationalism-after-milwaukee-mosque-shooting.html?utm_source=rss&utm_medium=rss&utm_campaign=we-are-standing-with-you-heathens-against-hate-urges-heathens-to-confront-white-nationalism-after-milwaukee-mosque-shooting",
+      "published": "2026-12-12T22:40:29+00:00"
+    },
+    {
+      "id": "0c07cb5de7ab150712127d07693a95bcfd607f0fdf2b4ad3e7aa77714bbba27a",
       "source": "The Guardian",
-      "title": "15 grand hotels with great winter deals in the UK, France, Spain, Italy and Portugal",
-      "url": "https://www.theguardian.com/travel/ng-interactive/2026/dec/12/grand-hotels-great-winter-deals-uk-france-spain-italy-portugal",
-      "published": "2026-12-12T07:00:31+00:00"
+      "title": "Burnham pledges youth clubs, libraries and green spaces for deprived English towns",
+      "url": "https://www.theguardian.com/politics/2026/dec/12/burnham-pledges-youth-clubs-libraries-and-green-spaces-for-deprived-english-towns",
+      "published": "2026-12-12T22:30:46+00:00"
+    },
+    {
+      "id": "33c20641a522bff0da32b5bf8dd1cd138f7128a9b05d650888b0b2f34eb59b9f",
+      "source": "Deadline",
+      "title": "Rosie O’Donnell Returns To United States After Irish Interlude: “I’m Back And I’m Staying”",
+      "url": "https://deadline.com/2026/12/rosie-odonnell-new-york-ireland-1237248975/",
+      "published": "2026-12-12T21:08:20+00:00"
+    },
+    {
+      "id": "1f75e3eba37c371442646afcea5a998d7127fdd1f74cdacad04c28aff949ac69",
+      "source": "Hacker Noon",
+      "title": "348 Blog Posts To Learn About Non Fungible Tokens",
+      "url": "https://hackernoon.com/348-blog-posts-to-learn-about-non-fungible-tokens?source=rss",
+      "published": "2026-12-12T21:01:29+00:00"
+    },
+    {
+      "id": "45d6940d04707a164dd9d054a1b1f5ec95dc07f4a2c7300792c088d0f594ff27",
+      "source": "Hacker Noon",
+      "title": "By the Time Your CTO Has the Answer, It May Be Too Late",
+      "url": "https://hackernoon.com/by-the-time-your-cto-has-the-answer-it-may-be-too-late?source=rss",
+      "published": "2026-12-12T20:30:02+00:00"
+    },
+    {
+      "id": "af13dc328db620be7a00294c6172cc927b810a607809090be39e444427feda13",
+      "source": "Deadline",
+      "title": "‘Today’ Show Intruder Who Confronted Craig Melvin Pleads Guilty To Hate Crime",
+      "url": "https://deadline.com/2026/12/andrew-truelove-today-show-intruder-craig-melvin-1237248964/",
+      "published": "2026-12-12T19:19:59+00:00"
+    },
+    {
+      "id": "787ca99adf92d88396885f66d2306b4f9ed7f319ac279aeb22cdcb86a5715129",
+      "source": "The Digital Ambler",
+      "title": "Gathering on the Way: Why Groups are Set Up Like That",
+      "url": "https://digitalambler.com/2026/12/12/gathering-on-the-way-why-groups-are-set-up-like-that/",
+      "published": "2026-12-12T16:36:55+00:00"
+    },
+    {
+      "id": "8663b6063a0bd33d7022c9968e7ae0cfd4abcd1ab76474b4c7fce728a6d2634d",
+      "source": "Nautilus",
+      "title": "Inside the New Normal of AI Cyberattacks",
+      "url": "https://nautil.us/inside-the-new-normal-of-ai-cyberattacks-1287570/",
+      "published": "2026-12-12T15:00:00+00:00"
+    },
+    {
+      "id": "b9137e3270fbb45355dd7e5f29c2291b785cee5d3a8b6563cc8930c245337845",
+      "source": "Nautilus",
+      "title": "The Search for Intelligent Aliens Has Yielded Nothing. Is Hostile AI to Blame?",
+      "url": "https://nautil.us/the-search-for-intelligent-aliens-has-yielded-nothing-is-hostile-ai-to-blame-1287559/",
+      "published": "2026-12-12T13:00:00+00:00"
+    },
+    {
+      "id": "b5b044b81491a26eb57126fd5d7c2b12178cbc61040de1a88c86f7aefe629f5e",
+      "source": "Ars Technica",
+      "title": "For sale: Custom space program, ready to launch",
+      "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+      "published": "2026-12-12T12:11:14+00:00"
+    },
+    {
+      "id": "4585ec5ff7b7e2383ec9e7a8750f8d7a01ed33d5877aa353179c86673f38e81f",
+      "source": "Ars Technica",
+      "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
+      "url": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
+      "published": "2026-12-12T11:00:57+00:00"
+    },
+    {
+      "id": "306c210794fffa9a10b24e8d78f5ca32c32672b5c72befad5d7a284319f6768f",
+      "source": "Bon Appetit",
+      "title": "2026 Was the Year of Hot Honey Yet Again",
+      "url": "https://www.bonappetit.com/story/hot-honey-trend-2026",
+      "published": "2026-12-12T10:00:00+00:00"
+    },
+    {
+      "id": "b21b59b246b90d782e72a3ccc5edcdb1b99c7e7e7f1213988a9f9a7034646357",
+      "source": "New Scientist",
+      "title": "PCOS was renamed PMOS in 2026 – and 2 billion people took note",
+      "url": "https://www.newscientist.com/article/2599160-the-pcos-to-pmos-name-change-has-been-a-huge-success/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
+      "published": "2026-12-12T10:00:00+00:00"
     },
     {
       "id": "799822f33483fdef748e85c4cdcd28213a9871a5c7db44260ceb58e978489dd9",
@@ -52,20 +136,6 @@
       "published": "2026-12-12T06:49:27+00:00"
     },
     {
-      "id": "34648805b1fd16c2fcbfde1f13daefb60a539ea4f995e7eef8b0e52f2be2edd3",
-      "source": "Deadline",
-      "title": "Beyond Fest Declares “We’d Rather Fold” Than Spotlight AI-Generated Films: “Creative Theft”",
-      "url": "https://deadline.com/2026/12/beyond-fest-rather-fold-than-spotlight-ai-generated-films-1237248885/",
-      "published": "2026-12-12T03:58:32+00:00"
-    },
-    {
-      "id": "6339ef9e4c9341e4765e8c44f1a7da91ceecfda0572c5d37f7bf40facd4ad0fc",
-      "source": "Deadline",
-      "title": "Breckin Meyer Explains Why Harvey Weinstein Cut His & Ryan Phillippe’s ’54’ On-Screen Kiss: “He Was Mad”",
-      "url": "https://deadline.com/2026/12/breckin-meyer-harvey-weinstein-cut-ryan-phillippe-54-kiss-1237248877/",
-      "published": "2026-12-12T03:29:26+00:00"
-    },
-    {
       "id": "cc309a354c0fbe452daeabceb1ce3308d5d8e00a33a93b108af420fab9bb1956",
       "source": "Bon Appetit",
       "title": "The Best Snacks We Ate In 2026",
@@ -73,39 +143,11 @@
       "published": "2026-12-11T23:39:03+00:00"
     },
     {
-      "id": "94a3276f75e0e756aea7990ca80a81e41c4f502319ad4d2257426840b9290f74",
-      "source": "Nautilus",
-      "title": "Some Deer Tails Glow in the Dark",
-      "url": "https://nautil.us/some-deer-tails-glow-in-the-dark-1287582/",
-      "published": "2026-12-11T23:00:00+00:00"
-    },
-    {
       "id": "bdfc3eb025852695388f15025e24fa67dd6c63d6f4cd8a1ec7acd42d98ecb174",
       "source": "The Wild Hunt",
       "title": "Letter to the Editors: A Statement on the Release of Declaration 127 3.0",
       "url": "https://wildhunt.org/2026/12/letter-to-the-editors-a-statement-on-the-release-of-declaration-127-3-0.html?utm_source=rss&utm_medium=rss&utm_campaign=letter-to-the-editors-a-statement-on-the-release-of-declaration-127-3-0",
       "published": "2026-12-11T22:52:53+00:00"
-    },
-    {
-      "id": "ad5cfe47c0ff4229a2f8ae2e6f278bab0085fb512fae61734930e69804e94b7c",
-      "source": "Ars Technica",
-      "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
-      "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
-      "published": "2026-12-11T22:44:19+00:00"
-    },
-    {
-      "id": "6335e5a055f9f1e167f2b4746528fbf1a486a38613479f953dc179411643d5bd",
-      "source": "Ars Technica",
-      "title": "Discord is ditching Electron for a new Rust-based client",
-      "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
-      "published": "2026-12-11T22:24:07+00:00"
-    },
-    {
-      "id": "0ef3a870518fd05044d890449bf62e85ad47e8b50b7608efdef428a1ee359239",
-      "source": "Hacker Noon",
-      "title": "We Keep Blaming AI for Hallucinating",
-      "url": "https://hackernoon.com/we-keep-blaming-ai-for-hallucinating?source=rss",
-      "published": "2026-12-11T21:46:43+00:00"
     },
     {
       "id": "401447d4e2d5955d62bd7dc3d5b478a0b71d51dee9d306d19a4d7b91805ddced",
@@ -122,17 +164,10 @@
       "published": "2026-12-11T21:13:30+00:00"
     },
     {
-      "id": "3f6a44750429cb1a7b1a031a84f8977ae18be6ce9a7ff63bedf588d9d5f890ad",
-      "source": "Hacker Noon",
-      "title": "105 Blog Posts To Learn About Nft Top Story",
-      "url": "https://hackernoon.com/105-blog-posts-to-learn-about-nft-top-story?source=rss",
-      "published": "2026-12-11T21:00:44+00:00"
-    },
-    {
-      "id": "3e12ce6e77998b21530d7efc0800861331cb8172208503d87954aa4bbcea3f82",
-      "source": "Nautilus",
-      "title": "Spinosaurs Engaged in Fierce Face-Biting Battles",
-      "url": "https://nautil.us/spinosaurs-engaged-in-fierce-face-biting-battles-1287554/",
+      "id": "31adcacd9c090cf755f9211b4bd4d3a3a9ca0d4d1ec80afed39237246e5214f4",
+      "source": "Atlas Obscura",
+      "title": "Puppy Farm (Nông Trại Cún) in Lang Biang - Đà Lạt, Vietnam",
+      "url": "https://www.atlasobscura.com/places/puppy-farm-nong-tr-i-cun",
       "published": "2026-12-11T21:00:00+00:00"
     },
     {
@@ -141,20 +176,6 @@
       "title": "Chu Dang Ya Volcano in Bien Ho, Vietnam",
       "url": "https://www.atlasobscura.com/places/chu-dang-ya-volcano",
       "published": "2026-12-11T21:00:00+00:00"
-    },
-    {
-      "id": "31adcacd9c090cf755f9211b4bd4d3a3a9ca0d4d1ec80afed39237246e5214f4",
-      "source": "Atlas Obscura",
-      "title": "Puppy Farm (Nông Trại Cún) in Lang Biang - Đà Lạt, Vietnam",
-      "url": "https://www.atlasobscura.com/places/puppy-farm-nong-tr-i-cun",
-      "published": "2026-12-11T21:00:00+00:00"
-    },
-    {
-      "id": "cb88fd8e610d36c6e2d0253fd2f642f9e46ffa93dcf2b1becb4ca7dde7c0e0e5",
-      "source": "Bon Appetit",
-      "title": "Nicky Hilton’s Lobster Salad Story Hit a Nerve",
-      "url": "https://www.bonappetit.com/story/let-the-nanny-have-the-lobster-salad",
-      "published": "2026-12-11T19:01:12+00:00"
     },
     {
       "id": "39a082dd1c140134cba83060ff5d97426e35b1b978b7d4bd3d1982c3207e15ef",
@@ -183,13 +204,6 @@
       "title": "An international stabilisation force is about to deploy to Gaza – but it faces some severe challenges",
       "url": "https://theconversation.com/an-international-stabilisation-force-is-about-to-deploy-to-gaza-but-it-faces-some-severe-challenges-298681",
       "published": "2026-12-11T16:57:00+00:00"
-    },
-    {
-      "id": "be5e1702d0983b4428a44b47fa22a76f3a2c24766954804544ad1ac968169c4b",
-      "source": "New Scientist",
-      "title": "Rare mutation in man with exceptional memory boosts recall when engineered into mice",
-      "url": "https://www.newscientist.com/article/2604124-rare-mutation-in-man-with-exceptional-memory-boosts-recall-when-engineered-into-mice/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
-      "published": "2026-12-11T16:53:58+00:00"
     },
     {
       "id": "9683d8e7183fb9a7e5dd39016717e3d8a882732e6e7fb9ccf1806875000faf9d",
@@ -239,13 +253,6 @@
       "title": "Star Rider by Doris Piserchia",
       "url": "https://strangehorizons.com/wordpress/non-fiction/star-rider-by-doris-piserchia/",
       "published": "2026-12-11T06:02:34+00:00"
-    },
-    {
-      "id": "fe9609f7ba45fd1c6d7d91fe00c07b106432929bc75da9a8f535eddb51fab5cf",
-      "source": "The Wild Hunt",
-      "title": "Pagan Community Notes: Week of December 10, 2026",
-      "url": "https://wildhunt.org/2026/12/pagan-community-notes-week-of-december-10-2026.html?utm_source=rss&utm_medium=rss&utm_campaign=pagan-community-notes-week-of-december-10-2026",
-      "published": "2026-12-10T23:05:18+00:00"
     },
     {
       "id": "48b83f5c83961bff913893e95e1df56076f95e2a8266cba6075f80babe6f43b2",
@@ -337,13 +344,6 @@
       "title": "Hot Pot for One",
       "url": "https://www.epicurious.com/recipes/food/views/ba-syn-hot-pot-for-one",
       "published": "2026-12-07T11:00:00+00:00"
-    },
-    {
-      "id": "d25b31c30aa93854ee53708b00f5f668a491e7cb89e576a7ea399b28d2f0da54",
-      "source": "The Digital Ambler",
-      "title": "Check out this talk by Ana about Hermeticism and the Hermetic Synaxis!",
-      "url": "https://digitalambler.com/2026/12/06/check-out-this-talk-by-ana-about-hermeticism-and-the-hermetic-synaxis/",
-      "published": "2026-12-06T17:17:33+00:00"
     },
     {
       "id": "c83727a66757affc9a0077c5dc788d86e35a1e24b6d4cd399e10230518aae56e",

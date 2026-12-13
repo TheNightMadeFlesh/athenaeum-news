@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T00:03:34.130420+00:00",
+  "updated": "2026-12-13T13:24:11.167891+00:00",
   "count": 90,
   "articles": [
     {
@@ -7,35 +7,98 @@
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-13T00:03:29.727770+00:00"
+      "published": "2026-12-13T13:24:07.906135+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-13T00:03:29.727765+00:00"
+      "published": "2026-12-13T13:24:07.906130+00:00"
     },
     {
-      "id": "a0594b9169496c889847df0f5720f5d40506c91dd415ed7195dc29d0d3cb9729",
-      "source": "BBC News",
-      "title": "More glory for Greaves with dominant win over Wade",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/crq5v600x54zo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-12T23:25:19+00:00"
-    },
-    {
-      "id": "19bc1501153085516af1b5a2032711a0ce0e84b14cc0e5a2cd61ab800dae27e0",
-      "source": "BBC News",
-      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-      "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-12T23:17:00+00:00"
-    },
-    {
-      "id": "df2ac9e656811b1040423eb6bb574dddd1d8fe6c0e623e42944a7df0a4a34fcf",
+      "id": "ca39f70fd22f555da2a2b3164b7688ba2516330d5cedafadab380b6a143694c1",
       "source": "The Guardian",
-      "title": "Two dead and three others critical after Epik dance music festival in Sydney",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney",
-      "published": "2026-12-12T22:48:08+00:00"
+      "title": "Violence and chants of ‘death to Arabs’ break out at Israeli anti-government protest",
+      "url": "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest",
+      "published": "2026-12-13T13:11:07+00:00"
+    },
+    {
+      "id": "479b171cec35855e03bf28477abfca6f1541034a51f687e65629b86b513bdfb0",
+      "source": "The Guardian",
+      "title": "Arsenal v Bournemouth: Premier League – live",
+      "url": "https://www.theguardian.com/football/live/2026/dec/13/arsenal-v-bournemouth-premier-league-live",
+      "published": "2026-12-13T13:03:28+00:00"
+    },
+    {
+      "id": "b7dac606b95cb5f83ecf537907aa7636419a6ff4deb5f6dd9f5b71adae67ffdf",
+      "source": "Nautilus",
+      "title": "Heart Attack and Stroke Risk Can Be Detected Up to 30 Years in Advance",
+      "url": "https://nautil.us/heart-attack-and-stroke-risk-can-be-detected-up-to-30-years-in-advance-1287575/",
+      "published": "2026-12-13T13:00:00+00:00"
+    },
+    {
+      "id": "39adfb61a98660cf845e93de792348080d8cd5e7c81c03bfc99aa61d4e4eb81a",
+      "source": "BBC News",
+      "title": "Inside Serbian town of Baric after deadly factory blast",
+      "url": "https://www.bbc.co.uk/news/videos/crz9dzpv5d8qo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-13T12:57:57+00:00"
+    },
+    {
+      "id": "827ef607c600fa1672c217b208c3181a96cd237ed559de60e39daae947bc8c49",
+      "source": "Ars Technica",
+      "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
+      "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+      "published": "2026-12-13T12:05:14+00:00"
+    },
+    {
+      "id": "f9884ee7c775223f46aed90773f22eb4fe2ae690f6f990167e4a79a994aa26f5",
+      "source": "BBC News",
+      "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+      "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-13T11:33:40+00:00"
+    },
+    {
+      "id": "9dc03f76f6d033fa78b533619709a9ab3b66af03300b6d7d7b9bb309b7ac23ef",
+      "source": "Deadline",
+      "title": "BBC Boss “Desperate” For Clarity On Funding As He Rues Chaos Over UK Broadcaster’s Future",
+      "url": "https://deadline.com/2026/12/bbc-boss-rues-chaos-over-funding-ahead-of-crunch-week-1237249086/",
+      "published": "2026-12-13T11:19:05+00:00"
+    },
+    {
+      "id": "9b6e08f60f2c47b8ea7809af1d6aa5b47650e04bef6b615d4da02ea1191647f7",
+      "source": "Bon Appetit",
+      "title": "5 Easy Ways Our Editors Turn a Jar of Marinara Into Dinner",
+      "url": "https://www.bonappetit.com/story/easy-dinners-our-editors-make-with-marinara",
+      "published": "2026-12-13T11:00:00+00:00"
+    },
+    {
+      "id": "827f93c8dbb3acf8dec36d53ae3a493d11a9593dde589c08ac67c6bed5cee2f8",
+      "source": "New Scientist",
+      "title": "Extraordinary new cat species was mistaken as a stray on Bolivian road",
+      "url": "https://www.newscientist.com/article/2598235-see-some-of-the-incredible-species-that-were-new-to-science-in-2026/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
+      "published": "2026-12-13T10:00:00+00:00"
+    },
+    {
+      "id": "a6ac01fa71c5dbf7aac0f00e170a2e21c12e170a9727136c06092e0865422f46",
+      "source": "Hacker Noon",
+      "title": "Anthropic’s Nasdaq-100 Entry: The Demand Is Real but So Is the Supply Overhang",
+      "url": "https://hackernoon.com/anthropics-nasdaq-100-entry-the-demand-is-real-but-so-is-the-supply-overhang?source=rss",
+      "published": "2026-12-13T09:26:09+00:00"
+    },
+    {
+      "id": "bf36ea4889dbcde1b79373f6a70ddce06f12fc1a4771750ccc931759b151d4f3",
+      "source": "Deadline",
+      "title": "J.K. Rowling Missing ‘Harry Potter’ Premiere For Family Reasons — Not Because Of Trans Rights Views: “There Was No Banishment!”",
+      "url": "https://deadline.com/2026/12/jk-rowling-missing-harry-potter-premiere-family-trans-1237249082/",
+      "published": "2026-12-13T09:18:53+00:00"
+    },
+    {
+      "id": "2d407ea75611733c446097a02aa91093acac9c2840eebf17c8db5a112598fcc6",
+      "source": "Hacker Noon",
+      "title": "How I Built a Browser Log Viewer That Treats Every Log as Untrusted Input",
+      "url": "https://hackernoon.com/how-i-built-a-browser-log-viewer-that-treats-every-log-as-untrusted-input?source=rss",
+      "published": "2026-12-13T07:00:03+00:00"
     },
     {
       "id": "0f07cb96cfd844c29cd23a25428f0caac59e2a492ac8f223d45107a23c849a8e",
@@ -43,41 +106,6 @@
       "title": "“We are standing with you”: Heathens Against Hate urges Heathens to confront white nationalism after Milwaukee mosque shooting",
       "url": "https://wildhunt.org/2026/12/we-are-standing-with-you-heathens-against-hate-urges-heathens-to-confront-white-nationalism-after-milwaukee-mosque-shooting.html?utm_source=rss&utm_medium=rss&utm_campaign=we-are-standing-with-you-heathens-against-hate-urges-heathens-to-confront-white-nationalism-after-milwaukee-mosque-shooting",
       "published": "2026-12-12T22:40:29+00:00"
-    },
-    {
-      "id": "0c07cb5de7ab150712127d07693a95bcfd607f0fdf2b4ad3e7aa77714bbba27a",
-      "source": "The Guardian",
-      "title": "Burnham pledges youth clubs, libraries and green spaces for deprived English towns",
-      "url": "https://www.theguardian.com/politics/2026/dec/12/burnham-pledges-youth-clubs-libraries-and-green-spaces-for-deprived-english-towns",
-      "published": "2026-12-12T22:30:46+00:00"
-    },
-    {
-      "id": "33c20641a522bff0da32b5bf8dd1cd138f7128a9b05d650888b0b2f34eb59b9f",
-      "source": "Deadline",
-      "title": "Rosie O’Donnell Returns To United States After Irish Interlude: “I’m Back And I’m Staying”",
-      "url": "https://deadline.com/2026/12/rosie-odonnell-new-york-ireland-1237248975/",
-      "published": "2026-12-12T21:08:20+00:00"
-    },
-    {
-      "id": "1f75e3eba37c371442646afcea5a998d7127fdd1f74cdacad04c28aff949ac69",
-      "source": "Hacker Noon",
-      "title": "348 Blog Posts To Learn About Non Fungible Tokens",
-      "url": "https://hackernoon.com/348-blog-posts-to-learn-about-non-fungible-tokens?source=rss",
-      "published": "2026-12-12T21:01:29+00:00"
-    },
-    {
-      "id": "45d6940d04707a164dd9d054a1b1f5ec95dc07f4a2c7300792c088d0f594ff27",
-      "source": "Hacker Noon",
-      "title": "By the Time Your CTO Has the Answer, It May Be Too Late",
-      "url": "https://hackernoon.com/by-the-time-your-cto-has-the-answer-it-may-be-too-late?source=rss",
-      "published": "2026-12-12T20:30:02+00:00"
-    },
-    {
-      "id": "af13dc328db620be7a00294c6172cc927b810a607809090be39e444427feda13",
-      "source": "Deadline",
-      "title": "‘Today’ Show Intruder Who Confronted Craig Melvin Pleads Guilty To Hate Crime",
-      "url": "https://deadline.com/2026/12/andrew-truelove-today-show-intruder-craig-melvin-1237248964/",
-      "published": "2026-12-12T19:19:59+00:00"
     },
     {
       "id": "787ca99adf92d88396885f66d2306b4f9ed7f319ac279aeb22cdcb86a5715129",
@@ -94,25 +122,11 @@
       "published": "2026-12-12T15:00:00+00:00"
     },
     {
-      "id": "b9137e3270fbb45355dd7e5f29c2291b785cee5d3a8b6563cc8930c245337845",
-      "source": "Nautilus",
-      "title": "The Search for Intelligent Aliens Has Yielded Nothing. Is Hostile AI to Blame?",
-      "url": "https://nautil.us/the-search-for-intelligent-aliens-has-yielded-nothing-is-hostile-ai-to-blame-1287559/",
-      "published": "2026-12-12T13:00:00+00:00"
-    },
-    {
       "id": "b5b044b81491a26eb57126fd5d7c2b12178cbc61040de1a88c86f7aefe629f5e",
       "source": "Ars Technica",
       "title": "For sale: Custom space program, ready to launch",
       "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
       "published": "2026-12-12T12:11:14+00:00"
-    },
-    {
-      "id": "4585ec5ff7b7e2383ec9e7a8750f8d7a01ed33d5877aa353179c86673f38e81f",
-      "source": "Ars Technica",
-      "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
-      "url": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
-      "published": "2026-12-12T11:00:57+00:00"
     },
     {
       "id": "306c210794fffa9a10b24e8d78f5ca32c32672b5c72befad5d7a284319f6768f",
@@ -136,13 +150,6 @@
       "published": "2026-12-12T06:49:27+00:00"
     },
     {
-      "id": "cc309a354c0fbe452daeabceb1ce3308d5d8e00a33a93b108af420fab9bb1956",
-      "source": "Bon Appetit",
-      "title": "The Best Snacks We Ate In 2026",
-      "url": "https://www.bonappetit.com/story/snack-drop-2026",
-      "published": "2026-12-11T23:39:03+00:00"
-    },
-    {
       "id": "bdfc3eb025852695388f15025e24fa67dd6c63d6f4cd8a1ec7acd42d98ecb174",
       "source": "The Wild Hunt",
       "title": "Letter to the Editors: A Statement on the Release of Declaration 127 3.0",
@@ -164,17 +171,17 @@
       "published": "2026-12-11T21:13:30+00:00"
     },
     {
-      "id": "31adcacd9c090cf755f9211b4bd4d3a3a9ca0d4d1ec80afed39237246e5214f4",
-      "source": "Atlas Obscura",
-      "title": "Puppy Farm (Nông Trại Cún) in Lang Biang - Đà Lạt, Vietnam",
-      "url": "https://www.atlasobscura.com/places/puppy-farm-nong-tr-i-cun",
-      "published": "2026-12-11T21:00:00+00:00"
-    },
-    {
       "id": "9b529bb1408e319d70ec3d66188af25d1d17563f65c01354cc3d9e40be714dbb",
       "source": "Atlas Obscura",
       "title": "Chu Dang Ya Volcano in Bien Ho, Vietnam",
       "url": "https://www.atlasobscura.com/places/chu-dang-ya-volcano",
+      "published": "2026-12-11T21:00:00+00:00"
+    },
+    {
+      "id": "31adcacd9c090cf755f9211b4bd4d3a3a9ca0d4d1ec80afed39237246e5214f4",
+      "source": "Atlas Obscura",
+      "title": "Puppy Farm (Nông Trại Cún) in Lang Biang - Đà Lạt, Vietnam",
+      "url": "https://www.atlasobscura.com/places/puppy-farm-nong-tr-i-cun",
       "published": "2026-12-11T21:00:00+00:00"
     },
     {
@@ -183,13 +190,6 @@
       "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
       "url": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
       "published": "2026-12-11T18:26:41+00:00"
-    },
-    {
-      "id": "be6fb7d367d588303b5cda5d8366bf4300f7c8c11965eb73effc3e7aae4e4721",
-      "source": "New Scientist",
-      "title": "Over-exercising may accelerate ageing across multiple organs",
-      "url": "https://www.newscientist.com/article/2604139-over-exercising-may-accelerate-ageing-across-multiple-organs/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
-      "published": "2026-12-11T17:50:46+00:00"
     },
     {
       "id": "018e579c214b20b9413a191fb27d04a96ff1688b4a8938c8d2878332f87001c5",

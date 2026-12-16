@@ -1,69 +1,230 @@
 {
-  "updated": "2026-12-16T08:02:41.770572+00:00",
-  "count": 90,
+  "updated": "2026-12-16T18:56:31.526446+00:00",
+  "count": 88,
   "articles": [
+    {
+      "id": "afc916bf898253ade870f06322c9a4b2f23337d5f124dca3444edb9b1b0c8013",
+      "source": "BBC News",
+      "title": "First look: A fairy-tale comedy about a troll, a ghost and a witch",
+      "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh?at_mid=Mnkk9JFNu4&at_campaign=BBC_Trailer_The_Baddies&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033nbk&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=BBC_Trailer_The_Baddies&at_bbc_team=BBC",
+      "published": "2026-12-25T15:36:00+00:00"
+    },
     {
       "id": "f47712807e66e58b152fbc3283b2b80ed8e02f767f2b1bb7733eeaafdea09f5f",
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-16T08:02:33.548483+00:00"
+      "published": "2026-12-16T18:56:20.967605+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-16T08:02:33.548477+00:00"
+      "published": "2026-12-16T18:56:20.967601+00:00"
     },
     {
-      "id": "ad455b44a5b9441c217a232c47167a50fc3352fc023af4f32951ae88221c1f50",
-      "source": "New Scientist",
-      "title": "AI has completely turned mathematics on its head",
-      "url": "https://www.newscientist.com/article/2593905-ai-has-completely-turned-mathematics-on-its-head/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
-      "published": "2026-12-16T08:00:00+00:00"
+      "id": "ef3f04bf9408428e125e5ff7dce591528d547152d9d0094740d46083b271bf68",
+      "source": "The Guardian",
+      "title": "Liverpool v Bournemouth: Carabao Cup quarter-final – live",
+      "url": "https://www.theguardian.com/football/live/2026/dec/16/liverpool-v-bournemouth-carabao-cup-quarter-final-live",
+      "published": "2026-12-16T18:51:43+00:00"
     },
     {
-      "id": "4c6f6af70b5ac954e6332ebff2aa07d10bcf79d5f266650c86a0653701272a25",
+      "id": "57d64e86778ee493779490b66243f177ade37e5f4d0a08fcc91a3f00218b3028",
+      "source": "Ars Technica",
+      "title": "Russia used Anthropic, OpenAI, and Meta tools to recruit foreigners for Putin's war",
+      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+      "published": "2026-12-16T18:47:34+00:00"
+    },
+    {
+      "id": "4986a948bf2b5bc1c70a156d7d69e8ffd27e0b1ea73428f28830ea48717100c2",
+      "source": "The Guardian",
+      "title": "Albanian fisher jailed for trying to smuggle 17 migrants into UK",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/16/albanian-fisher-jailed-migrant-smuggling-channel-uk",
+      "published": "2026-12-16T18:46:24+00:00"
+    },
+    {
+      "id": "cfc5890b845fe99509be7b010d9fd91e1df91ba8972d54b63e439b9a1ca7dfea",
       "source": "BBC News",
-      "title": "Tesco plans grocery deliveries by drone",
-      "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-16T07:44:32+00:00"
+      "title": "Man who plotted terror attacks jailed for 20 years",
+      "url": "https://www.bbc.co.uk/news/articles/cmzx9l2w4920o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T18:44:57+00:00"
     },
     {
-      "id": "1d4bf704f89bfd59f4ed12068a138f70a270eb45e5729ffdd34bddd693a758cf",
-      "source": "BBC News",
-      "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
-      "url": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-16T07:42:40+00:00"
-    },
-    {
-      "id": "375b40a1e74ad3c7c1cb9106d217d77580fd9ffddb46f654bc314df7cf429652",
+      "id": "63d3f5b996d7855068d08fe5c6fffd3ae21ab79119ee27b7ea6ece4cf0a9f4f2",
       "source": "Deadline",
-      "title": "‘Filipiñana’ & ‘Agapito’ Become First Philippine Films To Make Oscars Shortlists",
-      "url": "https://deadline.com/2026/12/oscars-shortlist-filipinana-agapito-philippines-1237251838/",
-      "published": "2026-12-16T07:36:49+00:00"
+      "title": "‘Avengers: Doomsday’ A “Misfire” That May “Further Diminish The Marvel Brand,” Wall Street Analyst Warns",
+      "url": "https://deadline.com/2026/12/avengers-doomsday-disney-marvel-critics-wall-street-1237252106/",
+      "published": "2026-12-16T18:30:49+00:00"
     },
     {
-      "id": "df7c9f8363d444be5b1b4eb3d4287f5bf2a6d838c214344050feaf2aee3b3111",
-      "source": "The Guardian",
-      "title": "Burnham unsure if UK should rejoin EU given unpredictable change in Europe",
-      "url": "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-unsure-uk-rejoin-eu-europe-brexit",
-      "published": "2026-12-16T07:12:46+00:00"
+      "id": "bf1154ab368d089d9520feaa23f4bf53625fd10470a4a8028c4253ccee06e04e",
+      "source": "Deadline",
+      "title": "Netflix Greenlights Series Adaptation Of Ana Huang’s ‘Twisted Love’ Books",
+      "url": "https://deadline.com/2026/12/twisted-love-ana-huang-series-adaptation-netflix-tv-1237251541/",
+      "published": "2026-12-16T18:30:00+00:00"
     },
     {
-      "id": "889b1f175deb08c85781e0d505963115eebd7ab7a6ea0e427b3136c295073ae8",
-      "source": "The Guardian",
-      "title": "UK inflation holds steady at 3.6% despite pressure from fuel and energy prices",
-      "url": "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates",
-      "published": "2026-12-16T07:03:28+00:00"
+      "id": "4bc9b5649ebf44e2300446ec930092affe974af63c2c59d5ba3d955dae2948e8",
+      "source": "Orbific Weblog",
+      "title": "AI Writing – so, how should writers respond?",
+      "url": "https://orbific.com/ai-writing-so-how-should-writers-respond/",
+      "published": "2026-12-16T18:12:16+00:00"
     },
     {
-      "id": "4dab474e876e45bd9a23bf3845cab54362fc7a2f964b12f7c8800a52db643f27",
+      "id": "46d398bf7a9c903971416781d16aa89ad2d43765c2e6b9cbf768202314e7b5c9",
+      "source": "Bon Appetit",
+      "title": "Southern Black-Eyed Peas",
+      "url": "https://www.bonappetit.com/recipe/new-years-day-black-eyed-peas",
+      "published": "2026-12-16T18:06:44+00:00"
+    },
+    {
+      "id": "50af6dfbc61c13ebd12ee6dc49fd548e41cb23e85dac9c82d5b8029648629e29",
+      "source": "New Scientist",
+      "title": "Will these two arbitrary thresholds really determine the fate of humanity?",
+      "url": "https://www.newscientist.com/article/2604718-will-these-two-arbitrary-thresholds-really-determine-the-fate-of-humanity/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
+      "published": "2026-12-16T18:00:00+00:00"
+    },
+    {
+      "id": "6cb439645477d8e78a43fdeb8efbf83e07ee9f0a01fc3e3c87f0e7c47fc1661c",
+      "source": "Ars Technica",
+      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+      "published": "2026-12-16T17:49:10+00:00"
+    },
+    {
+      "id": "0f3de8f624c57ac6089063074cbe7fbb0c2289bd8864f5a5efb08f5732943bf3",
+      "source": "Esquire",
+      "title": "We Finally Know When <i><em>Landman </em></i>Is Coming Back for Season 3",
+      "url": "https://www.esquire.com/entertainment/tv/a74721934/landman-season-3-first-look-return/",
+      "published": "2026-12-16T17:05:39+00:00"
+    },
+    {
+      "id": "f01e5d0a4933ec466f40f970654edce94a273ca05c75716ae0ed5018d86ff161",
+      "source": "Hacker Noon",
+      "title": "Players Spotted the Bot Only 60% of the Time: 82 Chat Turing Tests You Can Play",
+      "url": "https://hackernoon.com/players-spotted-the-bot-only-60percent-of-the-time-82-chat-turing-tests-you-can-play?source=rss",
+      "published": "2026-12-16T17:00:02+00:00"
+    },
+    {
+      "id": "8293d065bfd81e72f2b9c1547f303d4c023ae1e2c3b87eb7a8b55ea870dece0f",
+      "source": "Nautilus",
+      "title": "Why Do These Lizards Choose Sunny Spots to Poop?",
+      "url": "https://nautil.us/why-do-these-lizards-choose-sunny-spots-to-poop-1287673/",
+      "published": "2026-12-16T17:00:00+00:00"
+    },
+    {
+      "id": "cee75381b4f0627e9b8fbc2a4c52b643e609551de16aedc9b6f51a00c448272c",
+      "source": "Atlas Obscura",
+      "title": "Shackleford Banks in North Carolina",
+      "url": "https://www.atlasobscura.com/places/shackleford-banks",
+      "published": "2026-12-16T17:00:00+00:00"
+    },
+    {
+      "id": "f30e6ed2ffa84dd4bfa3343e0bf7ecfbbc52dcee21e2ddfc7328f9eda0fea7be",
       "source": "BigThink",
-      "title": "The unaffordable true cost of 1 million AI data centers in space",
-      "url": "https://bigthink.com/starts-with-a-bang/true-cost-million-ai-data-centers-space/",
-      "published": "2026-12-16T07:00:00+00:00"
+      "title": "The hidden bias that clouds our search for alien life",
+      "url": "https://bigthink.com/science-tech/the-exceptional-planet/",
+      "published": "2026-12-16T17:00:00+00:00"
+    },
+    {
+      "id": "6712df9dff985dc3b1ba642a6ed93a60fc257256ce7ad93311421ce9353bcab7",
+      "source": "BigThink",
+      "title": "Why you need an hour a day that nobody sees",
+      "url": "https://bigthink.com/mini-philosophy/the-unwatched-hour/",
+      "published": "2026-12-16T17:00:00+00:00"
+    },
+    {
+      "id": "3d92eef975a09ff81aac6e65244a616f5c4316f64410ab31be0f1549e09a2e59",
+      "source": "The Conversation",
+      "title": "Everyone will have to pay for the BBC – but can it really become a broadcaster for all?",
+      "url": "https://theconversation.com/everyone-will-have-to-pay-for-the-bbc-but-can-it-really-become-a-broadcaster-for-all-299299",
+      "published": "2026-12-16T16:48:52+00:00"
+    },
+    {
+      "id": "1030d339a2dba3b9b4922a6291dba3aee09887d69b673884c89dcbfb2606b9f9",
+      "source": "Hacker Noon",
+      "title": "Autonomous Agents Are Already Working Jobs. Who Verifies What They Read?",
+      "url": "https://hackernoon.com/autonomous-agents-are-already-working-jobs-who-verifies-what-they-read?source=rss",
+      "published": "2026-12-16T16:34:44+00:00"
+    },
+    {
+      "id": "a4e17e4cf571ecab5c55ae4770ca7432f338d34f267ab84cc0940476ded0b235",
+      "source": "Atlas Obscura",
+      "title": "Maple Leaf Gardens in Toronto, Ontario",
+      "url": "https://www.atlasobscura.com/places/maple-leaf-gardens",
+      "published": "2026-12-16T16:04:00+00:00"
+    },
+    {
+      "id": "65bd91732682e1aad61282735b65d16a6097edc24764b405674241d16f45faaa",
+      "source": "Bon Appetit",
+      "title": "Why Qween Jean’s Holiday Table Is a Lifeline for 1,200 Trans and Queer New Yorkers",
+      "url": "https://www.bonappetit.com/story/qween-jean-black-trans-liberation-kitchen-nyc-holiday-feast",
+      "published": "2026-12-16T16:01:45+00:00"
+    },
+    {
+      "id": "74b9aa73282807da8006b862d82a2c55a69416a06e3df2206b5b8da3eb63b38d",
+      "source": "New Scientist",
+      "title": "Superconductor discovered that works at highest temperature yet",
+      "url": "https://www.newscientist.com/article/2604891-superconductor-discovered-that-works-at-highest-temperature-yet/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
+      "published": "2026-12-16T16:00:00+00:00"
+    },
+    {
+      "id": "8f1f819c47955dc6a20742b2e27d2b2c24075f652032b0942df64b1f6c6947e5",
+      "source": "The Conversation",
+      "title": "The famous festive Irish hospitality was a year-long legal obligation in medieval times",
+      "url": "https://theconversation.com/the-famous-festive-irish-hospitality-was-a-year-long-legal-obligation-in-medieval-times-298624",
+      "published": "2026-12-16T15:50:30+00:00"
+    },
+    {
+      "id": "f1a739c16276000cdedee09ea61078b0d1678e0569faa0a0c03eed3660b2d498",
+      "source": "Dark Readings",
+      "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
+      "published": "2026-12-16T15:48:55+00:00"
+    },
+    {
+      "id": "3dd9aa5cd4ab44459a8f07ecbb9c9a1af31c42fa3b00719397380499dace454f",
+      "source": "Tiny Buddha",
+      "title": "How I’m Returning to Myself After Years of Caring for Those I Love",
+      "url": "https://tinybuddha.com/blog/how-im-returning-to-myself-after-years-of-caring-for-those-i-love/",
+      "published": "2026-12-16T15:47:48+00:00"
+    },
+    {
+      "id": "30478a3ffb4086595788d9bf7d599e2a77a0239e6af997319e3ec3b64ff202b9",
+      "source": "Nautilus",
+      "title": "Why Your Holiday Memories Keep Changing",
+      "url": "https://nautil.us/why-your-holiday-memories-keep-changing-1287668/",
+      "published": "2026-12-16T15:00:00+00:00"
+    },
+    {
+      "id": "e71fd1897c84a0fc2b7ecb6b7254ffd6d9287404146c7a4579bb7a3010315559",
+      "source": "Dark Readings",
+      "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
+      "url": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
+      "published": "2026-12-16T14:46:24+00:00"
+    },
+    {
+      "id": "9af4f8b66c95490f38df36f765f58b8d868a0c457e1086546fd594e433f066e8",
+      "source": "Esquire",
+      "title": "All 39 Marvel Cinematic Universe Movies, Ranked",
+      "url": "https://www.esquire.com/entertainment/movies/a74709681/marvel-cinematic-universe-movies-ranked/",
+      "published": "2026-12-16T14:10:27+00:00"
+    },
+    {
+      "id": "92e2c382e87c8a85f07260ca9eb051680bcddc95b9c5795781a9b21df2faa56e",
+      "source": "Open Culture",
+      "title": "The World’s Oldest Known Book on Recreational Origami: Discover a Remarkable 1797 Japanese Guide to Folding Paper Cranes",
+      "url": "https://www.openculture.com/2026/12/the-worlds-oldest-known-book-on-recreational-origami.html",
+      "published": "2026-12-16T10:00:43+00:00"
+    },
+    {
+      "id": "15d220c6cf5f54a9f11e07666a36790929ace3262d379df214be43ca739c9609",
+      "source": "Open Culture",
+      "title": "Jorge Luis Borges Draws a Self-Portrait After Going Blind",
+      "url": "https://www.openculture.com/2026/12/borges-draws-a-self-portrait-after-going-blind.html",
+      "published": "2026-12-16T09:00:53+00:00"
     },
     {
       "id": "9d058f29642a0bcff5c5e983fd29cbcc61207ecb7fb3ec33daf1f2d0685ffeed",
@@ -73,81 +234,11 @@
       "published": "2026-12-16T06:46:47+00:00"
     },
     {
-      "id": "1d95939d2266ebc885b2587f2875e664bc3849333f139886cb857f77538f2107",
-      "source": "Deadline",
-      "title": "BBC To Be Funded By Household Levy After Ditching “Netflix Tax,” Prime Minister Confirms",
-      "url": "https://deadline.com/2026/12/bbc-funded-household-levy-netflix-tax-andy-burnham-1237251831/",
-      "published": "2026-12-16T06:37:46+00:00"
-    },
-    {
-      "id": "eceb408d25b993a9f4fb3c9fa3b0b0efdb2da9ea84329fb9ddbb09524324690e",
-      "source": "New Scientist",
-      "title": "Naked mole rats can breathe through their skin",
-      "url": "https://www.newscientist.com/article/2604552-naked-mole-rats-can-breathe-through-their-skin/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
-      "published": "2026-12-16T00:01:00+00:00"
-    },
-    {
-      "id": "899873675fe0b64290b0fe12668e3d7ec382f113b73d26491b65195cfded3bb0",
-      "source": "Nautilus",
-      "title": "How Bats See Around Corners",
-      "url": "https://nautil.us/how-bats-see-around-corners-1287647/",
-      "published": "2026-12-16T00:00:00+00:00"
-    },
-    {
-      "id": "10e5102cbbcce1bf147849325db67bf129e38410eef5ae0301ce0f0f17627db0",
-      "source": "Ars Technica",
-      "title": "FDA approves unproven blood test for multiple cancers; experts wary",
-      "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
-      "published": "2026-12-15T23:33:33+00:00"
-    },
-    {
-      "id": "ee75c66a68ae418c80756734b03d33cadb1d0a18fe93450aaacff9c034fe66d0",
-      "source": "Nautilus",
-      "title": "Seasonal Eating May Have Given Our Prehistoric Ancestors an Evolutionary Edge",
-      "url": "https://nautil.us/seasonal-eating-may-have-given-our-prehistoric-ancestors-an-evolutionary-edge-1287644/",
-      "published": "2026-12-15T23:30:00+00:00"
-    },
-    {
       "id": "0f52632d68c26ccbbc14f7ed4281e8fe2566abc0f2c463e87074a1c75c4a654a",
       "source": "Wyrd Britain",
       "title": "NEWS: NEWS: Yale University Press publish \"Weird: A Life of Arthur Machen in Six Unearthly Books\" by Felix John Taylor.",
       "url": "https://wyrdbritain.blogspot.com/2026/12/news-news-yale-university-press-publish.html",
       "published": "2026-12-15T23:26:52+00:00"
-    },
-    {
-      "id": "cab17e0fb7b9cea61049e346e6a1f8cd2c3a5040c64dc1bf2e9b64b847f60134",
-      "source": "Bon Appetit",
-      "title": "Michelin Star for Counter Service Marks a Shift in Fine Dining",
-      "url": "https://www.bonappetit.com/story/michelin-stars-northeast-nyc-dc-chicago",
-      "published": "2026-12-15T22:30:03+00:00"
-    },
-    {
-      "id": "4c0c92c619fa0fe41a69f231bd3ebd2f01febd93117a5b18dba2e441dbb67868",
-      "source": "Dark Readings",
-      "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
-      "url": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
-      "published": "2026-12-15T22:27:20+00:00"
-    },
-    {
-      "id": "8ea2a6ba110449437939a5afb20d10e5f757b5def2cafc56187b241d3467cb49",
-      "source": "Hacker Noon",
-      "title": "I Built a Public Job Database My Coding Agent Can Actually Read: Then I Counted What Was In It",
-      "url": "https://hackernoon.com/i-built-a-public-job-database-my-coding-agent-can-actually-read-then-i-counted-what-was-in-it?source=rss",
-      "published": "2026-12-15T22:19:26+00:00"
-    },
-    {
-      "id": "58af0d1ff798385e80b1d11a61079dd294f7710fc90cdad920263b93ca6bede4",
-      "source": "Dark Readings",
-      "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
-      "url": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
-      "published": "2026-12-15T22:06:45+00:00"
-    },
-    {
-      "id": "8244614857f9ff22193e392e814cc6a9b643808f3d62267c01428ba16699d842",
-      "source": "Hacker Noon",
-      "title": "From Static Flows to AI Agents: What Actually Changes in Lifecycle Marketing",
-      "url": "https://hackernoon.com/from-static-flows-to-ai-agents-what-actually-changes-in-lifecycle-marketing?source=rss",
-      "published": "2026-12-15T21:58:57+00:00"
     },
     {
       "id": "2466ca1eea1c251a8e0d61d4792eb58d338a1af335a4c93b5a588e599a0d49da",
@@ -157,41 +248,6 @@
       "published": "2026-12-15T21:58:56+00:00"
     },
     {
-      "id": "8e1d41ae9174612952253a86a707b17dc5167f12f8972ac76e74444d63166808",
-      "source": "Bon Appetit",
-      "title": "Baked Ham With Brown Sugar Glaze",
-      "url": "https://www.bonappetit.com/recipe/baked-ham-with-brown-sugar-glaze",
-      "published": "2026-12-15T21:52:37+00:00"
-    },
-    {
-      "id": "da7d2956ce793b613f884484942543e3cae0cbe82a6c1dcd10940d1120287d2b",
-      "source": "Esquire",
-      "title": "This Huge $500 Godzilla Lego Set Is Honestly So Worth It",
-      "url": "https://www.esquire.com/entertainment/movies/a74588631/godzilla-lego-set/",
-      "published": "2026-12-15T21:26:59+00:00"
-    },
-    {
-      "id": "eff99446237b840b1fb45d600a7337e136952b52aa88252300397863987fd945",
-      "source": "Atlas Obscura",
-      "title": "Historic Redstone Test Stand in Huntsville, Alabama",
-      "url": "https://www.atlasobscura.com/places/historic-redstone-test-stand",
-      "published": "2026-12-15T21:00:00+00:00"
-    },
-    {
-      "id": "c346597d07c2840b6a7d458d8d842c5b7bb8e2198c38a48eccbb117c240b8bb5",
-      "source": "Atlas Obscura",
-      "title": "Sustainably Eating Your Way Across Florida’s Lower Keys",
-      "url": "https://www.atlasobscura.com/articles/sustainably-eating-your-way-across-the-lower-keys",
-      "published": "2026-12-15T20:22:00+00:00"
-    },
-    {
-      "id": "3e1fbe7f408a8143d4cb9c5a998eedaa2e77e86c9969c942dfc368d4d222b312",
-      "source": "Ars Technica",
-      "title": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
-      "url": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/",
-      "published": "2026-12-15T19:44:38+00:00"
-    },
-    {
       "id": "da320c64d1856a3aa87680758c63d68a1904ef7709746ca19e6fb5bb5c38a5e6",
       "source": "Unique Things",
       "title": "Have you ever purchased a perfume I’ve written about?",
@@ -199,53 +255,11 @@
       "published": "2026-12-15T16:47:08+00:00"
     },
     {
-      "id": "c3794d8b9d669e715a93d26557e5a6912834dc02505048b7671c35cfc5fed6c5",
-      "source": "The Conversation",
-      "title": "Plum-pudding wars: the 17th-century Puritan ban that cancelled Christmas for 13 years",
-      "url": "https://theconversation.com/plum-pudding-wars-the-17th-century-puritan-ban-that-cancelled-christmas-for-13-years-297892",
-      "published": "2026-12-15T16:09:16+00:00"
-    },
-    {
-      "id": "a92512196ff2afc21d026adc51983516bdc3547b5ba092ffa0da55d7eba98ced",
-      "source": "Esquire",
-      "title": "What I’ve Learned: IShowSpeed",
-      "url": "https://www.esquire.com/entertainment/a74615801/ishowspeed-interview-2026/",
-      "published": "2026-12-15T14:55:35+00:00"
-    },
-    {
-      "id": "56b5d3943b0f96a1f69c7a6ef6059bb084e51204f337d604c82761e9591e9417",
-      "source": "Open Culture",
-      "title": "The Complete Sherlock Holmes Audiobook Collection: Listen to All the Novels & Stories in a 65-Hour Recording",
-      "url": "https://www.openculture.com/2026/12/the-complete-sherlock-holmes-audiobook-collection.html",
-      "published": "2026-12-15T14:48:03+00:00"
-    },
-    {
-      "id": "8e361ff459699d9a4f0b498030ccbd6a92773beac573fee31a97d04ec31daa54",
-      "source": "BigThink",
-      "title": "The science of body trust: How interoception shapes mental health and well-being",
-      "url": "https://bigthink.com/perception-box/the-science-of-body-trust-how-interoception-shapes-mental-health-and-well-being/",
-      "published": "2026-12-15T14:00:00+00:00"
-    },
-    {
-      "id": "c7005b1d8413901e2c8bc59b07e2693cb89584c7a92886a8c92f358bb7fc25de",
-      "source": "The Conversation",
-      "title": "Did Jane Austen have a mind’s eye? Her writings offer tantalising clues",
-      "url": "https://theconversation.com/did-jane-austen-have-a-minds-eye-her-writings-offer-tantalising-clues-298155",
-      "published": "2026-12-15T12:32:32+00:00"
-    },
-    {
       "id": "7bce178f4cc5f50078251a67c71cad472acd7abdae52846b6e7fc542dbc46432",
       "source": "V&A - Blog",
       "title": "Photobooks of the Year, 2026 – as nominated by the V&A Photography team",
       "url": "https://www.vam.ac.uk/blog/museum-life/photobooks-of-the-year-2026-as-nominated-by-the-va-photography-team",
       "published": "2026-12-15T10:50:04+00:00"
-    },
-    {
-      "id": "c33ff788dc9599f5490b621fd88bfcb95f3ff9fc67ac284960a74f07bdcfe924",
-      "source": "Open Culture",
-      "title": "The Glossary Universal Studios Gave Out to the First Audiences of David Lynch’s Dune (1984)",
-      "url": "https://www.openculture.com/2026/12/dune-glossary-1984.html",
-      "published": "2026-12-15T09:00:21+00:00"
     },
     {
       "id": "2b8a6c1a9d92093aa749ad6072b5c90f74c6a57d27e05c20c9ae42a16e56c8f3",
@@ -325,13 +339,6 @@
       "published": "2026-12-10T18:39:02+00:00"
     },
     {
-      "id": "3dceba996d417d0cffc63529c67f6feb67bb8c88e043a67d7e3b1081b734f2d8",
-      "source": "Tiny Buddha",
-      "title": "I Did Not Know Who I Was Without the Pain",
-      "url": "https://tinybuddha.com/blog/i-did-not-know-who-i-was-without-the-pain/",
-      "published": "2026-12-10T16:04:49+00:00"
-    },
-    {
       "id": "95bfad2a745152846c72bd87bdc327dbdce8d0d1994f7edecb552d8337a92a9e",
       "source": "Marine Conservation Institute",
       "title": "Seven Marine Conservation Projects Across Six Countries Receive2026 Blue Parks Grants, with Support from MAD Coconut Water",
@@ -393,13 +400,6 @@
       "title": "Smash and Grab Governance",
       "url": "https://ocean-noise.com/2026/12/smash-and-grab-governance/",
       "published": "2026-12-02T21:32:34+00:00"
-    },
-    {
-      "id": "8363f2bc8253d5a7028ef22b03a657b1e1b85eee965af5d6fde4d7f5db5fa531",
-      "source": "Orbific Weblog",
-      "title": "With LLMs writing has met its photography",
-      "url": "https://orbific.com/with-llms-writing-has-met-its-photography/",
-      "published": "2026-12-01T07:16:39+00:00"
     },
     {
       "id": "fbf0c3abf408467f5893a15c8c25b49532d138b26a423a6acaef2bf69003e272",
@@ -612,25 +612,11 @@
       "published": "2022-05-27T09:15:42+00:00"
     },
     {
-      "id": "5869ecd271c8883510de29c0e958958a35ede19b7cefc7343ae7e56fa8938f38",
-      "source": "Technoccult",
-      "title": "Review: Hurts So Good: The Science and Culture of Pain on Purpose, by Leigh Cowart",
-      "url": "https://www.technoccult.net/2021/11/13/review-hurts-so-good-leigh-cowart/",
-      "published": "2021-11-13T23:38:09+00:00"
-    },
-    {
       "id": "2c973977b6506b102b36eabb2b649692f68f649b67814924719929e2045b78e0",
       "source": "The Old Weird Albion",
       "title": "News & Events",
       "url": "https://oldweirdalbion.wordpress.com/2021/05/20/news-events/",
       "published": "2021-05-20T09:32:16+00:00"
-    },
-    {
-      "id": "1f024d0ed1b17eb81d067ef650db96696ebd710b6299f580afa7b6800fa2334a",
-      "source": "Technoccult",
-      "title": "Affect and Artificial Intelligence and The Fetish Revisited",
-      "url": "https://www.technoccult.net/2020/03/31/affect-and-artificial-intelligence-and-the-fetish-revisited/",
-      "published": "2020-03-31T14:42:22+00:00"
     }
   ]
 }

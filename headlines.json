@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16T18:56:31.526446+00:00",
-  "count": 88,
+  "updated": "2026-12-17T00:55:59.767923+00:00",
+  "count": 90,
   "articles": [
     {
       "id": "afc916bf898253ade870f06322c9a4b2f23337d5f124dca3444edb9b1b0c8013",
@@ -14,56 +14,161 @@
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-16T18:56:20.967605+00:00"
+      "published": "2026-12-17T00:55:54.847320+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-16T18:56:20.967601+00:00"
+      "published": "2026-12-17T00:55:54.847315+00:00"
     },
     {
-      "id": "ef3f04bf9408428e125e5ff7dce591528d547152d9d0094740d46083b271bf68",
+      "id": "5e50ad2d2e6d2b5cca4b237dbdf24c65ba5d3841713b01ae3adf0adb83111d93",
+      "source": "Deadline",
+      "title": "Alan Cumming & ‘Romy & Michele 2’ Writer Agreed To Make Sandy “Gay Or Bi” In Sequel: “Sandy And I Have Both Blossomed”",
+      "url": "https://deadline.com/2026/12/alan-cumming-romy-michele-2-writer-make-sandy-gay-bi-1237252723/",
+      "published": "2026-12-17T00:53:30+00:00"
+    },
+    {
+      "id": "28b4e425902e12fa90be3903e75c9cf5cea92c895304ccc928492f702ac32336",
+      "source": "BBC News",
+      "title": "2026 will be warmest year ever for UK, Met Office says",
+      "url": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T00:51:09+00:00"
+    },
+    {
+      "id": "1ddf6da29b8e728d4a3357dd531dcd11574f7efede31908215044dd45e1e45a3",
       "source": "The Guardian",
-      "title": "Liverpool v Bournemouth: Carabao Cup quarter-final – live",
-      "url": "https://www.theguardian.com/football/live/2026/dec/16/liverpool-v-bournemouth-carabao-cup-quarter-final-live",
-      "published": "2026-12-16T18:51:43+00:00"
+      "title": "Australia v New Zealand: second men’s Test, day one – live",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/17/australia-v-new-zealand-second-test-day-one-cricket-aus-vs-nz-adelaide-oval-live-score-updates",
+      "published": "2026-12-17T00:39:50+00:00"
+    },
+    {
+      "id": "9af1bb21332ca5788c5613bf48b8a7700e0a00fe51ac58872d6f6a7856ae71db",
+      "source": "The Guardian",
+      "title": "Ukraine war briefing: US envoys Witkoff and Kushner travel to Belarus to witness prisoner exchange",
+      "url": "https://www.theguardian.com/world/2026/dec/17/ukraine-war-briefing-us-envoys-witkoff-and-kushner-travel-to-belarus-to-witness-prisoner-exchange",
+      "published": "2026-12-17T00:33:57+00:00"
+    },
+    {
+      "id": "10d45a24ca686224a79cbc919e535747c994a0eb8428a1476b7f419498f9e041",
+      "source": "Deadline",
+      "title": "Sex Pistols’ Steve Jones Hospitalized With Heart Issues Moments Before Scheduled Show",
+      "url": "https://deadline.com/2026/12/sex-pistols-steve-jones-hospitalized-heart-issues-1237252695/",
+      "published": "2026-12-17T00:21:00+00:00"
+    },
+    {
+      "id": "5b5b0337fab35473edb10984dd1c03b7b305a3976ef3db2a2f4ee5ed481b81c2",
+      "source": "New Scientist",
+      "title": "Tamiflu may worsen survival among people who are critically ill with flu",
+      "url": "https://www.newscientist.com/article/2604930-tamiflu-may-worsen-survival-among-people-who-are-critically-ill-with-flu/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
+      "published": "2026-12-16T23:30:00+00:00"
+    },
+    {
+      "id": "78385cf2132750d6f2e803d7f7ad3bb0419627a7e16306a28aab433ef742fcaa",
+      "source": "Bon Appetit",
+      "title": "10 Time-Saving Pantry Staples BA Editors Swear By for Easy Weeknight Dinners",
+      "url": "https://www.bonappetit.com/story/time-saving-pantry-staples",
+      "published": "2026-12-16T23:18:37+00:00"
+    },
+    {
+      "id": "73338b6ee11c4239b26e0dfd8adc8908c0674fd3a98806b982b560fe47caf063",
+      "source": "Dark Readings",
+      "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+      "url": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
+      "published": "2026-12-16T22:23:17+00:00"
+    },
+    {
+      "id": "67b086b00fbfdb665bb7d214a452bca5f2cc605b3507e5b78028a7f85c8d0e4e",
+      "source": "Hacker Noon",
+      "title": "My 2027 Predictions for AI",
+      "url": "https://hackernoon.com/my-2027-predictions-for-ai?source=rss",
+      "published": "2026-12-16T22:16:37+00:00"
+    },
+    {
+      "id": "43e6714197ca512444168f966870405638f3455fa95dc7abf4d47907b119933e",
+      "source": "Bon Appetit",
+      "title": "The Best Canned Black Beans, According to Our Taste Test",
+      "url": "https://www.bonappetit.com/story/best-canned-black-beans-taste-test",
+      "published": "2026-12-16T22:00:00+00:00"
+    },
+    {
+      "id": "b886b94eb48b5dd72068d22586bf164318ab2dc2433c5b83e0e94cb7f912b50d",
+      "source": "Nautilus",
+      "title": "“Ghosts Tried to Murder Me”",
+      "url": "https://nautil.us/ghosts-tried-to-murder-me-1287693/",
+      "published": "2026-12-16T22:00:00+00:00"
+    },
+    {
+      "id": "3c22ff8e158ff62b80b7429f4e4c5c35a464f20cf84c13f18cdd66d40d7fcc9c",
+      "source": "BigThink",
+      "title": "Why do some people crave meaning and others don’t care?",
+      "url": "https://bigthink.com/mini-philosophy/why-do-some-people-crave-meaning-and-others-dont-care/",
+      "published": "2026-12-16T21:37:00+00:00"
+    },
+    {
+      "id": "620f071ddbec7e756c80860750bfa947adad0658510cb827a0d4b117442e2ef0",
+      "source": "Hacker Noon",
+      "title": "131 Blog Posts To Learn About Tatum_io",
+      "url": "https://hackernoon.com/131-blog-posts-to-learn-about-tatum_io?source=rss",
+      "published": "2026-12-16T21:00:39+00:00"
+    },
+    {
+      "id": "ac6985fd6b5546016a8f2f36164240f3a075c75bbf2340ee8b66ab49da14c035",
+      "source": "Nautilus",
+      "title": "The Gaia Telescope Has Produced a Two-Billion Star Map of the Milky Way",
+      "url": "https://nautil.us/the-gaia-telescope-has-produced-a-two-billion-star-map-of-the-milky-way-1287688/",
+      "published": "2026-12-16T21:00:00+00:00"
+    },
+    {
+      "id": "4b0ec8f28b8176cb5db112653f1a6569e7b67e6930f89ecff1f47fde1b4cc9f2",
+      "source": "Atlas Obscura",
+      "title": "The Grange Starbucks in Tumwater, Washington",
+      "url": "https://www.atlasobscura.com/places/the-grange-house-starbucks",
+      "published": "2026-12-16T21:00:00+00:00"
+    },
+    {
+      "id": "ec014fe9f582ac645099b787fb73e99d1dcf25daa9460d86ffc43bd74c822692",
+      "source": "Dark Readings",
+      "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
+      "published": "2026-12-16T20:38:20+00:00"
+    },
+    {
+      "id": "bf1cb73be376688dd2e150c1258ce3b1edc163c3d0c5bf222fa3e8469102d20b",
+      "source": "The Wild Hunt",
+      "title": "Stonehenge to Become a Luxury Wedding Venue",
+      "url": "https://wildhunt.org/2026/12/stonehenge-to-become-a-luxury-wedding-venue.html?utm_source=rss&utm_medium=rss&utm_campaign=stonehenge-to-become-a-luxury-wedding-venue",
+      "published": "2026-12-16T20:00:27+00:00"
+    },
+    {
+      "id": "77edf9a2dadc13e7a7b20f915cf91444e374c0faaeb153e704d89941376dec8d",
+      "source": "Ars Technica",
+      "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+      "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
+      "published": "2026-12-16T19:46:55+00:00"
+    },
+    {
+      "id": "9645001afe91da0314ddfc5381f754983a02dccd747048b430eff975b463706e",
+      "source": "New Scientist",
+      "title": "Neanderthals removed the flesh of their dead – but probably not for food",
+      "url": "https://www.newscientist.com/article/2604898-neanderthals-removed-the-flesh-of-their-dead-but-probably-not-for-food/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
+      "published": "2026-12-16T19:00:00+00:00"
+    },
+    {
+      "id": "5d56c9be5066fc7042e6e05dc096338b2946f5120ee2b3febd2fdce427b7f405",
+      "source": "Atlas Obscura",
+      "title": "Riverfront in Kota, India",
+      "url": "https://www.atlasobscura.com/places/riverfront",
+      "published": "2026-12-16T19:00:00+00:00"
     },
     {
       "id": "57d64e86778ee493779490b66243f177ade37e5f4d0a08fcc91a3f00218b3028",
       "source": "Ars Technica",
-      "title": "Russia used Anthropic, OpenAI, and Meta tools to recruit foreigners for Putin's war",
+      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
       "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
       "published": "2026-12-16T18:47:34+00:00"
-    },
-    {
-      "id": "4986a948bf2b5bc1c70a156d7d69e8ffd27e0b1ea73428f28830ea48717100c2",
-      "source": "The Guardian",
-      "title": "Albanian fisher jailed for trying to smuggle 17 migrants into UK",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/16/albanian-fisher-jailed-migrant-smuggling-channel-uk",
-      "published": "2026-12-16T18:46:24+00:00"
-    },
-    {
-      "id": "cfc5890b845fe99509be7b010d9fd91e1df91ba8972d54b63e439b9a1ca7dfea",
-      "source": "BBC News",
-      "title": "Man who plotted terror attacks jailed for 20 years",
-      "url": "https://www.bbc.co.uk/news/articles/cmzx9l2w4920o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-16T18:44:57+00:00"
-    },
-    {
-      "id": "63d3f5b996d7855068d08fe5c6fffd3ae21ab79119ee27b7ea6ece4cf0a9f4f2",
-      "source": "Deadline",
-      "title": "‘Avengers: Doomsday’ A “Misfire” That May “Further Diminish The Marvel Brand,” Wall Street Analyst Warns",
-      "url": "https://deadline.com/2026/12/avengers-doomsday-disney-marvel-critics-wall-street-1237252106/",
-      "published": "2026-12-16T18:30:49+00:00"
-    },
-    {
-      "id": "bf1154ab368d089d9520feaa23f4bf53625fd10470a4a8028c4253ccee06e04e",
-      "source": "Deadline",
-      "title": "Netflix Greenlights Series Adaptation Of Ana Huang’s ‘Twisted Love’ Books",
-      "url": "https://deadline.com/2026/12/twisted-love-ana-huang-series-adaptation-netflix-tv-1237251541/",
-      "published": "2026-12-16T18:30:00+00:00"
     },
     {
       "id": "4bc9b5649ebf44e2300446ec930092affe974af63c2c59d5ba3d955dae2948e8",
@@ -73,27 +178,6 @@
       "published": "2026-12-16T18:12:16+00:00"
     },
     {
-      "id": "46d398bf7a9c903971416781d16aa89ad2d43765c2e6b9cbf768202314e7b5c9",
-      "source": "Bon Appetit",
-      "title": "Southern Black-Eyed Peas",
-      "url": "https://www.bonappetit.com/recipe/new-years-day-black-eyed-peas",
-      "published": "2026-12-16T18:06:44+00:00"
-    },
-    {
-      "id": "50af6dfbc61c13ebd12ee6dc49fd548e41cb23e85dac9c82d5b8029648629e29",
-      "source": "New Scientist",
-      "title": "Will these two arbitrary thresholds really determine the fate of humanity?",
-      "url": "https://www.newscientist.com/article/2604718-will-these-two-arbitrary-thresholds-really-determine-the-fate-of-humanity/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
-      "published": "2026-12-16T18:00:00+00:00"
-    },
-    {
-      "id": "6cb439645477d8e78a43fdeb8efbf83e07ee9f0a01fc3e3c87f0e7c47fc1661c",
-      "source": "Ars Technica",
-      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
-      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-      "published": "2026-12-16T17:49:10+00:00"
-    },
-    {
       "id": "0f3de8f624c57ac6089063074cbe7fbb0c2289bd8864f5a5efb08f5732943bf3",
       "source": "Esquire",
       "title": "We Finally Know When <i><em>Landman </em></i>Is Coming Back for Season 3",
@@ -101,38 +185,10 @@
       "published": "2026-12-16T17:05:39+00:00"
     },
     {
-      "id": "f01e5d0a4933ec466f40f970654edce94a273ca05c75716ae0ed5018d86ff161",
-      "source": "Hacker Noon",
-      "title": "Players Spotted the Bot Only 60% of the Time: 82 Chat Turing Tests You Can Play",
-      "url": "https://hackernoon.com/players-spotted-the-bot-only-60percent-of-the-time-82-chat-turing-tests-you-can-play?source=rss",
-      "published": "2026-12-16T17:00:02+00:00"
-    },
-    {
-      "id": "8293d065bfd81e72f2b9c1547f303d4c023ae1e2c3b87eb7a8b55ea870dece0f",
-      "source": "Nautilus",
-      "title": "Why Do These Lizards Choose Sunny Spots to Poop?",
-      "url": "https://nautil.us/why-do-these-lizards-choose-sunny-spots-to-poop-1287673/",
-      "published": "2026-12-16T17:00:00+00:00"
-    },
-    {
-      "id": "cee75381b4f0627e9b8fbc2a4c52b643e609551de16aedc9b6f51a00c448272c",
-      "source": "Atlas Obscura",
-      "title": "Shackleford Banks in North Carolina",
-      "url": "https://www.atlasobscura.com/places/shackleford-banks",
-      "published": "2026-12-16T17:00:00+00:00"
-    },
-    {
       "id": "f30e6ed2ffa84dd4bfa3343e0bf7ecfbbc52dcee21e2ddfc7328f9eda0fea7be",
       "source": "BigThink",
       "title": "The hidden bias that clouds our search for alien life",
       "url": "https://bigthink.com/science-tech/the-exceptional-planet/",
-      "published": "2026-12-16T17:00:00+00:00"
-    },
-    {
-      "id": "6712df9dff985dc3b1ba642a6ed93a60fc257256ce7ad93311421ce9353bcab7",
-      "source": "BigThink",
-      "title": "Why you need an hour a day that nobody sees",
-      "url": "https://bigthink.com/mini-philosophy/the-unwatched-hour/",
       "published": "2026-12-16T17:00:00+00:00"
     },
     {
@@ -143,34 +199,6 @@
       "published": "2026-12-16T16:48:52+00:00"
     },
     {
-      "id": "1030d339a2dba3b9b4922a6291dba3aee09887d69b673884c89dcbfb2606b9f9",
-      "source": "Hacker Noon",
-      "title": "Autonomous Agents Are Already Working Jobs. Who Verifies What They Read?",
-      "url": "https://hackernoon.com/autonomous-agents-are-already-working-jobs-who-verifies-what-they-read?source=rss",
-      "published": "2026-12-16T16:34:44+00:00"
-    },
-    {
-      "id": "a4e17e4cf571ecab5c55ae4770ca7432f338d34f267ab84cc0940476ded0b235",
-      "source": "Atlas Obscura",
-      "title": "Maple Leaf Gardens in Toronto, Ontario",
-      "url": "https://www.atlasobscura.com/places/maple-leaf-gardens",
-      "published": "2026-12-16T16:04:00+00:00"
-    },
-    {
-      "id": "65bd91732682e1aad61282735b65d16a6097edc24764b405674241d16f45faaa",
-      "source": "Bon Appetit",
-      "title": "Why Qween Jean’s Holiday Table Is a Lifeline for 1,200 Trans and Queer New Yorkers",
-      "url": "https://www.bonappetit.com/story/qween-jean-black-trans-liberation-kitchen-nyc-holiday-feast",
-      "published": "2026-12-16T16:01:45+00:00"
-    },
-    {
-      "id": "74b9aa73282807da8006b862d82a2c55a69416a06e3df2206b5b8da3eb63b38d",
-      "source": "New Scientist",
-      "title": "Superconductor discovered that works at highest temperature yet",
-      "url": "https://www.newscientist.com/article/2604891-superconductor-discovered-that-works-at-highest-temperature-yet/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
-      "published": "2026-12-16T16:00:00+00:00"
-    },
-    {
       "id": "8f1f819c47955dc6a20742b2e27d2b2c24075f652032b0942df64b1f6c6947e5",
       "source": "The Conversation",
       "title": "The famous festive Irish hospitality was a year-long legal obligation in medieval times",
@@ -178,32 +206,11 @@
       "published": "2026-12-16T15:50:30+00:00"
     },
     {
-      "id": "f1a739c16276000cdedee09ea61078b0d1678e0569faa0a0c03eed3660b2d498",
-      "source": "Dark Readings",
-      "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
-      "published": "2026-12-16T15:48:55+00:00"
-    },
-    {
       "id": "3dd9aa5cd4ab44459a8f07ecbb9c9a1af31c42fa3b00719397380499dace454f",
       "source": "Tiny Buddha",
       "title": "How I’m Returning to Myself After Years of Caring for Those I Love",
       "url": "https://tinybuddha.com/blog/how-im-returning-to-myself-after-years-of-caring-for-those-i-love/",
       "published": "2026-12-16T15:47:48+00:00"
-    },
-    {
-      "id": "30478a3ffb4086595788d9bf7d599e2a77a0239e6af997319e3ec3b64ff202b9",
-      "source": "Nautilus",
-      "title": "Why Your Holiday Memories Keep Changing",
-      "url": "https://nautil.us/why-your-holiday-memories-keep-changing-1287668/",
-      "published": "2026-12-16T15:00:00+00:00"
-    },
-    {
-      "id": "e71fd1897c84a0fc2b7ecb6b7254ffd6d9287404146c7a4579bb7a3010315559",
-      "source": "Dark Readings",
-      "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
-      "url": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
-      "published": "2026-12-16T14:46:24+00:00"
     },
     {
       "id": "9af4f8b66c95490f38df36f765f58b8d868a0c457e1086546fd594e433f066e8",
@@ -274,13 +281,6 @@
       "title": "News Briefs 15-12-2026",
       "url": "https://www.dailygrail.com/2026/12/news-briefs-15-12-2026/",
       "published": "2026-12-15T06:53:24+00:00"
-    },
-    {
-      "id": "2f998bf92f7f81d4f33159e0618406a75c4bc99e69ec00be6e6f6ce58bffe4b7",
-      "source": "The Wild Hunt",
-      "title": "Ancient Offerings and the Name of Cavatha Emerge at an Etruscan Sanctuary Above Italy’s Lake Bolsena",
-      "url": "https://wildhunt.org/2026/12/ancient-offerings-and-the-name-of-cavatha-emerge-at-an-etruscan-sanctuary-above-italys-lake-bolsena.html?utm_source=rss&utm_medium=rss&utm_campaign=ancient-offerings-and-the-name-of-cavatha-emerge-at-an-etruscan-sanctuary-above-italys-lake-bolsena",
-      "published": "2026-12-14T23:11:48+00:00"
     },
     {
       "id": "d1a654c81ce29a87019ac17445225200fce71ab5fd362fd0ebb59a0c2abe8ac8",
@@ -612,11 +612,25 @@
       "published": "2022-05-27T09:15:42+00:00"
     },
     {
+      "id": "5869ecd271c8883510de29c0e958958a35ede19b7cefc7343ae7e56fa8938f38",
+      "source": "Technoccult",
+      "title": "Review: Hurts So Good: The Science and Culture of Pain on Purpose, by Leigh Cowart",
+      "url": "https://www.technoccult.net/2021/11/13/review-hurts-so-good-leigh-cowart/",
+      "published": "2021-11-13T23:38:09+00:00"
+    },
+    {
       "id": "2c973977b6506b102b36eabb2b649692f68f649b67814924719929e2045b78e0",
       "source": "The Old Weird Albion",
       "title": "News & Events",
       "url": "https://oldweirdalbion.wordpress.com/2021/05/20/news-events/",
       "published": "2021-05-20T09:32:16+00:00"
+    },
+    {
+      "id": "1f024d0ed1b17eb81d067ef650db96696ebd710b6299f580afa7b6800fa2334a",
+      "source": "Technoccult",
+      "title": "Affect and Artificial Intelligence and The Fetish Revisited",
+      "url": "https://www.technoccult.net/2020/03/31/affect-and-artificial-intelligence-and-the-fetish-revisited/",
+      "published": "2020-03-31T14:42:22+00:00"
     }
   ]
 }

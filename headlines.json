@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T19:44:24.089777+00:00",
+  "updated": "2026-12-17T23:37:28.793256+00:00",
   "count": 90,
   "articles": [
     {
@@ -14,28 +14,126 @@
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-17T19:44:15.514356+00:00"
+      "published": "2026-12-17T23:37:24.486938+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-17T19:44:15.514353+00:00"
+      "published": "2026-12-17T23:37:24.486934+00:00"
     },
     {
-      "id": "2ac4cc6c787c2185b735a0cabf2f1c8b1ce01085e00cb2e3a1eceb6f21c3c22f",
-      "source": "The Guardian",
-      "title": "Fleetwood Town v Everton: Carabao Cup quarter-final – live",
-      "url": "https://www.theguardian.com/football/live/2026/dec/17/fleetwood-town-v-everton-carabao-cup-quarter-final-live",
-      "published": "2026-12-17T19:41:08+00:00"
+      "id": "8b76c9ab02743720f7e0536c9bce46e5125797b7194237afef5b140eccb8a652",
+      "source": "BBC News",
+      "title": "US Commerce Secretary faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T23:22:33+00:00"
+    },
+    {
+      "id": "e58b6977e1a230b96187c37b38e38a9afab06ce40cee491bca6a74e81dfe8ca4",
+      "source": "Deadline",
+      "title": "‘Narnia’ Trailer Sparks Another Petition To Recast Aslan With “Male Voice Actor” Amid Meryl Streep Criticism",
+      "url": "https://deadline.com/2026/12/narnia-petition-recast-aslan-male-voice-actor-meryl-streep-1237253658/",
+      "published": "2026-12-17T23:19:51+00:00"
     },
     {
       "id": "eb38ff5dabed82afadff759379a910ffb38854ad8daaf54af75ab98115786fca",
       "source": "The Guardian",
-      "title": "Epstein files bill becomes US law after both chambers of Congress override Trump’s veto in back-to-back votes – live",
+      "title": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – live",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-      "published": "2026-12-17T19:40:49+00:00"
+      "published": "2026-12-17T23:06:26+00:00"
+    },
+    {
+      "id": "81645e27030d3f08c278383c237ded9b1a66ea7ef0cfb7018818b47ba16dc41b",
+      "source": "The Guardian",
+      "title": "Gerwyn Price dumped out of World Darts in shock defeat to Raymond Smith",
+      "url": "https://www.theguardian.com/sport/2026/dec/17/stephen-bunting-relieved-win-motomu-sakai-gerwyn-price-pdc-world-darts",
+      "published": "2026-12-17T23:00:34+00:00"
+    },
+    {
+      "id": "de1f6f5e0f98cf390e73c40880018c1f212795e9c511b187a29f016677300a99",
+      "source": "Nautilus",
+      "title": "Are Heavy Metal Drummers Really at a Greater Risk of Untimely Death?",
+      "url": "https://nautil.us/are-heavy-metal-drummers-really-at-a-greater-risk-of-untimely-death-1287718/",
+      "published": "2026-12-17T23:00:00+00:00"
+    },
+    {
+      "id": "f6e80eb2cb514d6fe733464e48f65287716a2e958ad8f68b04257b9717f7f7f2",
+      "source": "Deadline",
+      "title": "‘The Invite’: Read The Screenplay By Will McCormack & Rashida Jones That Finds Comedy In The Uncomfortable Realities Of Marriage",
+      "url": "https://deadline.com/2026/12/the-invite-script-read-the-screenplay-olivia-wilde-movie-1237253511/",
+      "published": "2026-12-17T23:00:00+00:00"
+    },
+    {
+      "id": "5c8e72116740d3c7bef6311c0269f09823c71cdc29a3099ae46bd89b9cb1e6e6",
+      "source": "The Wild Hunt",
+      "title": "Pagan Community Notes: Week of December 17, 2026",
+      "url": "https://wildhunt.org/2026/12/pagan-community-notes-week-of-december-17-2026.html?utm_source=rss&utm_medium=rss&utm_campaign=pagan-community-notes-week-of-december-17-2026",
+      "published": "2026-12-17T22:51:11+00:00"
+    },
+    {
+      "id": "28a88bb78c8709350f3a12178ca87cc894318b5de7efa9a2efa63f118e773b3c",
+      "source": "Dark Readings",
+      "title": "Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+      "published": "2026-12-17T22:35:32+00:00"
+    },
+    {
+      "id": "fa5cf9edfc1ead6aae5ddc7c64d3bc0441c0d04f7b65bf360c0cce1063e66330",
+      "source": "Bon Appetit",
+      "title": "Curried Red Lentil Soup With Coconut Milk",
+      "url": "https://www.bonappetit.com/recipe/curried-lentil-tomato-and-coconut-soup",
+      "published": "2026-12-17T22:32:00+00:00"
+    },
+    {
+      "id": "183325b47f41ace48633ecea9d0ec0ffaac9e1bb93298ea5bcc9c48e2f41ae0d",
+      "source": "Hacker Noon",
+      "title": "OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027",
+      "url": "https://hackernoon.com/offsec-offers-free-monthly-labs-as-exploit-timelines-shrink-heading-into-2027?source=rss",
+      "published": "2026-12-17T22:00:57+00:00"
+    },
+    {
+      "id": "20829cdd6482a64ffa246d6bdfdd269aa48d78d40fd90c39d6cd62a530e3650c",
+      "source": "Nautilus",
+      "title": "Will GLP-1s Help Reduce Emissions?",
+      "url": "https://nautil.us/will-glp-1s-help-reduce-emissions-1287715/",
+      "published": "2026-12-17T22:00:00+00:00"
+    },
+    {
+      "id": "b901e8f69abcac926d7ef5665baa37eb0c4d68012d9c65dd1ddcb01eb6535a08",
+      "source": "Hacker Noon",
+      "title": "Marc Benioff’s Hawaii Land Purchases, 440 Acres of Land Donations, and $250 Million in Philanthropy",
+      "url": "https://hackernoon.com/marc-benioffs-hawaii-land-purchases-440-acres-of-land-donations-and-$250-million-in-philanthropy?source=rss",
+      "published": "2026-12-17T21:51:40+00:00"
+    },
+    {
+      "id": "7861a2e65be39e795e7fdd0d942d64ea882be5592f174c5df30820add7effc20",
+      "source": "Ars Technica",
+      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+      "published": "2026-12-17T21:45:45+00:00"
+    },
+    {
+      "id": "5e6735116fe09d573c4021a0d59fd800a55c47f2caffe439e6d98cc16279df93",
+      "source": "Dark Readings",
+      "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
+      "url": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+      "published": "2026-12-17T21:30:07+00:00"
+    },
+    {
+      "id": "0e501db3fe94d8337fa0f7891b5586cf656cf79bf016024b1f49aac16681b46b",
+      "source": "Atlas Obscura",
+      "title": "Pearl S. Buck National Historic Landmark in Perkasie, Pennsylvania",
+      "url": "https://www.atlasobscura.com/places/pearl-s-buck-national-historic-landmark",
+      "published": "2026-12-17T21:00:00+00:00"
+    },
+    {
+      "id": "d8c95f32a4ac17913c647fa89e0902c9500c6be81c061928bb59585b9875d0e0",
+      "source": "Ars Technica",
+      "title": "Celebrate the holidays with this nanoscale Christmas tree",
+      "url": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
+      "published": "2026-12-17T20:51:14+00:00"
     },
     {
       "id": "eecc92e61ca3b5cce92b8e6e8242ec8328f1173a265d2e4b66678d7be27732b7",
@@ -52,34 +150,6 @@
       "published": "2026-12-17T19:35:39+00:00"
     },
     {
-      "id": "cdafdabd888830af6a8a6b03d9d4329939346e40eecb2326cf2faac5d226d76f",
-      "source": "Deadline",
-      "title": "Hill Harper Joins USA Network’s ‘Diplomatic Immunity’ As Series Regular",
-      "url": "https://deadline.com/2026/12/hill-harper-cast-usa-network-diplomatic-immunity-series-1237253362/",
-      "published": "2026-12-17T19:34:15+00:00"
-    },
-    {
-      "id": "2becfceb9a412ae35304448c136aed63d317a732f21668e72346053d0fcf27c6",
-      "source": "BBC News",
-      "title": "How debutant Tribe seized the day in the Bullring",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cxlyll07zm1qo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T19:32:40+00:00"
-    },
-    {
-      "id": "dfa880322235e07252cb2eeae0618248826ddfdc40d34d50ca0a99594869bbc5",
-      "source": "Deadline",
-      "title": "Curry Barker Teaming With Caye Casas On ‘The Coffee Table’ English-Language Remake For A24",
-      "url": "https://deadline.com/2026/12/curry-barker-the-coffee-table-english-remake-a24-caye-casas-1237253297/",
-      "published": "2026-12-17T19:30:00+00:00"
-    },
-    {
-      "id": "ea46a6670cc52a498bb18b1eedce2d5fcbe87d7de72f565a268fa0649e15f2c2",
-      "source": "Ars Technica",
-      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
-      "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
-      "published": "2026-12-17T19:18:22+00:00"
-    },
-    {
       "id": "7c9bfa7dc4d17dc2de136cb1c6597211bec333c281ef9623e5ae71f3ba33d74e",
       "source": "New Scientist",
       "title": "Japan’s moon lander has found a rock from the lunar mantle for the first time",
@@ -94,13 +164,6 @@
       "published": "2026-12-17T19:00:00+00:00"
     },
     {
-      "id": "88e04af8162ca9319f17de813f20b3cae4e9137c97f642021a160db67d7478ca",
-      "source": "Nautilus",
-      "title": "We’ve Never Seen a Galaxy as Chemically “Pristine” as This One Before",
-      "url": "https://nautil.us/weve-never-seen-a-galaxy-as-chemically-pristine-as-this-one-before-1287703/",
-      "published": "2026-12-17T19:00:00+00:00"
-    },
-    {
       "id": "27a1d2c02b05aa50641db47261a69b815aa9ecd28c0d60160a797aa70cd7a913",
       "source": "Atlas Obscura",
       "title": "Typewriter Muse in Riverside, California",
@@ -108,53 +171,11 @@
       "published": "2026-12-17T19:00:00+00:00"
     },
     {
-      "id": "f22d05d4be80f1e0889a26c1c556ba89506d622ff95e37ce836259f3e4f943b8",
-      "source": "Ars Technica",
-      "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
-      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
-      "published": "2026-12-17T18:46:25+00:00"
-    },
-    {
       "id": "b0f1fff192c1ae6d1c7f57c698a970cf265d07018d8a29dbe6707f7074732dfd",
       "source": "BigThink",
       "title": "Morality, free will, and the problem of human suffering",
       "url": "https://bigthink.com/series/conversations/alex-oconnor-miniphilosophypodcast/",
       "published": "2026-12-17T18:45:00+00:00"
-    },
-    {
-      "id": "9546206811d26a79a12741571fd8281f544d20d13fc5d632f330a3f35fc347a9",
-      "source": "Nautilus",
-      "title": "Meet the “Pit Bull of Raptors”",
-      "url": "https://nautil.us/meet-the-pit-bull-of-raptors-1287700/",
-      "published": "2026-12-17T17:00:00+00:00"
-    },
-    {
-      "id": "1ca2610770811834e661a61763098e7624763ba313d91ed3fbd64c71400cc64d",
-      "source": "Atlas Obscura",
-      "title": "Model of the Grand Hotel in Scarborough, England",
-      "url": "https://www.atlasobscura.com/places/model-of-the-grand-hotel",
-      "published": "2026-12-17T17:00:00+00:00"
-    },
-    {
-      "id": "3e8d15137d2b4b331e76fc3145429fb0a376566739d7f5cc31d2d640b64f25e9",
-      "source": "Hacker Noon",
-      "title": "Troubleshooting Persistent Docker Containers After Running wp-env Stop",
-      "url": "https://hackernoon.com/troubleshooting-persistent-docker-containers-after-running-wp-env-stop?source=rss",
-      "published": "2026-12-17T16:22:45+00:00"
-    },
-    {
-      "id": "deab056ef39423e42c8a64031d8c63ad8acaca1a57cd5368b29af48ced6e1b13",
-      "source": "Hacker Noon",
-      "title": "The HackerNoon Newsletter: AI ethics for Agentic AI (12/17/2026)",
-      "url": "https://hackernoon.com/12-17-2026-newsletter?source=rss",
-      "published": "2026-12-17T16:02:23+00:00"
-    },
-    {
-      "id": "f1827cdd796f06b22b8c4329366778c2010bdaf5091a27f54cecdd3ec08f8920",
-      "source": "Bon Appetit",
-      "title": "How to Make Better Coffee at Home According to the Man Behind One of NYC’s Most Interesting Cafes",
-      "url": "https://www.bonappetit.com/story/how-to-make-better-coffee-at-home-rohith-ram",
-      "published": "2026-12-17T15:59:33+00:00"
     },
     {
       "id": "4781c0001e4fce36eaa66ba150db7d01681b4856d8c1a2645a006c53a0c5c47c",
@@ -227,20 +248,6 @@
       "published": "2026-12-17T06:00:00+00:00"
     },
     {
-      "id": "2004ff012871a468f934484070b33a465e0980cc913cf180a71d37f698b3acda",
-      "source": "Dark Readings",
-      "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
-      "published": "2026-12-17T06:00:00+00:00"
-    },
-    {
-      "id": "73338b6ee11c4239b26e0dfd8adc8908c0674fd3a98806b982b560fe47caf063",
-      "source": "Dark Readings",
-      "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
-      "url": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
-      "published": "2026-12-16T22:23:17+00:00"
-    },
-    {
       "id": "bf1cb73be376688dd2e150c1258ce3b1edc163c3d0c5bf222fa3e8469102d20b",
       "source": "The Wild Hunt",
       "title": "Stonehenge to Become a Luxury Wedding Venue",
@@ -285,16 +292,9 @@
     {
       "id": "0f52632d68c26ccbbc14f7ed4281e8fe2566abc0f2c463e87074a1c75c4a654a",
       "source": "Wyrd Britain",
-      "title": "NEWS: NEWS: Yale University Press publish \"Weird: A Life of Arthur Machen in Six Unearthly Books\" by Felix John Taylor.",
+      "title": "NEWS: Yale University Press publish \"Weird: A Life of Arthur Machen in Six Unearthly Books\" by Felix John Taylor.",
       "url": "https://wyrdbritain.blogspot.com/2026/12/news-news-yale-university-press-publish.html",
       "published": "2026-12-15T23:26:52+00:00"
-    },
-    {
-      "id": "2466ca1eea1c251a8e0d61d4792eb58d338a1af335a4c93b5a588e599a0d49da",
-      "source": "The Wild Hunt",
-      "title": "Supreme Court Leaves Texas and Louisiana Ten Commandments Classroom Mandates in Place",
-      "url": "https://wildhunt.org/2026/12/supreme-court-leaves-texas-and-louisiana-ten-commandments-classroom-mandates-in-place.html?utm_source=rss&utm_medium=rss&utm_campaign=supreme-court-leaves-texas-and-louisiana-ten-commandments-classroom-mandates-in-place",
-      "published": "2026-12-15T21:58:56+00:00"
     },
     {
       "id": "da320c64d1856a3aa87680758c63d68a1904ef7709746ca19e6fb5bb5c38a5e6",

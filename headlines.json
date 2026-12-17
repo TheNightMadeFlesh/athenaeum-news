@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17T00:55:59.767923+00:00",
-  "count": 90,
+  "updated": "2026-12-17T07:16:03.946612+00:00",
+  "count": 86,
   "articles": [
     {
       "id": "afc916bf898253ade870f06322c9a4b2f23337d5f124dca3444edb9b1b0c8013",
@@ -14,49 +14,77 @@
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-17T00:55:54.847320+00:00"
+      "published": "2026-12-17T07:15:59.147639+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-17T00:55:54.847315+00:00"
+      "published": "2026-12-17T07:15:59.147635+00:00"
     },
     {
-      "id": "5e50ad2d2e6d2b5cca4b237dbdf24c65ba5d3841713b01ae3adf0adb83111d93",
-      "source": "Deadline",
-      "title": "Alan Cumming & ‘Romy & Michele 2’ Writer Agreed To Make Sandy “Gay Or Bi” In Sequel: “Sandy And I Have Both Blossomed”",
-      "url": "https://deadline.com/2026/12/alan-cumming-romy-michele-2-writer-make-sandy-gay-bi-1237252723/",
-      "published": "2026-12-17T00:53:30+00:00"
-    },
-    {
-      "id": "28b4e425902e12fa90be3903e75c9cf5cea92c895304ccc928492f702ac32336",
+      "id": "bd776f02a8290660e1ccc57043935f9807b52067e952e831c8596c70df566b1f",
       "source": "BBC News",
-      "title": "2026 will be warmest year ever for UK, Met Office says",
-      "url": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T00:51:09+00:00"
+      "title": "Miscarriage of justice victims deserve payouts for failings, report urges",
+      "url": "https://www.bbc.co.uk/news/articles/ck868z8017p6o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T07:12:47+00:00"
+    },
+    {
+      "id": "73b877b2979b07bfd47667e44b92d80c19cba78dae91fe4ea022ae74b8399b30",
+      "source": "The Guardian",
+      "title": "South Africa v England: first men’s cricket Test, day one – live",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/17/south-africa-v-england-first-cricket-test-day-one-live-score-updates",
+      "published": "2026-12-17T07:04:37+00:00"
     },
     {
       "id": "1ddf6da29b8e728d4a3357dd531dcd11574f7efede31908215044dd45e1e45a3",
       "source": "The Guardian",
-      "title": "Australia v New Zealand: second men’s Test, day one – live",
+      "title": "Australia v New Zealand: second men’s cricket Test, day one – live",
       "url": "https://www.theguardian.com/sport/live/2026/dec/17/australia-v-new-zealand-second-test-day-one-cricket-aus-vs-nz-adelaide-oval-live-score-updates",
-      "published": "2026-12-17T00:39:50+00:00"
+      "published": "2026-12-17T07:04:10+00:00"
     },
     {
-      "id": "9af1bb21332ca5788c5613bf48b8a7700e0a00fe51ac58872d6f6a7856ae71db",
-      "source": "The Guardian",
-      "title": "Ukraine war briefing: US envoys Witkoff and Kushner travel to Belarus to witness prisoner exchange",
-      "url": "https://www.theguardian.com/world/2026/dec/17/ukraine-war-briefing-us-envoys-witkoff-and-kushner-travel-to-belarus-to-witness-prisoner-exchange",
-      "published": "2026-12-17T00:33:57+00:00"
+      "id": "3b96cc269adfdfaf9c6c18a191af6490af4c80a0ce9217e680bf1cf1a22ccfd5",
+      "source": "New Scientist",
+      "title": "The US government released hundreds of documents on UFOs this year",
+      "url": "https://www.newscientist.com/article/2595235-the-us-government-released-hundreds-of-documents-on-ufos-this-year/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
+      "published": "2026-12-17T07:00:00+00:00"
     },
     {
-      "id": "10d45a24ca686224a79cbc919e535747c994a0eb8428a1476b7f419498f9e041",
+      "id": "7372a281e0b8ee1371f4307754368e52e584858720d6e63ae6263e8b2b77257a",
+      "source": "BigThink",
+      "title": "The 8 scientific hazards that Santa Claus faces",
+      "url": "https://bigthink.com/starts-with-a-bang/scientific-hazards-santa-claus/",
+      "published": "2026-12-17T07:00:00+00:00"
+    },
+    {
+      "id": "ffbb34e8e937bfb028a46366f89d20788904f100fe9a3f01f5444357c6880783",
+      "source": "The Daily Grail",
+      "title": "News Briefs 17-12-2026",
+      "url": "https://www.dailygrail.com/2026/12/news-briefs-17-12-2026/",
+      "published": "2026-12-17T06:00:00+00:00"
+    },
+    {
+      "id": "2004ff012871a468f934484070b33a465e0980cc913cf180a71d37f698b3acda",
+      "source": "Dark Readings",
+      "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
+      "published": "2026-12-17T06:00:00+00:00"
+    },
+    {
+      "id": "30ef58d800532646cf6863d604f46857fc593fa84c17709d35e4ff1821e6a00c",
       "source": "Deadline",
-      "title": "Sex Pistols’ Steve Jones Hospitalized With Heart Issues Moments Before Scheduled Show",
-      "url": "https://deadline.com/2026/12/sex-pistols-steve-jones-hospitalized-heart-issues-1237252695/",
-      "published": "2026-12-17T00:21:00+00:00"
+      "title": "Crunchyroll Reveals Makoto Shinkai’s Next Film As ‘Window Between Us’",
+      "url": "https://deadline.com/2026/12/crunchyroll-reveals-makoto-shinkai-film-window-between-us-1237252865/",
+      "published": "2026-12-17T05:30:00+00:00"
+    },
+    {
+      "id": "ec59c0057aa1fbebcdf8fe333c6cf3305dc582432729cf3a0dc1109af8105b92",
+      "source": "Deadline",
+      "title": "Jimmy Kimmel Thanks President Trump After Scoring ABC Renewal: “Without You, I Would Be At Home Enjoying My Life Right Now”",
+      "url": "https://deadline.com/2026/12/jimmy-kimmel-thanks-president-trump-abc-renewal-1237252932/",
+      "published": "2026-12-17T05:07:44+00:00"
     },
     {
       "id": "5b5b0337fab35473edb10984dd1c03b7b305a3976ef3db2a2f4ee5ed481b81c2",
@@ -129,13 +157,6 @@
       "published": "2026-12-16T21:00:00+00:00"
     },
     {
-      "id": "ec014fe9f582ac645099b787fb73e99d1dcf25daa9460d86ffc43bd74c822692",
-      "source": "Dark Readings",
-      "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
-      "published": "2026-12-16T20:38:20+00:00"
-    },
-    {
       "id": "bf1cb73be376688dd2e150c1258ce3b1edc163c3d0c5bf222fa3e8469102d20b",
       "source": "The Wild Hunt",
       "title": "Stonehenge to Become a Luxury Wedding Venue",
@@ -148,13 +169,6 @@
       "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
       "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
       "published": "2026-12-16T19:46:55+00:00"
-    },
-    {
-      "id": "9645001afe91da0314ddfc5381f754983a02dccd747048b430eff975b463706e",
-      "source": "New Scientist",
-      "title": "Neanderthals removed the flesh of their dead – but probably not for food",
-      "url": "https://www.newscientist.com/article/2604898-neanderthals-removed-the-flesh-of-their-dead-but-probably-not-for-food/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
-      "published": "2026-12-16T19:00:00+00:00"
     },
     {
       "id": "5d56c9be5066fc7042e6e05dc096338b2946f5120ee2b3febd2fdce427b7f405",
@@ -183,13 +197,6 @@
       "title": "We Finally Know When <i><em>Landman </em></i>Is Coming Back for Season 3",
       "url": "https://www.esquire.com/entertainment/tv/a74721934/landman-season-3-first-look-return/",
       "published": "2026-12-16T17:05:39+00:00"
-    },
-    {
-      "id": "f30e6ed2ffa84dd4bfa3343e0bf7ecfbbc52dcee21e2ddfc7328f9eda0fea7be",
-      "source": "BigThink",
-      "title": "The hidden bias that clouds our search for alien life",
-      "url": "https://bigthink.com/science-tech/the-exceptional-planet/",
-      "published": "2026-12-16T17:00:00+00:00"
     },
     {
       "id": "3d92eef975a09ff81aac6e65244a616f5c4316f64410ab31be0f1549e09a2e59",
@@ -276,13 +283,6 @@
       "published": "2026-12-15T09:00:00+00:00"
     },
     {
-      "id": "102a8ccfb4c45bde00352b90cd598e616cfed6c331a2571cb06cd10db1eb0b7e",
-      "source": "The Daily Grail",
-      "title": "News Briefs 15-12-2026",
-      "url": "https://www.dailygrail.com/2026/12/news-briefs-15-12-2026/",
-      "published": "2026-12-15T06:53:24+00:00"
-    },
-    {
       "id": "d1a654c81ce29a87019ac17445225200fce71ab5fd362fd0ebb59a0c2abe8ac8",
       "source": "Strange Horizons",
       "title": "To Leave a Warrior Behind: The Life and Stories of Charles R. Saunders, the Man Who Rewrote Fantasy by Jon Tattrie",
@@ -330,20 +330,6 @@
       "title": "Six Fragrances For The Art Of The Unknown",
       "url": "https://unquietthings.com/six-fragrances-for-the-art-of-the-unknown/",
       "published": "2026-12-11T15:25:10+00:00"
-    },
-    {
-      "id": "48b83f5c83961bff913893e95e1df56076f95e2a8266cba6075f80babe6f43b2",
-      "source": "Marine Conservation Institute",
-      "title": "Meet the 2027 Blue Park Award Nominees",
-      "url": "https://marine-conservation.org/on-the-tide/2027-blue-park-award-nominees/",
-      "published": "2026-12-10T18:39:02+00:00"
-    },
-    {
-      "id": "95bfad2a745152846c72bd87bdc327dbdce8d0d1994f7edecb552d8337a92a9e",
-      "source": "Marine Conservation Institute",
-      "title": "Seven Marine Conservation Projects Across Six Countries Receive2026 Blue Parks Grants, with Support from MAD Coconut Water",
-      "url": "https://marine-conservation.org/on-the-tide/blue-parks-grants-mad-water/",
-      "published": "2026-12-08T18:20:39+00:00"
     },
     {
       "id": "a399d67536f310cbd03b253fbabf6dc0b4aa15235fad05379994d04cbd9c3e57",
@@ -612,25 +598,11 @@
       "published": "2022-05-27T09:15:42+00:00"
     },
     {
-      "id": "5869ecd271c8883510de29c0e958958a35ede19b7cefc7343ae7e56fa8938f38",
-      "source": "Technoccult",
-      "title": "Review: Hurts So Good: The Science and Culture of Pain on Purpose, by Leigh Cowart",
-      "url": "https://www.technoccult.net/2021/11/13/review-hurts-so-good-leigh-cowart/",
-      "published": "2021-11-13T23:38:09+00:00"
-    },
-    {
       "id": "2c973977b6506b102b36eabb2b649692f68f649b67814924719929e2045b78e0",
       "source": "The Old Weird Albion",
       "title": "News & Events",
       "url": "https://oldweirdalbion.wordpress.com/2021/05/20/news-events/",
       "published": "2021-05-20T09:32:16+00:00"
-    },
-    {
-      "id": "1f024d0ed1b17eb81d067ef650db96696ebd710b6299f580afa7b6800fa2334a",
-      "source": "Technoccult",
-      "title": "Affect and Artificial Intelligence and The Fetish Revisited",
-      "url": "https://www.technoccult.net/2020/03/31/affect-and-artificial-intelligence-and-the-fetish-revisited/",
-      "published": "2020-03-31T14:42:22+00:00"
     }
   ]
 }

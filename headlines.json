@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T23:37:28.793256+00:00",
+  "updated": "2026-12-18T05:16:11.307850+00:00",
   "count": 90,
   "articles": [
     {
@@ -14,55 +14,69 @@
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-17T23:37:24.486938+00:00"
+      "published": "2026-12-18T05:16:06.429435+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-17T23:37:24.486934+00:00"
+      "published": "2026-12-18T05:16:06.429432+00:00"
     },
     {
-      "id": "8b76c9ab02743720f7e0536c9bce46e5125797b7194237afef5b140eccb8a652",
-      "source": "BBC News",
-      "title": "US Commerce Secretary faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T23:22:33+00:00"
+      "id": "b5119059bc4ece67d125291143d8ad8483eebc9430ede1694756fc26850f8812",
+      "source": "The Guardian",
+      "title": "Australia v New Zealand: second men’s Test, day two – live",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/18/australia-v-new-zealand-second-test-day-two-cricket-adelaide-oval-live-updates",
+      "published": "2026-12-18T05:07:20+00:00"
     },
     {
-      "id": "e58b6977e1a230b96187c37b38e38a9afab06ce40cee491bca6a74e81dfe8ca4",
+      "id": "05df0f217c61751445261e81c69c5e5e8a9383b012649e079e323e6f5da05d0b",
+      "source": "The Guardian",
+      "title": "What happened next: the shocking rise of Restore Britain",
+      "url": "https://www.theguardian.com/politics/2026/dec/18/what-happened-next-shocking-rise-restore-britain-rupert-lowe",
+      "published": "2026-12-18T05:00:03+00:00"
+    },
+    {
+      "id": "b5b4692b2af2dc78b747ee2217a498591050e0cb7821c1a537779dfbf1ca7e70",
       "source": "Deadline",
-      "title": "‘Narnia’ Trailer Sparks Another Petition To Recast Aslan With “Male Voice Actor” Amid Meryl Streep Criticism",
-      "url": "https://deadline.com/2026/12/narnia-petition-recast-aslan-male-voice-actor-meryl-streep-1237253658/",
-      "published": "2026-12-17T23:19:51+00:00"
+      "title": "‘Avengers: Doomsday’ Conquers All-Time Preview Record With $72M+ U.S.; ‘Dune 3’ Rises To $19M+ – Box Office Update",
+      "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/",
+      "published": "2026-12-18T04:48:24+00:00"
     },
     {
-      "id": "eb38ff5dabed82afadff759379a910ffb38854ad8daaf54af75ab98115786fca",
-      "source": "The Guardian",
-      "title": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – live",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-      "published": "2026-12-17T23:06:26+00:00"
+      "id": "6249acce71ee4211bedc3d66116e6459e4bbafcf295db18ba87053a7c4c67706",
+      "source": "BBC News",
+      "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+      "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T04:02:30+00:00"
     },
     {
-      "id": "81645e27030d3f08c278383c237ded9b1a66ea7ef0cfb7018818b47ba16dc41b",
-      "source": "The Guardian",
-      "title": "Gerwyn Price dumped out of World Darts in shock defeat to Raymond Smith",
-      "url": "https://www.theguardian.com/sport/2026/dec/17/stephen-bunting-relieved-win-motomu-sakai-gerwyn-price-pdc-world-darts",
-      "published": "2026-12-17T23:00:34+00:00"
+      "id": "3c9a25620a0167241bb4ac9c7fb6c01c0be029e665135767ca14606f837ac6dc",
+      "source": "Deadline",
+      "title": "‘Avengers: Doomsday’ Russos On Robert Downey Jr.’s “Fine Line” Portrayal As Hero & Villain; Also Who’s More Evil: Thanos Or Doom?",
+      "url": "https://deadline.com/2026/12/avengers-doomsday-russo-brothers-interview-1237253814/",
+      "published": "2026-12-18T03:41:06+00:00"
+    },
+    {
+      "id": "70dea2c1a0bf1c9e7d9d3361ee9cd8193bb78121b0da3d3074ce34968fd3b2f3",
+      "source": "The Daily Grail",
+      "title": "News Briefs 18-12-2026",
+      "url": "https://www.dailygrail.com/2026/12/news-briefs-18-12-2026/",
+      "published": "2026-12-18T03:29:57+00:00"
+    },
+    {
+      "id": "e9847d07a0400610c3b8bdb8871d6bf7473eb2ccd50923a772d51b4615bb2f43",
+      "source": "Bon Appetit",
+      "title": "Broccoli Cheddar Soup",
+      "url": "https://www.bonappetit.com/recipe/broccoli-cheddar-soup",
+      "published": "2026-12-18T00:27:47+00:00"
     },
     {
       "id": "de1f6f5e0f98cf390e73c40880018c1f212795e9c511b187a29f016677300a99",
       "source": "Nautilus",
       "title": "Are Heavy Metal Drummers Really at a Greater Risk of Untimely Death?",
       "url": "https://nautil.us/are-heavy-metal-drummers-really-at-a-greater-risk-of-untimely-death-1287718/",
-      "published": "2026-12-17T23:00:00+00:00"
-    },
-    {
-      "id": "f6e80eb2cb514d6fe733464e48f65287716a2e958ad8f68b04257b9717f7f7f2",
-      "source": "Deadline",
-      "title": "‘The Invite’: Read The Screenplay By Will McCormack & Rashida Jones That Finds Comedy In The Uncomfortable Realities Of Marriage",
-      "url": "https://deadline.com/2026/12/the-invite-script-read-the-screenplay-olivia-wilde-movie-1237253511/",
       "published": "2026-12-17T23:00:00+00:00"
     },
     {
@@ -134,13 +148,6 @@
       "title": "Celebrate the holidays with this nanoscale Christmas tree",
       "url": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
       "published": "2026-12-17T20:51:14+00:00"
-    },
-    {
-      "id": "eecc92e61ca3b5cce92b8e6e8242ec8328f1173a265d2e4b66678d7be27732b7",
-      "source": "Bon Appetit",
-      "title": "The Kitchen Products BA Readers Bought Most in 2026",
-      "url": "https://www.bonappetit.com/story/top-sold-products-2026",
-      "published": "2026-12-17T19:37:26+00:00"
     },
     {
       "id": "3170965464b75413ff7a956b6d4310c8afe56fd75f1a658554d82802b4d92347",
@@ -281,13 +288,6 @@
       "title": "The World’s Oldest Known Book on Recreational Origami: Discover a Remarkable 1797 Japanese Guide to Folding Paper Cranes",
       "url": "https://www.openculture.com/2026/12/the-worlds-oldest-known-book-on-recreational-origami.html",
       "published": "2026-12-16T10:00:43+00:00"
-    },
-    {
-      "id": "9d058f29642a0bcff5c5e983fd29cbcc61207ecb7fb3ec33daf1f2d0685ffeed",
-      "source": "The Daily Grail",
-      "title": "News Briefs 16-12-2026",
-      "url": "https://www.dailygrail.com/2026/12/news-briefs-16-12-2026/",
-      "published": "2026-12-16T06:46:47+00:00"
     },
     {
       "id": "0f52632d68c26ccbbc14f7ed4281e8fe2566abc0f2c463e87074a1c75c4a654a",

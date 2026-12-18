@@ -1,97 +1,195 @@
 {
-  "updated": "2026-12-18T11:23:09.250805+00:00",
-  "count": 86,
+  "updated": "2026-12-18T17:42:48.794036+00:00",
+  "count": 78,
   "articles": [
     {
-      "id": "afc916bf898253ade870f06322c9a4b2f23337d5f124dca3444edb9b1b0c8013",
+      "id": "9112116eb39b343c79a0a08ff929e0faee345d7bd408dd7e754c2eeec2de34ff",
       "source": "BBC News",
-      "title": "A fairy-tale comedy about a troll, a ghost and a witch",
-      "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh?at_mid=Mnkk9JFNu4&at_campaign=BBC_Trailer_The_Baddies&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033nbk&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=BBC_Trailer_The_Baddies&at_bbc_team=BBC",
-      "published": "2026-12-25T15:36:00+00:00"
+      "title": "Glasgow Carnival evacuated after people injured on ride",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T17:39:49+00:00"
     },
     {
-      "id": "f47712807e66e58b152fbc3283b2b80ed8e02f767f2b1bb7733eeaafdea09f5f",
-      "source": "MarLIN News",
-      "title": "Welcome to the new website",
-      "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-18T11:23:04.414869+00:00"
-    },
-    {
-      "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
-      "source": "MarLIN News",
-      "title": "Updates January 2016",
-      "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-18T11:23:04.414863+00:00"
-    },
-    {
-      "id": "2a0aed76bb032ee668765148374bcb36e7c22a8bb6eb0707a7e03477c688e020",
-      "source": "The Guardian",
-      "title": "South Africa v England: first men’s cricket Test, day two – live",
-      "url": "https://www.theguardian.com/sport/live/2026/dec/18/south-africa-v-england-first-cricket-test-day-two-live-score-updates",
-      "published": "2026-12-18T11:12:12+00:00"
-    },
-    {
-      "id": "740d8e5249a5eab36f27a299043213e5d93d4ab0cb4cd76a633a235f865fea0a",
-      "source": "The Guardian",
-      "title": "Burnham says he will ‘work closely’ with the king over Lords reform – UK politics live",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
-      "published": "2026-12-18T11:09:21+00:00"
-    },
-    {
-      "id": "0e1efc43f6757ace573012bf6437ff498ce5eb8f9ec777af7207ac96137b97c0",
-      "source": "BBC News",
-      "title": "Jade's Law to strip killers' parental rights from behind bars",
-      "url": "https://www.bbc.co.uk/news/articles/c39w991q1ezxo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T11:00:29+00:00"
-    },
-    {
-      "id": "966664066313722b1baa86e97403724e4e3a571130af9d65a27940d5659a91e7",
-      "source": "Bon Appetit",
-      "title": "“Transcendent” Cookies and More Recipes We Made This Week",
-      "url": "https://www.bonappetit.com/story/recipes-bon-appetit-editors-cooked-december-2026",
-      "published": "2026-12-18T11:00:00+00:00"
-    },
-    {
-      "id": "6a7efb3341b8b2b2f39fcd3180ee2421bf0cfee4fca70f7a2438cbf835489e45",
-      "source": "Hacker Noon",
-      "title": "Watching Is Work: Why Overseeing AI Agents Leaves Your Brain Fried",
-      "url": "https://hackernoon.com/watching-is-work-why-overseeing-ai-agents-leaves-your-brain-fried?source=rss",
-      "published": "2026-12-18T10:43:54+00:00"
-    },
-    {
-      "id": "f6c6d50858f54e4e817f254602109d6b72d1fcb5460ef6524621c599de14fbf7",
+      "id": "6fcf6b7ed0e5f9e55902e10684045c355869d6b92058c6ccec84448b784d35c7",
       "source": "Deadline",
-      "title": "‘Big Brother’ “Controlling Behavior” Ep Is UK’s Most Complained About TV Of 2026",
-      "url": "https://deadline.com/2026/12/ofcom-most-complained-2026-big-brother-controlling-behavior-1237254156/",
-      "published": "2026-12-18T10:36:27+00:00"
+      "title": "Doc’n Roll Film Festival Launches Inaugural LA Event With Mac DeMarco, Jason Molina & Reagan Youth Premieres",
+      "url": "https://deadline.com/2026/12/docn-roll-film-festival-la-event-mac-demarco-jason-molina-1237254411/",
+      "published": "2026-12-18T17:35:28+00:00"
     },
     {
-      "id": "71977a152fa8c235a9f60984a96dd2372c8c5dba8d36dadaece2a605447f6bd6",
-      "source": "New Scientist",
-      "title": "A new kind of force has been directly measured for the first time",
-      "url": "https://www.newscientist.com/article/2604883-a-new-kind-of-force-has-been-directly-measured-for-the-first-time/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
-      "published": "2026-12-18T10:30:00+00:00"
+      "id": "98397a910613a7b79fae8a1537785ef677bdfa8201293b71eb71784d5591ae9e",
+      "source": "The Guardian",
+      "title": "Trump says he has ‘nothing to hide’ as Congress overrides veto on release of Epstein files – US politics live",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
+      "published": "2026-12-18T17:32:57+00:00"
     },
     {
-      "id": "9e3bff068ade0d9b4808806022c53c01e52a4d8331c3720f6d7797b1e2acdb47",
-      "source": "The Conversation",
-      "title": "The ten best films of 2026, from The Odyssey to La Bola Negra",
-      "url": "https://theconversation.com/the-ten-best-films-of-2026-from-the-odyssey-to-la-bola-negra-299314",
-      "published": "2026-12-18T09:59:02+00:00"
+      "id": "ece579e68f72b2f3f9f724734ffb9fd24d685dfb32f69144c985bbe138d6eb6e",
+      "source": "The Guardian",
+      "title": "The 50 best albums of 2026 – Laura Snapes, Ben Beaumont-Thomas and Alexis Petridis answer your questions – live",
+      "url": "https://www.theguardian.com/music/live/2026/dec/17/the-50-best-albums-of-2026-laura-snapes-ben-beaumont-thomas-and-alexis-petridis-answer-your-questions",
+      "published": "2026-12-18T17:31:32+00:00"
     },
     {
-      "id": "033b552a1dd706e4e53eda2dc9cd1f9a54e6b7a73819f9374464b5bfae5c5982",
-      "source": "The Conversation",
-      "title": "Dune’s vision of engineering the climate is a relic from the 1960s – when humans thought they were still in control",
-      "url": "https://theconversation.com/dunes-vision-of-engineering-the-climate-is-a-relic-from-the-1960s-when-humans-thought-they-were-still-in-control-299341",
-      "published": "2026-12-18T09:58:39+00:00"
+      "id": "8b3a8a16c29ed3d52fcad16a44507ab3fdcb77c12c676b79e07b06b1d65aa219",
+      "source": "BBC News",
+      "title": "Afghan men jailed for train sex attack on girl, 14",
+      "url": "https://www.bbc.co.uk/news/articles/crz9dd9n2ndpo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T17:30:33+00:00"
     },
     {
-      "id": "dfa4b6a260f984b81e95b641452a7439d8b34afa148ce409fb40d8495791df91",
+      "id": "00069cc4578dbd5cb4bc2b315854adc04432ea100e2351df19b9486586ecf4b1",
+      "source": "Deadline",
+      "title": "‘Avengers: Doomsday’ Currently Lording Over  $318M+ At Global Box Office",
+      "url": "https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/",
+      "published": "2026-12-18T17:25:00+00:00"
+    },
+    {
+      "id": "1afaa5f070ef643bd4102b0b1cbefb9eecdaa73400de3102525ce1f38edd3c3e",
+      "source": "Ars Technica",
+      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+      "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+      "published": "2026-12-18T17:23:52+00:00"
+    },
+    {
+      "id": "fac4abea06e12d06f2c6206301f9739d7f1548c55ae4d2fea58db613df185eaf",
+      "source": "Ars Technica",
+      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "published": "2026-12-18T17:00:22+00:00"
+    },
+    {
+      "id": "3999df73d2a1e6bfae8f57a7e4340c1c7c4c1c36d403c9d67d8a20c2bd148be1",
       "source": "Hacker Noon",
-      "title": "The Cyber Resilience Act Is Coming for Your Firmware: What IoT Teams Must Ship Before December 2027",
-      "url": "https://hackernoon.com/the-cyber-resilience-act-is-coming-for-your-firmware-what-iot-teams-must-ship-before-december-2027?source=rss",
-      "published": "2026-12-18T09:27:23+00:00"
+      "title": "How Decision Models Work: A Quick Guide",
+      "url": "https://hackernoon.com/how-decision-models-work-a-quick-guide?source=rss",
+      "published": "2026-12-18T17:00:02+00:00"
+    },
+    {
+      "id": "1ebe25f28187551a414670d1120ded4e6cfda351e7dcc5418f26bd3b97ce7bab",
+      "source": "Nautilus",
+      "title": "Costa Rica Is Buzzing with 79 New Fly Species",
+      "url": "https://nautil.us/costa-rica-is-buzzing-with-79-new-fly-species-1287726/",
+      "published": "2026-12-18T17:00:00+00:00"
+    },
+    {
+      "id": "aa2801cddb545f412c2d270e5d00c00ac64377199c01c0bd515616b37ecbf3a0",
+      "source": "Atlas Obscura",
+      "title": "The Old Brick in Ste. Genevieve, Missouri",
+      "url": "https://www.atlasobscura.com/places/the-old-brick",
+      "published": "2026-12-18T17:00:00+00:00"
+    },
+    {
+      "id": "cfeee13ca47b347730c0ac45505f036cf1fd9fbbd0d34d6187fd3f7240869d3c",
+      "source": "The Conversation",
+      "title": "Forget the Odyssey – follow the true story of 10,000 Greek mercenaries fighting for their lives across ancient Persia",
+      "url": "https://theconversation.com/forget-the-odyssey-follow-the-true-story-of-10-000-greek-mercenaries-fighting-for-their-lives-across-ancient-persia-297769",
+      "published": "2026-12-18T16:39:39+00:00"
+    },
+    {
+      "id": "c2913a8cd17e927429f61f1be40f661af7df0963e476d39bbe7e4ae720c229fb",
+      "source": "The Conversation",
+      "title": "How ‘lad culture’ and the 2000s comedy scene enabled abusers",
+      "url": "https://theconversation.com/how-lad-culture-and-the-2000s-comedy-scene-enabled-abusers-298168",
+      "published": "2026-12-18T16:38:35+00:00"
+    },
+    {
+      "id": "e1e8be43499e5a7e02e845a31fac54c22264caff39f13da4de298597b6376c5f",
+      "source": "The Digital Ambler",
+      "title": "Gathering on the Way: The Pompless Gleam of Old Things Made New",
+      "url": "https://digitalambler.com/2026/12/18/gathering-on-the-way-the-pompless-gleam-of-old-things-made-new/",
+      "published": "2026-12-18T16:36:36+00:00"
+    },
+    {
+      "id": "4a0fc1b5fe01cbbfc753e2630251b65569ec0aee498128b09ca22dea379dd3a1",
+      "source": "Hacker Noon",
+      "title": "How Pharmacy Software Acquisitions Affect Cost, Support and Development for Independent Pharmacies",
+      "url": "https://hackernoon.com/how-pharmacy-software-acquisitions-affect-cost-support-and-development-for-independent-pharmacies?source=rss",
+      "published": "2026-12-18T16:33:20+00:00"
+    },
+    {
+      "id": "fa8810ab300bc5c53fd63f4c1b989b40c5982c2e9e71259a75c817e5c148058d",
+      "source": "Bon Appetit",
+      "title": "The Best Meal Delivery Services for Families in 2027, Cranky 5-Year-Old-Approved",
+      "url": "https://www.bonappetit.com/story/best-meal-delivery-services-families",
+      "published": "2026-12-18T16:20:29+00:00"
+    },
+    {
+      "id": "7835f4feeac65a983ef2c9e66282c6098b3a4557bbae3c2b17a8d7e0c5912209",
+      "source": "Bon Appetit",
+      "title": "How the Michelin Guide Is Influenced By Tourism Money",
+      "url": "https://www.bonappetit.com/story/michelin-guide-tourism-money-contracts-south",
+      "published": "2026-12-18T16:01:03+00:00"
+    },
+    {
+      "id": "0c0a12dfb2bdbe1ce8801cd4db30251324234e6e237ee00a51619d4a1b93e372",
+      "source": "New Scientist",
+      "title": "Fungus-infused wood glows in the dark",
+      "url": "https://www.newscientist.com/article/2605303-fungus-infused-wood-glows-in-the-dark/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
+      "published": "2026-12-18T16:00:00+00:00"
+    },
+    {
+      "id": "b5bd6d5887d5d63bf573c7aa1c6f8bbfe7d0cfaa97bdfaa2858a430612ad3eaa",
+      "source": "Esquire",
+      "title": "<i><em>Frisco King </em></i>Would Completely Fall Apart Without Samuel L. Jackson",
+      "url": "https://www.esquire.com/entertainment/tv/a74725201/frisco-king-review-samuel-l-jackson/",
+      "published": "2026-12-18T15:00:00+00:00"
+    },
+    {
+      "id": "dcee594f4384ac8ae7656292d7970f61d132de0e802bc73a5b95b19ef96b293c",
+      "source": "Dark Readings",
+      "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
+      "url": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
+      "published": "2026-12-18T15:00:00+00:00"
+    },
+    {
+      "id": "145060eb695f4ad7318cd9f74f884ed114de0a0fc7532a2508c5759a35bc6ea3",
+      "source": "Nautilus",
+      "title": "What’s the Importance of Panda Pee?",
+      "url": "https://nautil.us/whats-the-importance-of-panda-pee-1287731/",
+      "published": "2026-12-18T15:00:00+00:00"
+    },
+    {
+      "id": "81687324b95e12a61deec79aa03eac0b25b8f18634e521ef5b62ba046c55f816",
+      "source": "Atlas Obscura",
+      "title": "Brunnslockspoesi in Gothenburg, Sweden",
+      "url": "https://www.atlasobscura.com/places/brunnslockspoesi",
+      "published": "2026-12-18T15:00:00+00:00"
+    },
+    {
+      "id": "01605ee864e77f99e6c51e21c0bcc8117e62014e224598610bda4aa76643f14b",
+      "source": "Esquire",
+      "title": "The 10 Best Albums of 2026",
+      "url": "https://www.esquire.com/entertainment/music/a74736147/2026-best-new-albums/",
+      "published": "2026-12-18T14:29:52+00:00"
+    },
+    {
+      "id": "eb8a037e5cb7201858e11d3f71f185667e7f4fb71572521dccad2f8bec2b4691",
+      "source": "Dark Readings",
+      "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
+      "url": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
+      "published": "2026-12-18T14:00:00+00:00"
+    },
+    {
+      "id": "a854d02e8f28ecaefe7c63c1aaaa86e0711c6fd963d626c81b3c8ff3525590d9",
+      "source": "BigThink",
+      "title": "The most important question in physics",
+      "url": "https://bigthink.com/series/the-big-think-interview/entropy-life/",
+      "published": "2026-12-18T14:00:00+00:00"
+    },
+    {
+      "id": "a8dcb2756fc80ca845c41e39d0177b07f9b27d279759dc4a47e8ec6c3786e03b",
+      "source": "New Scientist",
+      "title": "US-approved nerve stimulator may not actually help children with ADHD",
+      "url": "https://www.newscientist.com/article/2605444-us-approved-nerve-stimulator-may-not-actually-help-children-with-adhd/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
+      "published": "2026-12-18T13:03:04+00:00"
+    },
+    {
+      "id": "f96b89ae5aab28172f33f0c41b67c57829624d95bc03ad9df45650df2a3f776b",
+      "source": "Orbific Weblog",
+      "title": "The World Was A Mess But His Hair Was Perfect by Janine Warren",
+      "url": "https://orbific.com/the-world-was-a-mess-but-his-hair-was-perfect-by-janine-warren/",
+      "published": "2026-12-18T11:25:17+00:00"
     },
     {
       "id": "c338780ce3da688db819dd76b0690c3edbe5ce10dcfd0ed705be7aa15c9aa207",
@@ -99,27 +197,6 @@
       "title": "How Stanley Kubrick Used Revolutionary Camera Technology to Make Barry Lyndon Look Like an Eighteenth-Century Painting",
       "url": "https://www.openculture.com/2026/12/kubrick-revolutionary-camera-technology-barry-lyndon-painting.html",
       "published": "2026-12-18T09:00:35+00:00"
-    },
-    {
-      "id": "1d6aea67c9d56a5beefad66e3e0ee46beed3bc79cecd650481b26e9e5ce04d99",
-      "source": "Bon Appetit",
-      "title": "The Most-Saved Recipes on Bon Appétit This Week",
-      "url": "https://www.bonappetit.com/gallery/most-saved-recipes-december-2026",
-      "published": "2026-12-18T09:00:00+00:00"
-    },
-    {
-      "id": "a3a9eb823e801c20d70d659ff2b0b8717b67213bef9d13abd6e5da63a6408f29",
-      "source": "New Scientist",
-      "title": "Sniffer dogs trained to hunt down invasive species ravaging UK coasts",
-      "url": "https://www.newscientist.com/article/2605005-sniffer-dogs-trained-to-hunt-down-invasive-species-ravaging-uk-coasts/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
-      "published": "2026-12-18T09:00:00+00:00"
-    },
-    {
-      "id": "1b6a70bff54debcb89871d5c3c698556e36e777406e2942a6be4f1b707f73307",
-      "source": "Deadline",
-      "title": "Viu Expands Microdrama Slate Through Deals With China’s Judian Group & Hongzhou Culture",
-      "url": "https://deadline.com/2026/12/viu-microdrama-judian-group-hongzhou-culture-1237254107/",
-      "published": "2026-12-18T08:23:02+00:00"
     },
     {
       "id": "c9bb36acea565d9a1e9434f1b25d5cfe66d834dcc337a7eb554cb2ff2855f4a3",
@@ -136,13 +213,6 @@
       "published": "2026-12-18T03:29:57+00:00"
     },
     {
-      "id": "de1f6f5e0f98cf390e73c40880018c1f212795e9c511b187a29f016677300a99",
-      "source": "Nautilus",
-      "title": "Are Heavy Metal Drummers Really at a Greater Risk of Untimely Death?",
-      "url": "https://nautil.us/are-heavy-metal-drummers-really-at-a-greater-risk-of-untimely-death-1287718/",
-      "published": "2026-12-17T23:00:00+00:00"
-    },
-    {
       "id": "5c8e72116740d3c7bef6311c0269f09823c71cdc29a3099ae46bd89b9cb1e6e6",
       "source": "The Wild Hunt",
       "title": "Pagan Community Notes: Week of December 17, 2026",
@@ -150,74 +220,11 @@
       "published": "2026-12-17T22:51:11+00:00"
     },
     {
-      "id": "28a88bb78c8709350f3a12178ca87cc894318b5de7efa9a2efa63f118e773b3c",
-      "source": "Dark Readings",
-      "title": "Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
-      "published": "2026-12-17T22:35:32+00:00"
-    },
-    {
-      "id": "20829cdd6482a64ffa246d6bdfdd269aa48d78d40fd90c39d6cd62a530e3650c",
-      "source": "Nautilus",
-      "title": "Will GLP-1s Help Reduce Emissions?",
-      "url": "https://nautil.us/will-glp-1s-help-reduce-emissions-1287715/",
-      "published": "2026-12-17T22:00:00+00:00"
-    },
-    {
-      "id": "7861a2e65be39e795e7fdd0d942d64ea882be5592f174c5df30820add7effc20",
-      "source": "Ars Technica",
-      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-      "published": "2026-12-17T21:45:45+00:00"
-    },
-    {
-      "id": "5e6735116fe09d573c4021a0d59fd800a55c47f2caffe439e6d98cc16279df93",
-      "source": "Dark Readings",
-      "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
-      "url": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
-      "published": "2026-12-17T21:30:07+00:00"
-    },
-    {
-      "id": "0e501db3fe94d8337fa0f7891b5586cf656cf79bf016024b1f49aac16681b46b",
-      "source": "Atlas Obscura",
-      "title": "Pearl S. Buck National Historic Landmark in Perkasie, Pennsylvania",
-      "url": "https://www.atlasobscura.com/places/pearl-s-buck-national-historic-landmark",
-      "published": "2026-12-17T21:00:00+00:00"
-    },
-    {
-      "id": "d8c95f32a4ac17913c647fa89e0902c9500c6be81c061928bb59585b9875d0e0",
-      "source": "Ars Technica",
-      "title": "Celebrate the holidays with this nanoscale Christmas tree",
-      "url": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
-      "published": "2026-12-17T20:51:14+00:00"
-    },
-    {
       "id": "3170965464b75413ff7a956b6d4310c8afe56fd75f1a658554d82802b4d92347",
       "source": "Unique Things",
       "title": "Hushed & Dim",
       "url": "https://unquietthings.com/hushed-dim-2/",
       "published": "2026-12-17T19:35:39+00:00"
-    },
-    {
-      "id": "27a1d2c02b05aa50641db47261a69b815aa9ecd28c0d60160a797aa70cd7a913",
-      "source": "Atlas Obscura",
-      "title": "Typewriter Muse in Riverside, California",
-      "url": "https://www.atlasobscura.com/places/typewriter-muse",
-      "published": "2026-12-17T19:00:00+00:00"
-    },
-    {
-      "id": "b0f1fff192c1ae6d1c7f57c698a970cf265d07018d8a29dbe6707f7074732dfd",
-      "source": "BigThink",
-      "title": "Morality, free will, and the problem of human suffering",
-      "url": "https://bigthink.com/series/conversations/alex-oconnor-miniphilosophypodcast/",
-      "published": "2026-12-17T18:45:00+00:00"
-    },
-    {
-      "id": "4781c0001e4fce36eaa66ba150db7d01681b4856d8c1a2645a006c53a0c5c47c",
-      "source": "Esquire",
-      "title": "<i><em>Avengers: Doomsday </em></i>Is a Big, Fat Slap in the Face to Every Single Person Who Sees It",
-      "url": "https://www.esquire.com/entertainment/movies/a74712158/avengers-doomsday-review-marvel/",
-      "published": "2026-12-17T15:47:47+00:00"
     },
     {
       "id": "72e3370b74ec8428051b8a300ff733f18d0d0194ee54b0f50449b4491fe27d2c",
@@ -232,13 +239,6 @@
       "title": "Iteration 25: River",
       "url": "https://orbific.com/iteration-25-river/",
       "published": "2026-12-17T13:47:32+00:00"
-    },
-    {
-      "id": "ff244efdc5e83509415bacd1f38352a6b82161d4a59756d9389746026ec606f2",
-      "source": "Esquire",
-      "title": "Bradley Whitford Is Still Doing Things That Scare the Sh*t out of Him",
-      "url": "https://www.esquire.com/entertainment/a74696920/bradley-whitford-a-few-good-men-interview/",
-      "published": "2026-12-17T11:00:00+00:00"
     },
     {
       "id": "de84524404c80e6c50a39c7b2b521cb78259e0f3d929c8b48918e5d4004a4162",
@@ -267,13 +267,6 @@
       "title": "Stonehenge to Become a Luxury Wedding Venue",
       "url": "https://wildhunt.org/2026/12/stonehenge-to-become-a-luxury-wedding-venue.html?utm_source=rss&utm_medium=rss&utm_campaign=stonehenge-to-become-a-luxury-wedding-venue",
       "published": "2026-12-16T20:00:27+00:00"
-    },
-    {
-      "id": "4bc9b5649ebf44e2300446ec930092affe974af63c2c59d5ba3d955dae2948e8",
-      "source": "Orbific Weblog",
-      "title": "AI Writing – so, how should writers respond?",
-      "url": "https://orbific.com/ai-writing-so-how-should-writers-respond/",
-      "published": "2026-12-16T18:12:16+00:00"
     },
     {
       "id": "3dd9aa5cd4ab44459a8f07ecbb9c9a1af31c42fa3b00719397380499dace454f",
@@ -311,13 +304,6 @@
       "published": "2026-12-15T10:50:04+00:00"
     },
     {
-      "id": "2b8a6c1a9d92093aa749ad6072b5c90f74c6a57d27e05c20c9ae42a16e56c8f3",
-      "source": "Hopeless Vendetta",
-      "title": "The Brigadier’s Lucubrations",
-      "url": "https://hopeless-maine.co.uk/2026/12/15/the-brigadiers-lucubrations/",
-      "published": "2026-12-15T09:00:00+00:00"
-    },
-    {
       "id": "d1a654c81ce29a87019ac17445225200fce71ab5fd362fd0ebb59a0c2abe8ac8",
       "source": "Strange Horizons",
       "title": "To Leave a Warrior Behind: The Life and Stories of Charles R. Saunders, the Man Who Rewrote Fantasy by Jon Tattrie",
@@ -339,39 +325,11 @@
       "published": "2026-12-14T16:36:45+00:00"
     },
     {
-      "id": "787ca99adf92d88396885f66d2306b4f9ed7f319ac279aeb22cdcb86a5715129",
-      "source": "The Digital Ambler",
-      "title": "Gathering on the Way: Why Groups are Set Up Like That",
-      "url": "https://digitalambler.com/2026/12/12/gathering-on-the-way-why-groups-are-set-up-like-that/",
-      "published": "2026-12-12T16:36:55+00:00"
-    },
-    {
-      "id": "48b83f5c83961bff913893e95e1df56076f95e2a8266cba6075f80babe6f43b2",
-      "source": "Marine Conservation Institute",
-      "title": "Meet the 2027 Blue Park Award Nominees",
-      "url": "https://marine-conservation.org/on-the-tide/2027-blue-park-award-nominees/",
-      "published": "2026-12-10T18:39:02+00:00"
-    },
-    {
-      "id": "95bfad2a745152846c72bd87bdc327dbdce8d0d1994f7edecb552d8337a92a9e",
-      "source": "Marine Conservation Institute",
-      "title": "Seven Marine Conservation Projects Across Six Countries Receive2026 Blue Parks Grants, with Support from MAD Coconut Water",
-      "url": "https://marine-conservation.org/on-the-tide/blue-parks-grants-mad-water/",
-      "published": "2026-12-08T18:20:39+00:00"
-    },
-    {
       "id": "a1167c20c6a946cace74ef5fb8ea22a886b767541994d3be7e1bf6d505d9a25f",
       "source": "Epicurious",
       "title": "Sheet-Pan Sausage, Greens, and Croutons",
       "url": "https://www.epicurious.com/recipes/food/views/ba-syn-sheet-pan-sausage-greens-croutons",
       "published": "2026-12-08T11:00:00+00:00"
-    },
-    {
-      "id": "c3bd8b906ea16607954215b5fce51d574117f70b9b656ad5d27d9427276bc8b3",
-      "source": "Hopeless Vendetta",
-      "title": "A Question of Judgement",
-      "url": "https://hopeless-maine.co.uk/2026/12/08/a-question-of-judgement/",
-      "published": "2026-12-08T09:05:00+00:00"
     },
     {
       "id": "f97e3295b603e4e3b5ce0d28968196849007ce5c743626c8392268d1041be0ee",
@@ -514,13 +472,6 @@
       "published": "2026-09-09T13:23:02+00:00"
     },
     {
-      "id": "f22741573d2d1ab9dccc0ee3b8ea9498629cc449c084341b4d524860f96c36b0",
-      "source": "Octonation",
-      "title": "Can an Octopus Imagine? Creativity in Deception and Problem-Solving",
-      "url": "https://octonation.com/can-an-octopus-imagine/",
-      "published": "2026-09-08T18:11:07+00:00"
-    },
-    {
       "id": "6fd99d65214da0c9c3c29e18c2cbb438a02a8d3c6af56319f549354d723629bc",
       "source": "Occult Libary - Blog",
       "title": "A Cauldron Conversation with Ben Pitcher",
@@ -547,13 +498,6 @@
       "title": "Homage to the Chancellor",
       "url": "https://iotbritishisles.com/2026/05/31/homage-to-the-chancellor/",
       "published": "2026-05-31T17:06:40+00:00"
-    },
-    {
-      "id": "0776a6fb19fd6acaf9a4b3b6fdadaa769306acebe15d675f89c41609601b088a",
-      "source": "Octonation",
-      "title": "Octopus Anatomy: External and Internal Body Parts of the Octopus",
-      "url": "https://octonation.com/octopus-anatomy/",
-      "published": "2026-05-01T20:57:14+00:00"
     },
     {
       "id": "6305cabc97b3177e5da3f061f49f7919921e7048a85d0d2432bef37a0bb1ea8e",

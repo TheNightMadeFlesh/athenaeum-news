@@ -1,34 +1,76 @@
 {
-  "updated": "2026-12-19T06:15:27.234936+00:00",
-  "count": 80,
+  "updated": "2026-12-19T12:09:02.286729+00:00",
+  "count": 90,
   "articles": [
     {
-      "id": "2e8000a0d070031b99606d54bff959ce041e91415d8558480065fe4b81b3a286",
+      "id": "f47712807e66e58b152fbc3283b2b80ed8e02f767f2b1bb7733eeaafdea09f5f",
+      "source": "MarLIN News",
+      "title": "Welcome to the new website",
+      "url": "https://www.marlin.ac.uk/news/article/101",
+      "published": "2026-12-19T12:08:58.710049+00:00"
+    },
+    {
+      "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
+      "source": "MarLIN News",
+      "title": "Updates January 2016",
+      "url": "https://www.marlin.ac.uk/news/article/102",
+      "published": "2026-12-19T12:08:58.710046+00:00"
+    },
+    {
+      "id": "fd27b55ebacb3726dd9be49b4ad6e4989437d92747451a47c2c5d1224edbbebc",
       "source": "The Guardian",
-      "title": "Australia v New Zealand: second men’s Test, day three – live",
-      "url": "https://www.theguardian.com/sport/live/2026/dec/19/australia-v-new-zealand-second-test-day-three-cricket-adelaide-oval-live-updates",
-      "published": "2026-12-19T06:02:09+00:00"
+      "title": "Liverpool v Spurs buildup as festive season kicks off; Mourinho closes door on Endrick exit – matchday live",
+      "url": "https://www.theguardian.com/football/live/2026/dec/19/matchday-live-news-updates-premier-league-wsl-efl",
+      "published": "2026-12-19T12:05:59+00:00"
     },
     {
-      "id": "6b2cad90beab8da23130fe8f243c663d51ccccb1461763cee340e0137961eb7c",
+      "id": "7d856b7a82adc3a94952df817906f2c2b3ea2287748854820409011b9f39e32d",
       "source": "The Guardian",
-      "title": "Fowl play: the grim reality behind fried chicken’s pop culture boom",
-      "url": "https://www.theguardian.com/food/2026/dec/19/fried-chicken-farming-conditions-fastfood",
-      "published": "2026-12-19T06:00:32+00:00"
+      "title": "Brentford v Newcastle United: Premier League – live",
+      "url": "https://www.theguardian.com/football/live/2026/dec/19/brentford-v-newcastle-united-premier-league-live",
+      "published": "2026-12-19T12:03:07+00:00"
     },
     {
-      "id": "898f4b6fb6c1c922e85e2b5c7dd5708863c845715d869da98a5e6272d9401184",
+      "id": "9221ae2c3c768e942d4d7c093ddac1b930c09abb1dc24bbc964b367abcd183bd",
       "source": "BBC News",
-      "title": "Churchill's last surviving female spy tells how she smuggled secrets past the Nazis",
-      "url": "https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T05:57:02+00:00"
+      "title": "Dune apologises for costume designer's comments after China premiere cancelled",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T11:55:10+00:00"
     },
     {
-      "id": "8796d8a0773fd4d3d0e9cf319317334ea2a89637dd2b2960d2af0b9f2aa91ff4",
+      "id": "a02f34153dbf1f99a0daea462da72b206d7232bc5c8c997c13d36977763ec474",
       "source": "BBC News",
-      "title": "The Papers: 'Museum state' and 'In the bleak Mid-Windsor'",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy9y7edjlvo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T05:20:25+00:00"
+      "title": "Door 'even more closed' on Endrick exit - Mourinho",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T11:42:40+00:00"
+    },
+    {
+      "id": "e4c6923a67b8f9e2b29e0308ad0e576a577b32b2eb1411895608a49643ef80df",
+      "source": "Deadline",
+      "title": "King Charles III Recalls Meeting The Spice Girls In New Netflix Film",
+      "url": "https://deadline.com/2026/12/king-charles-meeting-spice-girls-netflix-doc-1237254280/",
+      "published": "2026-12-19T10:00:00+00:00"
+    },
+    {
+      "id": "8ff1a549fd877f268ac5b333a791837a9eb7815d296a76a7f64b6cdeecf47514",
+      "source": "Hacker Noon",
+      "title": "The Tactical Budget: How Technology Leaders Should Intervene Without Taking Over",
+      "url": "https://hackernoon.com/the-tactical-budget-how-technology-leaders-should-intervene-without-taking-over?source=rss",
+      "published": "2026-12-19T07:30:04+00:00"
+    },
+    {
+      "id": "3a07a81c551680c9b1dc6f33556bfe6663a46d2c877f2ef280a4de98ea1e803f",
+      "source": "Orbific Weblog",
+      "title": "An Exhibition of White Paintings",
+      "url": "https://orbific.com/an-exhibition-of-white-paintings/",
+      "published": "2026-12-19T06:42:59+00:00"
+    },
+    {
+      "id": "7026b9d838587311fcb60f6d2c6ce89ae0223c435416dd9bf1f912676ddab5fb",
+      "source": "Hacker Noon",
+      "title": "Who Signed Off on That AI Agent's Action?",
+      "url": "https://hackernoon.com/who-signed-off-on-that-ai-agents-action?source=rss",
+      "published": "2026-12-19T05:45:02+00:00"
     },
     {
       "id": "5259b2f72bd3db7b5372c26e393e9becb2e182aea31c9ed5035d3c1b64bf6e23",
@@ -36,13 +78,6 @@
       "title": "Nikki Glaser Sends Flowers To Celebs She Roasts At Golden Globes: “It Was The Right Thing To Do”",
       "url": "https://deadline.com/2026/12/nikki-glaser-sends-flowers-celebs-she-roasts-golden-globes-1237254915/",
       "published": "2026-12-19T03:18:00+00:00"
-    },
-    {
-      "id": "a1c9ef89c56f5b84847dac1a3c004937a2db7c015f28505b1b9622142d5ce93e",
-      "source": "Deadline",
-      "title": "‘The Circle’ Season 8 Crowns Winner On Hulu",
-      "url": "https://deadline.com/2026/12/the-circle-season-8-winner-hulu-1237254770/",
-      "published": "2026-12-19T02:15:48+00:00"
     },
     {
       "id": "18b10d234440977883530d144365b9ee24d26ffa83826333e73517251a05e980",
@@ -80,11 +115,11 @@
       "published": "2026-12-18T22:30:00+00:00"
     },
     {
-      "id": "dfb75a9d3d62fac3465c68270dead16927dcd91cd56b67220d3301d7b64d8a54",
-      "source": "Hacker Noon",
-      "title": "Clyx Partners With Coffee & Chill To Give Community Organizers More Support And Growth Opportunities",
-      "url": "https://hackernoon.com/clyx-partners-with-coffee-and-chill-to-give-community-organizers-more-support-and-growth-opportunities?source=rss",
-      "published": "2026-12-18T21:38:45+00:00"
+      "id": "96bdf1febbfc3afc19e79750c1ccbac05ab8a7981ab24503aff110ee62c23f25",
+      "source": "Marine Conservation Institute",
+      "title": "MPAtlas in Review: 2026 Edition",
+      "url": "https://marine-conservation.org/on-the-tide/mpatlas-2026/",
+      "published": "2026-12-18T21:44:29+00:00"
     },
     {
       "id": "442463ddeacacf90042a347fcb22fcfcd4fd0d53e8638b13764a3928a552b73d",
@@ -106,13 +141,6 @@
       "title": "Scientists May Have Solved a 150-Year-Old Mystery About Thirst",
       "url": "https://nautil.us/scientists-may-have-solved-a-150-year-old-mystery-about-thirst-1287743/",
       "published": "2026-12-18T21:30:00+00:00"
-    },
-    {
-      "id": "8417e018d74f10c515b4d3ab6ecf058e1268893dbc7be490e0aeef55244e0d2a",
-      "source": "Hacker Noon",
-      "title": "202 Blog Posts To Learn About Web3 Development",
-      "url": "https://hackernoon.com/202-blog-posts-to-learn-about-web3-development?source=rss",
-      "published": "2026-12-18T21:01:17+00:00"
     },
     {
       "id": "c34980b911aa2967f3bacbc63c4973cde880caceb8da855c3403627cc8cb503b",
@@ -192,6 +220,13 @@
       "published": "2026-12-18T13:03:04+00:00"
     },
     {
+      "id": "80f4b7e2d20f886d5feeac9794ec484c5f24bf67fcc0c0917eb63627b8f06ec6",
+      "source": "Strange Horizons",
+      "title": "Money for Girls: Amortized",
+      "url": "https://strangehorizons.com/wordpress/non-fiction/money-for-girls-amortized/",
+      "published": "2026-12-18T13:00:36+00:00"
+    },
+    {
       "id": "f96b89ae5aab28172f33f0c41b67c57829624d95bc03ad9df45650df2a3f776b",
       "source": "Orbific Weblog",
       "title": "The World Was A Mess But His Hair Was Perfect by Janine Warren",
@@ -232,13 +267,6 @@
       "title": "How I Found a Beautiful Purpose by Giving Up the Search",
       "url": "https://tinybuddha.com/blog/how-i-found-a-beautiful-purpose-by-giving-up-the-search/",
       "published": "2026-12-17T15:00:31+00:00"
-    },
-    {
-      "id": "6d787f49fddd2e7940a295610a3aa4ef4b8b87a53aa52cbd5000eb86dd66346c",
-      "source": "Orbific Weblog",
-      "title": "Iteration 25: River",
-      "url": "https://orbific.com/iteration-25-river/",
-      "published": "2026-12-17T13:47:32+00:00"
     },
     {
       "id": "de84524404c80e6c50a39c7b2b521cb78259e0f3d929c8b48918e5d4004a4162",
@@ -304,11 +332,11 @@
       "published": "2026-12-15T10:50:04+00:00"
     },
     {
-      "id": "d1a654c81ce29a87019ac17445225200fce71ab5fd362fd0ebb59a0c2abe8ac8",
-      "source": "Strange Horizons",
-      "title": "To Leave a Warrior Behind: The Life and Stories of Charles R. Saunders, the Man Who Rewrote Fantasy by Jon Tattrie",
-      "url": "https://strangehorizons.com/wordpress/non-fiction/to-leave-a-warrior-behind-the-life-and-stories-of-charles-r-saunders-the-man-who-rewrote-fantasy-by-jon-tattrie/",
-      "published": "2026-12-14T21:59:36+00:00"
+      "id": "2b8a6c1a9d92093aa749ad6072b5c90f74c6a57d27e05c20c9ae42a16e56c8f3",
+      "source": "Hopeless Vendetta",
+      "title": "The Brigadier’s Lucubrations",
+      "url": "https://hopeless-maine.co.uk/2026/12/15/the-brigadiers-lucubrations/",
+      "published": "2026-12-15T09:00:00+00:00"
     },
     {
       "id": "471ba5a91b991464ccf12d672c1a9b58d5c42ccc2308b920ec9f6e767d7c6578",
@@ -325,11 +353,11 @@
       "published": "2026-12-14T16:36:45+00:00"
     },
     {
-      "id": "d18a4e50b900de2119c4f2ac9894f5911f836e1cb11ff0501b35a2d37c7da9f3",
-      "source": "British Museum - Blog",
-      "title": "<a href=\"https://www.britishmuseum.org/blog/how-cook-medieval-feast-11-recipes-middle-ages\" hreflang=\"en\"><span>How to cook a medieval feast: 11 recipes from the Middle Ages</span></a>",
-      "url": "https://www.britishmuseum.org/blog/how-cook-medieval-feast-11-recipes-middle-ages",
-      "published": "2026-12-10T12:00:00+00:00"
+      "id": "48b83f5c83961bff913893e95e1df56076f95e2a8266cba6075f80babe6f43b2",
+      "source": "Marine Conservation Institute",
+      "title": "Meet the 2027 Blue Park Award Nominees",
+      "url": "https://marine-conservation.org/on-the-tide/2027-blue-park-award-nominees/",
+      "published": "2026-12-10T18:39:02+00:00"
     },
     {
       "id": "a1167c20c6a946cace74ef5fb8ea22a886b767541994d3be7e1bf6d505d9a25f",
@@ -337,6 +365,13 @@
       "title": "Sheet-Pan Sausage, Greens, and Croutons",
       "url": "https://www.epicurious.com/recipes/food/views/ba-syn-sheet-pan-sausage-greens-croutons",
       "published": "2026-12-08T11:00:00+00:00"
+    },
+    {
+      "id": "c3bd8b906ea16607954215b5fce51d574117f70b9b656ad5d27d9427276bc8b3",
+      "source": "Hopeless Vendetta",
+      "title": "A Question of Judgement",
+      "url": "https://hopeless-maine.co.uk/2026/12/08/a-question-of-judgement/",
+      "published": "2026-12-08T09:05:00+00:00"
     },
     {
       "id": "f97e3295b603e4e3b5ce0d28968196849007ce5c743626c8392268d1041be0ee",
@@ -423,13 +458,6 @@
       "published": "2026-11-08T13:33:24+00:00"
     },
     {
-      "id": "cb374e166f5f13b02465d7cef578e1abf62c899d1cc60d85e6ac7ec073a1cdb8",
-      "source": "British Museum - Blog",
-      "title": "<a href=\"https://www.britishmuseum.org/blog/morocco-coast-england-secrets-sunken-treasure-ship-revealed\" hreflang=\"en\"><span>From Morocco to the coast of England: the secrets of a sunken treasure ship revealed</span></a>",
-      "url": "https://www.britishmuseum.org/blog/morocco-coast-england-secrets-sunken-treasure-ship-revealed",
-      "published": "2026-10-30T12:00:00+00:00"
-    },
-    {
       "id": "55d725d636395de2af5b0d57d89d14e51542f6803a030a3d9ef0602574fdbe9a",
       "source": "National Marine Aquarium - Blog",
       "title": "The National Marine Aquarium achieves mark of excellence",
@@ -486,11 +514,25 @@
       "published": "2026-09-09T13:23:02+00:00"
     },
     {
+      "id": "f22741573d2d1ab9dccc0ee3b8ea9498629cc449c084341b4d524860f96c36b0",
+      "source": "Octonation",
+      "title": "Can an Octopus Imagine? Creativity in Deception and Problem-Solving",
+      "url": "https://octonation.com/can-an-octopus-imagine/",
+      "published": "2026-09-08T18:11:07+00:00"
+    },
+    {
       "id": "6fd99d65214da0c9c3c29e18c2cbb438a02a8d3c6af56319f549354d723629bc",
       "source": "Occult Libary - Blog",
       "title": "A Cauldron Conversation with Ben Pitcher",
       "url": "https://www.occultlibrary.org/blog/september-2026-1",
       "published": "2026-09-01T05:00:53+00:00"
+    },
+    {
+      "id": "e30827664d218e5fc7b7c2f0237bc4ff68d9c0bd880283d9e576eb4b0ddc27f9",
+      "source": "Museum of Witchcraft & Magic",
+      "title": "NO PARKING AT MUSEUM",
+      "url": "https://museumofwitchcraftandmagic.co.uk/news/no-parking-at-museum/#utm_source=rss&utm_medium=rss",
+      "published": "2026-07-26T10:45:35+00:00"
     },
     {
       "id": "f72c358a4360e540f98007f292da0c8cd49ee9546c37b38d9dc6f7088ab79866",
@@ -514,6 +556,13 @@
       "published": "2026-05-31T17:06:40+00:00"
     },
     {
+      "id": "0776a6fb19fd6acaf9a4b3b6fdadaa769306acebe15d675f89c41609601b088a",
+      "source": "Octonation",
+      "title": "Octopus Anatomy: External and Internal Body Parts of the Octopus",
+      "url": "https://octonation.com/octopus-anatomy/",
+      "published": "2026-05-01T20:57:14+00:00"
+    },
+    {
       "id": "6305cabc97b3177e5da3f061f49f7919921e7048a85d0d2432bef37a0bb1ea8e",
       "source": "Psychogeographic Review",
       "title": "The Cracker Factory by Joyce Rebeta-Burditt",
@@ -533,6 +582,13 @@
       "title": "Corridor of Life ☀️❄️Solstice Charity Donation 2024❄️☀️",
       "url": "https://folkhorrorrevival.com/2024/12/21/corridor-of-life-%e2%98%80%ef%b8%8f%e2%9d%84%ef%b8%8fsolstice-charity-donation-2024%e2%9d%84%ef%b8%8f%e2%98%80%ef%b8%8f/",
       "published": "2024-12-21T20:40:41+00:00"
+    },
+    {
+      "id": "b036b9d20867b05acaed3bd0ba8c37cbeedda20605c2c3fa4a41f9be87a8e59f",
+      "source": "Museum of Witchcraft & Magic",
+      "title": "Protected: WhiteFeather Hunter",
+      "url": "https://museumofwitchcraftandmagic.co.uk/news/whitefeather/#utm_source=rss&utm_medium=rss",
+      "published": "2022-10-14T12:54:52+00:00"
     },
     {
       "id": "7379228c4ce728f85929655db6b9e6572110065493b4354042400fec0aa4f7af",
@@ -556,11 +612,25 @@
       "published": "2022-05-27T09:15:42+00:00"
     },
     {
+      "id": "5869ecd271c8883510de29c0e958958a35ede19b7cefc7343ae7e56fa8938f38",
+      "source": "Technoccult",
+      "title": "Review: Hurts So Good: The Science and Culture of Pain on Purpose, by Leigh Cowart",
+      "url": "https://www.technoccult.net/2021/11/13/review-hurts-so-good-leigh-cowart/",
+      "published": "2021-11-13T23:38:09+00:00"
+    },
+    {
       "id": "2c973977b6506b102b36eabb2b649692f68f649b67814924719929e2045b78e0",
       "source": "The Old Weird Albion",
       "title": "News & Events",
       "url": "https://oldweirdalbion.wordpress.com/2021/05/20/news-events/",
       "published": "2021-05-20T09:32:16+00:00"
+    },
+    {
+      "id": "1f024d0ed1b17eb81d067ef650db96696ebd710b6299f580afa7b6800fa2334a",
+      "source": "Technoccult",
+      "title": "Affect and Artificial Intelligence and The Fetish Revisited",
+      "url": "https://www.technoccult.net/2020/03/31/affect-and-artificial-intelligence-and-the-fetish-revisited/",
+      "published": "2020-03-31T14:42:22+00:00"
     }
   ]
 }

@@ -1,7 +1,63 @@
 {
-  "updated": "2026-12-19T20:15:57.676928+00:00",
-  "count": 78,
+  "updated": "2026-12-19T23:03:12.314134+00:00",
+  "count": 90,
   "articles": [
+    {
+      "id": "bd715bb98d41d7dc328fb3fa92ea479d3bc9720258d4ab30920d1658eafc4f44",
+      "source": "BBC News",
+      "title": "Match of the Day",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0035znn?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T23:37:55+00:00"
+    },
+    {
+      "id": "f47712807e66e58b152fbc3283b2b80ed8e02f767f2b1bb7733eeaafdea09f5f",
+      "source": "MarLIN News",
+      "title": "Welcome to the new website",
+      "url": "https://www.marlin.ac.uk/news/article/101",
+      "published": "2026-12-19T23:03:07.458012+00:00"
+    },
+    {
+      "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
+      "source": "MarLIN News",
+      "title": "Updates January 2016",
+      "url": "https://www.marlin.ac.uk/news/article/102",
+      "published": "2026-12-19T23:03:07.458009+00:00"
+    },
+    {
+      "id": "c4479c282d451443ea6b58c86c2247fd7b0b30a9d8d93eab0458a83b98986b12",
+      "source": "The Guardian",
+      "title": "Strictly Come Dancing: winners crowned in high-scoring final – live",
+      "url": "https://www.theguardian.com/tv-and-radio/live/2026/dec/19/strictly-come-dancing-the-final-live",
+      "published": "2026-12-19T22:47:11+00:00"
+    },
+    {
+      "id": "5d50f6474f2f84868dee4a4e5b8ee325179996d774d3b7ecbcda21d38b83e033",
+      "source": "BBC News",
+      "title": "Pochettino was once his 'protection', now Arteta is the benchmark",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T22:30:48+00:00"
+    },
+    {
+      "id": "0c3f8b3731467d2c4d15265c1f13e613bc3ed6f68bd97d9d9236d43b30900e91",
+      "source": "Ars Technica",
+      "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+      "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+      "published": "2026-12-19T21:46:30+00:00"
+    },
+    {
+      "id": "e21c06845b257d502c163e468547ec3489bb937be747c4e02d5910915859c09b",
+      "source": "Deadline",
+      "title": "Willie Geist Says Goodbye To Joe & Mika In Final ‘Morning Joe’ Segment: “Twenty Years Is Not A Job, It’s A Life”",
+      "url": "https://deadline.com/2026/12/willie-geist-morning-joe-final-appearance-1237255070/",
+      "published": "2026-12-19T21:08:06+00:00"
+    },
+    {
+      "id": "d22f5747277aca817bd5b9e8394f626e919a7233bc769980258d3620a8f6dff5",
+      "source": "Hacker Noon",
+      "title": "241 Blog Posts To Learn About Web3 Writing Contest",
+      "url": "https://hackernoon.com/241-blog-posts-to-learn-about-web3-writing-contest?source=rss",
+      "published": "2026-12-19T21:01:22+00:00"
+    },
     {
       "id": "054eae54cee8d465f8793d42806639deb2afd761bbbf56d98974cf704ad52598",
       "source": "Deadline",
@@ -10,53 +66,18 @@
       "published": "2026-12-19T20:14:18+00:00"
     },
     {
-      "id": "c4479c282d451443ea6b58c86c2247fd7b0b30a9d8d93eab0458a83b98986b12",
+      "id": "0fa05cae3c129e915ce7fb68670ee3b18668f0b96da8523d0edb81b8f94a44bf",
       "source": "The Guardian",
-      "title": "Strictly Come Dancing: the final – live",
-      "url": "https://www.theguardian.com/tv-and-radio/live/2026/dec/19/strictly-come-dancing-the-final-live",
-      "published": "2026-12-19T20:06:25+00:00"
+      "title": "Burnham demands anonymous briefings against King Charles ‘stop immediately’",
+      "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately",
+      "published": "2026-12-19T20:11:49+00:00"
     },
     {
-      "id": "88328029e4eb148818db6166b6dfefa7a3456dfb99e6520cbb42940596fcb764",
-      "source": "The Guardian",
-      "title": "Gakpo double punishes Tottenham as Liverpool stay in touch at the top",
-      "url": "https://www.theguardian.com/football/2026/dec/19/liverpool-tottenham-premier-league-match-report",
-      "published": "2026-12-19T19:46:49+00:00"
-    },
-    {
-      "id": "00069cc4578dbd5cb4bc2b315854adc04432ea100e2351df19b9486586ecf4b1",
-      "source": "Deadline",
-      "title": "‘Avengers: Doomsday’ $533M Global Cume Already Ahead Of ‘Force Awakens’ Opening; ‘Dune 3’ At $92M+ WW – Box Office Update",
-      "url": "https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/",
-      "published": "2026-12-19T19:00:00+00:00"
-    },
-    {
-      "id": "7a18b86b43a68fcf53e31cb589bcc8e4e03fd3270082d8723b736618be1f02dd",
-      "source": "BBC News",
-      "title": "Donnarumma slips up again to leave questions over Man City keeper",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T18:46:10+00:00"
-    },
-    {
-      "id": "040fa7e129cfd440b2e2c2bea6de9cabeaa97f881abaeeb70dcd9c3d052b32c3",
-      "source": "BBC News",
-      "title": "Three dead in Londonderry house fire",
-      "url": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T18:27:37+00:00"
-    },
-    {
-      "id": "867c03021b9f95fa8ec29cf1655673c66e194f1f2276717644243a843c8eefc0",
+      "id": "e9a7e29b05e69adf189c81f4214c6e0a8acac59c65d48eeae3f55cd606afdcbc",
       "source": "Hacker Noon",
-      "title": "Commit History: Akshay Sharma on Data Governance, AI Agents, and Why Judgment is the Future of Engineering",
-      "url": "https://hackernoon.com/commit-history-akshay-sharma-on-data-governance-ai-agents-and-why-judgment-is-the-future-of-engineering?source=rss",
-      "published": "2026-12-19T16:32:46+00:00"
-    },
-    {
-      "id": "4311b381f1692a9bda3050c6de6986229d197ef5256774536f1d13458c166498",
-      "source": "Hacker Noon",
-      "title": "AI Shopping Agents Don't Know Too Much; They Ask Too Little",
-      "url": "https://hackernoon.com/ai-shopping-agents-dont-know-too-much-they-ask-too-little?source=rss",
-      "published": "2026-12-19T16:22:51+00:00"
+      "title": "Build an ARR Table That Never Rewrites History",
+      "url": "https://hackernoon.com/build-an-arr-table-that-never-rewrites-history?source=rss",
+      "published": "2026-12-19T20:00:02+00:00"
     },
     {
       "id": "ad92c64d60c5101c2d4330d04b820146471f1598335c42891fa18ae5f03d2688",
@@ -101,18 +122,18 @@
       "published": "2026-12-19T00:04:40+00:00"
     },
     {
-      "id": "5a4aabd9d1c060c314d88bd413653228488a79743ca77aca4533379c0831571d",
-      "source": "Ars Technica",
-      "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
-      "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
-      "published": "2026-12-18T23:23:02+00:00"
-    },
-    {
       "id": "1b701b5841c59c8cbd7cebae38fed38e05c91ca2a12ce68315518cdab88b7d89",
       "source": "Esquire",
       "title": "The <i><em>Avengers: Doomsday</em></i> Ending Is So Nonsensical It May Qualify As Emotional Abuse",
       "url": "https://www.esquire.com/entertainment/movies/a74743414/avengers-doomsday-ending-explained/",
       "published": "2026-12-18T22:44:39+00:00"
+    },
+    {
+      "id": "96bdf1febbfc3afc19e79750c1ccbac05ab8a7981ab24503aff110ee62c23f25",
+      "source": "Marine Conservation Institute",
+      "title": "MPAtlas in Review: 2026 Edition",
+      "url": "https://marine-conservation.org/on-the-tide/mpatlas-2026/",
+      "published": "2026-12-18T21:44:29+00:00"
     },
     {
       "id": "442463ddeacacf90042a347fcb22fcfcd4fd0d53e8638b13764a3928a552b73d",
@@ -311,6 +332,13 @@
       "published": "2026-12-15T10:50:04+00:00"
     },
     {
+      "id": "2b8a6c1a9d92093aa749ad6072b5c90f74c6a57d27e05c20c9ae42a16e56c8f3",
+      "source": "Hopeless Vendetta",
+      "title": "The Brigadier’s Lucubrations",
+      "url": "https://hopeless-maine.co.uk/2026/12/15/the-brigadiers-lucubrations/",
+      "published": "2026-12-15T09:00:00+00:00"
+    },
+    {
       "id": "471ba5a91b991464ccf12d672c1a9b58d5c42ccc2308b920ec9f6e767d7c6578",
       "source": "Sea Shepherd Conservation Society",
       "title": "2026 at Sea: Sea Shepherd’s Year in Review",
@@ -325,11 +353,11 @@
       "published": "2026-12-14T16:36:45+00:00"
     },
     {
-      "id": "d18a4e50b900de2119c4f2ac9894f5911f836e1cb11ff0501b35a2d37c7da9f3",
-      "source": "British Museum - Blog",
-      "title": "<a href=\"https://www.britishmuseum.org/blog/how-cook-medieval-feast-11-recipes-middle-ages\" hreflang=\"en\"><span>How to cook a medieval feast: 11 recipes from the Middle Ages</span></a>",
-      "url": "https://www.britishmuseum.org/blog/how-cook-medieval-feast-11-recipes-middle-ages",
-      "published": "2026-12-10T12:00:00+00:00"
+      "id": "48b83f5c83961bff913893e95e1df56076f95e2a8266cba6075f80babe6f43b2",
+      "source": "Marine Conservation Institute",
+      "title": "Meet the 2027 Blue Park Award Nominees",
+      "url": "https://marine-conservation.org/on-the-tide/2027-blue-park-award-nominees/",
+      "published": "2026-12-10T18:39:02+00:00"
     },
     {
       "id": "a1167c20c6a946cace74ef5fb8ea22a886b767541994d3be7e1bf6d505d9a25f",
@@ -337,6 +365,13 @@
       "title": "Sheet-Pan Sausage, Greens, and Croutons",
       "url": "https://www.epicurious.com/recipes/food/views/ba-syn-sheet-pan-sausage-greens-croutons",
       "published": "2026-12-08T11:00:00+00:00"
+    },
+    {
+      "id": "c3bd8b906ea16607954215b5fce51d574117f70b9b656ad5d27d9427276bc8b3",
+      "source": "Hopeless Vendetta",
+      "title": "A Question of Judgement",
+      "url": "https://hopeless-maine.co.uk/2026/12/08/a-question-of-judgement/",
+      "published": "2026-12-08T09:05:00+00:00"
     },
     {
       "id": "f97e3295b603e4e3b5ce0d28968196849007ce5c743626c8392268d1041be0ee",
@@ -423,13 +458,6 @@
       "published": "2026-11-08T13:33:24+00:00"
     },
     {
-      "id": "cb374e166f5f13b02465d7cef578e1abf62c899d1cc60d85e6ac7ec073a1cdb8",
-      "source": "British Museum - Blog",
-      "title": "<a href=\"https://www.britishmuseum.org/blog/morocco-coast-england-secrets-sunken-treasure-ship-revealed\" hreflang=\"en\"><span>From Morocco to the coast of England: the secrets of a sunken treasure ship revealed</span></a>",
-      "url": "https://www.britishmuseum.org/blog/morocco-coast-england-secrets-sunken-treasure-ship-revealed",
-      "published": "2026-10-30T12:00:00+00:00"
-    },
-    {
       "id": "55d725d636395de2af5b0d57d89d14e51542f6803a030a3d9ef0602574fdbe9a",
       "source": "National Marine Aquarium - Blog",
       "title": "The National Marine Aquarium achieves mark of excellence",
@@ -437,11 +465,25 @@
       "published": "2026-10-26T13:52:54+00:00"
     },
     {
+      "id": "e2563508beb5eb6135ab769ee0fdae46f54b24162d210e48b49a9c453b4b57ba",
+      "source": "Octopus Foundation",
+      "title": "Media coverage – Eagle’s wreck",
+      "url": "https://octopusfoundation.org/en/media-coverage-eagles-wreck/",
+      "published": "2026-10-26T09:55:29+00:00"
+    },
+    {
       "id": "048db12258fefb4ba1de7f9c63c5f3e4400b1ae1b6c1146aa25ec92f0da32c81",
       "source": "Wicked Obscura",
       "title": "The Hunter's Moon in Taurus: Grounding Magic Beneath the Halloween Sky",
       "url": "https://www.wickedobscura.com/blog/hunters-moon-taurus-2026-meaning-rituals",
       "published": "2026-10-25T06:06:28+00:00"
+    },
+    {
+      "id": "a74995bd88a9ace4293d3ccf0444c38f3de3f97bd01fcb7938d80729a8655f3a",
+      "source": "Octopus Foundation",
+      "title": "Scientific article: Terrestrial Locomotion in Extant Marine Tetrapods with Flippers",
+      "url": "https://octopusfoundation.org/en/scientific-article-terrestrial-locomotion-extant-marine-tetrapods-flippers/",
+      "published": "2026-10-20T09:49:15+00:00"
     },
     {
       "id": "7daf0fbc2a5f2bc3976ef56cf9e52464fc24f11ab8c292394a0e498240eb29e6",
@@ -472,11 +514,25 @@
       "published": "2026-09-09T13:23:02+00:00"
     },
     {
+      "id": "f22741573d2d1ab9dccc0ee3b8ea9498629cc449c084341b4d524860f96c36b0",
+      "source": "Octonation",
+      "title": "Can an Octopus Imagine? Creativity in Deception and Problem-Solving",
+      "url": "https://octonation.com/can-an-octopus-imagine/",
+      "published": "2026-09-08T18:11:07+00:00"
+    },
+    {
       "id": "6fd99d65214da0c9c3c29e18c2cbb438a02a8d3c6af56319f549354d723629bc",
       "source": "Occult Libary - Blog",
       "title": "A Cauldron Conversation with Ben Pitcher",
       "url": "https://www.occultlibrary.org/blog/september-2026-1",
       "published": "2026-09-01T05:00:53+00:00"
+    },
+    {
+      "id": "e30827664d218e5fc7b7c2f0237bc4ff68d9c0bd880283d9e576eb4b0ddc27f9",
+      "source": "Museum of Witchcraft & Magic",
+      "title": "NO PARKING AT MUSEUM",
+      "url": "https://museumofwitchcraftandmagic.co.uk/news/no-parking-at-museum/#utm_source=rss&utm_medium=rss",
+      "published": "2026-07-26T10:45:35+00:00"
     },
     {
       "id": "f72c358a4360e540f98007f292da0c8cd49ee9546c37b38d9dc6f7088ab79866",
@@ -500,6 +556,13 @@
       "published": "2026-05-31T17:06:40+00:00"
     },
     {
+      "id": "0776a6fb19fd6acaf9a4b3b6fdadaa769306acebe15d675f89c41609601b088a",
+      "source": "Octonation",
+      "title": "Octopus Anatomy: External and Internal Body Parts of the Octopus",
+      "url": "https://octonation.com/octopus-anatomy/",
+      "published": "2026-05-01T20:57:14+00:00"
+    },
+    {
       "id": "6305cabc97b3177e5da3f061f49f7919921e7048a85d0d2432bef37a0bb1ea8e",
       "source": "Psychogeographic Review",
       "title": "The Cracker Factory by Joyce Rebeta-Burditt",
@@ -519,6 +582,13 @@
       "title": "Corridor of Life ☀️❄️Solstice Charity Donation 2024❄️☀️",
       "url": "https://folkhorrorrevival.com/2024/12/21/corridor-of-life-%e2%98%80%ef%b8%8f%e2%9d%84%ef%b8%8fsolstice-charity-donation-2024%e2%9d%84%ef%b8%8f%e2%98%80%ef%b8%8f/",
       "published": "2024-12-21T20:40:41+00:00"
+    },
+    {
+      "id": "b036b9d20867b05acaed3bd0ba8c37cbeedda20605c2c3fa4a41f9be87a8e59f",
+      "source": "Museum of Witchcraft & Magic",
+      "title": "Protected: WhiteFeather Hunter",
+      "url": "https://museumofwitchcraftandmagic.co.uk/news/whitefeather/#utm_source=rss&utm_medium=rss",
+      "published": "2022-10-14T12:54:52+00:00"
     },
     {
       "id": "7379228c4ce728f85929655db6b9e6572110065493b4354042400fec0aa4f7af",
@@ -542,11 +612,25 @@
       "published": "2022-05-27T09:15:42+00:00"
     },
     {
+      "id": "5869ecd271c8883510de29c0e958958a35ede19b7cefc7343ae7e56fa8938f38",
+      "source": "Technoccult",
+      "title": "Review: Hurts So Good: The Science and Culture of Pain on Purpose, by Leigh Cowart",
+      "url": "https://www.technoccult.net/2021/11/13/review-hurts-so-good-leigh-cowart/",
+      "published": "2021-11-13T23:38:09+00:00"
+    },
+    {
       "id": "2c973977b6506b102b36eabb2b649692f68f649b67814924719929e2045b78e0",
       "source": "The Old Weird Albion",
       "title": "News & Events",
       "url": "https://oldweirdalbion.wordpress.com/2021/05/20/news-events/",
       "published": "2021-05-20T09:32:16+00:00"
+    },
+    {
+      "id": "1f024d0ed1b17eb81d067ef650db96696ebd710b6299f580afa7b6800fa2334a",
+      "source": "Technoccult",
+      "title": "Affect and Artificial Intelligence and The Fetish Revisited",
+      "url": "https://www.technoccult.net/2020/03/31/affect-and-artificial-intelligence-and-the-fetish-revisited/",
+      "published": "2020-03-31T14:42:22+00:00"
     }
   ]
 }

@@ -1,55 +1,48 @@
 {
-  "updated": "2026-12-19T01:16:10.338026+00:00",
-  "count": 90,
+  "updated": "2026-12-19T06:15:27.234936+00:00",
+  "count": 80,
   "articles": [
-    {
-      "id": "f47712807e66e58b152fbc3283b2b80ed8e02f767f2b1bb7733eeaafdea09f5f",
-      "source": "MarLIN News",
-      "title": "Welcome to the new website",
-      "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-19T01:16:06.719650+00:00"
-    },
-    {
-      "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
-      "source": "MarLIN News",
-      "title": "Updates January 2016",
-      "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-19T01:16:06.719644+00:00"
-    },
     {
       "id": "2e8000a0d070031b99606d54bff959ce041e91415d8558480065fe4b81b3a286",
       "source": "The Guardian",
       "title": "Australia v New Zealand: second men’s Test, day three – live",
       "url": "https://www.theguardian.com/sport/live/2026/dec/19/australia-v-new-zealand-second-test-day-three-cricket-adelaide-oval-live-updates",
-      "published": "2026-12-19T01:03:02+00:00"
+      "published": "2026-12-19T06:02:09+00:00"
     },
     {
-      "id": "98397a910613a7b79fae8a1537785ef677bdfa8201293b71eb71784d5591ae9e",
+      "id": "6b2cad90beab8da23130fe8f243c663d51ccccb1461763cee340e0137961eb7c",
       "source": "The Guardian",
-      "title": "Trump claims his Epstein bill veto was ‘popular’ with Republican lawmakers who called to thank him – live",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
-      "published": "2026-12-19T00:38:15+00:00"
+      "title": "Fowl play: the grim reality behind fried chicken’s pop culture boom",
+      "url": "https://www.theguardian.com/food/2026/dec/19/fried-chicken-farming-conditions-fastfood",
+      "published": "2026-12-19T06:00:32+00:00"
     },
     {
-      "id": "ce4f5c93d251e836ddd1592b45066ef2f7465290cd34bbb67e3ba06353a46fb8",
+      "id": "898f4b6fb6c1c922e85e2b5c7dd5708863c845715d869da98a5e6272d9401184",
       "source": "BBC News",
-      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T00:33:50+00:00"
+      "title": "Churchill's last surviving female spy tells how she smuggled secrets past the Nazis",
+      "url": "https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T05:57:02+00:00"
     },
     {
-      "id": "409d691649910157086c740ed715b50b960baeb71e57af5e578c96af88644c9a",
+      "id": "8796d8a0773fd4d3d0e9cf319317334ea2a89637dd2b2960d2af0b9f2aa91ff4",
       "source": "BBC News",
-      "title": "Married at First Sight UK cast members urge Ofcom to investigate show",
-      "url": "https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T00:27:37+00:00"
+      "title": "The Papers: 'Museum state' and 'In the bleak Mid-Windsor'",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy9y7edjlvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T05:20:25+00:00"
     },
     {
-      "id": "740ac23e076234bc56cff87dd56d74699d47572ad4f52b3b71b09b213c9f446f",
+      "id": "5259b2f72bd3db7b5372c26e393e9becb2e182aea31c9ed5035d3c1b64bf6e23",
       "source": "Deadline",
-      "title": "Longtime SAG-AFTRA Comms Chief Pam Greenwalt Makes A Change For 2027; Exec Praised By Union CEO As “Creative Force”",
-      "url": "https://deadline.com/2026/12/pam-greenwalt-exits-sag-aftra-1237254774/",
-      "published": "2026-12-19T00:10:14+00:00"
+      "title": "Nikki Glaser Sends Flowers To Celebs She Roasts At Golden Globes: “It Was The Right Thing To Do”",
+      "url": "https://deadline.com/2026/12/nikki-glaser-sends-flowers-celebs-she-roasts-golden-globes-1237254915/",
+      "published": "2026-12-19T03:18:00+00:00"
+    },
+    {
+      "id": "a1c9ef89c56f5b84847dac1a3c004937a2db7c015f28505b1b9622142d5ce93e",
+      "source": "Deadline",
+      "title": "‘The Circle’ Season 8 Crowns Winner On Hulu",
+      "url": "https://deadline.com/2026/12/the-circle-season-8-winner-hulu-1237254770/",
+      "published": "2026-12-19T02:15:48+00:00"
     },
     {
       "id": "18b10d234440977883530d144365b9ee24d26ffa83826333e73517251a05e980",
@@ -57,13 +50,6 @@
       "title": "29 Puff Pastry Recipes, Both Sweet and Savory",
       "url": "https://www.bonappetit.com/gallery/puff-pastry-recipes",
       "published": "2026-12-19T00:04:40+00:00"
-    },
-    {
-      "id": "a1044d941c3e3830d3fd7c1e6fe8727e92986c264d284420eeae81147da6606d",
-      "source": "Deadline",
-      "title": "Andrew Garfield Says Making ‘Artificial’ Without AI “Re-Upped My Passion For Life”",
-      "url": "https://deadline.com/2026/12/andrew-garfield-making-artificial-without-ai-passion-life-1237254755/",
-      "published": "2026-12-18T23:55:16+00:00"
     },
     {
       "id": "5a4aabd9d1c060c314d88bd413653228488a79743ca77aca4533379c0831571d",
@@ -92,13 +78,6 @@
       "title": "This Instinct May Drive Humans’ Love for Trees",
       "url": "https://nautil.us/this-instinct-may-drive-humans-love-for-trees-1287746/",
       "published": "2026-12-18T22:30:00+00:00"
-    },
-    {
-      "id": "96bdf1febbfc3afc19e79750c1ccbac05ab8a7981ab24503aff110ee62c23f25",
-      "source": "Marine Conservation Institute",
-      "title": "MPAtlas in Review: 2026 Edition",
-      "url": "https://marine-conservation.org/on-the-tide/mpatlas-2026/",
-      "published": "2026-12-18T21:44:29+00:00"
     },
     {
       "id": "dfb75a9d3d62fac3465c68270dead16927dcd91cd56b67220d3301d7b64d8a54",
@@ -325,13 +304,6 @@
       "published": "2026-12-15T10:50:04+00:00"
     },
     {
-      "id": "2b8a6c1a9d92093aa749ad6072b5c90f74c6a57d27e05c20c9ae42a16e56c8f3",
-      "source": "Hopeless Vendetta",
-      "title": "The Brigadier’s Lucubrations",
-      "url": "https://hopeless-maine.co.uk/2026/12/15/the-brigadiers-lucubrations/",
-      "published": "2026-12-15T09:00:00+00:00"
-    },
-    {
       "id": "d1a654c81ce29a87019ac17445225200fce71ab5fd362fd0ebb59a0c2abe8ac8",
       "source": "Strange Horizons",
       "title": "To Leave a Warrior Behind: The Life and Stories of Charles R. Saunders, the Man Who Rewrote Fantasy by Jon Tattrie",
@@ -353,11 +325,11 @@
       "published": "2026-12-14T16:36:45+00:00"
     },
     {
-      "id": "48b83f5c83961bff913893e95e1df56076f95e2a8266cba6075f80babe6f43b2",
-      "source": "Marine Conservation Institute",
-      "title": "Meet the 2027 Blue Park Award Nominees",
-      "url": "https://marine-conservation.org/on-the-tide/2027-blue-park-award-nominees/",
-      "published": "2026-12-10T18:39:02+00:00"
+      "id": "d18a4e50b900de2119c4f2ac9894f5911f836e1cb11ff0501b35a2d37c7da9f3",
+      "source": "British Museum - Blog",
+      "title": "<a href=\"https://www.britishmuseum.org/blog/how-cook-medieval-feast-11-recipes-middle-ages\" hreflang=\"en\"><span>How to cook a medieval feast: 11 recipes from the Middle Ages</span></a>",
+      "url": "https://www.britishmuseum.org/blog/how-cook-medieval-feast-11-recipes-middle-ages",
+      "published": "2026-12-10T12:00:00+00:00"
     },
     {
       "id": "a1167c20c6a946cace74ef5fb8ea22a886b767541994d3be7e1bf6d505d9a25f",
@@ -365,13 +337,6 @@
       "title": "Sheet-Pan Sausage, Greens, and Croutons",
       "url": "https://www.epicurious.com/recipes/food/views/ba-syn-sheet-pan-sausage-greens-croutons",
       "published": "2026-12-08T11:00:00+00:00"
-    },
-    {
-      "id": "c3bd8b906ea16607954215b5fce51d574117f70b9b656ad5d27d9427276bc8b3",
-      "source": "Hopeless Vendetta",
-      "title": "A Question of Judgement",
-      "url": "https://hopeless-maine.co.uk/2026/12/08/a-question-of-judgement/",
-      "published": "2026-12-08T09:05:00+00:00"
     },
     {
       "id": "f97e3295b603e4e3b5ce0d28968196849007ce5c743626c8392268d1041be0ee",
@@ -458,6 +423,13 @@
       "published": "2026-11-08T13:33:24+00:00"
     },
     {
+      "id": "cb374e166f5f13b02465d7cef578e1abf62c899d1cc60d85e6ac7ec073a1cdb8",
+      "source": "British Museum - Blog",
+      "title": "<a href=\"https://www.britishmuseum.org/blog/morocco-coast-england-secrets-sunken-treasure-ship-revealed\" hreflang=\"en\"><span>From Morocco to the coast of England: the secrets of a sunken treasure ship revealed</span></a>",
+      "url": "https://www.britishmuseum.org/blog/morocco-coast-england-secrets-sunken-treasure-ship-revealed",
+      "published": "2026-10-30T12:00:00+00:00"
+    },
+    {
       "id": "55d725d636395de2af5b0d57d89d14e51542f6803a030a3d9ef0602574fdbe9a",
       "source": "National Marine Aquarium - Blog",
       "title": "The National Marine Aquarium achieves mark of excellence",
@@ -514,25 +486,11 @@
       "published": "2026-09-09T13:23:02+00:00"
     },
     {
-      "id": "f22741573d2d1ab9dccc0ee3b8ea9498629cc449c084341b4d524860f96c36b0",
-      "source": "Octonation",
-      "title": "Can an Octopus Imagine? Creativity in Deception and Problem-Solving",
-      "url": "https://octonation.com/can-an-octopus-imagine/",
-      "published": "2026-09-08T18:11:07+00:00"
-    },
-    {
       "id": "6fd99d65214da0c9c3c29e18c2cbb438a02a8d3c6af56319f549354d723629bc",
       "source": "Occult Libary - Blog",
       "title": "A Cauldron Conversation with Ben Pitcher",
       "url": "https://www.occultlibrary.org/blog/september-2026-1",
       "published": "2026-09-01T05:00:53+00:00"
-    },
-    {
-      "id": "e30827664d218e5fc7b7c2f0237bc4ff68d9c0bd880283d9e576eb4b0ddc27f9",
-      "source": "Museum of Witchcraft & Magic",
-      "title": "NO PARKING AT MUSEUM",
-      "url": "https://museumofwitchcraftandmagic.co.uk/news/no-parking-at-museum/#utm_source=rss&utm_medium=rss",
-      "published": "2026-07-26T10:45:35+00:00"
     },
     {
       "id": "f72c358a4360e540f98007f292da0c8cd49ee9546c37b38d9dc6f7088ab79866",
@@ -556,13 +514,6 @@
       "published": "2026-05-31T17:06:40+00:00"
     },
     {
-      "id": "0776a6fb19fd6acaf9a4b3b6fdadaa769306acebe15d675f89c41609601b088a",
-      "source": "Octonation",
-      "title": "Octopus Anatomy: External and Internal Body Parts of the Octopus",
-      "url": "https://octonation.com/octopus-anatomy/",
-      "published": "2026-05-01T20:57:14+00:00"
-    },
-    {
       "id": "6305cabc97b3177e5da3f061f49f7919921e7048a85d0d2432bef37a0bb1ea8e",
       "source": "Psychogeographic Review",
       "title": "The Cracker Factory by Joyce Rebeta-Burditt",
@@ -582,13 +533,6 @@
       "title": "Corridor of Life ☀️❄️Solstice Charity Donation 2024❄️☀️",
       "url": "https://folkhorrorrevival.com/2024/12/21/corridor-of-life-%e2%98%80%ef%b8%8f%e2%9d%84%ef%b8%8fsolstice-charity-donation-2024%e2%9d%84%ef%b8%8f%e2%98%80%ef%b8%8f/",
       "published": "2024-12-21T20:40:41+00:00"
-    },
-    {
-      "id": "b036b9d20867b05acaed3bd0ba8c37cbeedda20605c2c3fa4a41f9be87a8e59f",
-      "source": "Museum of Witchcraft & Magic",
-      "title": "Protected: WhiteFeather Hunter",
-      "url": "https://museumofwitchcraftandmagic.co.uk/news/whitefeather/#utm_source=rss&utm_medium=rss",
-      "published": "2022-10-14T12:54:52+00:00"
     },
     {
       "id": "7379228c4ce728f85929655db6b9e6572110065493b4354042400fec0aa4f7af",
@@ -612,25 +556,11 @@
       "published": "2022-05-27T09:15:42+00:00"
     },
     {
-      "id": "5869ecd271c8883510de29c0e958958a35ede19b7cefc7343ae7e56fa8938f38",
-      "source": "Technoccult",
-      "title": "Review: Hurts So Good: The Science and Culture of Pain on Purpose, by Leigh Cowart",
-      "url": "https://www.technoccult.net/2021/11/13/review-hurts-so-good-leigh-cowart/",
-      "published": "2021-11-13T23:38:09+00:00"
-    },
-    {
       "id": "2c973977b6506b102b36eabb2b649692f68f649b67814924719929e2045b78e0",
       "source": "The Old Weird Albion",
       "title": "News & Events",
       "url": "https://oldweirdalbion.wordpress.com/2021/05/20/news-events/",
       "published": "2021-05-20T09:32:16+00:00"
-    },
-    {
-      "id": "1f024d0ed1b17eb81d067ef650db96696ebd710b6299f580afa7b6800fa2334a",
-      "source": "Technoccult",
-      "title": "Affect and Artificial Intelligence and The Fetish Revisited",
-      "url": "https://www.technoccult.net/2020/03/31/affect-and-artificial-intelligence-and-the-fetish-revisited/",
-      "published": "2020-03-31T14:42:22+00:00"
     }
   ]
 }

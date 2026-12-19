@@ -1,55 +1,111 @@
 {
-  "updated": "2026-12-18T21:56:50.047508+00:00",
-  "count": 88,
+  "updated": "2026-12-19T01:16:10.338026+00:00",
+  "count": 90,
   "articles": [
     {
       "id": "f47712807e66e58b152fbc3283b2b80ed8e02f767f2b1bb7733eeaafdea09f5f",
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-18T21:56:45.856158+00:00"
+      "published": "2026-12-19T01:16:06.719650+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-18T21:56:45.856152+00:00"
+      "published": "2026-12-19T01:16:06.719644+00:00"
+    },
+    {
+      "id": "2e8000a0d070031b99606d54bff959ce041e91415d8558480065fe4b81b3a286",
+      "source": "The Guardian",
+      "title": "Australia v New Zealand: second men’s Test, day three – live",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/19/australia-v-new-zealand-second-test-day-three-cricket-adelaide-oval-live-updates",
+      "published": "2026-12-19T01:03:02+00:00"
     },
     {
       "id": "98397a910613a7b79fae8a1537785ef677bdfa8201293b71eb71784d5591ae9e",
       "source": "The Guardian",
-      "title": "Trump’s Epstein bill veto was ‘worst thing he could have done for country, party and himself’, says critic Thomas Massie – US politics live",
+      "title": "Trump claims his Epstein bill veto was ‘popular’ with Republican lawmakers who called to thank him – live",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
-      "published": "2026-12-18T21:48:13+00:00"
+      "published": "2026-12-19T00:38:15+00:00"
     },
     {
-      "id": "f357cac37dd2a362f86e18366c5994086d82156b95c1d4960911262a8cc4d3e8",
+      "id": "ce4f5c93d251e836ddd1592b45066ef2f7465290cd34bbb67e3ba06353a46fb8",
       "source": "BBC News",
-      "title": "Diaz and Upamecano earn Bayern win over Werder Bremen",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cr4gngwy0l24o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T21:46:09+00:00"
+      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T00:33:50+00:00"
     },
     {
-      "id": "3040a44c85de53a002930ce91b15bcb0bba7064286232e19cd0f32d1d2bf3c87",
+      "id": "409d691649910157086c740ed715b50b960baeb71e57af5e578c96af88644c9a",
       "source": "BBC News",
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T21:45:15+00:00"
+      "title": "Married at First Sight UK cast members urge Ofcom to investigate show",
+      "url": "https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T00:27:37+00:00"
+    },
+    {
+      "id": "740ac23e076234bc56cff87dd56d74699d47572ad4f52b3b71b09b213c9f446f",
+      "source": "Deadline",
+      "title": "Longtime SAG-AFTRA Comms Chief Pam Greenwalt Makes A Change For 2027; Exec Praised By Union CEO As “Creative Force”",
+      "url": "https://deadline.com/2026/12/pam-greenwalt-exits-sag-aftra-1237254774/",
+      "published": "2026-12-19T00:10:14+00:00"
+    },
+    {
+      "id": "18b10d234440977883530d144365b9ee24d26ffa83826333e73517251a05e980",
+      "source": "Bon Appetit",
+      "title": "29 Puff Pastry Recipes, Both Sweet and Savory",
+      "url": "https://www.bonappetit.com/gallery/puff-pastry-recipes",
+      "published": "2026-12-19T00:04:40+00:00"
+    },
+    {
+      "id": "a1044d941c3e3830d3fd7c1e6fe8727e92986c264d284420eeae81147da6606d",
+      "source": "Deadline",
+      "title": "Andrew Garfield Says Making ‘Artificial’ Without AI “Re-Upped My Passion For Life”",
+      "url": "https://deadline.com/2026/12/andrew-garfield-making-artificial-without-ai-passion-life-1237254755/",
+      "published": "2026-12-18T23:55:16+00:00"
+    },
+    {
+      "id": "5a4aabd9d1c060c314d88bd413653228488a79743ca77aca4533379c0831571d",
+      "source": "Ars Technica",
+      "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
+      "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+      "published": "2026-12-18T23:23:02+00:00"
+    },
+    {
+      "id": "a24cd2b82a0086e6cd4019a9fc872a07211d1acc70dfed59003503128aa234ee",
+      "source": "Ars Technica",
+      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+      "published": "2026-12-18T22:55:08+00:00"
+    },
+    {
+      "id": "1b701b5841c59c8cbd7cebae38fed38e05c91ca2a12ce68315518cdab88b7d89",
+      "source": "Esquire",
+      "title": "The <i><em>Avengers: Doomsday</em></i> Ending Is So Nonsensical It May Qualify As Emotional Abuse",
+      "url": "https://www.esquire.com/entertainment/movies/a74743414/avengers-doomsday-ending-explained/",
+      "published": "2026-12-18T22:44:39+00:00"
+    },
+    {
+      "id": "cab67b9ad6e5d236bf3ae138baf2528bf55a6c7d40db7cffbe078575890bacf1",
+      "source": "Nautilus",
+      "title": "This Instinct May Drive Humans’ Love for Trees",
+      "url": "https://nautil.us/this-instinct-may-drive-humans-love-for-trees-1287746/",
+      "published": "2026-12-18T22:30:00+00:00"
     },
     {
       "id": "96bdf1febbfc3afc19e79750c1ccbac05ab8a7981ab24503aff110ee62c23f25",
       "source": "Marine Conservation Institute",
-      "title": "Better Tools, Better Data",
+      "title": "MPAtlas in Review: 2026 Edition",
       "url": "https://marine-conservation.org/on-the-tide/mpatlas-2026/",
       "published": "2026-12-18T21:44:29+00:00"
     },
     {
-      "id": "ece50441735fabfc2fb1712e85de56ee9189f7f6c3a3146f779e53cef0c8d8a4",
-      "source": "The Guardian",
-      "title": "Luigi Mangione sentenced to 35 years in prison in killing of healthcare CEO – live updates",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
-      "published": "2026-12-18T21:44:16+00:00"
+      "id": "dfb75a9d3d62fac3465c68270dead16927dcd91cd56b67220d3301d7b64d8a54",
+      "source": "Hacker Noon",
+      "title": "Clyx Partners With Coffee & Chill To Give Community Organizers More Support And Growth Opportunities",
+      "url": "https://hackernoon.com/clyx-partners-with-coffee-and-chill-to-give-community-organizers-more-support-and-growth-opportunities?source=rss",
+      "published": "2026-12-18T21:38:45+00:00"
     },
     {
       "id": "442463ddeacacf90042a347fcb22fcfcd4fd0d53e8638b13764a3928a552b73d",
@@ -73,25 +129,11 @@
       "published": "2026-12-18T21:30:00+00:00"
     },
     {
-      "id": "53065ac60e8660285c3fcb08d9f77bcea0278553a0a3d14a8c236644c6cfab2b",
-      "source": "Deadline",
-      "title": "‘The Debut’: Read The Screenplay By Jesse Eisenberg That Takes Method Acting To Comical Extremes",
-      "url": "https://deadline.com/2026/12/the-debut-script-read-the-screenplay-jesse-eisenberg-1237253862/",
-      "published": "2026-12-18T21:15:00+00:00"
-    },
-    {
-      "id": "2e4fa935b2851ec2a123137842488a926041c76c3ffac85b25716b34a1256782",
-      "source": "Ars Technica",
-      "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
-      "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
-      "published": "2026-12-18T21:06:44+00:00"
-    },
-    {
-      "id": "b5b4692b2af2dc78b747ee2217a498591050e0cb7821c1a537779dfbf1ca7e70",
-      "source": "Deadline",
-      "title": "‘Avengers: Doomsday’ To Topple ‘Brand New Day’ All-Time U.S. Opening With $360M-$380M; ‘Dune 3’ $85M Start – Box Office Update",
-      "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/",
-      "published": "2026-12-18T21:01:00+00:00"
+      "id": "8417e018d74f10c515b4d3ab6ecf058e1268893dbc7be490e0aeef55244e0d2a",
+      "source": "Hacker Noon",
+      "title": "202 Blog Posts To Learn About Web3 Development",
+      "url": "https://hackernoon.com/202-blog-posts-to-learn-about-web3-development?source=rss",
+      "published": "2026-12-18T21:01:17+00:00"
     },
     {
       "id": "c34980b911aa2967f3bacbc63c4973cde880caceb8da855c3403627cc8cb503b",
@@ -101,25 +143,11 @@
       "published": "2026-12-18T20:51:01+00:00"
     },
     {
-      "id": "712927d025db74dd1f1b424a0b7bb528ee777aff6c12c8ba0ab46a6bf7971f26",
-      "source": "Ars Technica",
-      "title": "State Department takes systems offline amid cybersecurity investigation",
-      "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
-      "published": "2026-12-18T20:48:59+00:00"
-    },
-    {
       "id": "5d8debdbeecc5a9e40b59c5d9c9acad0fcb989011a95c6a343e8060ac1aff283",
       "source": "Bon Appetit",
       "title": "BA’s Best Chicken and Dumplings",
       "url": "https://www.bonappetit.com/recipe/best-chicken-and-dumplings",
       "published": "2026-12-18T20:40:27+00:00"
-    },
-    {
-      "id": "787e81d3e15ffe4389ea373c60d4226d769e360b23145702d49bf6cb69395a8e",
-      "source": "Nautilus",
-      "title": "Rare Ultraviolet Imagery Reveals a New Type of Lightning Behavior",
-      "url": "https://nautil.us/rare-ultraviolet-imagery-reveals-a-new-type-of-lightning-behavior-1287734/",
-      "published": "2026-12-18T19:00:00+00:00"
     },
     {
       "id": "046c656cdb0ea9c45fee73d9867083f5686bc594065f9fa3d7f77f33c45eb898",
@@ -143,13 +171,6 @@
       "published": "2026-12-18T18:07:50+00:00"
     },
     {
-      "id": "3999df73d2a1e6bfae8f57a7e4340c1c7c4c1c36d403c9d67d8a20c2bd148be1",
-      "source": "Hacker Noon",
-      "title": "How Decision Models Work: A Quick Guide",
-      "url": "https://hackernoon.com/how-decision-models-work-a-quick-guide?source=rss",
-      "published": "2026-12-18T17:00:02+00:00"
-    },
-    {
       "id": "cfeee13ca47b347730c0ac45505f036cf1fd9fbbd0d34d6187fd3f7240869d3c",
       "source": "The Conversation",
       "title": "Forget the Odyssey – follow the true story of 10,000 Greek mercenaries fighting for their lives across ancient Persia",
@@ -171,32 +192,11 @@
       "published": "2026-12-18T16:36:36+00:00"
     },
     {
-      "id": "4a0fc1b5fe01cbbfc753e2630251b65569ec0aee498128b09ca22dea379dd3a1",
-      "source": "Hacker Noon",
-      "title": "How Pharmacy Software Acquisitions Affect Cost, Support and Development for Independent Pharmacies",
-      "url": "https://hackernoon.com/how-pharmacy-software-acquisitions-affect-cost-support-and-development-for-independent-pharmacies?source=rss",
-      "published": "2026-12-18T16:33:20+00:00"
-    },
-    {
-      "id": "fa8810ab300bc5c53fd63f4c1b989b40c5982c2e9e71259a75c817e5c148058d",
-      "source": "Bon Appetit",
-      "title": "The Best Meal Delivery Services for Families in 2027, Cranky 5-Year-Old-Approved",
-      "url": "https://www.bonappetit.com/story/best-meal-delivery-services-families",
-      "published": "2026-12-18T16:20:29+00:00"
-    },
-    {
       "id": "0c0a12dfb2bdbe1ce8801cd4db30251324234e6e237ee00a51619d4a1b93e372",
       "source": "New Scientist",
       "title": "Fungus-infused wood glows in the dark",
       "url": "https://www.newscientist.com/article/2605303-fungus-infused-wood-glows-in-the-dark/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
       "published": "2026-12-18T16:00:00+00:00"
-    },
-    {
-      "id": "b5bd6d5887d5d63bf573c7aa1c6f8bbfe7d0cfaa97bdfaa2858a430612ad3eaa",
-      "source": "Esquire",
-      "title": "<i><em>Frisco King </em></i>Would Completely Fall Apart Without Samuel L. Jackson",
-      "url": "https://www.esquire.com/entertainment/tv/a74725201/frisco-king-review-samuel-l-jackson/",
-      "published": "2026-12-18T15:00:00+00:00"
     },
     {
       "id": "a854d02e8f28ecaefe7c63c1aaaa86e0711c6fd963d626c81b3c8ff3525590d9",
@@ -612,11 +612,25 @@
       "published": "2022-05-27T09:15:42+00:00"
     },
     {
+      "id": "5869ecd271c8883510de29c0e958958a35ede19b7cefc7343ae7e56fa8938f38",
+      "source": "Technoccult",
+      "title": "Review: Hurts So Good: The Science and Culture of Pain on Purpose, by Leigh Cowart",
+      "url": "https://www.technoccult.net/2021/11/13/review-hurts-so-good-leigh-cowart/",
+      "published": "2021-11-13T23:38:09+00:00"
+    },
+    {
       "id": "2c973977b6506b102b36eabb2b649692f68f649b67814924719929e2045b78e0",
       "source": "The Old Weird Albion",
       "title": "News & Events",
       "url": "https://oldweirdalbion.wordpress.com/2021/05/20/news-events/",
       "published": "2021-05-20T09:32:16+00:00"
+    },
+    {
+      "id": "1f024d0ed1b17eb81d067ef650db96696ebd710b6299f580afa7b6800fa2334a",
+      "source": "Technoccult",
+      "title": "Affect and Artificial Intelligence and The Fetish Revisited",
+      "url": "https://www.technoccult.net/2020/03/31/affect-and-artificial-intelligence-and-the-fetish-revisited/",
+      "published": "2020-03-31T14:42:22+00:00"
     }
   ]
 }

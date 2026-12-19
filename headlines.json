@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T12:09:02.286729+00:00",
+  "updated": "2026-12-19T17:00:16.514114+00:00",
   "count": 90,
   "articles": [
     {
@@ -7,49 +7,84 @@
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-19T12:08:58.710049+00:00"
+      "published": "2026-12-19T17:00:11.348328+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-19T12:08:58.710046+00:00"
+      "published": "2026-12-19T17:00:11.348324+00:00"
     },
     {
-      "id": "fd27b55ebacb3726dd9be49b4ad6e4989437d92747451a47c2c5d1224edbbebc",
-      "source": "The Guardian",
-      "title": "Liverpool v Spurs buildup as festive season kicks off; Mourinho closes door on Endrick exit – matchday live",
-      "url": "https://www.theguardian.com/football/live/2026/dec/19/matchday-live-news-updates-premier-league-wsl-efl",
-      "published": "2026-12-19T12:05:59+00:00"
-    },
-    {
-      "id": "7d856b7a82adc3a94952df817906f2c2b3ea2287748854820409011b9f39e32d",
-      "source": "The Guardian",
-      "title": "Brentford v Newcastle United: Premier League – live",
-      "url": "https://www.theguardian.com/football/live/2026/dec/19/brentford-v-newcastle-united-premier-league-live",
-      "published": "2026-12-19T12:03:07+00:00"
-    },
-    {
-      "id": "9221ae2c3c768e942d4d7c093ddac1b930c09abb1dc24bbc964b367abcd183bd",
+      "id": "8ce6db83b11d552595da8f5f47ef21e27b5e2e25b68ad569c378a9eee4c4bebb",
       "source": "BBC News",
-      "title": "Dune apologises for costume designer's comments after China premiere cancelled",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T11:55:10+00:00"
+      "title": "Greaves last woman standing as Chisnall beats Ashton",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T16:55:25+00:00"
     },
     {
-      "id": "a02f34153dbf1f99a0daea462da72b206d7232bc5c8c997c13d36977763ec474",
+      "id": "8d9beb41aa6b7e286d5a64362fd1613d487b8344cfe70690e28e18d337f2b05a",
+      "source": "The Guardian",
+      "title": "Manchester City v Hull, Leeds v Fulham: Premier League, EFL and more – live",
+      "url": "https://www.theguardian.com/football/live/2026/dec/19/manchester-city-hull-leeds-fulham-bournemouth-coventry-premier-league-updates",
+      "published": "2026-12-19T16:52:49+00:00"
+    },
+    {
+      "id": "4647d751237ab3b17b5d256f49ef72e2186c7e37f9960f438d94bb29e6c5509a",
+      "source": "The Guardian",
+      "title": "Liverpool v Tottenham: Premier League – live",
+      "url": "https://www.theguardian.com/football/live/2026/dec/19/liverpool-v-tottenham-premier-league-live",
+      "published": "2026-12-19T16:51:07+00:00"
+    },
+    {
+      "id": "040fa7e129cfd440b2e2c2bea6de9cabeaa97f881abaeeb70dcd9c3d052b32c3",
       "source": "BBC News",
-      "title": "Door 'even more closed' on Endrick exit - Mourinho",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T11:42:40+00:00"
+      "title": "Three dead in Londonderry house fire",
+      "url": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T16:46:33+00:00"
     },
     {
-      "id": "e4c6923a67b8f9e2b29e0308ad0e576a577b32b2eb1411895608a49643ef80df",
+      "id": "b5b4692b2af2dc78b747ee2217a498591050e0cb7821c1a537779dfbf1ca7e70",
       "source": "Deadline",
-      "title": "King Charles III Recalls Meeting The Spice Girls In New Netflix Film",
-      "url": "https://deadline.com/2026/12/king-charles-meeting-spice-girls-netflix-doc-1237254280/",
-      "published": "2026-12-19T10:00:00+00:00"
+      "title": "‘Avengers: Doomsday’ Besting ‘Brand New Day’ With New All-Time $370M+ U.S. Opening Record, Lands ‘B’ CinemaScore; ‘Dune 3’ $80M-$85M",
+      "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/",
+      "published": "2026-12-19T16:20:00+00:00"
+    },
+    {
+      "id": "cec52d565f9c898eff66e994f628caf78ce5d2b2310f058bdcfd75b4a89bcc26",
+      "source": "Deadline",
+      "title": "‘Dune 3’ China Controversy: Denis Villeneuve No Longer Traveling As Beijing Premiere & Press Are Canceled – Update",
+      "url": "https://deadline.com/2026/12/dune-3-china-ban-1237254423/",
+      "published": "2026-12-19T16:09:00+00:00"
+    },
+    {
+      "id": "ad92c64d60c5101c2d4330d04b820146471f1598335c42891fa18ae5f03d2688",
+      "source": "The Wild Hunt",
+      "title": "What’s a Nice Warlock Like You Doing Celebrating Christmas Like This?",
+      "url": "https://wildhunt.org/2026/12/whats-a-nice-warlock-like-you-doing-celebrating-christmas-like-this.html?utm_source=rss&utm_medium=rss&utm_campaign=whats-a-nice-warlock-like-you-doing-celebrating-christmas-like-this",
+      "published": "2026-12-19T15:36:34+00:00"
+    },
+    {
+      "id": "73ea72319839764a495f5eae232299110d8af0a72ca0791befe27e3bdc19280c",
+      "source": "Nautilus",
+      "title": "Could Environmental DNA — in Air, in Dust — Help Identify Those Who Were at Crime Scenes?",
+      "url": "https://nautil.us/could-environmental-dna-in-air-in-dust-help-identify-those-who-were-at-crime-scenes-1287759/",
+      "published": "2026-12-19T15:00:00+00:00"
+    },
+    {
+      "id": "9b5173f4bdad97b08d88a2f76a6f1f12b959360910e70155fdd6c26f35521dd9",
+      "source": "Nautilus",
+      "title": "A Woman Buried in France 23,000 Years Ago Carried Siberian DNA",
+      "url": "https://nautil.us/a-woman-buried-in-france-23000-years-ago-carried-siberian-dna-1287749/",
+      "published": "2026-12-19T13:00:00+00:00"
+    },
+    {
+      "id": "24956d640872dca656ca90ba16905d661228e1e07ff818a649de19d498b1408a",
+      "source": "Ars Technica",
+      "title": "Trump aims to cement lax methane rules for oil and gas",
+      "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+      "published": "2026-12-19T12:15:32+00:00"
     },
     {
       "id": "8ff1a549fd877f268ac5b333a791837a9eb7815d296a76a7f64b6cdeecf47514",
@@ -73,13 +108,6 @@
       "published": "2026-12-19T05:45:02+00:00"
     },
     {
-      "id": "5259b2f72bd3db7b5372c26e393e9becb2e182aea31c9ed5035d3c1b64bf6e23",
-      "source": "Deadline",
-      "title": "Nikki Glaser Sends Flowers To Celebs She Roasts At Golden Globes: “It Was The Right Thing To Do”",
-      "url": "https://deadline.com/2026/12/nikki-glaser-sends-flowers-celebs-she-roasts-golden-globes-1237254915/",
-      "published": "2026-12-19T03:18:00+00:00"
-    },
-    {
       "id": "18b10d234440977883530d144365b9ee24d26ffa83826333e73517251a05e980",
       "source": "Bon Appetit",
       "title": "29 Puff Pastry Recipes, Both Sweet and Savory",
@@ -94,25 +122,11 @@
       "published": "2026-12-18T23:23:02+00:00"
     },
     {
-      "id": "a24cd2b82a0086e6cd4019a9fc872a07211d1acc70dfed59003503128aa234ee",
-      "source": "Ars Technica",
-      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
-      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
-      "published": "2026-12-18T22:55:08+00:00"
-    },
-    {
       "id": "1b701b5841c59c8cbd7cebae38fed38e05c91ca2a12ce68315518cdab88b7d89",
       "source": "Esquire",
       "title": "The <i><em>Avengers: Doomsday</em></i> Ending Is So Nonsensical It May Qualify As Emotional Abuse",
       "url": "https://www.esquire.com/entertainment/movies/a74743414/avengers-doomsday-ending-explained/",
       "published": "2026-12-18T22:44:39+00:00"
-    },
-    {
-      "id": "cab67b9ad6e5d236bf3ae138baf2528bf55a6c7d40db7cffbe078575890bacf1",
-      "source": "Nautilus",
-      "title": "This Instinct May Drive Humans’ Love for Trees",
-      "url": "https://nautil.us/this-instinct-may-drive-humans-love-for-trees-1287746/",
-      "published": "2026-12-18T22:30:00+00:00"
     },
     {
       "id": "96bdf1febbfc3afc19e79750c1ccbac05ab8a7981ab24503aff110ee62c23f25",
@@ -134,13 +148,6 @@
       "title": "The Top 10 Foods of 2026",
       "url": "https://www.atlasobscura.com/articles/the-top-10-foods-of-2026",
       "published": "2026-12-18T21:31:00+00:00"
-    },
-    {
-      "id": "cdee1b8655a863e97de8db8c2c05685b26ce55c54f4fe6371ab2c2e46d318957",
-      "source": "Nautilus",
-      "title": "Scientists May Have Solved a 150-Year-Old Mystery About Thirst",
-      "url": "https://nautil.us/scientists-may-have-solved-a-150-year-old-mystery-about-thirst-1287743/",
-      "published": "2026-12-18T21:30:00+00:00"
     },
     {
       "id": "c34980b911aa2967f3bacbc63c4973cde880caceb8da855c3403627cc8cb503b",
@@ -288,13 +295,6 @@
       "title": "News Briefs 17-12-2026",
       "url": "https://www.dailygrail.com/2026/12/news-briefs-17-12-2026/",
       "published": "2026-12-17T06:00:00+00:00"
-    },
-    {
-      "id": "bf1cb73be376688dd2e150c1258ce3b1edc163c3d0c5bf222fa3e8469102d20b",
-      "source": "The Wild Hunt",
-      "title": "Stonehenge to Become a Luxury Wedding Venue",
-      "url": "https://wildhunt.org/2026/12/stonehenge-to-become-a-luxury-wedding-venue.html?utm_source=rss&utm_medium=rss&utm_campaign=stonehenge-to-become-a-luxury-wedding-venue",
-      "published": "2026-12-16T20:00:27+00:00"
     },
     {
       "id": "3dd9aa5cd4ab44459a8f07ecbb9c9a1af31c42fa3b00719397380499dace454f",

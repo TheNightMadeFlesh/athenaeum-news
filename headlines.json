@@ -1,62 +1,48 @@
 {
-  "updated": "2026-12-20T01:54:50.009025+00:00",
-  "count": 90,
+  "updated": "2026-12-20T08:05:17.006773+00:00",
+  "count": 82,
   "articles": [
     {
-      "id": "f47712807e66e58b152fbc3283b2b80ed8e02f767f2b1bb7733eeaafdea09f5f",
-      "source": "MarLIN News",
-      "title": "Welcome to the new website",
-      "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-20T01:54:46.790077+00:00"
-    },
-    {
-      "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
-      "source": "MarLIN News",
-      "title": "Updates January 2016",
-      "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-20T01:54:46.790072+00:00"
-    },
-    {
-      "id": "9847d56283c04034947dc57d490f6d953cb74a2b35b018e3c899c45f6b14775d",
-      "source": "BBC News",
-      "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
-      "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T01:15:27+00:00"
-    },
-    {
-      "id": "db64dbb4353a2f91dde6ca0e23ffdde9919cca3dd8ea31ca4c802e5a810df0bf",
-      "source": "BBC News",
-      "title": "Jack Lowden would have made a tremendous Bond, says Slow Horses author",
-      "url": "https://www.bbc.co.uk/news/articles/c623j3r4g120o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T01:06:55+00:00"
-    },
-    {
-      "id": "870a537ef40ade3debda824716fe95816739e07c8e168fc951dcbf0c76b87d4d",
-      "source": "Deadline",
-      "title": "Danny Boyle Explains Sony Wants “A Little Bit Of A Gap” Before ’28 Years Later III’ After Releasing ‘Bone Temple’ “Too Quickly”",
-      "url": "https://deadline.com/2026/12/danny-boyle-sony-wants-gap-before-28-years-later-iii-1237255113/",
-      "published": "2026-12-20T00:53:38+00:00"
-    },
-    {
-      "id": "0c9c5e450df54158ebaeed5c362686b4416d2685579e42c1263010929e694473",
+      "id": "67ccc37ffb00005f2c7a5fcbde774712178822b218663c03935f7195bc767072",
       "source": "The Guardian",
-      "title": "Let’s dance! Calls grow for South Korea to shake up small-club dancing ban",
-      "url": "https://www.theguardian.com/world/2026/dec/20/lets-dance-calls-grow-for-south-korea-to-shake-up-small-club-dancing-ban",
-      "published": "2026-12-20T00:36:24+00:00"
+      "title": "South Africa v England: first men’s cricket Test, day four – live",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/20/south-africa-v-england-first-cricket-test-day-four-live",
+      "published": "2026-12-20T07:47:53+00:00"
     },
     {
-      "id": "d343edd0656caf5ffce84c5a5ea974b8d1600ea934355689cc3f281e0a54afc3",
-      "source": "Deadline",
-      "title": "‘Donnie Darko’ Writer/Director Says Sequel Book Has “Three Movies’ Worth Of Material,” Would Bring Back “Entire Original Cast”",
-      "url": "https://deadline.com/2026/12/donnie-darko-sequel-book-three-movies-worth-material-1237255107/",
-      "published": "2026-12-20T00:04:33+00:00"
-    },
-    {
-      "id": "8b486450e395fef74acea32bc383d8976352f3f1774646b9617a0566c71bb0d8",
+      "id": "4076235763da75fa7636a587d74210c8943f0220f2397c4f3fe2eb4c3dfcb8d1",
       "source": "The Guardian",
-      "title": "Nathan Aspinall fights back to beat Jimmy van Schie at PDC World Darts",
-      "url": "https://www.theguardian.com/sport/2026/dec/19/nathan-aspinall-jimmy-van-schie-pdc-world-darts",
-      "published": "2026-12-19T23:44:55+00:00"
+      "title": "Australia v New Zealand: second men’s cricket Test, day four – live",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/20/australia-v-new-zealand-second-test-day-four-cricket-adelaide-oval-live-updates",
+      "published": "2026-12-20T07:47:13+00:00"
+    },
+    {
+      "id": "3e720d48e33f8ba0a45e69e41910a6524613ec3328943f7ea15926b778bc62a7",
+      "source": "BBC News",
+      "title": "Man Utd's January signings need 'mentality for a relegation battle'",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T06:37:35+00:00"
+    },
+    {
+      "id": "a13b6a1dfc416e2353f7c7edb01f783464d4a14a02fe3b83c040e6c63fedef2f",
+      "source": "Deadline",
+      "title": "Timothée Chalamet Uses ‘SNL’ Curtain To Urge Govt To “Put Some Guardrails” On AI “Because We Don’t All Wanna F*cking Die”",
+      "url": "https://deadline.com/2026/12/timothee-chalamet-snl-curtain-guardrails-ai-1237255132/",
+      "published": "2026-12-20T06:11:39+00:00"
+    },
+    {
+      "id": "d0752f7dd699843c7f26cef0b620da38bdac2da9abb263da4e8e84b7eeafa1f7",
+      "source": "BBC News",
+      "title": "'I don't bounce any more' - Whitaker still jumping at 71",
+      "url": "https://www.bbc.co.uk/sport/equestrian/articles/cxzd9d10qz27o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T06:08:12+00:00"
+    },
+    {
+      "id": "a6b784fe5949767430d259c678aa239ee561206b5bbfcb701f2d0f4942c64dc9",
+      "source": "Deadline",
+      "title": "Michael Che Tricks Colin Jost Into Taking Shot On ‘SNL’s Final Weekend Update Of 2026: “Don’t Tell The FCC”",
+      "url": "https://deadline.com/2026/12/michael-che-tricks-colin-jost-taking-shot-snl-weekend-update-1237255172/",
+      "published": "2026-12-20T06:00:12+00:00"
     },
     {
       "id": "0c3f8b3731467d2c4d15265c1f13e613bc3ed6f68bd97d9d9236d43b30900e91",
@@ -127,13 +113,6 @@
       "title": "The <i><em>Avengers: Doomsday</em></i> Ending Is So Nonsensical It May Qualify As Emotional Abuse",
       "url": "https://www.esquire.com/entertainment/movies/a74743414/avengers-doomsday-ending-explained/",
       "published": "2026-12-18T22:44:39+00:00"
-    },
-    {
-      "id": "96bdf1febbfc3afc19e79750c1ccbac05ab8a7981ab24503aff110ee62c23f25",
-      "source": "Marine Conservation Institute",
-      "title": "MPAtlas in Review: 2026 Edition",
-      "url": "https://marine-conservation.org/on-the-tide/mpatlas-2026/",
-      "published": "2026-12-18T21:44:29+00:00"
     },
     {
       "id": "442463ddeacacf90042a347fcb22fcfcd4fd0d53e8638b13764a3928a552b73d",
@@ -332,13 +311,6 @@
       "published": "2026-12-15T10:50:04+00:00"
     },
     {
-      "id": "2b8a6c1a9d92093aa749ad6072b5c90f74c6a57d27e05c20c9ae42a16e56c8f3",
-      "source": "Hopeless Vendetta",
-      "title": "The Brigadier’s Lucubrations",
-      "url": "https://hopeless-maine.co.uk/2026/12/15/the-brigadiers-lucubrations/",
-      "published": "2026-12-15T09:00:00+00:00"
-    },
-    {
       "id": "471ba5a91b991464ccf12d672c1a9b58d5c42ccc2308b920ec9f6e767d7c6578",
       "source": "Sea Shepherd Conservation Society",
       "title": "2026 at Sea: Sea Shepherd’s Year in Review",
@@ -353,11 +325,11 @@
       "published": "2026-12-14T16:36:45+00:00"
     },
     {
-      "id": "48b83f5c83961bff913893e95e1df56076f95e2a8266cba6075f80babe6f43b2",
-      "source": "Marine Conservation Institute",
-      "title": "Meet the 2027 Blue Park Award Nominees",
-      "url": "https://marine-conservation.org/on-the-tide/2027-blue-park-award-nominees/",
-      "published": "2026-12-10T18:39:02+00:00"
+      "id": "d18a4e50b900de2119c4f2ac9894f5911f836e1cb11ff0501b35a2d37c7da9f3",
+      "source": "British Museum - Blog",
+      "title": "<a href=\"https://www.britishmuseum.org/blog/how-cook-medieval-feast-11-recipes-middle-ages\" hreflang=\"en\"><span>How to cook a medieval feast: 11 recipes from the Middle Ages</span></a>",
+      "url": "https://www.britishmuseum.org/blog/how-cook-medieval-feast-11-recipes-middle-ages",
+      "published": "2026-12-10T12:00:00+00:00"
     },
     {
       "id": "a1167c20c6a946cace74ef5fb8ea22a886b767541994d3be7e1bf6d505d9a25f",
@@ -365,13 +337,6 @@
       "title": "Sheet-Pan Sausage, Greens, and Croutons",
       "url": "https://www.epicurious.com/recipes/food/views/ba-syn-sheet-pan-sausage-greens-croutons",
       "published": "2026-12-08T11:00:00+00:00"
-    },
-    {
-      "id": "c3bd8b906ea16607954215b5fce51d574117f70b9b656ad5d27d9427276bc8b3",
-      "source": "Hopeless Vendetta",
-      "title": "A Question of Judgement",
-      "url": "https://hopeless-maine.co.uk/2026/12/08/a-question-of-judgement/",
-      "published": "2026-12-08T09:05:00+00:00"
     },
     {
       "id": "f97e3295b603e4e3b5ce0d28968196849007ce5c743626c8392268d1041be0ee",
@@ -458,6 +423,13 @@
       "published": "2026-11-08T13:33:24+00:00"
     },
     {
+      "id": "cb374e166f5f13b02465d7cef578e1abf62c899d1cc60d85e6ac7ec073a1cdb8",
+      "source": "British Museum - Blog",
+      "title": "<a href=\"https://www.britishmuseum.org/blog/morocco-coast-england-secrets-sunken-treasure-ship-revealed\" hreflang=\"en\"><span>From Morocco to the coast of England: the secrets of a sunken treasure ship revealed</span></a>",
+      "url": "https://www.britishmuseum.org/blog/morocco-coast-england-secrets-sunken-treasure-ship-revealed",
+      "published": "2026-10-30T12:00:00+00:00"
+    },
+    {
       "id": "55d725d636395de2af5b0d57d89d14e51542f6803a030a3d9ef0602574fdbe9a",
       "source": "National Marine Aquarium - Blog",
       "title": "The National Marine Aquarium achieves mark of excellence",
@@ -514,25 +486,11 @@
       "published": "2026-09-09T13:23:02+00:00"
     },
     {
-      "id": "f22741573d2d1ab9dccc0ee3b8ea9498629cc449c084341b4d524860f96c36b0",
-      "source": "Octonation",
-      "title": "Can an Octopus Imagine? Creativity in Deception and Problem-Solving",
-      "url": "https://octonation.com/can-an-octopus-imagine/",
-      "published": "2026-09-08T18:11:07+00:00"
-    },
-    {
       "id": "6fd99d65214da0c9c3c29e18c2cbb438a02a8d3c6af56319f549354d723629bc",
       "source": "Occult Libary - Blog",
       "title": "A Cauldron Conversation with Ben Pitcher",
       "url": "https://www.occultlibrary.org/blog/september-2026-1",
       "published": "2026-09-01T05:00:53+00:00"
-    },
-    {
-      "id": "e30827664d218e5fc7b7c2f0237bc4ff68d9c0bd880283d9e576eb4b0ddc27f9",
-      "source": "Museum of Witchcraft & Magic",
-      "title": "NO PARKING AT MUSEUM",
-      "url": "https://museumofwitchcraftandmagic.co.uk/news/no-parking-at-museum/#utm_source=rss&utm_medium=rss",
-      "published": "2026-07-26T10:45:35+00:00"
     },
     {
       "id": "f72c358a4360e540f98007f292da0c8cd49ee9546c37b38d9dc6f7088ab79866",
@@ -556,13 +514,6 @@
       "published": "2026-05-31T17:06:40+00:00"
     },
     {
-      "id": "0776a6fb19fd6acaf9a4b3b6fdadaa769306acebe15d675f89c41609601b088a",
-      "source": "Octonation",
-      "title": "Octopus Anatomy: External and Internal Body Parts of the Octopus",
-      "url": "https://octonation.com/octopus-anatomy/",
-      "published": "2026-05-01T20:57:14+00:00"
-    },
-    {
       "id": "6305cabc97b3177e5da3f061f49f7919921e7048a85d0d2432bef37a0bb1ea8e",
       "source": "Psychogeographic Review",
       "title": "The Cracker Factory by Joyce Rebeta-Burditt",
@@ -582,13 +533,6 @@
       "title": "Corridor of Life ☀️❄️Solstice Charity Donation 2024❄️☀️",
       "url": "https://folkhorrorrevival.com/2024/12/21/corridor-of-life-%e2%98%80%ef%b8%8f%e2%9d%84%ef%b8%8fsolstice-charity-donation-2024%e2%9d%84%ef%b8%8f%e2%98%80%ef%b8%8f/",
       "published": "2024-12-21T20:40:41+00:00"
-    },
-    {
-      "id": "b036b9d20867b05acaed3bd0ba8c37cbeedda20605c2c3fa4a41f9be87a8e59f",
-      "source": "Museum of Witchcraft & Magic",
-      "title": "Protected: WhiteFeather Hunter",
-      "url": "https://museumofwitchcraftandmagic.co.uk/news/whitefeather/#utm_source=rss&utm_medium=rss",
-      "published": "2022-10-14T12:54:52+00:00"
     },
     {
       "id": "7379228c4ce728f85929655db6b9e6572110065493b4354042400fec0aa4f7af",

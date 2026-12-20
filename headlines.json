@@ -1,69 +1,97 @@
 {
-  "updated": "2026-12-20T19:19:26.056975+00:00",
-  "count": 81,
+  "updated": "2026-12-20T23:30:33.813705+00:00",
+  "count": 91,
   "articles": [
+    {
+      "id": "f47712807e66e58b152fbc3283b2b80ed8e02f767f2b1bb7733eeaafdea09f5f",
+      "source": "MarLIN News",
+      "title": "Welcome to the new website",
+      "url": "https://www.marlin.ac.uk/news/article/101",
+      "published": "2026-12-20T23:30:29.854696+00:00"
+    },
+    {
+      "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
+      "source": "MarLIN News",
+      "title": "Updates January 2016",
+      "url": "https://www.marlin.ac.uk/news/article/102",
+      "published": "2026-12-20T23:30:29.854692+00:00"
+    },
     {
       "id": "5e0b75de7e26fdb3685a95817a5cfebaa6a20e966a8aa0b981a73246935fdd22",
       "source": "Met Office - UK Severe Weather Warnings",
       "title": "Yellow warning of ice affecting Strathclyde",
       "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-21&id=7b0ea33c-4092-4753-841f-943c73914089&referrer=rss",
-      "published": "2026-12-20T19:18:47.179318+00:00"
+      "published": "2026-12-20T23:30:12.942910+00:00"
     },
     {
-      "id": "4a8436793a4e5a31764668e1bb691605d52b98710b40ec7d3de18fddcae6ccc2",
+      "id": "05bab80578073d48d72dd460f391f5b155eb7ed0230f18ad4ee0904cc09ab18d",
       "source": "BBC News",
-      "title": "Another collapse and a worrying injury - Palace rue latest costly finale",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c9m22nxnnl0eo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T19:13:16+00:00"
+      "title": "Ipswich sack manager O'Neil after just six months",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T22:54:58+00:00"
     },
     {
-      "id": "7dbf01e4a0e2024d59f56f27d3e15245d6b1fe9d693c0831c31d6290d8b3950d",
+      "id": "b6c8643e18f57ccfcbfb0654e15004552bcc266da27a7ab01f101e35dc7bd392",
+      "source": "The Guardian",
+      "title": "Beau Greaves produces electric comeback to steal Luke Littler’s thunder",
+      "url": "https://www.theguardian.com/sport/2026/dec/20/beau-greaves-gabriel-clemens-luke-littler-pdc-world-championship-darts",
+      "published": "2026-12-20T22:51:37+00:00"
+    },
+    {
+      "id": "475b3b68d05e3a9e05fc517cc73ace8013482f9047393b72921f153986617e66",
+      "source": "Deadline",
+      "title": "‘Doomsday’ Success: Marvel Boss Gives Shoutout To Theater Workers As “Heroes Behind The Scenes,” Congrats ‘Dune 3’; Russo Brothers Thank Fans",
+      "url": "https://deadline.com/2026/12/doomsday-kevin-feige-russo-brothers-theater-workers-1237255355/",
+      "published": "2026-12-20T22:33:02+00:00"
+    },
+    {
+      "id": "761f11532374408a0e25805fa1ac40dcf28cf6f74df91b7c26f946ef25bf7ce7",
+      "source": "Deadline",
+      "title": "‘RHOBH’s Bozoma Saint John Suffers “Devastating & Severe Injuries” In 3-Story Fall On Honeymoon",
+      "url": "https://deadline.com/2026/12/rhobh-bozoma-saint-john-injuries-3-story-fall-honeymoon-1237255350/",
+      "published": "2026-12-20T22:21:39+00:00"
+    },
+    {
+      "id": "c6dcc552771270a9db49480e9ecb90e1689005f2e26b7c17b49222ed89c2d376",
       "source": "BBC News",
-      "title": "Briefings against King over Lords plan must stop, says No 10",
-      "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T19:08:49+00:00"
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T22:19:15+00:00"
     },
     {
-      "id": "a50ee8e797668535efd130f9377e070b855fd1f70c3934d9c6f936c3cbc1a7a6",
+      "id": "5a563b5ddbda1df19274a0419a95f6123dcd9c0284390a18febb3a0f3e6ace86",
       "source": "The Guardian",
-      "title": "NFL week 15: Bengals v Panthers, Browns v Giants, Ravens v Steelers, and more – live",
-      "url": "https://www.theguardian.com/sport/live/2026/dec/20/nfl-week-15-bengals-v-panthers-browns-v-giants-ravens-v-steelers-and-more-live",
-      "published": "2026-12-20T19:04:19+00:00"
+      "title": "NFL roundup: Panthers expose Bengals; Ravens and Steelers settle for ugly tie",
+      "url": "https://www.theguardian.com/sport/2026/dec/20/nfl-roundup-sunday-football-scores",
+      "published": "2026-12-20T22:08:55+00:00"
     },
     {
-      "id": "2624f5b47a8c2f2d2cb2226c3a577073419e53df8352922289bc95893d8ca120",
-      "source": "The Guardian",
-      "title": "PDC World Darts second round: Beau Greaves and Luke Littler in action – live",
-      "url": "https://www.theguardian.com/sport/live/2026/dec/20/pdc-world-darts-second-round-beau-greaves-and-luke-littler-in-action-live",
-      "published": "2026-12-20T18:52:47+00:00"
+      "id": "0bdde352aed22d5277524f8c916150d49800fea7f40d6dd3df169a691ca45558",
+      "source": "The Wild Hunt",
+      "title": "Review: Around the Wheel of the Year – Celebrations for Every Season",
+      "url": "https://wildhunt.org/2026/12/review-around-the-wheel-of-the-year-celebrations-for-every-season.html?utm_source=rss&utm_medium=rss&utm_campaign=review-around-the-wheel-of-the-year-celebrations-for-every-season",
+      "published": "2026-12-20T22:00:54+00:00"
     },
     {
-      "id": "31eb7eec659332a246bb23b1ee32a16ebaa40581cb6e5e19fe5d21022ab2243a",
-      "source": "Deadline",
-      "title": "Indian Sneaker Fest Apologizes, Opens Investigation After Chainsmokers’ Andrew Taggart Hit With “Unauthorized Drone”",
-      "url": "https://deadline.com/2026/12/indian-sneaker-fest-chainsmokers-andrew-taggart-hit-drone-1237255268/",
-      "published": "2026-12-20T18:25:08+00:00"
-    },
-    {
-      "id": "bfa733a14c4186e0e8dbd083e4694d60ffe425d00a3f648a2bae9d47340bef7f",
-      "source": "Deadline",
-      "title": "‘The Debut’ Tops $1 Million On Second Weekend In Limited Release — Specialty Box Office",
-      "url": "https://deadline.com/2026/12/indie-film-box-office-the-debut-tops-one-million-dollars-1237255235/",
-      "published": "2026-12-20T18:21:56+00:00"
-    },
-    {
-      "id": "cc0bc3ec187fb873a37f07e317b759b937e907a040c961f535efb603043c509a",
+      "id": "d06bd896c5a67e4a7c6722695542a42fdefedb5e83b4cfe65b7f5954b4de66cc",
       "source": "Hacker Noon",
-      "title": "I Built a Tiny World Model and Gave It 5 Commands & It Understood Me",
-      "url": "https://hackernoon.com/i-built-a-tiny-world-model-and-gave-it-5-commands-and-it-understood-me?source=rss",
-      "published": "2026-12-20T17:00:02+00:00"
+      "title": "85 Blog Posts To Learn About Yield Farming",
+      "url": "https://hackernoon.com/85-blog-posts-to-learn-about-yield-farming?source=rss",
+      "published": "2026-12-20T21:00:35+00:00"
     },
     {
-      "id": "3a19b5ed59591e841cd311b387ed373b74531a31c5c9749ec7e8eb0b6bcbd406",
+      "id": "744b5e27fada47c8275e517582e99358988d3431211d244087b72a48dd7ca0f0",
+      "source": "The Daily Grail",
+      "title": "Sunday Funnies: Samta Claws",
+      "url": "https://www.dailygrail.com/2026/12/sunday-funnies-samta-claws/",
+      "published": "2026-12-20T20:37:28+00:00"
+    },
+    {
+      "id": "50da10d774138b86ed22f517396f5525ea662032117ce006e11589eb1e6c0ea4",
       "source": "Hacker Noon",
-      "title": "What If AI Has Already Broken Encryption and Nobody Is Telling Us?",
-      "url": "https://hackernoon.com/what-if-ai-has-already-broken-encryption-and-nobody-is-telling-us?source=rss",
-      "published": "2026-12-20T16:33:30+00:00"
+      "title": "I Wanted a Cookie Consent Guide: My Directory Had Fewer Than 8 Listings for It",
+      "url": "https://hackernoon.com/i-wanted-a-cookie-consent-guide-my-directory-had-fewer-than-8-listings-for-it?source=rss",
+      "published": "2026-12-20T18:00:02+00:00"
     },
     {
       "id": "0ad325fcbf44f68101d52b58d8dccbb353fdba6117239f390e99953d21db718d",
@@ -255,13 +283,6 @@
       "published": "2026-12-18T03:29:57+00:00"
     },
     {
-      "id": "5c8e72116740d3c7bef6311c0269f09823c71cdc29a3099ae46bd89b9cb1e6e6",
-      "source": "The Wild Hunt",
-      "title": "Pagan Community Notes: Week of December 17, 2026",
-      "url": "https://wildhunt.org/2026/12/pagan-community-notes-week-of-december-17-2026.html?utm_source=rss&utm_medium=rss&utm_campaign=pagan-community-notes-week-of-december-17-2026",
-      "published": "2026-12-17T22:51:11+00:00"
-    },
-    {
       "id": "3170965464b75413ff7a956b6d4310c8afe56fd75f1a658554d82802b4d92347",
       "source": "Unique Things",
       "title": "Hushed & Dim",
@@ -288,13 +309,6 @@
       "title": "A Charlie Brown Christmas Performed Live: A Wonderful Jazz Rendition of Vince Guaraldi’s Beloved Soundtrack",
       "url": "https://www.openculture.com/2026/12/a-charlie-brown-christmas-performed-live.html",
       "published": "2026-12-17T09:00:30+00:00"
-    },
-    {
-      "id": "ffbb34e8e937bfb028a46366f89d20788904f100fe9a3f01f5444357c6880783",
-      "source": "The Daily Grail",
-      "title": "News Briefs 17-12-2026",
-      "url": "https://www.dailygrail.com/2026/12/news-briefs-17-12-2026/",
-      "published": "2026-12-17T06:00:00+00:00"
     },
     {
       "id": "3dd9aa5cd4ab44459a8f07ecbb9c9a1af31c42fa3b00719397380499dace454f",
@@ -332,6 +346,13 @@
       "published": "2026-12-15T10:50:04+00:00"
     },
     {
+      "id": "2b8a6c1a9d92093aa749ad6072b5c90f74c6a57d27e05c20c9ae42a16e56c8f3",
+      "source": "Hopeless Vendetta",
+      "title": "The Brigadier’s Lucubrations",
+      "url": "https://hopeless-maine.co.uk/2026/12/15/the-brigadiers-lucubrations/",
+      "published": "2026-12-15T09:00:00+00:00"
+    },
+    {
       "id": "471ba5a91b991464ccf12d672c1a9b58d5c42ccc2308b920ec9f6e767d7c6578",
       "source": "Sea Shepherd Conservation Society",
       "title": "2026 at Sea: Sea Shepherd’s Year in Review",
@@ -358,6 +379,13 @@
       "title": "Sheet-Pan Sausage, Greens, and Croutons",
       "url": "https://www.epicurious.com/recipes/food/views/ba-syn-sheet-pan-sausage-greens-croutons",
       "published": "2026-12-08T11:00:00+00:00"
+    },
+    {
+      "id": "c3bd8b906ea16607954215b5fce51d574117f70b9b656ad5d27d9427276bc8b3",
+      "source": "Hopeless Vendetta",
+      "title": "A Question of Judgement",
+      "url": "https://hopeless-maine.co.uk/2026/12/08/a-question-of-judgement/",
+      "published": "2026-12-08T09:05:00+00:00"
     },
     {
       "id": "f97e3295b603e4e3b5ce0d28968196849007ce5c743626c8392268d1041be0ee",
@@ -493,11 +521,25 @@
       "published": "2026-09-09T13:23:02+00:00"
     },
     {
+      "id": "f22741573d2d1ab9dccc0ee3b8ea9498629cc449c084341b4d524860f96c36b0",
+      "source": "Octonation",
+      "title": "Can an Octopus Imagine? Creativity in Deception and Problem-Solving",
+      "url": "https://octonation.com/can-an-octopus-imagine/",
+      "published": "2026-09-08T18:11:07+00:00"
+    },
+    {
       "id": "6fd99d65214da0c9c3c29e18c2cbb438a02a8d3c6af56319f549354d723629bc",
       "source": "Occult Libary - Blog",
       "title": "A Cauldron Conversation with Ben Pitcher",
       "url": "https://www.occultlibrary.org/blog/september-2026-1",
       "published": "2026-09-01T05:00:53+00:00"
+    },
+    {
+      "id": "e30827664d218e5fc7b7c2f0237bc4ff68d9c0bd880283d9e576eb4b0ddc27f9",
+      "source": "Museum of Witchcraft & Magic",
+      "title": "NO PARKING AT MUSEUM",
+      "url": "https://museumofwitchcraftandmagic.co.uk/news/no-parking-at-museum/#utm_source=rss&utm_medium=rss",
+      "published": "2026-07-26T10:45:35+00:00"
     },
     {
       "id": "f72c358a4360e540f98007f292da0c8cd49ee9546c37b38d9dc6f7088ab79866",
@@ -521,6 +563,13 @@
       "published": "2026-05-31T17:06:40+00:00"
     },
     {
+      "id": "0776a6fb19fd6acaf9a4b3b6fdadaa769306acebe15d675f89c41609601b088a",
+      "source": "Octonation",
+      "title": "Octopus Anatomy: External and Internal Body Parts of the Octopus",
+      "url": "https://octonation.com/octopus-anatomy/",
+      "published": "2026-05-01T20:57:14+00:00"
+    },
+    {
       "id": "6305cabc97b3177e5da3f061f49f7919921e7048a85d0d2432bef37a0bb1ea8e",
       "source": "Psychogeographic Review",
       "title": "The Cracker Factory by Joyce Rebeta-Burditt",
@@ -540,6 +589,13 @@
       "title": "Corridor of Life ☀️❄️Solstice Charity Donation 2024❄️☀️",
       "url": "https://folkhorrorrevival.com/2024/12/21/corridor-of-life-%e2%98%80%ef%b8%8f%e2%9d%84%ef%b8%8fsolstice-charity-donation-2024%e2%9d%84%ef%b8%8f%e2%98%80%ef%b8%8f/",
       "published": "2024-12-21T20:40:41+00:00"
+    },
+    {
+      "id": "b036b9d20867b05acaed3bd0ba8c37cbeedda20605c2c3fa4a41f9be87a8e59f",
+      "source": "Museum of Witchcraft & Magic",
+      "title": "Protected: WhiteFeather Hunter",
+      "url": "https://museumofwitchcraftandmagic.co.uk/news/whitefeather/#utm_source=rss&utm_medium=rss",
+      "published": "2022-10-14T12:54:52+00:00"
     },
     {
       "id": "7379228c4ce728f85929655db6b9e6572110065493b4354042400fec0aa4f7af",
@@ -563,11 +619,25 @@
       "published": "2022-05-27T09:15:42+00:00"
     },
     {
+      "id": "5869ecd271c8883510de29c0e958958a35ede19b7cefc7343ae7e56fa8938f38",
+      "source": "Technoccult",
+      "title": "Review: Hurts So Good: The Science and Culture of Pain on Purpose, by Leigh Cowart",
+      "url": "https://www.technoccult.net/2021/11/13/review-hurts-so-good-leigh-cowart/",
+      "published": "2021-11-13T23:38:09+00:00"
+    },
+    {
       "id": "2c973977b6506b102b36eabb2b649692f68f649b67814924719929e2045b78e0",
       "source": "The Old Weird Albion",
       "title": "News & Events",
       "url": "https://oldweirdalbion.wordpress.com/2021/05/20/news-events/",
       "published": "2021-05-20T09:32:16+00:00"
+    },
+    {
+      "id": "1f024d0ed1b17eb81d067ef650db96696ebd710b6299f580afa7b6800fa2334a",
+      "source": "Technoccult",
+      "title": "Affect and Artificial Intelligence and The Fetish Revisited",
+      "url": "https://www.technoccult.net/2020/03/31/affect-and-artificial-intelligence-and-the-fetish-revisited/",
+      "published": "2020-03-31T14:42:22+00:00"
     }
   ]
 }

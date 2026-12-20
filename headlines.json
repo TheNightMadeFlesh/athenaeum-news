@@ -1,41 +1,90 @@
 {
-  "updated": "2026-12-20T08:05:17.006773+00:00",
-  "count": 82,
+  "updated": "2026-12-20T14:30:53.404585+00:00",
+  "count": 91,
   "articles": [
     {
-      "id": "67ccc37ffb00005f2c7a5fcbde774712178822b218663c03935f7195bc767072",
-      "source": "The Guardian",
-      "title": "South Africa v England: first men’s cricket Test, day four – live",
-      "url": "https://www.theguardian.com/sport/live/2026/dec/20/south-africa-v-england-first-cricket-test-day-four-live",
-      "published": "2026-12-20T07:47:53+00:00"
+      "id": "f47712807e66e58b152fbc3283b2b80ed8e02f767f2b1bb7733eeaafdea09f5f",
+      "source": "MarLIN News",
+      "title": "Welcome to the new website",
+      "url": "https://www.marlin.ac.uk/news/article/101",
+      "published": "2026-12-20T14:30:48.478680+00:00"
     },
     {
-      "id": "4076235763da75fa7636a587d74210c8943f0220f2397c4f3fe2eb4c3dfcb8d1",
-      "source": "The Guardian",
-      "title": "Australia v New Zealand: second men’s cricket Test, day four – live",
-      "url": "https://www.theguardian.com/sport/live/2026/dec/20/australia-v-new-zealand-second-test-day-four-cricket-adelaide-oval-live-updates",
-      "published": "2026-12-20T07:47:13+00:00"
+      "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
+      "source": "MarLIN News",
+      "title": "Updates January 2016",
+      "url": "https://www.marlin.ac.uk/news/article/102",
+      "published": "2026-12-20T14:30:48.478677+00:00"
     },
     {
-      "id": "3e720d48e33f8ba0a45e69e41910a6524613ec3328943f7ea15926b778bc62a7",
+      "id": "5e0b75de7e26fdb3685a95817a5cfebaa6a20e966a8aa0b981a73246935fdd22",
+      "source": "Met Office - UK Severe Weather Warnings",
+      "title": "Yellow warning of ice affecting Strathclyde",
+      "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-21&id=7b0ea33c-4092-4753-841f-943c73914089&referrer=rss",
+      "published": "2026-12-20T14:30:14.275734+00:00"
+    },
+    {
+      "id": "71bc5069c60b0b033e848f5895990be806600c1fcf3c40e310072607072b2886",
+      "source": "The Guardian",
+      "title": "Sunderland v Crystal Palace, Brighton v Ipswich, Nottingham Forest v Everton: Premier League – live",
+      "url": "https://www.theguardian.com/football/live/2026/dec/20/brighton-ipswich-nottingham-forest-everton-sunderland-crystal-palace-premier-league-live-updates",
+      "published": "2026-12-20T14:19:57+00:00"
+    },
+    {
+      "id": "e47ebdbaf3eeeb82bbfed87584af6b2068f8aa27de3d3b5095d26041ed14d9db",
+      "source": "The Guardian",
+      "title": "Charlton 0-3 Arsenal, Manchester City 5-1 Everton: Women’s Super League – live",
+      "url": "https://www.theguardian.com/football/live/2026/dec/20/charlton-v-arsenal-manchester-city-v-everton-womens-super-league-live",
+      "published": "2026-12-20T14:19:16+00:00"
+    },
+    {
+      "id": "89ca6d6ae16bcfa36ad310a1df3d64691026becca41e606eabd7156b66693a93",
       "source": "BBC News",
-      "title": "Man Utd's January signings need 'mentality for a relegation battle'",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T06:37:35+00:00"
+      "title": "Snow is on the way - but will it last until Christmas?",
+      "url": "https://www.bbc.co.uk/weather/articles/c60rrwgerpzno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T13:34:53+00:00"
+    },
+    {
+      "id": "474bd0ee05005818c1f781e9ae2ef7ee8e2342cf024f9cbd07d5fe396b4ef130",
+      "source": "BBC News",
+      "title": "William dragging tree with family among festive images as Christmas card released",
+      "url": "https://www.bbc.co.uk/news/articles/cwp99rzv8p3ro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T13:33:23+00:00"
+    },
+    {
+      "id": "4dfca6e637817eb58aac8e7e70595f5ba450f66349daf62160ae90d7bc3c4417",
+      "source": "Nautilus",
+      "title": "Self-Driving Labs Will Revolutionize How New Materials Are Discovered",
+      "url": "https://nautil.us/self-driving-labs-will-revolutionize-how-new-materials-are-discovered-1287766/",
+      "published": "2026-12-20T13:00:00+00:00"
+    },
+    {
+      "id": "8b9365c36a59910fb3bbcc642540d5b4b11ca859614076106ff5a9c415ad5e3c",
+      "source": "BigThink",
+      "title": "The forgotten goddess of Christmas",
+      "url": "https://bigthink.com/mini-philosophy/the-forgotten-goddess-of-christmas/",
+      "published": "2026-12-20T13:00:00+00:00"
+    },
+    {
+      "id": "c50df3ec948c9e90edf98f85ba6540eac7dc51ab2434f2f64be8ab780064aa5e",
+      "source": "Ars Technica",
+      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+      "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+      "published": "2026-12-20T12:05:36+00:00"
+    },
+    {
+      "id": "778aa3475437be7397caa5b0d9377c641f53d94b5f4f7a4f4eb99d239ba0a54a",
+      "source": "Hacker Noon",
+      "title": "Bitunix Expands Mobile Trading Experience Across Foldable Phones and Tablets",
+      "url": "https://hackernoon.com/bitunix-expands-mobile-trading-experience-across-foldable-phones-and-tablets?source=rss",
+      "published": "2026-12-20T09:34:00+00:00"
     },
     {
       "id": "a13b6a1dfc416e2353f7c7edb01f783464d4a14a02fe3b83c040e6c63fedef2f",
       "source": "Deadline",
-      "title": "Timothée Chalamet Uses ‘SNL’ Curtain To Urge Govt To “Put Some Guardrails” On AI “Because We Don’t All Wanna F*cking Die”",
+      "title": "Timothée Chalamet Uses ‘SNL’ Curtain Call To Urge Govt To “Put Some Guardrails” On AI “Because We Don’t All Wanna F*cking Die”",
       "url": "https://deadline.com/2026/12/timothee-chalamet-snl-curtain-guardrails-ai-1237255132/",
       "published": "2026-12-20T06:11:39+00:00"
-    },
-    {
-      "id": "d0752f7dd699843c7f26cef0b620da38bdac2da9abb263da4e8e84b7eeafa1f7",
-      "source": "BBC News",
-      "title": "'I don't bounce any more' - Whitaker still jumping at 71",
-      "url": "https://www.bbc.co.uk/sport/equestrian/articles/cxzd9d10qz27o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T06:08:12+00:00"
     },
     {
       "id": "a6b784fe5949767430d259c678aa239ee561206b5bbfcb701f2d0f4942c64dc9",
@@ -45,25 +94,18 @@
       "published": "2026-12-20T06:00:12+00:00"
     },
     {
+      "id": "f6edb76773e7194720108a53b0f668a3a05b3ffc9e43d0257f70fe19b80a35fe",
+      "source": "Hacker Noon",
+      "title": "Why Technology Leaders Should Bring Decisions, Not Updates, to the Board",
+      "url": "https://hackernoon.com/why-technology-leaders-should-bring-decisions-not-updates-to-the-board?source=rss",
+      "published": "2026-12-20T05:45:02+00:00"
+    },
+    {
       "id": "0c3f8b3731467d2c4d15265c1f13e613bc3ed6f68bd97d9d9236d43b30900e91",
       "source": "Ars Technica",
       "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
       "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
       "published": "2026-12-19T21:46:30+00:00"
-    },
-    {
-      "id": "d22f5747277aca817bd5b9e8394f626e919a7233bc769980258d3620a8f6dff5",
-      "source": "Hacker Noon",
-      "title": "241 Blog Posts To Learn About Web3 Writing Contest",
-      "url": "https://hackernoon.com/241-blog-posts-to-learn-about-web3-writing-contest?source=rss",
-      "published": "2026-12-19T21:01:22+00:00"
-    },
-    {
-      "id": "e9a7e29b05e69adf189c81f4214c6e0a8acac59c65d48eeae3f55cd606afdcbc",
-      "source": "Hacker Noon",
-      "title": "Build an ARR Table That Never Rewrites History",
-      "url": "https://hackernoon.com/build-an-arr-table-that-never-rewrites-history?source=rss",
-      "published": "2026-12-19T20:00:02+00:00"
     },
     {
       "id": "ad92c64d60c5101c2d4330d04b820146471f1598335c42891fa18ae5f03d2688",
@@ -78,20 +120,6 @@
       "title": "Could Environmental DNA — in Air, in Dust — Help Identify Those Who Were at Crime Scenes?",
       "url": "https://nautil.us/could-environmental-dna-in-air-in-dust-help-identify-those-who-were-at-crime-scenes-1287759/",
       "published": "2026-12-19T15:00:00+00:00"
-    },
-    {
-      "id": "9b5173f4bdad97b08d88a2f76a6f1f12b959360910e70155fdd6c26f35521dd9",
-      "source": "Nautilus",
-      "title": "A Woman Buried in France 23,000 Years Ago Carried Siberian DNA",
-      "url": "https://nautil.us/a-woman-buried-in-france-23000-years-ago-carried-siberian-dna-1287749/",
-      "published": "2026-12-19T13:00:00+00:00"
-    },
-    {
-      "id": "24956d640872dca656ca90ba16905d661228e1e07ff818a649de19d498b1408a",
-      "source": "Ars Technica",
-      "title": "Trump aims to cement lax methane rules for oil and gas",
-      "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
-      "published": "2026-12-19T12:15:32+00:00"
     },
     {
       "id": "3a07a81c551680c9b1dc6f33556bfe6663a46d2c877f2ef280a4de98ea1e803f",
@@ -113,6 +141,13 @@
       "title": "The <i><em>Avengers: Doomsday</em></i> Ending Is So Nonsensical It May Qualify As Emotional Abuse",
       "url": "https://www.esquire.com/entertainment/movies/a74743414/avengers-doomsday-ending-explained/",
       "published": "2026-12-18T22:44:39+00:00"
+    },
+    {
+      "id": "96bdf1febbfc3afc19e79750c1ccbac05ab8a7981ab24503aff110ee62c23f25",
+      "source": "Marine Conservation Institute",
+      "title": "MPAtlas in Review: 2026 Edition",
+      "url": "https://marine-conservation.org/on-the-tide/mpatlas-2026/",
+      "published": "2026-12-18T21:44:29+00:00"
     },
     {
       "id": "442463ddeacacf90042a347fcb22fcfcd4fd0d53e8638b13764a3928a552b73d",
@@ -190,13 +225,6 @@
       "title": "Fungus-infused wood glows in the dark",
       "url": "https://www.newscientist.com/article/2605303-fungus-infused-wood-glows-in-the-dark/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
       "published": "2026-12-18T16:00:00+00:00"
-    },
-    {
-      "id": "a854d02e8f28ecaefe7c63c1aaaa86e0711c6fd963d626c81b3c8ff3525590d9",
-      "source": "BigThink",
-      "title": "The most important question in physics",
-      "url": "https://bigthink.com/series/the-big-think-interview/entropy-life/",
-      "published": "2026-12-18T14:00:00+00:00"
     },
     {
       "id": "a8dcb2756fc80ca845c41e39d0177b07f9b27d279759dc4a47e8ec6c3786e03b",
@@ -311,6 +339,13 @@
       "published": "2026-12-15T10:50:04+00:00"
     },
     {
+      "id": "2b8a6c1a9d92093aa749ad6072b5c90f74c6a57d27e05c20c9ae42a16e56c8f3",
+      "source": "Hopeless Vendetta",
+      "title": "The Brigadier’s Lucubrations",
+      "url": "https://hopeless-maine.co.uk/2026/12/15/the-brigadiers-lucubrations/",
+      "published": "2026-12-15T09:00:00+00:00"
+    },
+    {
       "id": "471ba5a91b991464ccf12d672c1a9b58d5c42ccc2308b920ec9f6e767d7c6578",
       "source": "Sea Shepherd Conservation Society",
       "title": "2026 at Sea: Sea Shepherd’s Year in Review",
@@ -325,11 +360,11 @@
       "published": "2026-12-14T16:36:45+00:00"
     },
     {
-      "id": "d18a4e50b900de2119c4f2ac9894f5911f836e1cb11ff0501b35a2d37c7da9f3",
-      "source": "British Museum - Blog",
-      "title": "<a href=\"https://www.britishmuseum.org/blog/how-cook-medieval-feast-11-recipes-middle-ages\" hreflang=\"en\"><span>How to cook a medieval feast: 11 recipes from the Middle Ages</span></a>",
-      "url": "https://www.britishmuseum.org/blog/how-cook-medieval-feast-11-recipes-middle-ages",
-      "published": "2026-12-10T12:00:00+00:00"
+      "id": "48b83f5c83961bff913893e95e1df56076f95e2a8266cba6075f80babe6f43b2",
+      "source": "Marine Conservation Institute",
+      "title": "Meet the 2027 Blue Park Award Nominees",
+      "url": "https://marine-conservation.org/on-the-tide/2027-blue-park-award-nominees/",
+      "published": "2026-12-10T18:39:02+00:00"
     },
     {
       "id": "a1167c20c6a946cace74ef5fb8ea22a886b767541994d3be7e1bf6d505d9a25f",
@@ -337,6 +372,13 @@
       "title": "Sheet-Pan Sausage, Greens, and Croutons",
       "url": "https://www.epicurious.com/recipes/food/views/ba-syn-sheet-pan-sausage-greens-croutons",
       "published": "2026-12-08T11:00:00+00:00"
+    },
+    {
+      "id": "c3bd8b906ea16607954215b5fce51d574117f70b9b656ad5d27d9427276bc8b3",
+      "source": "Hopeless Vendetta",
+      "title": "A Question of Judgement",
+      "url": "https://hopeless-maine.co.uk/2026/12/08/a-question-of-judgement/",
+      "published": "2026-12-08T09:05:00+00:00"
     },
     {
       "id": "f97e3295b603e4e3b5ce0d28968196849007ce5c743626c8392268d1041be0ee",
@@ -423,13 +465,6 @@
       "published": "2026-11-08T13:33:24+00:00"
     },
     {
-      "id": "cb374e166f5f13b02465d7cef578e1abf62c899d1cc60d85e6ac7ec073a1cdb8",
-      "source": "British Museum - Blog",
-      "title": "<a href=\"https://www.britishmuseum.org/blog/morocco-coast-england-secrets-sunken-treasure-ship-revealed\" hreflang=\"en\"><span>From Morocco to the coast of England: the secrets of a sunken treasure ship revealed</span></a>",
-      "url": "https://www.britishmuseum.org/blog/morocco-coast-england-secrets-sunken-treasure-ship-revealed",
-      "published": "2026-10-30T12:00:00+00:00"
-    },
-    {
       "id": "55d725d636395de2af5b0d57d89d14e51542f6803a030a3d9ef0602574fdbe9a",
       "source": "National Marine Aquarium - Blog",
       "title": "The National Marine Aquarium achieves mark of excellence",
@@ -486,11 +521,25 @@
       "published": "2026-09-09T13:23:02+00:00"
     },
     {
+      "id": "f22741573d2d1ab9dccc0ee3b8ea9498629cc449c084341b4d524860f96c36b0",
+      "source": "Octonation",
+      "title": "Can an Octopus Imagine? Creativity in Deception and Problem-Solving",
+      "url": "https://octonation.com/can-an-octopus-imagine/",
+      "published": "2026-09-08T18:11:07+00:00"
+    },
+    {
       "id": "6fd99d65214da0c9c3c29e18c2cbb438a02a8d3c6af56319f549354d723629bc",
       "source": "Occult Libary - Blog",
       "title": "A Cauldron Conversation with Ben Pitcher",
       "url": "https://www.occultlibrary.org/blog/september-2026-1",
       "published": "2026-09-01T05:00:53+00:00"
+    },
+    {
+      "id": "e30827664d218e5fc7b7c2f0237bc4ff68d9c0bd880283d9e576eb4b0ddc27f9",
+      "source": "Museum of Witchcraft & Magic",
+      "title": "NO PARKING AT MUSEUM",
+      "url": "https://museumofwitchcraftandmagic.co.uk/news/no-parking-at-museum/#utm_source=rss&utm_medium=rss",
+      "published": "2026-07-26T10:45:35+00:00"
     },
     {
       "id": "f72c358a4360e540f98007f292da0c8cd49ee9546c37b38d9dc6f7088ab79866",
@@ -514,6 +563,13 @@
       "published": "2026-05-31T17:06:40+00:00"
     },
     {
+      "id": "0776a6fb19fd6acaf9a4b3b6fdadaa769306acebe15d675f89c41609601b088a",
+      "source": "Octonation",
+      "title": "Octopus Anatomy: External and Internal Body Parts of the Octopus",
+      "url": "https://octonation.com/octopus-anatomy/",
+      "published": "2026-05-01T20:57:14+00:00"
+    },
+    {
       "id": "6305cabc97b3177e5da3f061f49f7919921e7048a85d0d2432bef37a0bb1ea8e",
       "source": "Psychogeographic Review",
       "title": "The Cracker Factory by Joyce Rebeta-Burditt",
@@ -533,6 +589,13 @@
       "title": "Corridor of Life ☀️❄️Solstice Charity Donation 2024❄️☀️",
       "url": "https://folkhorrorrevival.com/2024/12/21/corridor-of-life-%e2%98%80%ef%b8%8f%e2%9d%84%ef%b8%8fsolstice-charity-donation-2024%e2%9d%84%ef%b8%8f%e2%98%80%ef%b8%8f/",
       "published": "2024-12-21T20:40:41+00:00"
+    },
+    {
+      "id": "b036b9d20867b05acaed3bd0ba8c37cbeedda20605c2c3fa4a41f9be87a8e59f",
+      "source": "Museum of Witchcraft & Magic",
+      "title": "Protected: WhiteFeather Hunter",
+      "url": "https://museumofwitchcraftandmagic.co.uk/news/whitefeather/#utm_source=rss&utm_medium=rss",
+      "published": "2022-10-14T12:54:52+00:00"
     },
     {
       "id": "7379228c4ce728f85929655db6b9e6572110065493b4354042400fec0aa4f7af",

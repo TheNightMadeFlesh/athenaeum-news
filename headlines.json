@@ -1,69 +1,76 @@
 {
-  "updated": "2026-12-20T23:30:33.813705+00:00",
-  "count": 91,
+  "updated": "2026-12-21T05:33:32.101073+00:00",
+  "count": 89,
   "articles": [
     {
       "id": "f47712807e66e58b152fbc3283b2b80ed8e02f767f2b1bb7733eeaafdea09f5f",
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-20T23:30:29.854696+00:00"
+      "published": "2026-12-21T05:33:27.189474+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-20T23:30:29.854692+00:00"
+      "published": "2026-12-21T05:33:27.189469+00:00"
     },
     {
       "id": "5e0b75de7e26fdb3685a95817a5cfebaa6a20e966a8aa0b981a73246935fdd22",
       "source": "Met Office - UK Severe Weather Warnings",
       "title": "Yellow warning of ice affecting Strathclyde",
       "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-21&id=7b0ea33c-4092-4753-841f-943c73914089&referrer=rss",
-      "published": "2026-12-20T23:30:12.942910+00:00"
+      "published": "2026-12-21T05:32:50.354558+00:00"
     },
     {
-      "id": "05bab80578073d48d72dd460f391f5b155eb7ed0230f18ad4ee0904cc09ab18d",
-      "source": "BBC News",
-      "title": "Ipswich sack manager O'Neil after just six months",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T22:54:58+00:00"
-    },
-    {
-      "id": "b6c8643e18f57ccfcbfb0654e15004552bcc266da27a7ab01f101e35dc7bd392",
+      "id": "6fc331b0826ab324fe5bb5492fda1f5fd4ef2fc8fb6a233f0ab634ff4936d063",
       "source": "The Guardian",
-      "title": "Beau Greaves produces electric comeback to steal Luke Littler’s thunder",
-      "url": "https://www.theguardian.com/sport/2026/dec/20/beau-greaves-gabriel-clemens-luke-littler-pdc-world-championship-darts",
-      "published": "2026-12-20T22:51:37+00:00"
+      "title": "Australia v New Zealand: second men’s Test, day five – live",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/21/australia-v-new-zealand-second-test-day-five-cricket-adelaide-oval-live-updates",
+      "published": "2026-12-21T05:20:59+00:00"
     },
     {
-      "id": "475b3b68d05e3a9e05fc517cc73ace8013482f9047393b72921f153986617e66",
-      "source": "Deadline",
-      "title": "‘Doomsday’ Success: Marvel Boss Gives Shoutout To Theater Workers As “Heroes Behind The Scenes,” Congrats ‘Dune 3’; Russo Brothers Thank Fans",
-      "url": "https://deadline.com/2026/12/doomsday-kevin-feige-russo-brothers-theater-workers-1237255355/",
-      "published": "2026-12-20T22:33:02+00:00"
+      "id": "8816fd910cd58bc5dc27812aab3cf8bd44ece8243fdb72384afca2ed5ff64adb",
+      "source": "The Wild Hunt",
+      "title": "Solstice Blessings from The Wild Hunt!",
+      "url": "https://wildhunt.org/2026/12/solstice-blessings-from-the-wild-hunt-5.html?utm_source=rss&utm_medium=rss&utm_campaign=solstice-blessings-from-the-wild-hunt-5",
+      "published": "2026-12-21T05:05:51+00:00"
     },
     {
-      "id": "761f11532374408a0e25805fa1ac40dcf28cf6f74df91b7c26f946ef25bf7ce7",
-      "source": "Deadline",
-      "title": "‘RHOBH’s Bozoma Saint John Suffers “Devastating & Severe Injuries” In 3-Story Fall On Honeymoon",
-      "url": "https://deadline.com/2026/12/rhobh-bozoma-saint-john-injuries-3-story-fall-honeymoon-1237255350/",
-      "published": "2026-12-20T22:21:39+00:00"
-    },
-    {
-      "id": "c6dcc552771270a9db49480e9ecb90e1689005f2e26b7c17b49222ed89c2d376",
+      "id": "8ad5f5688b48b59e19660f189fde62989185426abd44693e859c19f4b8a3a69a",
       "source": "BBC News",
-      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T22:19:15+00:00"
+      "title": "Frankie Valli, the Four Seasons singer who inspired Jersey Boys musical, dies aged 92",
+      "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T05:02:06+00:00"
     },
     {
-      "id": "5a563b5ddbda1df19274a0419a95f6123dcd9c0284390a18febb3a0f3e6ace86",
+      "id": "12b953dd5cac9e50f25598524147c607bbb870cd492a0d5f54a2f64c41408806",
       "source": "The Guardian",
-      "title": "NFL roundup: Panthers expose Bengals; Ravens and Steelers settle for ugly tie",
-      "url": "https://www.theguardian.com/sport/2026/dec/20/nfl-roundup-sunday-football-scores",
-      "published": "2026-12-20T22:08:55+00:00"
+      "title": "Medicine supply crisis putting patients at risk in England, pharmacists warn",
+      "url": "https://www.theguardian.com/society/2026/dec/21/medicine-supply-shortages-patients-risk-pharmacists-england",
+      "published": "2026-12-21T05:01:25+00:00"
+    },
+    {
+      "id": "a9ada979b406daf71114463c1159736b0e7d28144b24cc2ef83361e33b9519bd",
+      "source": "BBC News",
+      "title": "Frankie Valli: The Four Seasons falsetto star who rose to the top",
+      "url": "https://www.bbc.co.uk/news/articles/c5yx1gxdvy1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T04:50:40+00:00"
+    },
+    {
+      "id": "cd0a8591bd7bec16ab9ae19e7eb5abb23eb479df4502cbdfa1f1b92807351400",
+      "source": "Deadline",
+      "title": "Frankie Valli Dies: The Four Seasons Lead Singer, Solo Star & ‘Jersey Boys’ Subject Was 92",
+      "url": "https://deadline.com/2026/12/frankie-valli-dead-1237255472/",
+      "published": "2026-12-21T04:09:59+00:00"
+    },
+    {
+      "id": "a3cb6d6e6b7a9d5723f02ae8af30cd7a5d0484877a2cec3189ea42a367569816",
+      "source": "Deadline",
+      "title": "‘The Gilded Age’ Star Cynthia Nixon Talks Ada’s Forbidden Love Story In Season 4; Sonja Warfield On Picking Ada For Interracial Storyline",
+      "url": "https://deadline.com/2026/12/the-gilded-age-cynthia-nixon-interracial-love-interview-1237255407/",
+      "published": "2026-12-21T03:34:19+00:00"
     },
     {
       "id": "0bdde352aed22d5277524f8c916150d49800fea7f40d6dd3df169a691ca45558",
@@ -134,13 +141,6 @@
       "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
       "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
       "published": "2026-12-19T21:46:30+00:00"
-    },
-    {
-      "id": "ad92c64d60c5101c2d4330d04b820146471f1598335c42891fa18ae5f03d2688",
-      "source": "The Wild Hunt",
-      "title": "What’s a Nice Warlock Like You Doing Celebrating Christmas Like This?",
-      "url": "https://wildhunt.org/2026/12/whats-a-nice-warlock-like-you-doing-celebrating-christmas-like-this.html?utm_source=rss&utm_medium=rss&utm_campaign=whats-a-nice-warlock-like-you-doing-celebrating-christmas-like-this",
-      "published": "2026-12-19T15:36:34+00:00"
     },
     {
       "id": "3a07a81c551680c9b1dc6f33556bfe6663a46d2c877f2ef280a4de98ea1e803f",
@@ -619,25 +619,11 @@
       "published": "2022-05-27T09:15:42+00:00"
     },
     {
-      "id": "5869ecd271c8883510de29c0e958958a35ede19b7cefc7343ae7e56fa8938f38",
-      "source": "Technoccult",
-      "title": "Review: Hurts So Good: The Science and Culture of Pain on Purpose, by Leigh Cowart",
-      "url": "https://www.technoccult.net/2021/11/13/review-hurts-so-good-leigh-cowart/",
-      "published": "2021-11-13T23:38:09+00:00"
-    },
-    {
       "id": "2c973977b6506b102b36eabb2b649692f68f649b67814924719929e2045b78e0",
       "source": "The Old Weird Albion",
       "title": "News & Events",
       "url": "https://oldweirdalbion.wordpress.com/2021/05/20/news-events/",
       "published": "2021-05-20T09:32:16+00:00"
-    },
-    {
-      "id": "1f024d0ed1b17eb81d067ef650db96696ebd710b6299f580afa7b6800fa2334a",
-      "source": "Technoccult",
-      "title": "Affect and Artificial Intelligence and The Fetish Revisited",
-      "url": "https://www.technoccult.net/2020/03/31/affect-and-artificial-intelligence-and-the-fetish-revisited/",
-      "published": "2020-03-31T14:42:22+00:00"
     }
   ]
 }

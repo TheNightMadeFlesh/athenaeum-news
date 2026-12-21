@@ -1,103 +1,180 @@
 {
-  "updated": "2026-12-21T15:08:28.742186+00:00",
-  "count": 88,
+  "updated": "2026-12-21T22:37:58.429189+00:00",
+  "count": 80,
   "articles": [
     {
-      "id": "003116d3006afbcbc5fd5499d0f89284f1d31f21bcf13677882cc83291aecdce",
-      "source": "Dark Readings",
-      "title": "How SelectQuote Turned Compliance Into Better Access Control",
-      "url": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
-      "published": "2026-12-21T15:27:39+00:00"
-    },
-    {
-      "id": "f47712807e66e58b152fbc3283b2b80ed8e02f767f2b1bb7733eeaafdea09f5f",
-      "source": "MarLIN News",
-      "title": "Welcome to the new website",
-      "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-21T15:08:23.829074+00:00"
-    },
-    {
-      "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
-      "source": "MarLIN News",
-      "title": "Updates January 2016",
-      "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-21T15:08:23.829069+00:00"
-    },
-    {
-      "id": "80f7683ad5ade55beb798701f6f628a61863f3bfa2c9320ee955770a2f838bd8",
-      "source": "The Guardian",
-      "title": "Was Widow’s Bay robbed? Our TV editors answer your questions on the best shows of 2026 – live",
-      "url": "https://www.theguardian.com/tv-and-radio/live/2026/dec/20/was-widows-bay-robbed-ask-our-tv-editors-about-the-best-shows-of-2026",
-      "published": "2026-12-21T15:06:07+00:00"
-    },
-    {
-      "id": "20ec0efa236b3c905c69a1e33b5c90c15d5522fca146867b979dfe87c5f5475c",
-      "source": "The Guardian",
-      "title": "The moon, the sun and a Santa fun run: photos of the day – Monday",
-      "url": "https://www.theguardian.com/news/gallery/2026/dec/21/the-moon-the-sun-and-a-santa-fun-run-photos-of-the-day-monday",
-      "published": "2026-12-21T15:04:59+00:00"
-    },
-    {
-      "id": "9e5d4a82acd28c8c1c73fca5cd864db18f1b2232614e2b7f4b948628f23a9e45",
-      "source": "Nautilus",
-      "title": "The Three Kinds of Relationships People Have With Their Smartwatches",
-      "url": "https://nautil.us/the-three-kinds-of-relationships-people-have-with-their-smartwatches-1287783/",
-      "published": "2026-12-21T15:00:00+00:00"
-    },
-    {
-      "id": "838a94b2bf8ad0b8bb41bd1f123c7e7528ea3735089bdfec3684a6d1910722ef",
-      "source": "Atlas Obscura",
-      "title": "Little Sally in High Point, North Carolina",
-      "url": "https://www.atlasobscura.com/places/little-sally",
-      "published": "2026-12-21T15:00:00+00:00"
-    },
-    {
-      "id": "6907129f9106a04347ad156093129cd90585a8464279149681809f00b2fd3aa6",
+      "id": "8ae9760aafa5f6005645a8672c146283ada5470009c2e41cd6b18fd2b7dde11e",
       "source": "BBC News",
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T14:53:39+00:00"
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T22:31:20+00:00"
     },
     {
-      "id": "5d5b229ad01fe96a3027688944d4adddb5b165ffd14a77e6b08808e66ca9ded1",
+      "id": "c8c75255e5a2af620958c900fabc921f967ceeeed3089c8da5cf44d950a23404",
+      "source": "The Guardian",
+      "title": "Chelsea 0-2 Aston Villa: Premier League – live",
+      "url": "https://www.theguardian.com/football/live/2026/dec/21/chelsea-v-aston-villa-premier-league-live-score-updates",
+      "published": "2026-12-21T22:20:25+00:00"
+    },
+    {
+      "id": "574dff44008e755b790046ae4d9e8af40da14f1887da36d6842d1a4805810f4d",
+      "source": "BBC News",
+      "title": "SpaceX successfully catches booster after Starship rocket launch",
+      "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T22:13:31+00:00"
+    },
+    {
+      "id": "cf29934cb3b2b59739ea7b6e98839fedfa30073699c2cd74011f4b9043aeb2e9",
       "source": "Ars Technica",
-      "title": "New heart disease guidelines change how doctors calculate risk—and how you can lower it",
-      "url": "https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it/",
-      "published": "2026-12-21T14:41:07+00:00"
+      "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+      "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+      "published": "2026-12-21T22:11:56+00:00"
     },
     {
-      "id": "6055157d4cefa543bd6b4f30a68be2874de6ded2e2a99ed519fe9bd949e47b74",
-      "source": "BBC News",
-      "title": "China threatens measures against US laws to restrict AI chip exports",
-      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T14:30:59+00:00"
+      "id": "5287f1868a3169868d04391fd235f3f09176c7b34bd546a9a200af63181c6f92",
+      "source": "Atlas Obscura",
+      "title": "On the Road With a Relic of St. Francis of Assisi",
+      "url": "https://www.atlasobscura.com/articles/st-francis-relic-tour-across-america",
+      "published": "2026-12-21T22:06:00+00:00"
     },
     {
-      "id": "34200e57e2a0c9c8a5d402bd5368091a6f279e5a375ff1942ec0fa409391d824",
+      "id": "75fcdb5470a3525afb5c0ed72ab52cf97d4656e822e1ebe78a1dd1b76d299fc6",
       "source": "Deadline",
-      "title": "Javier Bardem On The “Surprising” Globes Snub For ‘Dune’, His Tip For The Next Bond Villain & The Importance Of Speaking Up",
-      "url": "https://deadline.com/2026/12/javier-bardem-interview-dune-next-bond-villain-politics-1237255521/",
-      "published": "2026-12-21T14:15:00+00:00"
+      "title": "Switchboard Magazine Acquires Oscar-Shortlisted ‘Water Cooler,’ Emma V.F.’s Chilling Examination Of ICE Agents AT NYC Courthouse",
+      "url": "https://deadline.com/2026/12/water-cooler-documentary-switchboard-magazine-acquisition-1237256031/",
+      "published": "2026-12-21T22:01:46+00:00"
     },
     {
-      "id": "6e0f0b359349ff6a695da3e9ffa64449a5915e73bc20d7a864c7559279dd0e14",
+      "id": "8fe907b476559d03d6e434444ae716828e628c9c1f85622601c8b7497bd2132a",
+      "source": "The Guardian",
+      "title": "Alysson’s double punishes Chelsea before red-card chaos engulfs Aston Villa",
+      "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-premier-league-match-report",
+      "published": "2026-12-21T22:00:56+00:00"
+    },
+    {
+      "id": "9821528aa34b3a66365a2d43b87b973ed7d265f0877038f35b9f4894f6d0e6db",
+      "source": "Nautilus",
+      "title": "99-Million-Year-Old Hairy Snail Found Trapped in Amber",
+      "url": "https://nautil.us/99-million-year-old-hairy-snail-found-trapped-in-amber-1287809/",
+      "published": "2026-12-21T22:00:00+00:00"
+    },
+    {
+      "id": "57929a11fdf47598189daed917c17aa449e91ecdcfc02a4bac0049ad61661084",
       "source": "Dark Readings",
-      "title": "America's Cybersecurity Wake-Up Call",
-      "url": "https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call",
-      "published": "2026-12-21T14:00:24+00:00"
+      "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+      "published": "2026-12-21T21:48:37+00:00"
     },
     {
-      "id": "320d7b18a98d9dd79f18f9c90d06e51926b449fb2cf37d6835a80c8eff7b644d",
+      "id": "3ecd191bae41a4bdba1d690e2928cfc724d90484e7c675d37896a365231d117b",
+      "source": "Ars Technica",
+      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+      "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+      "published": "2026-12-21T21:44:38+00:00"
+    },
+    {
+      "id": "ec0cb2d4eb8972c36c72fa10a6e8de9660b927c7b8cb5568e8233cca8a77ff00",
       "source": "Deadline",
-      "title": "Make-Up Artists & Hair Stylists Guild Awards: ‘Michael’ Leads Film Nominees As ‘SNL’ & ‘Dancing With The Stars’ Top TV",
-      "url": "https://deadline.com/2026/12/make-up-artists-hair-stylists-guild-awards-2027-nominations-1237254771/",
-      "published": "2026-12-21T14:00:00+00:00"
+      "title": "Alan Tudyk, ‘Yellowjackets’ Star Sarah Desjardins Wrap On Horror Thriller ‘Taste’",
+      "url": "https://deadline.com/2026/12/alan-tudyk-sarah-desjardins-wrap-taste-horror-thriller-1237253474/",
+      "published": "2026-12-21T21:30:00+00:00"
     },
     {
-      "id": "b4dfdad792555e5537fbdd88b0401a56850e9f0a7e5491e37ea99594482f49a8",
+      "id": "c5325dd58b8cda457dc98fc8b4f5f2cfa74e9d19957a1a5c09f4f1412e1dddf4",
+      "source": "Nautilus",
+      "title": "When Glass Frog Dads Play Favorites",
+      "url": "https://nautil.us/when-glass-frog-dads-play-favorites-1287806/",
+      "published": "2026-12-21T21:00:00+00:00"
+    },
+    {
+      "id": "34e43f81bd2afe7f54b1f16ef879f8087587c5cef3a4853dfabf5ede4d663b81",
+      "source": "Atlas Obscura",
+      "title": "Ky Co Beach in Quy Nhon Dong, Vietnam",
+      "url": "https://www.atlasobscura.com/places/ky-co-beach",
+      "published": "2026-12-21T21:00:00+00:00"
+    },
+    {
+      "id": "8ae5d46bbde80cf23d7be036d8b9e0706497e71893374da0b8094afcaa930f76",
+      "source": "Bon Appetit",
+      "title": "The Best Groceries Bon Appétit Editors Ate In 2026",
+      "url": "https://www.bonappetit.com/story/best-groceries-2026",
+      "published": "2026-12-21T20:01:01+00:00"
+    },
+    {
+      "id": "1b99554eb5634b2d98a472a96d5c7c8a436f76537a85e3f4240904c1c3e9f0d7",
+      "source": "Dark Readings",
+      "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
+      "url": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
+      "published": "2026-12-21T19:31:58+00:00"
+    },
+    {
+      "id": "94d5fded7f28fb229bac50ad20f2efd0e1d864d4926622fa1395409d49b700d4",
+      "source": "Bon Appetit",
+      "title": "The Most Anticipated Restaurant Openings This Winter",
+      "url": "https://www.bonappetit.com/story/best-new-restaurant-openings-winter-2026",
+      "published": "2026-12-21T17:20:32+00:00"
+    },
+    {
+      "id": "b556e35d7b03e8d12f6a6222ad6087bcb476416729ba03d290e8a548589f0c9f",
+      "source": "Esquire",
+      "title": "Am I the Only One Happy to See Dr. Robby in <i><em>The Pitt </em></i>Season 3 Trailer?",
+      "url": "https://www.esquire.com/entertainment/tv/a74761118/the-pitt-season-3-trailer/",
+      "published": "2026-12-21T17:05:09+00:00"
+    },
+    {
+      "id": "cb22a2111a4df2d16fe2407411c25bd6e14a13060b5312657e78f3c25d846513",
+      "source": "New Scientist",
+      "title": "Mystery MERS cases in China prompt concern over how it is spreading",
+      "url": "https://www.newscientist.com/article/2605768-mystery-mers-cases-in-china-prompt-concern-over-how-it-is-spreading/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
+      "published": "2026-12-21T17:00:25+00:00"
+    },
+    {
+      "id": "2ec87f100940db68e672abd08d4e32e4b14e298636de1e71d04488c2126d00e3",
+      "source": "Hacker Noon",
+      "title": "Resume-Matcher and gensim Lead 100 Open Source Embedding Tools Ranked by GitHub Stars",
+      "url": "https://hackernoon.com/resume-matcher-and-gensim-lead-100-open-source-embedding-tools-ranked-by-github-stars?source=rss",
+      "published": "2026-12-21T16:53:58+00:00"
+    },
+    {
+      "id": "307cf623a88dcee778bb8e546c87a631c44610ef5d06aeee612b6305e5d1090a",
+      "source": "The Conversation",
+      "title": "Electroconvulsive therapy for under-18s – new research",
+      "url": "https://theconversation.com/electroconvulsive-therapy-for-under-18s-new-research-299344",
+      "published": "2026-12-21T16:14:41+00:00"
+    },
+    {
+      "id": "468bd8f3e39e0f16b9ff534f8a6a4cf796986b0da6ad2b1fa07f7b4a97b1061d",
+      "source": "The Conversation",
+      "title": "The histories of disabled people can be hard to spot in museums, but they’re worth the hunt",
+      "url": "https://theconversation.com/the-histories-of-disabled-people-can-be-hard-to-spot-in-museums-but-theyre-worth-the-hunt-298284",
+      "published": "2026-12-21T16:13:38+00:00"
+    },
+    {
+      "id": "4e6d8d8bb83752395a205139aec8dc7ee0aed56b7623cc0658c1e47c0b059ffd",
+      "source": "Folk Horror Revival",
+      "title": "☀️❄️Fireside Folklore❄️☀️Solstice Charity Donation 2026",
+      "url": "https://folkhorrorrevival.com/2026/12/21/%e2%98%80%ef%b8%8f%e2%9d%84%ef%b8%8ffireside-folklore%e2%9d%84%ef%b8%8f%e2%98%80%ef%b8%8fsolstice-charity-donation-2026/",
+      "published": "2026-12-21T16:02:18+00:00"
+    },
+    {
+      "id": "8f5a32821f19aaec350e1b6af0e8a47f978408afe4397aeb290275821838e989",
+      "source": "Hacker Noon",
+      "title": "The HackerNoon Newsletter: The Official Blogging Skill.MD File via The Editing Protocol  (12/21/2026)",
+      "url": "https://hackernoon.com/12-21-2026-newsletter?source=rss",
+      "published": "2026-12-21T16:02:11+00:00"
+    },
+    {
+      "id": "689fb723c5312b96e8f5f7fb210f7107469d4c7028dfa593b5990f834c731850",
+      "source": "New Scientist",
+      "title": "Intense breathwork causes similar brain changes to psychedelics",
+      "url": "https://www.newscientist.com/article/2605731-intense-breathwork-causes-similar-brain-changes-to-psychedelics/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
+      "published": "2026-12-21T15:14:36+00:00"
+    },
+    {
+      "id": "06285abe14ba0c4e98c47b4e5f19dabdc419e8421e718b4f542d7468be6bcae8",
       "source": "BigThink",
       "title": "America has spent generations teaching children to know the answers. New research asks if it’s time to teach them how to not know.",
-      "url": "https://bigthink.com/the-well/america-has-spent-generations-teaching-children-to-know-the-answers-new-research-asks-if-its-time-to-teach-them-how-to-not-know/",
+      "url": "https://bigthink.com/the-well/the-classroom-skill-were-forgetting-to-teach/",
       "published": "2026-12-21T14:00:00+00:00"
     },
     {
@@ -115,55 +192,6 @@
       "published": "2026-12-21T13:56:55+00:00"
     },
     {
-      "id": "9447bb277c9e66797c79baa7127c30895133f897b1b3b467a364ab358fc74cb2",
-      "source": "The Conversation",
-      "title": "‘Tis the season to 'Be Ready’: why Christmas is Britain’s biggest prepping exercise",
-      "url": "https://theconversation.com/tis-the-season-to-be-ready-why-christmas-is-britains-biggest-prepping-exercise-298389",
-      "published": "2026-12-21T13:18:51+00:00"
-    },
-    {
-      "id": "ea22d5700e09e3815c46f0f482ba7d8d1974c66e98ed1d57fe9ee973b5efd665",
-      "source": "Esquire",
-      "title": "The 10 Best TV Shows of 2026",
-      "url": "https://www.esquire.com/entertainment/tv/a74732358/best-tv-2026/",
-      "published": "2026-12-21T13:00:00+00:00"
-    },
-    {
-      "id": "9e14acfdfd28c9e120bd94a423a7abff7ad4b662d992677932f084e42025f697",
-      "source": "Bon Appetit",
-      "title": "The Humble Nutmeg Grater Is the My Platonic Ideal of a Gift",
-      "url": "https://www.bonappetit.com/story/nutmeg-grater-highly-recommend",
-      "published": "2026-12-21T13:00:00+00:00"
-    },
-    {
-      "id": "6826b6b90c8faa21cfc1e6fd23a184d0c265bdd4fed474ce6b27cf4e4c435b5f",
-      "source": "Nautilus",
-      "title": "A Radical Twist on Gaia, Fifty Years Later",
-      "url": "https://nautil.us/a-radical-twist-on-gaia-fifty-years-later-1287779/",
-      "published": "2026-12-21T13:00:00+00:00"
-    },
-    {
-      "id": "d38cc4fdf18feafc4e4f8a27a0c874ad49a9c8dffab5fbabb77eef12e7c945bb",
-      "source": "Ars Technica",
-      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
-      "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
-      "published": "2026-12-21T12:00:51+00:00"
-    },
-    {
-      "id": "6a9ef036d560c9bf99a291c5845f04b083c78d011d0a24d7a4e52a5b5634b9bf",
-      "source": "Bon Appetit",
-      "title": "Who? Weekly’s Lindsey Weber and Bobby Finger on the 9 Food Trends That Broke Our Brains in 2026",
-      "url": "https://www.bonappetit.com/story/who-weekly-absurd-2026-food-trends",
-      "published": "2026-12-21T12:00:00+00:00"
-    },
-    {
-      "id": "39864acd6aaabe4b4e4fd29dd3170ec35e56fd53bdf62788ee7bab2227181abb",
-      "source": "The Conversation",
-      "title": "Genes might determine which diet is best for your brain",
-      "url": "https://theconversation.com/genes-might-determine-which-diet-is-best-for-your-brain-299142",
-      "published": "2026-12-21T10:44:44+00:00"
-    },
-    {
       "id": "a3c53e7e3168c60f6c8226db3ee016511c3e4edbdbd6e0fa503bf041385fbd7e",
       "source": "Open Culture",
       "title": "Vince Guaraldi’s A Charlie Brown Christmas Has Become the Best-Selling Jazz Album of All Time",
@@ -173,30 +201,9 @@
     {
       "id": "aaa5e554fbde9a6fec29fdec07c0b6a81f98e1f76f6c203037a74bb1034f00b7",
       "source": "Open Culture",
-      "title": "David Bowie & Bing Crosby Sing “The Little Drummer Boy/Peace on Earth” (1977)",
+      "title": "Bing Crosby and David Bowie Sing “The Little Drummer Boy”: The Awkward Christmas Meeting That Gave Us a Holiday Classic (1977)",
       "url": "https://www.openculture.com/2026/12/david-bowie-bing-crosby-sing-the-little-drummer-boy-peace-on-earth-1977.html",
       "published": "2026-12-21T09:00:32+00:00"
-    },
-    {
-      "id": "b069c8cd598f36eca8104cd74c107eec4d36c3ab1798a563bb53246b3dd21fec",
-      "source": "Hacker Noon",
-      "title": "Why AI Sales Agents Need Better CRM Context Before They Can Scale",
-      "url": "https://hackernoon.com/why-ai-sales-agents-need-better-crm-context-before-they-can-scale?source=rss",
-      "published": "2026-12-21T08:00:03+00:00"
-    },
-    {
-      "id": "9882fa0455380f387e1eedf10445bd631b4cf494bf639584a143d4e5773547f0",
-      "source": "New Scientist",
-      "title": "A mysterious octopus explosion is taking the UK coast by storm – will it last?",
-      "url": "https://www.newscientist.com/article/2604787-uks-unprecedented-octopus-explosion-set-to-continue-as-seas-heat-up/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
-      "published": "2026-12-21T08:00:00+00:00"
-    },
-    {
-      "id": "c1eebfea582d65991ca1e6d10a9f76a4e33d4f7d4defb1f0f89858ee108f5efa",
-      "source": "Hacker Noon",
-      "title": "The First 90 Days as a VP of Engineering: A Practical Guide",
-      "url": "https://hackernoon.com/the-first-90-days-as-a-vp-of-engineering-a-practical-guide?source=rss",
-      "published": "2026-12-21T06:00:02+00:00"
     },
     {
       "id": "c1c3f7d0596f455942e6a0623a51f79d7776aced6c5fcc9711eb9086560ef2f9",
@@ -241,32 +248,11 @@
       "published": "2026-12-19T06:42:59+00:00"
     },
     {
-      "id": "96bdf1febbfc3afc19e79750c1ccbac05ab8a7981ab24503aff110ee62c23f25",
-      "source": "Marine Conservation Institute",
-      "title": "MPAtlas in Review: 2026 Edition",
-      "url": "https://marine-conservation.org/on-the-tide/mpatlas-2026/",
-      "published": "2026-12-18T21:44:29+00:00"
-    },
-    {
-      "id": "ad085563507ddd7a5cfd1321032cbae72259cd40bcd894b870adee501d65592e",
-      "source": "Atlas Obscura",
-      "title": "The Top 10 Foods of 2026",
-      "url": "https://www.atlasobscura.com/articles/the-top-10-foods-of-2026",
-      "published": "2026-12-18T21:31:00+00:00"
-    },
-    {
       "id": "e1e8be43499e5a7e02e845a31fac54c22264caff39f13da4de298597b6376c5f",
       "source": "The Digital Ambler",
       "title": "Gathering on the Way: The Pompless Gleam of Old Things Made New",
       "url": "https://digitalambler.com/2026/12/18/gathering-on-the-way-the-pompless-gleam-of-old-things-made-new/",
       "published": "2026-12-18T16:36:36+00:00"
-    },
-    {
-      "id": "0c0a12dfb2bdbe1ce8801cd4db30251324234e6e237ee00a51619d4a1b93e372",
-      "source": "New Scientist",
-      "title": "Fungus-infused wood glows in the dark",
-      "url": "https://www.newscientist.com/article/2605303-fungus-infused-wood-glows-in-the-dark/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
-      "published": "2026-12-18T16:00:00+00:00"
     },
     {
       "id": "80f4b7e2d20f886d5feeac9794ec484c5f24bf67fcc0c0917eb63627b8f06ec6",
@@ -339,13 +325,6 @@
       "published": "2026-12-15T10:50:04+00:00"
     },
     {
-      "id": "2b8a6c1a9d92093aa749ad6072b5c90f74c6a57d27e05c20c9ae42a16e56c8f3",
-      "source": "Hopeless Vendetta",
-      "title": "The Brigadier’s Lucubrations",
-      "url": "https://hopeless-maine.co.uk/2026/12/15/the-brigadiers-lucubrations/",
-      "published": "2026-12-15T09:00:00+00:00"
-    },
-    {
       "id": "471ba5a91b991464ccf12d672c1a9b58d5c42ccc2308b920ec9f6e767d7c6578",
       "source": "Sea Shepherd Conservation Society",
       "title": "2026 at Sea: Sea Shepherd’s Year in Review",
@@ -360,11 +339,11 @@
       "published": "2026-12-14T16:36:45+00:00"
     },
     {
-      "id": "48b83f5c83961bff913893e95e1df56076f95e2a8266cba6075f80babe6f43b2",
-      "source": "Marine Conservation Institute",
-      "title": "Meet the 2027 Blue Park Award Nominees",
-      "url": "https://marine-conservation.org/on-the-tide/2027-blue-park-award-nominees/",
-      "published": "2026-12-10T18:39:02+00:00"
+      "id": "d18a4e50b900de2119c4f2ac9894f5911f836e1cb11ff0501b35a2d37c7da9f3",
+      "source": "British Museum - Blog",
+      "title": "<a href=\"https://www.britishmuseum.org/blog/how-cook-medieval-feast-11-recipes-middle-ages\" hreflang=\"en\"><span>How to cook a medieval feast: 11 recipes from the Middle Ages</span></a>",
+      "url": "https://www.britishmuseum.org/blog/how-cook-medieval-feast-11-recipes-middle-ages",
+      "published": "2026-12-10T12:00:00+00:00"
     },
     {
       "id": "a1167c20c6a946cace74ef5fb8ea22a886b767541994d3be7e1bf6d505d9a25f",
@@ -372,13 +351,6 @@
       "title": "Sheet-Pan Sausage, Greens, and Croutons",
       "url": "https://www.epicurious.com/recipes/food/views/ba-syn-sheet-pan-sausage-greens-croutons",
       "published": "2026-12-08T11:00:00+00:00"
-    },
-    {
-      "id": "c3bd8b906ea16607954215b5fce51d574117f70b9b656ad5d27d9427276bc8b3",
-      "source": "Hopeless Vendetta",
-      "title": "A Question of Judgement",
-      "url": "https://hopeless-maine.co.uk/2026/12/08/a-question-of-judgement/",
-      "published": "2026-12-08T09:05:00+00:00"
     },
     {
       "id": "f97e3295b603e4e3b5ce0d28968196849007ce5c743626c8392268d1041be0ee",
@@ -458,6 +430,13 @@
       "published": "2026-11-08T13:33:24+00:00"
     },
     {
+      "id": "cb374e166f5f13b02465d7cef578e1abf62c899d1cc60d85e6ac7ec073a1cdb8",
+      "source": "British Museum - Blog",
+      "title": "<a href=\"https://www.britishmuseum.org/blog/morocco-coast-england-secrets-sunken-treasure-ship-revealed\" hreflang=\"en\"><span>From Morocco to the coast of England: the secrets of a sunken treasure ship revealed</span></a>",
+      "url": "https://www.britishmuseum.org/blog/morocco-coast-england-secrets-sunken-treasure-ship-revealed",
+      "published": "2026-10-30T12:00:00+00:00"
+    },
+    {
       "id": "55d725d636395de2af5b0d57d89d14e51542f6803a030a3d9ef0602574fdbe9a",
       "source": "National Marine Aquarium - Blog",
       "title": "The National Marine Aquarium achieves mark of excellence",
@@ -514,25 +493,11 @@
       "published": "2026-09-09T13:23:02+00:00"
     },
     {
-      "id": "f22741573d2d1ab9dccc0ee3b8ea9498629cc449c084341b4d524860f96c36b0",
-      "source": "Octonation",
-      "title": "Can an Octopus Imagine? Creativity in Deception and Problem-Solving",
-      "url": "https://octonation.com/can-an-octopus-imagine/",
-      "published": "2026-09-08T18:11:07+00:00"
-    },
-    {
       "id": "6fd99d65214da0c9c3c29e18c2cbb438a02a8d3c6af56319f549354d723629bc",
       "source": "Occult Libary - Blog",
       "title": "A Cauldron Conversation with Ben Pitcher",
       "url": "https://www.occultlibrary.org/blog/september-2026-1",
       "published": "2026-09-01T05:00:53+00:00"
-    },
-    {
-      "id": "e30827664d218e5fc7b7c2f0237bc4ff68d9c0bd880283d9e576eb4b0ddc27f9",
-      "source": "Museum of Witchcraft & Magic",
-      "title": "NO PARKING AT MUSEUM",
-      "url": "https://museumofwitchcraftandmagic.co.uk/news/no-parking-at-museum/#utm_source=rss&utm_medium=rss",
-      "published": "2026-07-26T10:45:35+00:00"
     },
     {
       "id": "f72c358a4360e540f98007f292da0c8cd49ee9546c37b38d9dc6f7088ab79866",
@@ -556,13 +521,6 @@
       "published": "2026-05-31T17:06:40+00:00"
     },
     {
-      "id": "0776a6fb19fd6acaf9a4b3b6fdadaa769306acebe15d675f89c41609601b088a",
-      "source": "Octonation",
-      "title": "Octopus Anatomy: External and Internal Body Parts of the Octopus",
-      "url": "https://octonation.com/octopus-anatomy/",
-      "published": "2026-05-01T20:57:14+00:00"
-    },
-    {
       "id": "6305cabc97b3177e5da3f061f49f7919921e7048a85d0d2432bef37a0bb1ea8e",
       "source": "Psychogeographic Review",
       "title": "The Cracker Factory by Joyce Rebeta-Burditt",
@@ -575,20 +533,6 @@
       "title": "☀️❄️Species Recovery ❄️☀️Solstice Charity Donation 2025",
       "url": "https://folkhorrorrevival.com/2025/12/22/%e2%98%80%ef%b8%8f%e2%9d%84%ef%b8%8fspecies-recovery-%e2%9d%84%ef%b8%8f%e2%98%80%ef%b8%8fsolstice-charity-donation-2025/",
       "published": "2025-12-22T17:17:14+00:00"
-    },
-    {
-      "id": "117abb7e7a88ee7ac4c7d50a785d4750347e1e5608b41d692d040020675afa43",
-      "source": "Folk Horror Revival",
-      "title": "Corridor of Life ☀️❄️Solstice Charity Donation 2024❄️☀️",
-      "url": "https://folkhorrorrevival.com/2024/12/21/corridor-of-life-%e2%98%80%ef%b8%8f%e2%9d%84%ef%b8%8fsolstice-charity-donation-2024%e2%9d%84%ef%b8%8f%e2%98%80%ef%b8%8f/",
-      "published": "2024-12-21T20:40:41+00:00"
-    },
-    {
-      "id": "b036b9d20867b05acaed3bd0ba8c37cbeedda20605c2c3fa4a41f9be87a8e59f",
-      "source": "Museum of Witchcraft & Magic",
-      "title": "Protected: WhiteFeather Hunter",
-      "url": "https://museumofwitchcraftandmagic.co.uk/news/whitefeather/#utm_source=rss&utm_medium=rss",
-      "published": "2022-10-14T12:54:52+00:00"
     },
     {
       "id": "7379228c4ce728f85929655db6b9e6572110065493b4354042400fec0aa4f7af",

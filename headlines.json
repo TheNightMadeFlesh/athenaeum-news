@@ -1,34 +1,209 @@
 {
-  "updated": "2026-12-21T05:33:32.101073+00:00",
-  "count": 89,
+  "updated": "2026-12-21T15:08:28.742186+00:00",
+  "count": 88,
   "articles": [
+    {
+      "id": "003116d3006afbcbc5fd5499d0f89284f1d31f21bcf13677882cc83291aecdce",
+      "source": "Dark Readings",
+      "title": "How SelectQuote Turned Compliance Into Better Access Control",
+      "url": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
+      "published": "2026-12-21T15:27:39+00:00"
+    },
     {
       "id": "f47712807e66e58b152fbc3283b2b80ed8e02f767f2b1bb7733eeaafdea09f5f",
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-21T05:33:27.189474+00:00"
+      "published": "2026-12-21T15:08:23.829074+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-21T05:33:27.189469+00:00"
+      "published": "2026-12-21T15:08:23.829069+00:00"
     },
     {
-      "id": "5e0b75de7e26fdb3685a95817a5cfebaa6a20e966a8aa0b981a73246935fdd22",
-      "source": "Met Office - UK Severe Weather Warnings",
-      "title": "Yellow warning of ice affecting Strathclyde",
-      "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-21&id=7b0ea33c-4092-4753-841f-943c73914089&referrer=rss",
-      "published": "2026-12-21T05:32:50.354558+00:00"
-    },
-    {
-      "id": "6fc331b0826ab324fe5bb5492fda1f5fd4ef2fc8fb6a233f0ab634ff4936d063",
+      "id": "80f7683ad5ade55beb798701f6f628a61863f3bfa2c9320ee955770a2f838bd8",
       "source": "The Guardian",
-      "title": "Australia v New Zealand: second men’s Test, day five – live",
-      "url": "https://www.theguardian.com/sport/live/2026/dec/21/australia-v-new-zealand-second-test-day-five-cricket-adelaide-oval-live-updates",
-      "published": "2026-12-21T05:20:59+00:00"
+      "title": "Was Widow’s Bay robbed? Our TV editors answer your questions on the best shows of 2026 – live",
+      "url": "https://www.theguardian.com/tv-and-radio/live/2026/dec/20/was-widows-bay-robbed-ask-our-tv-editors-about-the-best-shows-of-2026",
+      "published": "2026-12-21T15:06:07+00:00"
+    },
+    {
+      "id": "20ec0efa236b3c905c69a1e33b5c90c15d5522fca146867b979dfe87c5f5475c",
+      "source": "The Guardian",
+      "title": "The moon, the sun and a Santa fun run: photos of the day – Monday",
+      "url": "https://www.theguardian.com/news/gallery/2026/dec/21/the-moon-the-sun-and-a-santa-fun-run-photos-of-the-day-monday",
+      "published": "2026-12-21T15:04:59+00:00"
+    },
+    {
+      "id": "9e5d4a82acd28c8c1c73fca5cd864db18f1b2232614e2b7f4b948628f23a9e45",
+      "source": "Nautilus",
+      "title": "The Three Kinds of Relationships People Have With Their Smartwatches",
+      "url": "https://nautil.us/the-three-kinds-of-relationships-people-have-with-their-smartwatches-1287783/",
+      "published": "2026-12-21T15:00:00+00:00"
+    },
+    {
+      "id": "838a94b2bf8ad0b8bb41bd1f123c7e7528ea3735089bdfec3684a6d1910722ef",
+      "source": "Atlas Obscura",
+      "title": "Little Sally in High Point, North Carolina",
+      "url": "https://www.atlasobscura.com/places/little-sally",
+      "published": "2026-12-21T15:00:00+00:00"
+    },
+    {
+      "id": "6907129f9106a04347ad156093129cd90585a8464279149681809f00b2fd3aa6",
+      "source": "BBC News",
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T14:53:39+00:00"
+    },
+    {
+      "id": "5d5b229ad01fe96a3027688944d4adddb5b165ffd14a77e6b08808e66ca9ded1",
+      "source": "Ars Technica",
+      "title": "New heart disease guidelines change how doctors calculate risk—and how you can lower it",
+      "url": "https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it/",
+      "published": "2026-12-21T14:41:07+00:00"
+    },
+    {
+      "id": "6055157d4cefa543bd6b4f30a68be2874de6ded2e2a99ed519fe9bd949e47b74",
+      "source": "BBC News",
+      "title": "China threatens measures against US laws to restrict AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T14:30:59+00:00"
+    },
+    {
+      "id": "34200e57e2a0c9c8a5d402bd5368091a6f279e5a375ff1942ec0fa409391d824",
+      "source": "Deadline",
+      "title": "Javier Bardem On The “Surprising” Globes Snub For ‘Dune’, His Tip For The Next Bond Villain & The Importance Of Speaking Up",
+      "url": "https://deadline.com/2026/12/javier-bardem-interview-dune-next-bond-villain-politics-1237255521/",
+      "published": "2026-12-21T14:15:00+00:00"
+    },
+    {
+      "id": "6e0f0b359349ff6a695da3e9ffa64449a5915e73bc20d7a864c7559279dd0e14",
+      "source": "Dark Readings",
+      "title": "America's Cybersecurity Wake-Up Call",
+      "url": "https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call",
+      "published": "2026-12-21T14:00:24+00:00"
+    },
+    {
+      "id": "320d7b18a98d9dd79f18f9c90d06e51926b449fb2cf37d6835a80c8eff7b644d",
+      "source": "Deadline",
+      "title": "Make-Up Artists & Hair Stylists Guild Awards: ‘Michael’ Leads Film Nominees As ‘SNL’ & ‘Dancing With The Stars’ Top TV",
+      "url": "https://deadline.com/2026/12/make-up-artists-hair-stylists-guild-awards-2027-nominations-1237254771/",
+      "published": "2026-12-21T14:00:00+00:00"
+    },
+    {
+      "id": "b4dfdad792555e5537fbdd88b0401a56850e9f0a7e5491e37ea99594482f49a8",
+      "source": "BigThink",
+      "title": "America has spent generations teaching children to know the answers. New research asks if it’s time to teach them how to not know.",
+      "url": "https://bigthink.com/the-well/america-has-spent-generations-teaching-children-to-know-the-answers-new-research-asks-if-its-time-to-teach-them-how-to-not-know/",
+      "published": "2026-12-21T14:00:00+00:00"
+    },
+    {
+      "id": "4c8c046b781dc8c6968b6e0ea7947947842a8518f671b88e6cd0330deb02b880",
+      "source": "BigThink",
+      "title": "Perfectionism has been increasing since 1989",
+      "url": "https://bigthink.com/series/conversations/thomas-curran-perfectionism/",
+      "published": "2026-12-21T14:00:00+00:00"
+    },
+    {
+      "id": "15770c6929150833eb0a86bf07929f5ac2fa8d407798b13823060d20d752bd2b",
+      "source": "Esquire",
+      "title": "The Best Books to Read Over the Holidays",
+      "url": "https://www.esquire.com/entertainment/books/g74720509/best-books-holidays-2026/",
+      "published": "2026-12-21T13:56:55+00:00"
+    },
+    {
+      "id": "9447bb277c9e66797c79baa7127c30895133f897b1b3b467a364ab358fc74cb2",
+      "source": "The Conversation",
+      "title": "‘Tis the season to 'Be Ready’: why Christmas is Britain’s biggest prepping exercise",
+      "url": "https://theconversation.com/tis-the-season-to-be-ready-why-christmas-is-britains-biggest-prepping-exercise-298389",
+      "published": "2026-12-21T13:18:51+00:00"
+    },
+    {
+      "id": "ea22d5700e09e3815c46f0f482ba7d8d1974c66e98ed1d57fe9ee973b5efd665",
+      "source": "Esquire",
+      "title": "The 10 Best TV Shows of 2026",
+      "url": "https://www.esquire.com/entertainment/tv/a74732358/best-tv-2026/",
+      "published": "2026-12-21T13:00:00+00:00"
+    },
+    {
+      "id": "9e14acfdfd28c9e120bd94a423a7abff7ad4b662d992677932f084e42025f697",
+      "source": "Bon Appetit",
+      "title": "The Humble Nutmeg Grater Is the My Platonic Ideal of a Gift",
+      "url": "https://www.bonappetit.com/story/nutmeg-grater-highly-recommend",
+      "published": "2026-12-21T13:00:00+00:00"
+    },
+    {
+      "id": "6826b6b90c8faa21cfc1e6fd23a184d0c265bdd4fed474ce6b27cf4e4c435b5f",
+      "source": "Nautilus",
+      "title": "A Radical Twist on Gaia, Fifty Years Later",
+      "url": "https://nautil.us/a-radical-twist-on-gaia-fifty-years-later-1287779/",
+      "published": "2026-12-21T13:00:00+00:00"
+    },
+    {
+      "id": "d38cc4fdf18feafc4e4f8a27a0c874ad49a9c8dffab5fbabb77eef12e7c945bb",
+      "source": "Ars Technica",
+      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+      "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+      "published": "2026-12-21T12:00:51+00:00"
+    },
+    {
+      "id": "6a9ef036d560c9bf99a291c5845f04b083c78d011d0a24d7a4e52a5b5634b9bf",
+      "source": "Bon Appetit",
+      "title": "Who? Weekly’s Lindsey Weber and Bobby Finger on the 9 Food Trends That Broke Our Brains in 2026",
+      "url": "https://www.bonappetit.com/story/who-weekly-absurd-2026-food-trends",
+      "published": "2026-12-21T12:00:00+00:00"
+    },
+    {
+      "id": "39864acd6aaabe4b4e4fd29dd3170ec35e56fd53bdf62788ee7bab2227181abb",
+      "source": "The Conversation",
+      "title": "Genes might determine which diet is best for your brain",
+      "url": "https://theconversation.com/genes-might-determine-which-diet-is-best-for-your-brain-299142",
+      "published": "2026-12-21T10:44:44+00:00"
+    },
+    {
+      "id": "a3c53e7e3168c60f6c8226db3ee016511c3e4edbdbd6e0fa503bf041385fbd7e",
+      "source": "Open Culture",
+      "title": "Vince Guaraldi’s A Charlie Brown Christmas Has Become the Best-Selling Jazz Album of All Time",
+      "url": "https://www.openculture.com/2026/12/vince-guaraldis-a-charlie-brown-christmas-has-become-the-best-selling-jazz-album-of-all-time.html",
+      "published": "2026-12-21T10:00:03+00:00"
+    },
+    {
+      "id": "aaa5e554fbde9a6fec29fdec07c0b6a81f98e1f76f6c203037a74bb1034f00b7",
+      "source": "Open Culture",
+      "title": "David Bowie & Bing Crosby Sing “The Little Drummer Boy/Peace on Earth” (1977)",
+      "url": "https://www.openculture.com/2026/12/david-bowie-bing-crosby-sing-the-little-drummer-boy-peace-on-earth-1977.html",
+      "published": "2026-12-21T09:00:32+00:00"
+    },
+    {
+      "id": "b069c8cd598f36eca8104cd74c107eec4d36c3ab1798a563bb53246b3dd21fec",
+      "source": "Hacker Noon",
+      "title": "Why AI Sales Agents Need Better CRM Context Before They Can Scale",
+      "url": "https://hackernoon.com/why-ai-sales-agents-need-better-crm-context-before-they-can-scale?source=rss",
+      "published": "2026-12-21T08:00:03+00:00"
+    },
+    {
+      "id": "9882fa0455380f387e1eedf10445bd631b4cf494bf639584a143d4e5773547f0",
+      "source": "New Scientist",
+      "title": "A mysterious octopus explosion is taking the UK coast by storm – will it last?",
+      "url": "https://www.newscientist.com/article/2604787-uks-unprecedented-octopus-explosion-set-to-continue-as-seas-heat-up/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
+      "published": "2026-12-21T08:00:00+00:00"
+    },
+    {
+      "id": "c1eebfea582d65991ca1e6d10a9f76a4e33d4f7d4defb1f0f89858ee108f5efa",
+      "source": "Hacker Noon",
+      "title": "The First 90 Days as a VP of Engineering: A Practical Guide",
+      "url": "https://hackernoon.com/the-first-90-days-as-a-vp-of-engineering-a-practical-guide?source=rss",
+      "published": "2026-12-21T06:00:02+00:00"
+    },
+    {
+      "id": "c1c3f7d0596f455942e6a0623a51f79d7776aced6c5fcc9711eb9086560ef2f9",
+      "source": "The Daily Grail",
+      "title": "News Briefs 21-12-2026",
+      "url": "https://www.dailygrail.com/2026/12/news-briefs-21-12-2026/",
+      "published": "2026-12-21T05:50:17+00:00"
     },
     {
       "id": "8816fd910cd58bc5dc27812aab3cf8bd44ece8243fdb72384afca2ed5ff64adb",
@@ -38,53 +213,11 @@
       "published": "2026-12-21T05:05:51+00:00"
     },
     {
-      "id": "8ad5f5688b48b59e19660f189fde62989185426abd44693e859c19f4b8a3a69a",
-      "source": "BBC News",
-      "title": "Frankie Valli, the Four Seasons singer who inspired Jersey Boys musical, dies aged 92",
-      "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T05:02:06+00:00"
-    },
-    {
-      "id": "12b953dd5cac9e50f25598524147c607bbb870cd492a0d5f54a2f64c41408806",
-      "source": "The Guardian",
-      "title": "Medicine supply crisis putting patients at risk in England, pharmacists warn",
-      "url": "https://www.theguardian.com/society/2026/dec/21/medicine-supply-shortages-patients-risk-pharmacists-england",
-      "published": "2026-12-21T05:01:25+00:00"
-    },
-    {
-      "id": "a9ada979b406daf71114463c1159736b0e7d28144b24cc2ef83361e33b9519bd",
-      "source": "BBC News",
-      "title": "Frankie Valli: The Four Seasons falsetto star who rose to the top",
-      "url": "https://www.bbc.co.uk/news/articles/c5yx1gxdvy1o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T04:50:40+00:00"
-    },
-    {
-      "id": "cd0a8591bd7bec16ab9ae19e7eb5abb23eb479df4502cbdfa1f1b92807351400",
-      "source": "Deadline",
-      "title": "Frankie Valli Dies: The Four Seasons Lead Singer, Solo Star & ‘Jersey Boys’ Subject Was 92",
-      "url": "https://deadline.com/2026/12/frankie-valli-dead-1237255472/",
-      "published": "2026-12-21T04:09:59+00:00"
-    },
-    {
-      "id": "a3cb6d6e6b7a9d5723f02ae8af30cd7a5d0484877a2cec3189ea42a367569816",
-      "source": "Deadline",
-      "title": "‘The Gilded Age’ Star Cynthia Nixon Talks Ada’s Forbidden Love Story In Season 4; Sonja Warfield On Picking Ada For Interracial Storyline",
-      "url": "https://deadline.com/2026/12/the-gilded-age-cynthia-nixon-interracial-love-interview-1237255407/",
-      "published": "2026-12-21T03:34:19+00:00"
-    },
-    {
       "id": "0bdde352aed22d5277524f8c916150d49800fea7f40d6dd3df169a691ca45558",
       "source": "The Wild Hunt",
       "title": "Review: Around the Wheel of the Year – Celebrations for Every Season",
       "url": "https://wildhunt.org/2026/12/review-around-the-wheel-of-the-year-celebrations-for-every-season.html?utm_source=rss&utm_medium=rss&utm_campaign=review-around-the-wheel-of-the-year-celebrations-for-every-season",
       "published": "2026-12-20T22:00:54+00:00"
-    },
-    {
-      "id": "d06bd896c5a67e4a7c6722695542a42fdefedb5e83b4cfe65b7f5954b4de66cc",
-      "source": "Hacker Noon",
-      "title": "85 Blog Posts To Learn About Yield Farming",
-      "url": "https://hackernoon.com/85-blog-posts-to-learn-about-yield-farming?source=rss",
-      "published": "2026-12-20T21:00:35+00:00"
     },
     {
       "id": "744b5e27fada47c8275e517582e99358988d3431211d244087b72a48dd7ca0f0",
@@ -94,53 +227,11 @@
       "published": "2026-12-20T20:37:28+00:00"
     },
     {
-      "id": "50da10d774138b86ed22f517396f5525ea662032117ce006e11589eb1e6c0ea4",
-      "source": "Hacker Noon",
-      "title": "I Wanted a Cookie Consent Guide: My Directory Had Fewer Than 8 Listings for It",
-      "url": "https://hackernoon.com/i-wanted-a-cookie-consent-guide-my-directory-had-fewer-than-8-listings-for-it?source=rss",
-      "published": "2026-12-20T18:00:02+00:00"
-    },
-    {
-      "id": "0ad325fcbf44f68101d52b58d8dccbb353fdba6117239f390e99953d21db718d",
-      "source": "Nautilus",
-      "title": "In-Car Font Choice Can Affect Response Time",
-      "url": "https://nautil.us/in-car-font-choice-can-affect-response-time-1287774/",
-      "published": "2026-12-20T15:00:00+00:00"
-    },
-    {
       "id": "026217912200e3d46067e1b7e9bf55c9d081c72364d5a2bdb68f621645367ee2",
       "source": "Sea Shepherd Conservation Society",
       "title": "The Fight for Antarctica Is Coming to a Store Near You",
       "url": "https://seashepherd.org/2026/12/20/fight-for-antarctica-store-near-you/",
       "published": "2026-12-20T14:57:39+00:00"
-    },
-    {
-      "id": "4dfca6e637817eb58aac8e7e70595f5ba450f66349daf62160ae90d7bc3c4417",
-      "source": "Nautilus",
-      "title": "Self-Driving Labs Will Revolutionize How New Materials Are Discovered",
-      "url": "https://nautil.us/self-driving-labs-will-revolutionize-how-new-materials-are-discovered-1287766/",
-      "published": "2026-12-20T13:00:00+00:00"
-    },
-    {
-      "id": "8b9365c36a59910fb3bbcc642540d5b4b11ca859614076106ff5a9c415ad5e3c",
-      "source": "BigThink",
-      "title": "The forgotten goddess of Christmas",
-      "url": "https://bigthink.com/mini-philosophy/the-forgotten-goddess-of-christmas/",
-      "published": "2026-12-20T13:00:00+00:00"
-    },
-    {
-      "id": "c50df3ec948c9e90edf98f85ba6540eac7dc51ab2434f2f64be8ab780064aa5e",
-      "source": "Ars Technica",
-      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
-      "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
-      "published": "2026-12-20T12:05:36+00:00"
-    },
-    {
-      "id": "0c3f8b3731467d2c4d15265c1f13e613bc3ed6f68bd97d9d9236d43b30900e91",
-      "source": "Ars Technica",
-      "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
-      "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
-      "published": "2026-12-19T21:46:30+00:00"
     },
     {
       "id": "3a07a81c551680c9b1dc6f33556bfe6663a46d2c877f2ef280a4de98ea1e803f",
@@ -150,20 +241,6 @@
       "published": "2026-12-19T06:42:59+00:00"
     },
     {
-      "id": "18b10d234440977883530d144365b9ee24d26ffa83826333e73517251a05e980",
-      "source": "Bon Appetit",
-      "title": "29 Puff Pastry Recipes, Both Sweet and Savory",
-      "url": "https://www.bonappetit.com/gallery/puff-pastry-recipes",
-      "published": "2026-12-19T00:04:40+00:00"
-    },
-    {
-      "id": "1b701b5841c59c8cbd7cebae38fed38e05c91ca2a12ce68315518cdab88b7d89",
-      "source": "Esquire",
-      "title": "The <i><em>Avengers: Doomsday</em></i> Ending Is So Nonsensical It May Qualify As Emotional Abuse",
-      "url": "https://www.esquire.com/entertainment/movies/a74743414/avengers-doomsday-ending-explained/",
-      "published": "2026-12-18T22:44:39+00:00"
-    },
-    {
       "id": "96bdf1febbfc3afc19e79750c1ccbac05ab8a7981ab24503aff110ee62c23f25",
       "source": "Marine Conservation Institute",
       "title": "MPAtlas in Review: 2026 Edition",
@@ -171,67 +248,11 @@
       "published": "2026-12-18T21:44:29+00:00"
     },
     {
-      "id": "442463ddeacacf90042a347fcb22fcfcd4fd0d53e8638b13764a3928a552b73d",
-      "source": "Dark Readings",
-      "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
-      "published": "2026-12-18T21:36:22+00:00"
-    },
-    {
       "id": "ad085563507ddd7a5cfd1321032cbae72259cd40bcd894b870adee501d65592e",
       "source": "Atlas Obscura",
       "title": "The Top 10 Foods of 2026",
       "url": "https://www.atlasobscura.com/articles/the-top-10-foods-of-2026",
       "published": "2026-12-18T21:31:00+00:00"
-    },
-    {
-      "id": "c34980b911aa2967f3bacbc63c4973cde880caceb8da855c3403627cc8cb503b",
-      "source": "BigThink",
-      "title": "What Is Life?: A live conversation",
-      "url": "https://bigthink.com/series/conversations/what-is-life-a-live-conversation/",
-      "published": "2026-12-18T20:51:01+00:00"
-    },
-    {
-      "id": "5d8debdbeecc5a9e40b59c5d9c9acad0fcb989011a95c6a343e8060ac1aff283",
-      "source": "Bon Appetit",
-      "title": "BA’s Best Chicken and Dumplings",
-      "url": "https://www.bonappetit.com/recipe/best-chicken-and-dumplings",
-      "published": "2026-12-18T20:40:27+00:00"
-    },
-    {
-      "id": "a4c35f7c7a6c5255d3ff3dcfa72cedf4abccdf5bacd96d335ed84aed4f3e2a85",
-      "source": "Dark Readings",
-      "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
-      "url": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
-      "published": "2026-12-18T20:11:56+00:00"
-    },
-    {
-      "id": "046c656cdb0ea9c45fee73d9867083f5686bc594065f9fa3d7f77f33c45eb898",
-      "source": "Atlas Obscura",
-      "title": "Fort de Chartres in Prairie Du Rocher, Illinois",
-      "url": "https://www.atlasobscura.com/places/fort-de-chartres",
-      "published": "2026-12-18T19:00:00+00:00"
-    },
-    {
-      "id": "ef452134f18b10a6a0fbcc7e4fbcd27cf502fa3d40d73494edd92c2c72200dd7",
-      "source": "Esquire",
-      "title": "How <i><em>Avengers: Doomsday </em></i>Gave<i><em> </em></i>the Original Doctor Doom His Redemption Arc",
-      "url": "https://www.esquire.com/entertainment/movies/a74744516/how-avengers-doomsday-gave-the-original-doctor-doom-his-redemption-arc/",
-      "published": "2026-12-18T18:07:50+00:00"
-    },
-    {
-      "id": "cfeee13ca47b347730c0ac45505f036cf1fd9fbbd0d34d6187fd3f7240869d3c",
-      "source": "The Conversation",
-      "title": "Forget the Odyssey – follow the true story of 10,000 Greek mercenaries fighting for their lives across ancient Persia",
-      "url": "https://theconversation.com/forget-the-odyssey-follow-the-true-story-of-10-000-greek-mercenaries-fighting-for-their-lives-across-ancient-persia-297769",
-      "published": "2026-12-18T16:39:39+00:00"
-    },
-    {
-      "id": "c2913a8cd17e927429f61f1be40f661af7df0963e476d39bbe7e4ae720c229fb",
-      "source": "The Conversation",
-      "title": "How ‘lad culture’ and the 2000s comedy scene enabled abusers",
-      "url": "https://theconversation.com/how-lad-culture-and-the-2000s-comedy-scene-enabled-abusers-298168",
-      "published": "2026-12-18T16:38:35+00:00"
     },
     {
       "id": "e1e8be43499e5a7e02e845a31fac54c22264caff39f13da4de298597b6376c5f",
@@ -248,13 +269,6 @@
       "published": "2026-12-18T16:00:00+00:00"
     },
     {
-      "id": "a8dcb2756fc80ca845c41e39d0177b07f9b27d279759dc4a47e8ec6c3786e03b",
-      "source": "New Scientist",
-      "title": "US-approved nerve stimulator may not actually help children with ADHD",
-      "url": "https://www.newscientist.com/article/2605444-us-approved-nerve-stimulator-may-not-actually-help-children-with-adhd/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
-      "published": "2026-12-18T13:03:04+00:00"
-    },
-    {
       "id": "80f4b7e2d20f886d5feeac9794ec484c5f24bf67fcc0c0917eb63627b8f06ec6",
       "source": "Strange Horizons",
       "title": "Money for Girls: Amortized",
@@ -267,20 +281,6 @@
       "title": "The World Was A Mess But His Hair Was Perfect by Janine Warren",
       "url": "https://orbific.com/the-world-was-a-mess-but-his-hair-was-perfect-by-janine-warren/",
       "published": "2026-12-18T11:25:17+00:00"
-    },
-    {
-      "id": "c338780ce3da688db819dd76b0690c3edbe5ce10dcfd0ed705be7aa15c9aa207",
-      "source": "Open Culture",
-      "title": "How Stanley Kubrick Used Revolutionary Camera Technology to Make Barry Lyndon Look Like an Eighteenth-Century Painting",
-      "url": "https://www.openculture.com/2026/12/kubrick-revolutionary-camera-technology-barry-lyndon-painting.html",
-      "published": "2026-12-18T09:00:35+00:00"
-    },
-    {
-      "id": "70dea2c1a0bf1c9e7d9d3361ee9cd8193bb78121b0da3d3074ce34968fd3b2f3",
-      "source": "The Daily Grail",
-      "title": "News Briefs 18-12-2026",
-      "url": "https://www.dailygrail.com/2026/12/news-briefs-18-12-2026/",
-      "published": "2026-12-18T03:29:57+00:00"
     },
     {
       "id": "3170965464b75413ff7a956b6d4310c8afe56fd75f1a658554d82802b4d92347",
@@ -302,13 +302,6 @@
       "title": "V&A announce Early Career Research Fellowships in Cultural and Heritage Institutions",
       "url": "https://www.vam.ac.uk/blog/museum-life/va-announce-early-career-research-fellowships-in-cultural-and-heritage-institutions",
       "published": "2026-12-17T09:52:49+00:00"
-    },
-    {
-      "id": "2991e98cee3622b636631213e30a1d1b83d101c6258e7fed3ff620a34f256168",
-      "source": "Open Culture",
-      "title": "A Charlie Brown Christmas Performed Live: A Wonderful Jazz Rendition of Vince Guaraldi’s Beloved Soundtrack",
-      "url": "https://www.openculture.com/2026/12/a-charlie-brown-christmas-performed-live.html",
-      "published": "2026-12-17T09:00:30+00:00"
     },
     {
       "id": "3dd9aa5cd4ab44459a8f07ecbb9c9a1af31c42fa3b00719397380499dace454f",

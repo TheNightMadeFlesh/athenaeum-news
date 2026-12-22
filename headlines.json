@@ -1,62 +1,111 @@
 {
-  "updated": "2026-12-22T03:55:19.362788+00:00",
-  "count": 90,
+  "updated": "2026-12-22T11:31:25.667021+00:00",
+  "count": 80,
   "articles": [
     {
-      "id": "f47712807e66e58b152fbc3283b2b80ed8e02f767f2b1bb7733eeaafdea09f5f",
-      "source": "MarLIN News",
-      "title": "Welcome to the new website",
-      "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-22T03:55:15.826775+00:00"
-    },
-    {
-      "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
-      "source": "MarLIN News",
-      "title": "Updates January 2016",
-      "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-22T03:55:15.826772+00:00"
-    },
-    {
-      "id": "2f1cbea0335e9db4de6b473f7fc14808948c030ac6fd6a90d28524f92c830653",
-      "source": "Deadline",
-      "title": "Liam Neeson On Future Of ‘Taken’ Franchise As He Finds Storyline Is “Exhausted”",
-      "url": "https://deadline.com/2026/12/liam-neeson-future-taken-franchise-exhausted-1237256318/",
-      "published": "2026-12-22T03:51:21+00:00"
-    },
-    {
-      "id": "3415e5aec073b63ac4702873167f5e64a1a5f039eaf68da0844174fcc33370c8",
+      "id": "c5da3cf5590439e76df6bdf314de911d8e94ce9c09b931d9d214b0b935e3a5fa",
       "source": "BBC News",
-      "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
-      "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T03:30:59+00:00"
+      "title": "Sixth man jailed for sexual abuse of Joanne Young",
+      "url": "https://www.bbc.co.uk/news/articles/cjqllvyeql4yo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T11:20:18+00:00"
     },
     {
-      "id": "caec74ef89898233b9203fca238c1433d5da5912d14fd4fc285f37604ade80ba",
-      "source": "Deadline",
-      "title": "David Corenswet On Why He Thinks ‘Superman’ Sequel Is Better & How ‘Man Of Tomorrow’ Will Explore “Deeper” Relationship With Lex Luthor",
-      "url": "https://deadline.com/2026/12/david-corenswet-superman-sequel-man-of-tomorrow-lex-luthor-1237256313/",
-      "published": "2026-12-22T03:10:44+00:00"
+      "id": "dda80c56c2512b01c5308885c1bc93467dbe8aac9e32a5910b7d34991d51fe39",
+      "source": "The Guardian",
+      "title": "Huge mosaic found at ‘world’s first university’ where Aristotle taught Alexander the Great",
+      "url": "https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece",
+      "published": "2026-12-22T11:19:18+00:00"
     },
     {
-      "id": "1d7fa017a51c160de9b49c33c609b93e29ae90ca130ffd6dbb72f36f49b2d265",
+      "id": "90d4e1144f5bebc44589b944d84209905e2e4e831e1efc9049d797ba9bedc758",
       "source": "BBC News",
-      "title": "The Papers:  'He has broken me' and 'Silence isn't an option'",
-      "url": "https://www.bbc.co.uk/news/articles/cw077e72y5mxo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T03:04:51+00:00"
+      "title": "Cases like Joanne Young 'more common than previously thought', rape charity says",
+      "url": "https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T11:15:34+00:00"
     },
     {
-      "id": "5b1216859fab5bb4616aa7bb281940ab6ba8afd95d5f69788e925abe9f2c27d1",
+      "id": "6a3e0e69529193ac61e653115541ffbea7cabc273b1064ca12a02c8f2079f033",
       "source": "The Guardian",
-      "title": "My family is facing a leaner Christmas this year. There will be less under the tree but plenty of celebration | Myke Bartlett",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/22/australia-cost-of-living-christmas-groceries-fuel-interest-rates",
-      "published": "2026-12-22T02:00:50+00:00"
+      "title": "‘People ask me, do I play basketball?’ South Africa’s Marco Jansen on his towering presence and tough upbringing",
+      "url": "https://www.theguardian.com/sport/2026/dec/22/south-africa-marco-jansen-cricket-england-test-series",
+      "published": "2026-12-22T11:15:09+00:00"
     },
     {
-      "id": "d6209d1f65a3c6151c118039fc7067e1b7330e5cc21c941cdc817327662a30b8",
-      "source": "The Guardian",
-      "title": "AI could ‘blow £110bn hole’ in Britain’s public finances by 2036, impact study shows",
-      "url": "https://www.theguardian.com/technology/2026/dec/22/ai-britain-public-finances-2036",
-      "published": "2026-12-22T00:01:48+00:00"
+      "id": "7a4cb93ce3d064bb951ed91c1f2f774c8d58f12fa47920e90cb1375349cb38e9",
+      "source": "Esquire",
+      "title": "The 10 Best Video Games of 2026",
+      "url": "https://www.esquire.com/entertainment/a74760744/best-video-games-2026-ranked/",
+      "published": "2026-12-22T11:00:00+00:00"
+    },
+    {
+      "id": "c703b45ece10a1bbefccc78a54c2101a2997244de6b826ee995d9231b94101cc",
+      "source": "New Scientist",
+      "title": "Organisms found in ancient charcoal appear to be like no other kind of life",
+      "url": "https://www.newscientist.com/article/2605436-organisms-found-in-ancient-charcoal-appear-to-be-like-no-other-kind-of-life/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
+      "published": "2026-12-22T11:00:00+00:00"
+    },
+    {
+      "id": "7b7d5979f475fb990cd57986c8ab7a58edbb6763b3b5607391b47e4e54b63b39",
+      "source": "Deadline",
+      "title": "UK Cinema Chain Vue Mulls $2B Sale After 2026 Box Office Bounce",
+      "url": "https://deadline.com/2026/12/vue-cinema-mulls-sale-amid-box-office-bounce-1237256359/",
+      "published": "2026-12-22T10:35:46+00:00"
+    },
+    {
+      "id": "513171d588da4a56a37b64d0713d56ffb708807ff035f9b523f7c9ef8f7a592f",
+      "source": "The Conversation",
+      "title": "‘Tis the season for social connection: how to combat loneliness this winter the Nordic way",
+      "url": "https://theconversation.com/tis-the-season-for-social-connection-how-to-combat-loneliness-this-winter-the-nordic-way-298885",
+      "published": "2026-12-22T10:27:03+00:00"
+    },
+    {
+      "id": "d9a9ac612a420df7ec4a8818f1ac46fa3889257a90b5c410cbdf680b5771874d",
+      "source": "Deadline",
+      "title": "Alibaba’s Youku To Launch Animated Series ‘The Crow’ Globally; Unveils First Trailer",
+      "url": "https://deadline.com/2026/12/the-crow-mo-fei-alibaba-youku-animated-series-1237256355/",
+      "published": "2026-12-22T10:12:26+00:00"
+    },
+    {
+      "id": "40c573aa20c5045672775da57809df0f1273e9753053f0a599d4244cb0642492",
+      "source": "Open Culture",
+      "title": "The Brooklyn Bridge Should Have Been Impossible in 1870: The Extraordinary Engineering Feat That Changed New York",
+      "url": "https://www.openculture.com/2026/12/the-brooklyn-bridge-should-have-been-impossible-in-1870.html",
+      "published": "2026-12-22T10:00:11+00:00"
+    },
+    {
+      "id": "3c0f5e9faaf8e4f217e4198f8ae4895756c25ec1a6c6184905d6a31643a6b6d3",
+      "source": "The Conversation",
+      "title": "The heartwarming story of a struggling Japanese artist who found Christmas joy among Italians in Edwardian London",
+      "url": "https://theconversation.com/the-heartwarming-story-of-a-struggling-japanese-artist-who-found-christmas-joy-among-italians-in-edwardian-london-298751",
+      "published": "2026-12-22T08:50:31+00:00"
+    },
+    {
+      "id": "de0b7a5c3b7779cbc2e067fd6d5a39e9d60666a1020b274f68ff19a8b94a9bde",
+      "source": "The Daily Grail",
+      "title": "News Briefs 22-12-2026",
+      "url": "https://www.dailygrail.com/2026/12/news-briefs-22-12-2026/",
+      "published": "2026-12-22T07:26:32+00:00"
+    },
+    {
+      "id": "2695593be3c6cfd36865812a4779d3ff8ddbb47a64b35530d168281671f6a27c",
+      "source": "BigThink",
+      "title": "Will the most pristine galaxy finally lead us to the first stars?",
+      "url": "https://bigthink.com/starts-with-a-bang/most-pristine-galaxy-first-stars/",
+      "published": "2026-12-22T07:00:00+00:00"
+    },
+    {
+      "id": "1e04e425756767b2155a51a89bc0ace78e878450d0f95dac4b65c07ef688a0ad",
+      "source": "New Scientist",
+      "title": "Data centre regulations fail to capture the most annoying hum",
+      "url": "https://www.newscientist.com/article/2603726-regulations-around-data-centre-noise-may-be-failing-to-capture-the-wider-impact/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
+      "published": "2026-12-22T06:00:00+00:00"
+    },
+    {
+      "id": "97c24acb71cf76f653f54506a290d045b07d4dac3df67082fc6811a57628b096",
+      "source": "Ars Technica",
+      "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+      "url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
+      "published": "2026-12-22T03:49:39+00:00"
     },
     {
       "id": "cf29934cb3b2b59739ea7b6e98839fedfa30073699c2cd74011f4b9043aeb2e9",
@@ -85,13 +134,6 @@
       "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
       "published": "2026-12-21T21:48:37+00:00"
-    },
-    {
-      "id": "3ecd191bae41a4bdba1d690e2928cfc724d90484e7c675d37896a365231d117b",
-      "source": "Ars Technica",
-      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
-      "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
-      "published": "2026-12-21T21:44:38+00:00"
     },
     {
       "id": "c5325dd58b8cda457dc98fc8b4f5f2cfa74e9d19957a1a5c09f4f1412e1dddf4",
@@ -150,39 +192,11 @@
       "published": "2026-12-21T17:05:09+00:00"
     },
     {
-      "id": "cb22a2111a4df2d16fe2407411c25bd6e14a13060b5312657e78f3c25d846513",
-      "source": "New Scientist",
-      "title": "Mystery MERS cases in China prompt concern over how it is spreading",
-      "url": "https://www.newscientist.com/article/2605768-mystery-mers-cases-in-china-prompt-concern-over-how-it-is-spreading/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
-      "published": "2026-12-21T17:00:25+00:00"
-    },
-    {
-      "id": "307cf623a88dcee778bb8e546c87a631c44610ef5d06aeee612b6305e5d1090a",
-      "source": "The Conversation",
-      "title": "Electroconvulsive therapy for under-18s – new research",
-      "url": "https://theconversation.com/electroconvulsive-therapy-for-under-18s-new-research-299344",
-      "published": "2026-12-21T16:14:41+00:00"
-    },
-    {
-      "id": "468bd8f3e39e0f16b9ff534f8a6a4cf796986b0da6ad2b1fa07f7b4a97b1061d",
-      "source": "The Conversation",
-      "title": "The histories of disabled people can be hard to spot in museums, but they’re worth the hunt",
-      "url": "https://theconversation.com/the-histories-of-disabled-people-can-be-hard-to-spot-in-museums-but-theyre-worth-the-hunt-298284",
-      "published": "2026-12-21T16:13:38+00:00"
-    },
-    {
       "id": "4e6d8d8bb83752395a205139aec8dc7ee0aed56b7623cc0658c1e47c0b059ffd",
       "source": "Folk Horror Revival",
       "title": "☀️❄️Fireside Folklore❄️☀️Solstice Charity Donation 2026",
       "url": "https://folkhorrorrevival.com/2026/12/21/%e2%98%80%ef%b8%8f%e2%9d%84%ef%b8%8ffireside-folklore%e2%9d%84%ef%b8%8f%e2%98%80%ef%b8%8fsolstice-charity-donation-2026/",
       "published": "2026-12-21T16:02:18+00:00"
-    },
-    {
-      "id": "689fb723c5312b96e8f5f7fb210f7107469d4c7028dfa593b5990f834c731850",
-      "source": "New Scientist",
-      "title": "Intense breathwork causes similar brain changes to psychedelics",
-      "url": "https://www.newscientist.com/article/2605731-intense-breathwork-causes-similar-brain-changes-to-psychedelics/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
-      "published": "2026-12-21T15:14:36+00:00"
     },
     {
       "id": "06285abe14ba0c4e98c47b4e5f19dabdc419e8421e718b4f542d7468be6bcae8",
@@ -192,32 +206,11 @@
       "published": "2026-12-21T14:00:00+00:00"
     },
     {
-      "id": "4c8c046b781dc8c6968b6e0ea7947947842a8518f671b88e6cd0330deb02b880",
-      "source": "BigThink",
-      "title": "Perfectionism has been increasing since 1989",
-      "url": "https://bigthink.com/series/conversations/thomas-curran-perfectionism/",
-      "published": "2026-12-21T14:00:00+00:00"
-    },
-    {
-      "id": "15770c6929150833eb0a86bf07929f5ac2fa8d407798b13823060d20d752bd2b",
-      "source": "Esquire",
-      "title": "The Best Books to Read Over the Holidays",
-      "url": "https://www.esquire.com/entertainment/books/g74720509/best-books-holidays-2026/",
-      "published": "2026-12-21T13:56:55+00:00"
-    },
-    {
       "id": "a3c53e7e3168c60f6c8226db3ee016511c3e4edbdbd6e0fa503bf041385fbd7e",
       "source": "Open Culture",
       "title": "Vince Guaraldi’s A Charlie Brown Christmas Has Become the Best-Selling Jazz Album of All Time",
       "url": "https://www.openculture.com/2026/12/vince-guaraldis-a-charlie-brown-christmas-has-become-the-best-selling-jazz-album-of-all-time.html",
       "published": "2026-12-21T10:00:03+00:00"
-    },
-    {
-      "id": "aaa5e554fbde9a6fec29fdec07c0b6a81f98e1f76f6c203037a74bb1034f00b7",
-      "source": "Open Culture",
-      "title": "Bing Crosby and David Bowie Sing “The Little Drummer Boy”: The Awkward Christmas Meeting That Gave Us a Holiday Classic (1977)",
-      "url": "https://www.openculture.com/2026/12/david-bowie-bing-crosby-sing-the-little-drummer-boy-peace-on-earth-1977.html",
-      "published": "2026-12-21T09:00:32+00:00"
     },
     {
       "id": "c1c3f7d0596f455942e6a0623a51f79d7776aced6c5fcc9711eb9086560ef2f9",
@@ -239,13 +232,6 @@
       "title": "Review: Around the Wheel of the Year – Celebrations for Every Season",
       "url": "https://wildhunt.org/2026/12/review-around-the-wheel-of-the-year-celebrations-for-every-season.html?utm_source=rss&utm_medium=rss&utm_campaign=review-around-the-wheel-of-the-year-celebrations-for-every-season",
       "published": "2026-12-20T22:00:54+00:00"
-    },
-    {
-      "id": "744b5e27fada47c8275e517582e99358988d3431211d244087b72a48dd7ca0f0",
-      "source": "The Daily Grail",
-      "title": "Sunday Funnies: Samta Claws",
-      "url": "https://www.dailygrail.com/2026/12/sunday-funnies-samta-claws/",
-      "published": "2026-12-20T20:37:28+00:00"
     },
     {
       "id": "026217912200e3d46067e1b7e9bf55c9d081c72364d5a2bdb68f621645367ee2",
@@ -346,13 +332,6 @@
       "published": "2026-12-15T10:50:04+00:00"
     },
     {
-      "id": "2b8a6c1a9d92093aa749ad6072b5c90f74c6a57d27e05c20c9ae42a16e56c8f3",
-      "source": "Hopeless Vendetta",
-      "title": "The Brigadier’s Lucubrations",
-      "url": "https://hopeless-maine.co.uk/2026/12/15/the-brigadiers-lucubrations/",
-      "published": "2026-12-15T09:00:00+00:00"
-    },
-    {
       "id": "471ba5a91b991464ccf12d672c1a9b58d5c42ccc2308b920ec9f6e767d7c6578",
       "source": "Sea Shepherd Conservation Society",
       "title": "2026 at Sea: Sea Shepherd’s Year in Review",
@@ -379,13 +358,6 @@
       "title": "Sheet-Pan Sausage, Greens, and Croutons",
       "url": "https://www.epicurious.com/recipes/food/views/ba-syn-sheet-pan-sausage-greens-croutons",
       "published": "2026-12-08T11:00:00+00:00"
-    },
-    {
-      "id": "c3bd8b906ea16607954215b5fce51d574117f70b9b656ad5d27d9427276bc8b3",
-      "source": "Hopeless Vendetta",
-      "title": "A Question of Judgement",
-      "url": "https://hopeless-maine.co.uk/2026/12/08/a-question-of-judgement/",
-      "published": "2026-12-08T09:05:00+00:00"
     },
     {
       "id": "f97e3295b603e4e3b5ce0d28968196849007ce5c743626c8392268d1041be0ee",
@@ -472,25 +444,11 @@
       "published": "2026-10-26T13:52:54+00:00"
     },
     {
-      "id": "e2563508beb5eb6135ab769ee0fdae46f54b24162d210e48b49a9c453b4b57ba",
-      "source": "Octopus Foundation",
-      "title": "Media coverage – Eagle’s wreck",
-      "url": "https://octopusfoundation.org/en/media-coverage-eagles-wreck/",
-      "published": "2026-10-26T09:55:29+00:00"
-    },
-    {
       "id": "048db12258fefb4ba1de7f9c63c5f3e4400b1ae1b6c1146aa25ec92f0da32c81",
       "source": "Wicked Obscura",
       "title": "The Hunter's Moon in Taurus: Grounding Magic Beneath the Halloween Sky",
       "url": "https://www.wickedobscura.com/blog/hunters-moon-taurus-2026-meaning-rituals",
       "published": "2026-10-25T06:06:28+00:00"
-    },
-    {
-      "id": "a74995bd88a9ace4293d3ccf0444c38f3de3f97bd01fcb7938d80729a8655f3a",
-      "source": "Octopus Foundation",
-      "title": "Scientific article: Terrestrial Locomotion in Extant Marine Tetrapods with Flippers",
-      "url": "https://octopusfoundation.org/en/scientific-article-terrestrial-locomotion-extant-marine-tetrapods-flippers/",
-      "published": "2026-10-20T09:49:15+00:00"
     },
     {
       "id": "7daf0fbc2a5f2bc3976ef56cf9e52464fc24f11ab8c292394a0e498240eb29e6",
@@ -521,25 +479,11 @@
       "published": "2026-09-09T13:23:02+00:00"
     },
     {
-      "id": "f22741573d2d1ab9dccc0ee3b8ea9498629cc449c084341b4d524860f96c36b0",
-      "source": "Octonation",
-      "title": "Can an Octopus Imagine? Creativity in Deception and Problem-Solving",
-      "url": "https://octonation.com/can-an-octopus-imagine/",
-      "published": "2026-09-08T18:11:07+00:00"
-    },
-    {
       "id": "6fd99d65214da0c9c3c29e18c2cbb438a02a8d3c6af56319f549354d723629bc",
       "source": "Occult Libary - Blog",
       "title": "A Cauldron Conversation with Ben Pitcher",
       "url": "https://www.occultlibrary.org/blog/september-2026-1",
       "published": "2026-09-01T05:00:53+00:00"
-    },
-    {
-      "id": "e30827664d218e5fc7b7c2f0237bc4ff68d9c0bd880283d9e576eb4b0ddc27f9",
-      "source": "Museum of Witchcraft & Magic",
-      "title": "NO PARKING AT MUSEUM",
-      "url": "https://museumofwitchcraftandmagic.co.uk/news/no-parking-at-museum/#utm_source=rss&utm_medium=rss",
-      "published": "2026-07-26T10:45:35+00:00"
     },
     {
       "id": "f72c358a4360e540f98007f292da0c8cd49ee9546c37b38d9dc6f7088ab79866",
@@ -563,13 +507,6 @@
       "published": "2026-05-31T17:06:40+00:00"
     },
     {
-      "id": "0776a6fb19fd6acaf9a4b3b6fdadaa769306acebe15d675f89c41609601b088a",
-      "source": "Octonation",
-      "title": "Octopus Anatomy: External and Internal Body Parts of the Octopus",
-      "url": "https://octonation.com/octopus-anatomy/",
-      "published": "2026-05-01T20:57:14+00:00"
-    },
-    {
       "id": "6305cabc97b3177e5da3f061f49f7919921e7048a85d0d2432bef37a0bb1ea8e",
       "source": "Psychogeographic Review",
       "title": "The Cracker Factory by Joyce Rebeta-Burditt",
@@ -582,13 +519,6 @@
       "title": "☀️❄️Species Recovery ❄️☀️Solstice Charity Donation 2025",
       "url": "https://folkhorrorrevival.com/2025/12/22/%e2%98%80%ef%b8%8f%e2%9d%84%ef%b8%8fspecies-recovery-%e2%9d%84%ef%b8%8f%e2%98%80%ef%b8%8fsolstice-charity-donation-2025/",
       "published": "2025-12-22T17:17:14+00:00"
-    },
-    {
-      "id": "b036b9d20867b05acaed3bd0ba8c37cbeedda20605c2c3fa4a41f9be87a8e59f",
-      "source": "Museum of Witchcraft & Magic",
-      "title": "Protected: WhiteFeather Hunter",
-      "url": "https://museumofwitchcraftandmagic.co.uk/news/whitefeather/#utm_source=rss&utm_medium=rss",
-      "published": "2022-10-14T12:54:52+00:00"
     },
     {
       "id": "7379228c4ce728f85929655db6b9e6572110065493b4354042400fec0aa4f7af",

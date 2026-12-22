@@ -1,20 +1,132 @@
 {
-  "updated": "2026-12-22T19:17:34.655763+00:00",
-  "count": 90,
+  "updated": "2026-12-22T23:53:13.509089+00:00",
+  "count": 88,
   "articles": [
     {
       "id": "f47712807e66e58b152fbc3283b2b80ed8e02f767f2b1bb7733eeaafdea09f5f",
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-22T19:17:30.910113+00:00"
+      "published": "2026-12-22T23:53:09.091688+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-22T19:17:30.910107+00:00"
+      "published": "2026-12-22T23:53:09.091684+00:00"
+    },
+    {
+      "id": "18b09a03e620990909351e7a92124942a0ffde72cc0c487b309a9515ab7b40dd",
+      "source": "BBC News",
+      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T23:41:27+00:00"
+    },
+    {
+      "id": "7cc90ea7a0d81ce48c84c623a5aa969a53d9bb8d7e3f8af712e56cf07dfd366c",
+      "source": "BBC News",
+      "title": "Inside Trump's $25m deal to buy American Red Cross building",
+      "url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T23:17:10+00:00"
+    },
+    {
+      "id": "ddbbdc7122db77e09dcb506db963eaf0b3eaeb6794669b9f5aa8cfd95c09b986",
+      "source": "Ars Technica",
+      "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
+      "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+      "published": "2026-12-22T23:14:44+00:00"
+    },
+    {
+      "id": "224c9f3889ab1ea086c7d24c8356e288ffb634f6f427f82e01284cbee09fd7af",
+      "source": "The Guardian",
+      "title": "Flying Scotsman Gary Anderson steamrolls Michael Smith in battle of former champions",
+      "url": "https://www.theguardian.com/sport/2026/dec/22/darts-pdc-world-championship-round-two-gary-anderson-beats-michael-smith",
+      "published": "2026-12-22T23:09:42+00:00"
+    },
+    {
+      "id": "3d4eed9d2daa4e99568e02a9f2b885c7e3e089eda0e26f0e192754112dc07524",
+      "source": "Deadline",
+      "title": "Everything We Know About ‘The Pitt’ Season 3 So Far",
+      "url": "https://deadline.com/feature/the-pitt-season-3-news-updates-everything-we-know-1236928731/",
+      "published": "2026-12-22T22:55:37+00:00"
+    },
+    {
+      "id": "05a46d3cc6d17faca51acbcf5c759827bfdf2c2274a6258134d16a2cf97e6b71",
+      "source": "Bon Appetit",
+      "title": "43 Best Soup Recipes for Every Season",
+      "url": "https://www.bonappetit.com/gallery/soup-recipes-ideas",
+      "published": "2026-12-22T22:51:28+00:00"
+    },
+    {
+      "id": "1a646cb9250b1739a4f973545dc43b897beb59ee57cd4b3eb8816ddde831ec42",
+      "source": "The Guardian",
+      "title": "Met hunts murderer after boy, 17, found with fatal stab wounds after car crash",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/22/boy-stabbing-greenwich-london-met-murder-inquiry",
+      "published": "2026-12-22T22:32:56+00:00"
+    },
+    {
+      "id": "aac9ac2416e8adc2832ff32413dd0a614035461240a7986bfa2fac23323a69f5",
+      "source": "Ars Technica",
+      "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
+      "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
+      "published": "2026-12-22T22:30:19+00:00"
+    },
+    {
+      "id": "a9e7537bd023a9b54dcd8167e7acc815e88b736bc9a1d10b7e6e9b5fbda6b507",
+      "source": "Dark Readings",
+      "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
+      "published": "2026-12-22T22:27:55+00:00"
+    },
+    {
+      "id": "bf6ca89135d9d2a98148620f3b17e04998071085f652e367c8661dd5a6d74eaf",
+      "source": "The Wild Hunt",
+      "title": "The ‘Peaceful’ Themes of “Bibles, Babies, Borders and Bullets”: Hegseth Promotes His Christian Nationalist Vision for America",
+      "url": "https://wildhunt.org/2026/12/the-peaceful-themes-of-bibles-babies-borders-and-bullets-hegseth-promotes-his-christian-nationalist-vision-for-america.html?utm_source=rss&utm_medium=rss&utm_campaign=the-peaceful-themes-of-bibles-babies-borders-and-bullets-hegseth-promotes-his-christian-nationalist-vision-for-america",
+      "published": "2026-12-22T22:23:22+00:00"
+    },
+    {
+      "id": "5cdbbc4cca38e6e878dee8b87079dfb12ec9ba8db2a5e40c8bf377f7d254c603",
+      "source": "Deadline",
+      "title": "‘Ray Gunn’: Read The Screenplay For Brad Bird’s Long-In-The-Works Take On Detective Noir And The Future",
+      "url": "https://deadline.com/2026/12/ray-gunn-read-the-screenplay-for-brad-birds-long-in-the-works-take-on-detective-noir-and-the-future-1237255934/",
+      "published": "2026-12-22T21:45:00+00:00"
+    },
+    {
+      "id": "7b99646efc99ab1ba81587da052fb3d1fe8743cc27170671cfbf060de80005cc",
+      "source": "New Scientist",
+      "title": "AI claims another Millennium Prize Problem – the third this year",
+      "url": "https://www.newscientist.com/article/2606029-ai-claims-another-millennium-prize-problem-the-third-this-year/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
+      "published": "2026-12-22T21:40:31+00:00"
+    },
+    {
+      "id": "0ee75747b418fafbcd20e76a9a9a9ed0cbff42b49441ee608532745d915164fd",
+      "source": "Nautilus",
+      "title": "The Colorful Science Behind a Peacock’s Shimmer",
+      "url": "https://nautil.us/the-colorful-science-behind-a-peacocks-shimmer-1287829/",
+      "published": "2026-12-22T21:00:00+00:00"
+    },
+    {
+      "id": "3027e8fd193399eb03df54bfa71a73b192855e5665126b0e248fe10c54c0338b",
+      "source": "Atlas Obscura",
+      "title": "Uiam Rock (Rock of Righteousness) in Jinju-si, South Korea",
+      "url": "https://www.atlasobscura.com/places/uiam-rock-rock-of-righteousness",
+      "published": "2026-12-22T21:00:00+00:00"
+    },
+    {
+      "id": "30af821d0afe1f23bf712fe6c97ed6871a7f918ad1453979613d9c582b07901e",
+      "source": "Khan Academy",
+      "title": "Innovating Without Cutting Corners: When New Kinds of Assessment Still Have to Meet the Standard",
+      "url": "https://blog.khanacademy.org/innovating-without-cutting-corners-when-new-kinds-of-assessment-still-have-to-meet-the-standard/",
+      "published": "2026-12-22T20:34:47+00:00"
+    },
+    {
+      "id": "320c4a6b64f254af3485e0a1a9321491c97738cf917ef40f218bb201ce8e5d2c",
+      "source": "Dark Readings",
+      "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+      "url": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+      "published": "2026-12-22T19:22:06+00:00"
     },
     {
       "id": "71471291e77eb9c6c7539c8f8a69d05119b6dd4521bab735f8f63d114a22d062",
@@ -24,25 +136,11 @@
       "published": "2026-12-22T19:16:29+00:00"
     },
     {
-      "id": "21a7cbe76f8a634fd371cca268dac1aad25cdf63eae9d1c79978a55812237341",
-      "source": "BBC News",
-      "title": "Police hunt seventh suspect in Joanne Young case",
-      "url": "https://www.bbc.co.uk/news/articles/c6vgglnmgjymo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T19:01:53+00:00"
-    },
-    {
-      "id": "51daa5c21753d998b18d41bdd0ba8220ab5d3a746bc72f718a516f864b25efdd",
-      "source": "The Guardian",
-      "title": "Miles better? The running data that could help Premier League teams go the distance",
-      "url": "https://www.theguardian.com/football/2026/dec/22/miles-better-the-running-data-that-could-help-premier-league-teams-go-the-distance",
-      "published": "2026-12-22T19:00:11+00:00"
-    },
-    {
-      "id": "2efad6cf5c941fa4ccabd081a811e0a6f2de4e86aa7ab53a00517b742ac98e9f",
-      "source": "The Guardian",
-      "title": "England feel different with Stokes in Australian crowds rather than on South African pitches",
-      "url": "https://www.theguardian.com/sport/2026/dec/22/england-feel-different-ben-stokes-joe-root-cricket-south-africa",
-      "published": "2026-12-22T19:00:10+00:00"
+      "id": "720163f4440085d97426907c10c96edd25d0989a0755bf2ce10ae01c5d9e539f",
+      "source": "Hacker Noon",
+      "title": "Why Your JavaScript Loading Indicator Never Appears",
+      "url": "https://hackernoon.com/why-your-javascript-loading-indicator-never-appears?source=rss",
+      "published": "2026-12-22T19:00:02+00:00"
     },
     {
       "id": "0130066fe4f74754b99dfc0bd6a35b1845eb3190acc31317f210468e146a2e78",
@@ -59,20 +157,6 @@
       "published": "2026-12-22T19:00:00+00:00"
     },
     {
-      "id": "18b09a03e620990909351e7a92124942a0ffde72cc0c487b309a9515ab7b40dd",
-      "source": "BBC News",
-      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
-      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T18:59:35+00:00"
-    },
-    {
-      "id": "d215cb4d64dc0e3b70f0ce728dfeed339a5fb6abeb15d863fc39f99557da3e93",
-      "source": "Deadline",
-      "title": "‘Ink’: Read The Screenplay For Danny Boyle’s Film About Rupert Murdoch And The Rise Of The British Tabloid Empire",
-      "url": "https://deadline.com/2026/12/ink-script-read-the-screenplay-james-graham-1237255920/",
-      "published": "2026-12-22T18:45:00+00:00"
-    },
-    {
       "id": "59a64d88f79650fb5a551bc07c1fc2d781f2acaa0d5953bff66e13144d9aa638",
       "source": "Esquire",
       "title": "<i><em>Avengers: Doomsday</em></i> Creates a Disturbance in the Chrisiverse",
@@ -80,18 +164,11 @@
       "published": "2026-12-22T18:41:54+00:00"
     },
     {
-      "id": "f8dc5a7c7853ad32ed0a1d9fecf2680bea3b3a7b6b364d4d17943b3a4c9d22cb",
-      "source": "Deadline",
-      "title": "In Oscar-Shortlisted ‘Listen,’ A Sound Recordist Captures The Astonishing Beauty Of Nature",
-      "url": "https://deadline.com/2026/12/listen-documentary-interview-taliesin-black-brown-hank-lentfer-1237256214/",
-      "published": "2026-12-22T18:17:53+00:00"
-    },
-    {
-      "id": "71c683c4ef2f7c32c37b0b68452c106e1f0aa09f78f2fa60feed0686c59672c1",
-      "source": "Ars Technica",
-      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
-      "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
-      "published": "2026-12-22T17:20:26+00:00"
+      "id": "1ee807b389e375b76cf24f5ab893567821e9bffb9eae7eeb4da77202fb0e31e1",
+      "source": "Hacker Noon",
+      "title": "VPERP Raises $15M and Launches Public Testnet for Native Post-Quantum L1 Perpetuals Trading",
+      "url": "https://hackernoon.com/vperp-raises-$15m-and-launches-public-testnet-for-native-post-quantum-l1-perpetuals-trading?source=rss",
+      "published": "2026-12-22T18:32:49+00:00"
     },
     {
       "id": "3674be107f788d151a66f24d73591a37444de0270657dedf16d5a0d8fb8f9bf7",
@@ -108,39 +185,11 @@
       "published": "2026-12-22T17:00:00+00:00"
     },
     {
-      "id": "a2e7d985dc8b79ea28f5036112d7d0d0543c52ff92004cd082f43906cfb3ab3d",
-      "source": "Nautilus",
-      "title": "Unlocking the Secrets of the Smallest Grains of Sand",
-      "url": "https://nautil.us/unlocking-the-secrets-of-the-smallest-grains-of-sand-1287824/",
-      "published": "2026-12-22T17:00:00+00:00"
-    },
-    {
-      "id": "a7658feb50222f2feb9bd407d89d1feb224a82a4e009596ede83666d2de0ab37",
-      "source": "Atlas Obscura",
-      "title": "Maquette for the Leeds Brick Man in Leeds, England",
-      "url": "https://www.atlasobscura.com/places/maquette-for-the-leeds-brick-man",
-      "published": "2026-12-22T17:00:00+00:00"
-    },
-    {
-      "id": "1844d276de008f98f9bb0adf661f3cb50c8b1f7b1668917066892835187021e6",
-      "source": "Hacker Noon",
-      "title": "Obama Is Right: AI Is a Mirror of Who We Are. But What Have We Taught It?",
-      "url": "https://hackernoon.com/obama-is-right-ai-is-a-mirror-of-who-we-are-but-what-have-we-taught-it?source=rss",
-      "published": "2026-12-22T16:49:11+00:00"
-    },
-    {
       "id": "38a998e152c14727b7a06911d2177c673bad26969c1f63a3186ddb006ace58f1",
       "source": "Esquire",
       "title": "The 50 Best Christmas Songs of All Time",
       "url": "https://www.esquire.com/entertainment/music/a74759443/best-christmas-songs-all-time/",
       "published": "2026-12-22T16:45:47+00:00"
-    },
-    {
-      "id": "3a982bcbfa5b4ff3a44841dd47539cd03531b6d20fd0df8c92a0369fa1880822",
-      "source": "Hacker Noon",
-      "title": "AutoInference Launches TokCAN to Run Frontier-Class AI Entirely on Canadian Soil",
-      "url": "https://hackernoon.com/autoinference-launches-tokcan-to-run-frontier-class-ai-entirely-on-canadian-soil?source=rss",
-      "published": "2026-12-22T16:43:17+00:00"
     },
     {
       "id": "6006d25f9d06e7ac1986b2ef6e88f039e74ae4b69c1e1ad1a2515b6c074a0c9e",
@@ -150,25 +199,11 @@
       "published": "2026-12-22T16:37:33+00:00"
     },
     {
-      "id": "d5fbd19cef1d8536dd9d5e170af80c08909b1875f80285340344d19f21046547",
-      "source": "Ars Technica",
-      "title": "Uh-oh—Congress is no longer reaffirming support for its favorite rocket",
-      "url": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
-      "published": "2026-12-22T15:22:25+00:00"
-    },
-    {
       "id": "54f90bdaa1d2ae53006ae699160d48579ece2945a0656aa77d7c0b20d93e0c00",
       "source": "The Conversation",
       "title": "Avengers: Doomsday makes huge changes to Doctor Doom –  expert explains what they mean",
       "url": "https://theconversation.com/avengers-doomsday-makes-huge-changes-to-doctor-doom-expert-explains-what-they-mean-299560",
       "published": "2026-12-22T14:44:42+00:00"
-    },
-    {
-      "id": "aabee25bfc3910e901f0c74fa7053d291705865bc88c02dc0b32bec620069cac",
-      "source": "New Scientist",
-      "title": "Early South Americans camped at an oasis in the desert 12,300 years ago",
-      "url": "https://www.newscientist.com/article/2605938-earlier-south-americans-camped-at-an-oasis-in-the-desert-12300-years-ago/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
-      "published": "2026-12-22T14:31:31+00:00"
     },
     {
       "id": "be278980fcd457154a7d1f3f1f4da447a263b827231dbf0bd16105114abd44da",
@@ -183,13 +218,6 @@
       "title": "My Go-To Instant Meals From H Mart",
       "url": "https://www.bonappetit.com/story/best-instant-meals-h-mart",
       "published": "2026-12-22T13:00:00+00:00"
-    },
-    {
-      "id": "56634e7275cf0ebaf864914c5e0f82a78fdf44aa9eb10686050f72af6ea35003",
-      "source": "Bon Appetit",
-      "title": "What to Throw Out in Your Kitchen Before the End of the Year",
-      "url": "https://www.bonappetit.com/story/what-to-throw-out-in-your-kitchen-before-the-end-of-the-year",
-      "published": "2026-12-22T12:00:00+00:00"
     },
     {
       "id": "40c573aa20c5045672775da57809df0f1273e9753053f0a599d4244cb0642492",
@@ -211,20 +239,6 @@
       "title": "Will the most pristine galaxy finally lead us to the first stars?",
       "url": "https://bigthink.com/starts-with-a-bang/most-pristine-galaxy-first-stars/",
       "published": "2026-12-22T07:00:00+00:00"
-    },
-    {
-      "id": "432101ead3201e165389127f3fc1ad92ea436eb88c1a8ef71127ac2f9bc25725",
-      "source": "Dark Readings",
-      "title": "AI Auditors Are Training Up to Find Proof of Governance In Action",
-      "url": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
-      "published": "2026-12-21T23:18:38+00:00"
-    },
-    {
-      "id": "57929a11fdf47598189daed917c17aa449e91ecdcfc02a4bac0049ad61661084",
-      "source": "Dark Readings",
-      "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
-      "published": "2026-12-21T21:48:37+00:00"
     },
     {
       "id": "4e6d8d8bb83752395a205139aec8dc7ee0aed56b7623cc0658c1e47c0b059ffd",
@@ -267,13 +281,6 @@
       "title": "Solstice Blessings from The Wild Hunt!",
       "url": "https://wildhunt.org/2026/12/solstice-blessings-from-the-wild-hunt-5.html?utm_source=rss&utm_medium=rss&utm_campaign=solstice-blessings-from-the-wild-hunt-5",
       "published": "2026-12-21T05:05:51+00:00"
-    },
-    {
-      "id": "0bdde352aed22d5277524f8c916150d49800fea7f40d6dd3df169a691ca45558",
-      "source": "The Wild Hunt",
-      "title": "Review: Around the Wheel of the Year – Celebrations for Every Season",
-      "url": "https://wildhunt.org/2026/12/review-around-the-wheel-of-the-year-celebrations-for-every-season.html?utm_source=rss&utm_medium=rss&utm_campaign=review-around-the-wheel-of-the-year-celebrations-for-every-season",
-      "published": "2026-12-20T22:00:54+00:00"
     },
     {
       "id": "026217912200e3d46067e1b7e9bf55c9d081c72364d5a2bdb68f621645367ee2",
@@ -421,13 +428,6 @@
       "title": "Putting the brakes on BAAJA",
       "url": "https://ocean-noise.com/2026/11/5269/",
       "published": "2026-11-24T18:54:39+00:00"
-    },
-    {
-      "id": "f759bd24a86811d9c044f407fcaae3ef9a2712e19e031ce6f6c7ea2d170e53d8",
-      "source": "Khan Academy",
-      "title": "Texas Approves Khan Academy TEKS Algebra I. Here’s What It Means for Districts",
-      "url": "https://blog.khanacademy.org/texas-approves-khan-academy-teks-algebra-i-heres-what-it-means-for-districts-2/",
-      "published": "2026-11-23T18:32:35+00:00"
     },
     {
       "id": "66663ede284578506cc028fef92a9687b23aa5bf4bb1e684d0887e6421614519",
@@ -612,25 +612,11 @@
       "published": "2022-05-27T09:15:42+00:00"
     },
     {
-      "id": "5869ecd271c8883510de29c0e958958a35ede19b7cefc7343ae7e56fa8938f38",
-      "source": "Technoccult",
-      "title": "Review: Hurts So Good: The Science and Culture of Pain on Purpose, by Leigh Cowart",
-      "url": "https://www.technoccult.net/2021/11/13/review-hurts-so-good-leigh-cowart/",
-      "published": "2021-11-13T23:38:09+00:00"
-    },
-    {
       "id": "2c973977b6506b102b36eabb2b649692f68f649b67814924719929e2045b78e0",
       "source": "The Old Weird Albion",
       "title": "News & Events",
       "url": "https://oldweirdalbion.wordpress.com/2021/05/20/news-events/",
       "published": "2021-05-20T09:32:16+00:00"
-    },
-    {
-      "id": "1f024d0ed1b17eb81d067ef650db96696ebd710b6299f580afa7b6800fa2334a",
-      "source": "Technoccult",
-      "title": "Affect and Artificial Intelligence and The Fetish Revisited",
-      "url": "https://www.technoccult.net/2020/03/31/affect-and-artificial-intelligence-and-the-fetish-revisited/",
-      "published": "2020-03-31T14:42:22+00:00"
     }
   ]
 }

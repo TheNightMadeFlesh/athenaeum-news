@@ -1,34 +1,188 @@
 {
-  "updated": "2026-12-23T13:43:15.590581+00:00",
-  "count": 90,
+  "updated": "2026-12-23T19:57:50.502559+00:00",
+  "count": 88,
   "articles": [
+    {
+      "id": "e5e24ae72722b0438dcdf8c712c4a6634f26c3288f5117cdf839dac6e4efbb64",
+      "source": "Dark Readings",
+      "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+      "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
+      "published": "2027-02-09T16:00:00+00:00"
+    },
     {
       "id": "f47712807e66e58b152fbc3283b2b80ed8e02f767f2b1bb7733eeaafdea09f5f",
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-23T13:43:11.121729+00:00"
+      "published": "2026-12-23T19:57:47.015792+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-23T13:43:11.121723+00:00"
+      "published": "2026-12-23T19:57:47.015787+00:00"
     },
     {
-      "id": "8c16b793534c1b94c2cf22691e7dc21e173c0ed729e3f72bbcd30be81cc5f0be",
+      "id": "95543b89df33cd12d2708fcfc10d6e3a3b25c286135d448ca97ca4b009dd715c",
+      "source": "The Guardian",
+      "title": "Federal judge temporarily blocks Trump administration’s effort to deport Somali refugees – live",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest",
+      "published": "2026-12-23T19:40:40+00:00"
+    },
+    {
+      "id": "fb280501ed7f32eced0787520819e54acc73f096073b5c6c4b2fc0ea89886797",
+      "source": "Deadline",
+      "title": "Skydance CEOs Say “More Change Ahead” At Company, Thank Staffers In Year-End Letter",
+      "url": "https://deadline.com/2026/12/skydance-ceos-say-more-change-ahead-at-company-thank-staffers-in-year-end-letter-1237257534/",
+      "published": "2026-12-23T19:40:00+00:00"
+    },
+    {
+      "id": "5adb2f1012046ad75d5e2291151cb031960e00558b58afd40509b7b5084f38cf",
       "source": "BBC News",
-      "title": "Mother of Henry Nowak's killer refused major deportation appeal",
-      "url": "https://www.bbc.co.uk/news/articles/crd66qdx25e7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-23T13:38:37+00:00"
+      "title": "BBC appeals to UN against Iran after being called 'military target'",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yy3yleev6o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23T19:38:54+00:00"
+    },
+    {
+      "id": "3bbccb90d12761bc87cf7ea02326f9bca9d2b4eab31208b41e8191d1d6327e95",
+      "source": "The Guardian",
+      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+      "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
+      "published": "2026-12-23T19:28:27+00:00"
+    },
+    {
+      "id": "00c25e07155cb8e23e8d601ae758ec1bc1c3f459b04f13607f4adca79837e639",
+      "source": "Ars Technica",
+      "title": "One of the most intricate planetary missions ever stung by its own complexity",
+      "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+      "published": "2026-12-23T19:00:10+00:00"
+    },
+    {
+      "id": "af066ddf5aca59120ed6dc3eef62b111187d80e61833af7b1769697f25cbca06",
+      "source": "Atlas Obscura",
+      "title": "Salzburg Witch Tower Memorial in Salzburg, Austria",
+      "url": "https://www.atlasobscura.com/places/salzburg-witch-tower-memorial",
+      "published": "2026-12-23T19:00:00+00:00"
+    },
+    {
+      "id": "dadbfce17ed4116e42f7199a8287bfabb7bf0158b5ad181e71d98bbea8e9f515",
+      "source": "Deadline",
+      "title": "‘Clarissa’: Read The Screenplay That Found A Sublime Home For Mrs. Dalloway In Nigeria",
+      "url": "https://deadline.com/2026/12/clarissa-script-read-the-screenplay-chuko-esiri-1237256012/",
+      "published": "2026-12-23T18:45:00+00:00"
     },
     {
       "id": "5600293d04d4c9aae15153d8ce35befbe2fe603601091f9843bd751b06a7a25c",
       "source": "BBC News",
-      "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
+      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
       "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-23T13:37:26+00:00"
+      "published": "2026-12-23T18:43:15+00:00"
+    },
+    {
+      "id": "0c03e5f7c0aca42bceb1201dabd1c8bc13a0f494f373574bd6f6151c827ed886",
+      "source": "Ars Technica",
+      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "published": "2026-12-23T18:30:32+00:00"
+    },
+    {
+      "id": "f062f7d072551df4466baea919996852754ffeb9dfca94211bcc4b411dab943c",
+      "source": "BigThink",
+      "title": "We asked every Big Think expert the same question for a year",
+      "url": "https://bigthink.com/series/the-big-think-interview/experts-purpose-life/",
+      "published": "2026-12-23T18:03:52+00:00"
+    },
+    {
+      "id": "1b3cb1bf0df409ff9712c28feb87faae3b98b17fa9195adb3ba17f3d83a540bb",
+      "source": "New Scientist",
+      "title": "Marcus Du Sautoy: AI is rewriting what it means to be a mathematician",
+      "url": "https://www.newscientist.com/video/2606085-marcus-du-sautoy-ai-is-rewriting-what-it-means-to-be-a-mathematician/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
+      "published": "2026-12-23T18:00:00+00:00"
+    },
+    {
+      "id": "f23dc8a2ef45375cf11cbf90832d399ece6fb985b4b750d4c0996ba9e556de9c",
+      "source": "Dark Readings",
+      "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
+      "url": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
+      "published": "2026-12-23T17:05:31+00:00"
+    },
+    {
+      "id": "692d0ca42a557c7c284604945af16f1e698967da33e773f6f4f2ccf7f4c6bc26",
+      "source": "Hacker Noon",
+      "title": "Firebase Studio Is Shutting Down on March 22, 2027",
+      "url": "https://hackernoon.com/firebase-studio-is-shutting-down-on-march-22-2027?source=rss",
+      "published": "2026-12-23T17:00:02+00:00"
+    },
+    {
+      "id": "ca0dca9bbc92cab1052e68d1caf0f744653f6557e231130d5859b372356629eb",
+      "source": "Nautilus",
+      "title": "El Niño Only Drove Part of 2026’s Extraordinary Heat and Storms",
+      "url": "https://nautil.us/el-nino-only-drove-part-of-2026s-extraordinary-heat-and-storms-1287864/",
+      "published": "2026-12-23T17:00:00+00:00"
+    },
+    {
+      "id": "beff58be632a86d21a3c1af6bc6795ae849622904de5e9c14c76a5a1e112493f",
+      "source": "Atlas Obscura",
+      "title": "Heaven Skate Park in Hartford, Connecticut",
+      "url": "https://www.atlasobscura.com/places/heaven-skate-park",
+      "published": "2026-12-23T17:00:00+00:00"
+    },
+    {
+      "id": "0100edec8f4936d1fc991dc82bb898fa95548b65f6661de2502920dae5782b04",
+      "source": "Tiny Buddha",
+      "title": "How I Learned to See the Value Others Saw in Me",
+      "url": "https://tinybuddha.com/blog/how-i-learned-to-see-the-value-others-saw-in-me/",
+      "published": "2026-12-23T16:38:41+00:00"
+    },
+    {
+      "id": "859cf9181cc4489091879f406b236058c18f607fb213c3a8fb23773dc13ec3f6",
+      "source": "The Digital Ambler",
+      "title": "Gathering on the Way: Orthodoxy versus Orthopraxy, and the Inseparability of My Own Stuff From It All",
+      "url": "https://digitalambler.com/2026/12/23/gathering-on-the-way-orthodoxy-versus-orthopraxy-and-the-inseparability-of-my-own-stuff-from-it-all/",
+      "published": "2026-12-23T16:36:04+00:00"
+    },
+    {
+      "id": "8d125d24b6219de7bc79b987f302eced9c4b3d5bfd7f495bbbece905118140d6",
+      "source": "BigThink",
+      "title": "AI is the left hemisphere’s ultimate machine",
+      "url": "https://bigthink.com/mind-behavior/ai-is-the-left-hemispheres-ultimate-machine/",
+      "published": "2026-12-23T16:27:15+00:00"
+    },
+    {
+      "id": "cd7267efd47777a66a37f04120bfa313012c87b398fa97ca169051db2556ddb5",
+      "source": "Hacker Noon",
+      "title": "The HackerNoon Newsletter: We Were Watching the Wrong Clock (12/23/2026)",
+      "url": "https://hackernoon.com/12-23-2026-newsletter?source=rss",
+      "published": "2026-12-23T16:02:42+00:00"
+    },
+    {
+      "id": "409ee9fba629203b49160de52526a7414921b0f1560d9a60553434e62f78dfad",
+      "source": "Esquire",
+      "title": "Michael Che Addresses Shane Gillis’s <i><em>SNL</em></i> Controversy",
+      "url": "https://www.esquire.com/entertainment/tv/a74773004/michael-che-shane-gillis-response/",
+      "published": "2026-12-23T15:50:39+00:00"
+    },
+    {
+      "id": "ece19aaa8f19d8b875ec4f9281172af48fe3fcded550f4c373b9ac51668d8b06",
+      "source": "Esquire",
+      "title": "Steven Spielberg, Hilary Swank, and More Mourn Clint Eastwood",
+      "url": "https://www.esquire.com/entertainment/movies/a64567617/hollywood-tributes-clint-eastwood/",
+      "published": "2026-12-23T15:42:20+00:00"
+    },
+    {
+      "id": "4edc234532477822c96dad4c1eb837b78712314465c47049472b09e85baf26f8",
+      "source": "Nautilus",
+      "title": "The Ancient Genetics of the Real-Life ‘Dune’ Sandworms",
+      "url": "https://nautil.us/the-ancient-genetics-of-the-real-life-dune-sandworms-1287837/",
+      "published": "2026-12-23T15:00:00+00:00"
+    },
+    {
+      "id": "d6e57e4e63ef4973f219c5039f4d9e20d76475d5190d6d40802a2e88cbb0cba0",
+      "source": "New Scientist",
+      "title": "Some genes have memories – and we are learning how to manipulate them",
+      "url": "https://www.newscientist.com/article/2606011-some-genes-have-memories-and-were-learning-how-to-manipulate-them/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
+      "published": "2026-12-23T14:00:00+00:00"
     },
     {
       "id": "6701506f50de890bbe96c17b025d84e3c8d444db8d7b829f1e4a8d8d5ac01bd8",
@@ -38,39 +192,11 @@
       "published": "2026-12-23T13:30:00+00:00"
     },
     {
-      "id": "c19910914306447f30c995cb28fac312a158b9fea6cdd2c7c46f4c12356dbd8a",
-      "source": "The Guardian",
-      "title": "Home Bargains pays out nearly £60m to one of wealthiest families in Britain",
-      "url": "https://www.theguardian.com/business/2026/dec/23/home-bargains-morris-divdend-payout-retail",
-      "published": "2026-12-23T13:28:20+00:00"
-    },
-    {
-      "id": "811334d607ca11573b595b5ca623788f55989c47e97f78c69e51ae8c0abac93d",
-      "source": "The Guardian",
-      "title": "Mistletoe claims world record for largest genome ever assembled",
-      "url": "https://www.theguardian.com/science/2026/dec/23/mistletoe-claims-the-world-record-for-largest-genome-ever-assembled",
-      "published": "2026-12-23T13:20:10+00:00"
-    },
-    {
       "id": "aa7323f052ceb16aa890e91db5d993a6561311befc71e72875bdc12360e0a387",
       "source": "The Conversation",
       "title": "Leadership changes, defections, sleaze and big proposals: 2026 in politics",
       "url": "https://theconversation.com/leadership-changes-defections-sleaze-and-big-proposals-2026-in-politics-299468",
       "published": "2026-12-23T13:06:41+00:00"
-    },
-    {
-      "id": "05e455c5eea9db867060ea80cb3473e2f6398ce2afcd0398a78a213c0d070922",
-      "source": "Nautilus",
-      "title": "The Best Images from the James Webb Space Telescope",
-      "url": "https://nautil.us/the-best-images-from-the-james-webb-space-telescope-1287840/",
-      "published": "2026-12-23T13:00:00+00:00"
-    },
-    {
-      "id": "f55640c9666d2b07e196346500f049d00866369c0bceef06e9e4681cf1bb4099",
-      "source": "Deadline",
-      "title": "BBC Appeals To UN Over “Military Target” Label From Iran",
-      "url": "https://deadline.com/2026/12/bbc-appeals-un-iran-military-target-label-harassment-1237257256/",
-      "published": "2026-12-23T12:57:53+00:00"
     },
     {
       "id": "afade0c4b8b9e45189a430e84285e32dbc52710cfe2f3620aafa7b2cc8b4c474",
@@ -80,39 +206,11 @@
       "published": "2026-12-23T12:31:25+00:00"
     },
     {
-      "id": "ad118dc142fcbe4d253e232bdd8909de53f9c81f1c644046be021cd9ded88462",
-      "source": "Ars Technica",
-      "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
-      "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
-      "published": "2026-12-23T12:00:55+00:00"
-    },
-    {
-      "id": "a08bb94bc525a0a4effa0811fa5a8f062bb499e14794759d3f44119b7dc4422d",
-      "source": "Ars Technica",
-      "title": "Ars Technica's top video games of 2026",
-      "url": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
-      "published": "2026-12-23T12:00:48+00:00"
-    },
-    {
       "id": "8cf7da958ed724a2d2ac9c77c71d5aecf3aa48802fb6ff5aff49bb9b20b720f0",
       "source": "Bon Appetit",
       "title": "Seattle Restaurants Think Big by Going Small",
       "url": "https://www.bonappetit.com/story/small-seattle-restaurants-alley-bars",
       "published": "2026-12-23T12:00:00+00:00"
-    },
-    {
-      "id": "0f53ba6999bc6ee1e7a19ae05ba45ecadc4719a8595b00ca42ea28eb3d06d6c0",
-      "source": "New Scientist",
-      "title": "A long-standing myth about giant planets may finally be proved wrong",
-      "url": "https://www.newscientist.com/article/2605657-a-long-standing-myth-about-giant-planets-may-finally-be-proved-wrong/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
-      "published": "2026-12-23T12:00:00+00:00"
-    },
-    {
-      "id": "961cb58fe02a6ea3875438ecd1fcd9b970c91fe71e8c3c9949b804fee1e7e256",
-      "source": "Deadline",
-      "title": "Swedish Filmmaker Alex Schulman, Whose ‘Adult Supervision’ Was Recently Oscar-Longlisted, Lines Up Family Drama Next",
-      "url": "https://deadline.com/2026/12/alex-schulman-adult-supervision-director-writes-family-drama-1237257248/",
-      "published": "2026-12-23T11:57:41+00:00"
     },
     {
       "id": "7e4c5cc096967107a5eb631a9de1db88981dec08170542505ba400102e4f6fd2",
@@ -122,39 +220,11 @@
       "published": "2026-12-23T09:00:52+00:00"
     },
     {
-      "id": "15f3252e1297236ad0415cfdae2883948d4ccdeb0761865e9067d4736415961e",
-      "source": "Hacker Noon",
-      "title": "SerpApi vs. DataForSEO vs. Oxylabs vs. Bright Data",
-      "url": "https://hackernoon.com/serpapi-vs-dataforseo-vs-oxylabs-vs-bright-data?source=rss",
-      "published": "2026-12-23T08:20:58+00:00"
-    },
-    {
-      "id": "18d66a5b71c553f3f5043876d06caaefeb1002dbdc5ad3c342abaa174f57c3e2",
-      "source": "Hacker Noon",
-      "title": "A Cheaper Search API Isn't Always a Cheaper Migration",
-      "url": "https://hackernoon.com/a-cheaper-search-api-isnt-always-a-cheaper-migration?source=rss",
-      "published": "2026-12-23T08:19:56+00:00"
-    },
-    {
       "id": "6c18c2b7fa59b56124f4a0b8c0b75883d6985025ec4eb0af7e1f1e91171ac33c",
       "source": "Psychogeographic Review",
       "title": "LUCIFERNUM – A Film by Rubèn Cottenjé de Dauphin",
       "url": "https://psychogeographicreview.com/lucifernum-a-film-by-ruben-cottenje-de-dauphin/",
       "published": "2026-12-23T08:14:46+00:00"
-    },
-    {
-      "id": "6f68a5de5e00daf6f378f20858d0c911ef38149cd8a13f5312e0c5a8460b0fb1",
-      "source": "New Scientist",
-      "title": "Batteries will soon be providing much of the power you use at home",
-      "url": "https://www.newscientist.com/article/2601148-2027-will-be-the-year-batteries-start-providing-much-of-your-power/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
-      "published": "2026-12-23T08:00:00+00:00"
-    },
-    {
-      "id": "84d1d9bf826a6c3b01b35e7654c68c792dc7948cd35fd33d1876616934e9ef07",
-      "source": "BigThink",
-      "title": "The strongest evidence against dark matter just evaporated",
-      "url": "https://bigthink.com/starts-with-a-bang/evidence-against-dark-matter-evaporated/",
-      "published": "2026-12-23T07:00:00+00:00"
     },
     {
       "id": "9299ee48a9d708b87b44769312882468ab2d359b6090e4ff297b6e305711daec",
@@ -164,27 +234,6 @@
       "published": "2026-12-23T06:35:57+00:00"
     },
     {
-      "id": "93d7865738c8c82472d3bf92107cc1749af1208fcea34414e163722668e517a3",
-      "source": "Esquire",
-      "title": "The 25 Best Clint Eastwood Movies to Celebrate His Life and Career",
-      "url": "https://www.esquire.com/entertainment/movies/a74776398/best-clint-eastwood-movies-ranked/",
-      "published": "2026-12-23T02:50:48+00:00"
-    },
-    {
-      "id": "ea68153c50ce6ff644bfd88286ea7aff2ada4f505eaee311d11442ee09090f8f",
-      "source": "Esquire",
-      "title": "What I've Learned: Clint Eastwood",
-      "url": "https://www.esquire.com/entertainment/interviews/a5408/clint-eastwood-quotes-0109/",
-      "published": "2026-12-23T02:36:27+00:00"
-    },
-    {
-      "id": "a9e7537bd023a9b54dcd8167e7acc815e88b736bc9a1d10b7e6e9b5fbda6b507",
-      "source": "Dark Readings",
-      "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
-      "published": "2026-12-22T22:27:55+00:00"
-    },
-    {
       "id": "bf6ca89135d9d2a98148620f3b17e04998071085f652e367c8661dd5a6d74eaf",
       "source": "The Wild Hunt",
       "title": "The ‘Peaceful’ Themes of “Bibles, Babies, Borders and Bullets”: Hegseth Promotes His Christian Nationalist Vision for America",
@@ -192,46 +241,11 @@
       "published": "2026-12-22T22:23:22+00:00"
     },
     {
-      "id": "0ee75747b418fafbcd20e76a9a9a9ed0cbff42b49441ee608532745d915164fd",
-      "source": "Nautilus",
-      "title": "The Colorful Science Behind a Peacock’s Shimmer",
-      "url": "https://nautil.us/the-colorful-science-behind-a-peacocks-shimmer-1287829/",
-      "published": "2026-12-22T21:00:00+00:00"
-    },
-    {
-      "id": "3027e8fd193399eb03df54bfa71a73b192855e5665126b0e248fe10c54c0338b",
-      "source": "Atlas Obscura",
-      "title": "Uiam Rock (Rock of Righteousness) in Jinju-si, South Korea",
-      "url": "https://www.atlasobscura.com/places/uiam-rock-rock-of-righteousness",
-      "published": "2026-12-22T21:00:00+00:00"
-    },
-    {
       "id": "30af821d0afe1f23bf712fe6c97ed6871a7f918ad1453979613d9c582b07901e",
       "source": "Khan Academy",
       "title": "Innovating Without Cutting Corners: When New Kinds of Assessment Still Have to Meet the Standard",
       "url": "https://blog.khanacademy.org/innovating-without-cutting-corners-when-new-kinds-of-assessment-still-have-to-meet-the-standard/",
       "published": "2026-12-22T20:34:47+00:00"
-    },
-    {
-      "id": "320c4a6b64f254af3485e0a1a9321491c97738cf917ef40f218bb201ce8e5d2c",
-      "source": "Dark Readings",
-      "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
-      "url": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
-      "published": "2026-12-22T19:22:06+00:00"
-    },
-    {
-      "id": "71471291e77eb9c6c7539c8f8a69d05119b6dd4521bab735f8f63d114a22d062",
-      "source": "BigThink",
-      "title": "Does it matter if Jesus actually existed?",
-      "url": "https://bigthink.com/mini-philosophy/does-it-matter-if-jesus-actually-existed/",
-      "published": "2026-12-22T19:16:29+00:00"
-    },
-    {
-      "id": "22186fa472c42d96848a7c808393bae35566f57a9535253daaa9ca72998e01ed",
-      "source": "Atlas Obscura",
-      "title": "Enoura Observatory in Odawara, Japan",
-      "url": "https://www.atlasobscura.com/places/enoura-observatory",
-      "published": "2026-12-22T19:00:00+00:00"
     },
     {
       "id": "3674be107f788d151a66f24d73591a37444de0270657dedf16d5a0d8fb8f9bf7",
@@ -332,13 +346,6 @@
       "published": "2026-12-17T19:35:39+00:00"
     },
     {
-      "id": "72e3370b74ec8428051b8a300ff733f18d0d0194ee54b0f50449b4491fe27d2c",
-      "source": "Tiny Buddha",
-      "title": "How I Found a Beautiful Purpose by Giving Up the Search",
-      "url": "https://tinybuddha.com/blog/how-i-found-a-beautiful-purpose-by-giving-up-the-search/",
-      "published": "2026-12-17T15:00:31+00:00"
-    },
-    {
       "id": "de84524404c80e6c50a39c7b2b521cb78259e0f3d929c8b48918e5d4004a4162",
       "source": "V&A - Blog",
       "title": "V&A announce Early Career Research Fellowships in Cultural and Heritage Institutions",
@@ -372,13 +379,6 @@
       "title": "The Brigadier’s Lucubrations",
       "url": "https://hopeless-maine.co.uk/2026/12/15/the-brigadiers-lucubrations/",
       "published": "2026-12-15T09:00:00+00:00"
-    },
-    {
-      "id": "e96c8c9fd2b9b9b028a5340dfa4eb566014819b44efd25d41d2042eb4d937f0a",
-      "source": "The Digital Ambler",
-      "title": "Gathering on the Way: The Pursuit of Robustness, Come What May",
-      "url": "https://digitalambler.com/2026/12/14/gathering-on-the-way-the-pursuit-of-robustness-come-what-may/",
-      "published": "2026-12-14T16:36:45+00:00"
     },
     {
       "id": "48b83f5c83961bff913893e95e1df56076f95e2a8266cba6075f80babe6f43b2",
@@ -612,25 +612,11 @@
       "published": "2022-05-27T09:15:42+00:00"
     },
     {
-      "id": "5869ecd271c8883510de29c0e958958a35ede19b7cefc7343ae7e56fa8938f38",
-      "source": "Technoccult",
-      "title": "Review: Hurts So Good: The Science and Culture of Pain on Purpose, by Leigh Cowart",
-      "url": "https://www.technoccult.net/2021/11/13/review-hurts-so-good-leigh-cowart/",
-      "published": "2021-11-13T23:38:09+00:00"
-    },
-    {
       "id": "2c973977b6506b102b36eabb2b649692f68f649b67814924719929e2045b78e0",
       "source": "The Old Weird Albion",
       "title": "News & Events",
       "url": "https://oldweirdalbion.wordpress.com/2021/05/20/news-events/",
       "published": "2021-05-20T09:32:16+00:00"
-    },
-    {
-      "id": "1f024d0ed1b17eb81d067ef650db96696ebd710b6299f580afa7b6800fa2334a",
-      "source": "Technoccult",
-      "title": "Affect and Artificial Intelligence and The Fetish Revisited",
-      "url": "https://www.technoccult.net/2020/03/31/affect-and-artificial-intelligence-and-the-fetish-revisited/",
-      "published": "2020-03-31T14:42:22+00:00"
     }
   ]
 }

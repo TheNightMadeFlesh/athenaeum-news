@@ -1,34 +1,97 @@
 {
-  "updated": "2026-12-22T23:53:13.509089+00:00",
-  "count": 88,
+  "updated": "2026-12-23T05:56:54.610977+00:00",
+  "count": 90,
   "articles": [
     {
       "id": "f47712807e66e58b152fbc3283b2b80ed8e02f767f2b1bb7733eeaafdea09f5f",
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-22T23:53:09.091688+00:00"
+      "published": "2026-12-23T05:56:50.232710+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-22T23:53:09.091684+00:00"
+      "published": "2026-12-23T05:56:50.232706+00:00"
     },
     {
-      "id": "18b09a03e620990909351e7a92124942a0ffde72cc0c487b309a9515ab7b40dd",
-      "source": "BBC News",
-      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
-      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T23:41:27+00:00"
+      "id": "d280746208917156387e6059830399b054a0082ae1268573b250bc1a1ae90582",
+      "source": "The Guardian",
+      "title": "Country diary: Solstice eve is a magical night – even with cloudy skies | Amy-Jane Beer",
+      "url": "https://www.theguardian.com/environment/2026/dec/23/country-diary-solstice-eve-is-a-magical-night-even-with-cloudy-skies",
+      "published": "2026-12-23T05:30:23+00:00"
     },
     {
-      "id": "7cc90ea7a0d81ce48c84c623a5aa969a53d9bb8d7e3f8af712e56cf07dfd366c",
+      "id": "a0235a9a959a483118da3d1aefb557e9ee47f89a6952ded114cdceb10acd575f",
+      "source": "Deadline",
+      "title": "Clint Eastwood Appreciation: Why His Final Film Was One Of His Best",
+      "url": "https://deadline.com/2026/12/clint-eastwood-appreciation-his-final-film-one-of-his-best-1237257133/",
+      "published": "2026-12-23T05:19:43+00:00"
+    },
+    {
+      "id": "283682ccc5f6d6390e6de6bb854f68e8af5d29642177e63b3c58ef4caa512312",
+      "source": "The Guardian",
+      "title": "North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup",
+      "url": "https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy",
+      "published": "2026-12-23T05:12:59+00:00"
+    },
+    {
+      "id": "ba70e9acecaacf85a004baa4d146c04bdeca22e5b35a8fd5599d3ac6cc3a24ef",
+      "source": "Deadline",
+      "title": "‘Avengers: Doomsday’ $355M+ Promo Campaign Sets Record, Surpassing ‘Spider-Man: Brand New Day’",
+      "url": "https://deadline.com/2026/12/avengers-doomsday-marketing-campaign-record-1237255848/",
+      "published": "2026-12-23T05:02:17+00:00"
+    },
+    {
+      "id": "cf0c95b50ee39154d602fb52d80542692d0c66ea4a27ae3b40a246dca9718289",
       "source": "BBC News",
-      "title": "Inside Trump's $25m deal to buy American Red Cross building",
-      "url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T23:17:10+00:00"
+      "title": "'He was Hollywood': Showbiz mourns Clint Eastwood after his death at 96",
+      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23T04:51:32+00:00"
+    },
+    {
+      "id": "eac344d97d6eea5981c19a64e1bdceb295f8eb26bf6a0314b286198ad7584f3f",
+      "source": "BBC News",
+      "title": "Coffee, cake and 'terrified' cats: Former Kitty Cafe staff speak out",
+      "url": "https://www.bbc.co.uk/news/articles/c935ry5zke5o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23T04:11:17+00:00"
+    },
+    {
+      "id": "93d7865738c8c82472d3bf92107cc1749af1208fcea34414e163722668e517a3",
+      "source": "Esquire",
+      "title": "The 25 Best Clint Eastwood Movies to Celebrate His Life and Career",
+      "url": "https://www.esquire.com/entertainment/movies/a74776398/best-clint-eastwood-movies-ranked/",
+      "published": "2026-12-23T02:50:48+00:00"
+    },
+    {
+      "id": "ea68153c50ce6ff644bfd88286ea7aff2ada4f505eaee311d11442ee09090f8f",
+      "source": "Esquire",
+      "title": "What I've Learned: Clint Eastwood",
+      "url": "https://www.esquire.com/entertainment/interviews/a5408/clint-eastwood-quotes-0109/",
+      "published": "2026-12-23T02:36:27+00:00"
+    },
+    {
+      "id": "a95fa9e6cf4c27c0e97e47b28b68c02daccc8d26921b55fc49f5541a0a8a5d29",
+      "source": "Bon Appetit",
+      "title": "Fresh Meal Plan Review: How Does the Prepared Meal Delivery Service Taste? (2026)",
+      "url": "https://www.bonappetit.com/story/fresh-meal-plan-review",
+      "published": "2026-12-23T01:18:48+00:00"
+    },
+    {
+      "id": "63d7387801a4560f4bb54dd777b9697ec128967f8ea5779085aee72443ecd4c8",
+      "source": "New Scientist",
+      "title": "The inside of the human womb may be as bright as moonlight",
+      "url": "https://www.newscientist.com/article/2605827-the-inside-of-the-human-womb-may-be-as-bright-as-moonlight/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
+      "published": "2026-12-23T00:01:00+00:00"
+    },
+    {
+      "id": "bdd5d59ed025f1b69558bad8617affbf4fbd0e822b2f12ba5a030bac13aaecb7",
+      "source": "New Scientist",
+      "title": "How koalas are forcing us to rethink why some animals have cat-like pupils",
+      "url": "https://www.newscientist.com/article/2605923-vertical-pupils-arent-a-special-adaptation-for-predators-after-all/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
+      "published": "2026-12-23T00:01:00+00:00"
     },
     {
       "id": "ddbbdc7122db77e09dcb506db963eaf0b3eaeb6794669b9f5aa8cfd95c09b986",
@@ -38,32 +101,11 @@
       "published": "2026-12-22T23:14:44+00:00"
     },
     {
-      "id": "224c9f3889ab1ea086c7d24c8356e288ffb634f6f427f82e01284cbee09fd7af",
-      "source": "The Guardian",
-      "title": "Flying Scotsman Gary Anderson steamrolls Michael Smith in battle of former champions",
-      "url": "https://www.theguardian.com/sport/2026/dec/22/darts-pdc-world-championship-round-two-gary-anderson-beats-michael-smith",
-      "published": "2026-12-22T23:09:42+00:00"
-    },
-    {
-      "id": "3d4eed9d2daa4e99568e02a9f2b885c7e3e089eda0e26f0e192754112dc07524",
-      "source": "Deadline",
-      "title": "Everything We Know About ‘The Pitt’ Season 3 So Far",
-      "url": "https://deadline.com/feature/the-pitt-season-3-news-updates-everything-we-know-1236928731/",
-      "published": "2026-12-22T22:55:37+00:00"
-    },
-    {
       "id": "05a46d3cc6d17faca51acbcf5c759827bfdf2c2274a6258134d16a2cf97e6b71",
       "source": "Bon Appetit",
       "title": "43 Best Soup Recipes for Every Season",
       "url": "https://www.bonappetit.com/gallery/soup-recipes-ideas",
       "published": "2026-12-22T22:51:28+00:00"
-    },
-    {
-      "id": "1a646cb9250b1739a4f973545dc43b897beb59ee57cd4b3eb8816ddde831ec42",
-      "source": "The Guardian",
-      "title": "Met hunts murderer after boy, 17, found with fatal stab wounds after car crash",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/22/boy-stabbing-greenwich-london-met-murder-inquiry",
-      "published": "2026-12-22T22:32:56+00:00"
     },
     {
       "id": "aac9ac2416e8adc2832ff32413dd0a614035461240a7986bfa2fac23323a69f5",
@@ -85,20 +127,6 @@
       "title": "The ‘Peaceful’ Themes of “Bibles, Babies, Borders and Bullets”: Hegseth Promotes His Christian Nationalist Vision for America",
       "url": "https://wildhunt.org/2026/12/the-peaceful-themes-of-bibles-babies-borders-and-bullets-hegseth-promotes-his-christian-nationalist-vision-for-america.html?utm_source=rss&utm_medium=rss&utm_campaign=the-peaceful-themes-of-bibles-babies-borders-and-bullets-hegseth-promotes-his-christian-nationalist-vision-for-america",
       "published": "2026-12-22T22:23:22+00:00"
-    },
-    {
-      "id": "5cdbbc4cca38e6e878dee8b87079dfb12ec9ba8db2a5e40c8bf377f7d254c603",
-      "source": "Deadline",
-      "title": "‘Ray Gunn’: Read The Screenplay For Brad Bird’s Long-In-The-Works Take On Detective Noir And The Future",
-      "url": "https://deadline.com/2026/12/ray-gunn-read-the-screenplay-for-brad-birds-long-in-the-works-take-on-detective-noir-and-the-future-1237255934/",
-      "published": "2026-12-22T21:45:00+00:00"
-    },
-    {
-      "id": "7b99646efc99ab1ba81587da052fb3d1fe8743cc27170671cfbf060de80005cc",
-      "source": "New Scientist",
-      "title": "AI claims another Millennium Prize Problem – the third this year",
-      "url": "https://www.newscientist.com/article/2606029-ai-claims-another-millennium-prize-problem-the-third-this-year/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
-      "published": "2026-12-22T21:40:31+00:00"
     },
     {
       "id": "0ee75747b418fafbcd20e76a9a9a9ed0cbff42b49441ee608532745d915164fd",
@@ -157,13 +185,6 @@
       "published": "2026-12-22T19:00:00+00:00"
     },
     {
-      "id": "59a64d88f79650fb5a551bc07c1fc2d781f2acaa0d5953bff66e13144d9aa638",
-      "source": "Esquire",
-      "title": "<i><em>Avengers: Doomsday</em></i> Creates a Disturbance in the Chrisiverse",
-      "url": "https://www.esquire.com/entertainment/movies/a74771127/four-movie-star-chrises-ranking-doomsday/",
-      "published": "2026-12-22T18:41:54+00:00"
-    },
-    {
       "id": "1ee807b389e375b76cf24f5ab893567821e9bffb9eae7eeb4da77202fb0e31e1",
       "source": "Hacker Noon",
       "title": "VPERP Raises $15M and Launches Public Testnet for Native Post-Quantum L1 Perpetuals Trading",
@@ -176,20 +197,6 @@
       "title": "Remembering Lance Henriksen",
       "url": "https://seashepherd.org/2026/12/22/remembering-lance-henriksen/",
       "published": "2026-12-22T17:07:57+00:00"
-    },
-    {
-      "id": "f89b01c18dae37075ec933d3a380ad97eb7830ce184f9e9c975aecd9247e4f80",
-      "source": "New Scientist",
-      "title": "Biological clocks can give very different results at different times of the day",
-      "url": "https://www.newscientist.com/article/2605960-biological-clocks-can-give-very-different-reults-at-different-times-of-the-day/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
-      "published": "2026-12-22T17:00:00+00:00"
-    },
-    {
-      "id": "38a998e152c14727b7a06911d2177c673bad26969c1f63a3186ddb006ace58f1",
-      "source": "Esquire",
-      "title": "The 50 Best Christmas Songs of All Time",
-      "url": "https://www.esquire.com/entertainment/music/a74759443/best-christmas-songs-all-time/",
-      "published": "2026-12-22T16:45:47+00:00"
     },
     {
       "id": "6006d25f9d06e7ac1986b2ef6e88f039e74ae4b69c1e1ad1a2515b6c074a0c9e",
@@ -211,13 +218,6 @@
       "title": "An Alice in Wonderland immersive show may be a Christmas treat, but reading the book is the original immersive experience",
       "url": "https://theconversation.com/an-alice-in-wonderland-immersive-show-may-be-a-christmas-treat-but-reading-the-book-is-the-original-immersive-experience-296372",
       "published": "2026-12-22T14:15:03+00:00"
-    },
-    {
-      "id": "b8686b0a02800096c0c37c14faf3881943ffc5a0d30bec063c60854f4f214171",
-      "source": "Bon Appetit",
-      "title": "My Go-To Instant Meals From H Mart",
-      "url": "https://www.bonappetit.com/story/best-instant-meals-h-mart",
-      "published": "2026-12-22T13:00:00+00:00"
     },
     {
       "id": "40c573aa20c5045672775da57809df0f1273e9753053f0a599d4244cb0642492",
@@ -612,11 +612,25 @@
       "published": "2022-05-27T09:15:42+00:00"
     },
     {
+      "id": "5869ecd271c8883510de29c0e958958a35ede19b7cefc7343ae7e56fa8938f38",
+      "source": "Technoccult",
+      "title": "Review: Hurts So Good: The Science and Culture of Pain on Purpose, by Leigh Cowart",
+      "url": "https://www.technoccult.net/2021/11/13/review-hurts-so-good-leigh-cowart/",
+      "published": "2021-11-13T23:38:09+00:00"
+    },
+    {
       "id": "2c973977b6506b102b36eabb2b649692f68f649b67814924719929e2045b78e0",
       "source": "The Old Weird Albion",
       "title": "News & Events",
       "url": "https://oldweirdalbion.wordpress.com/2021/05/20/news-events/",
       "published": "2021-05-20T09:32:16+00:00"
+    },
+    {
+      "id": "1f024d0ed1b17eb81d067ef650db96696ebd710b6299f580afa7b6800fa2334a",
+      "source": "Technoccult",
+      "title": "Affect and Artificial Intelligence and The Fetish Revisited",
+      "url": "https://www.technoccult.net/2020/03/31/affect-and-artificial-intelligence-and-the-fetish-revisited/",
+      "published": "2020-03-31T14:42:22+00:00"
     }
   ]
 }

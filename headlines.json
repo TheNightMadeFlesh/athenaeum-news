@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T05:56:54.610977+00:00",
+  "updated": "2026-12-23T13:43:15.590581+00:00",
   "count": 90,
   "articles": [
     {
@@ -7,56 +7,161 @@
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-23T05:56:50.232710+00:00"
+      "published": "2026-12-23T13:43:11.121729+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-23T05:56:50.232706+00:00"
+      "published": "2026-12-23T13:43:11.121723+00:00"
     },
     {
-      "id": "d280746208917156387e6059830399b054a0082ae1268573b250bc1a1ae90582",
-      "source": "The Guardian",
-      "title": "Country diary: Solstice eve is a magical night – even with cloudy skies | Amy-Jane Beer",
-      "url": "https://www.theguardian.com/environment/2026/dec/23/country-diary-solstice-eve-is-a-magical-night-even-with-cloudy-skies",
-      "published": "2026-12-23T05:30:23+00:00"
-    },
-    {
-      "id": "a0235a9a959a483118da3d1aefb557e9ee47f89a6952ded114cdceb10acd575f",
-      "source": "Deadline",
-      "title": "Clint Eastwood Appreciation: Why His Final Film Was One Of His Best",
-      "url": "https://deadline.com/2026/12/clint-eastwood-appreciation-his-final-film-one-of-his-best-1237257133/",
-      "published": "2026-12-23T05:19:43+00:00"
-    },
-    {
-      "id": "283682ccc5f6d6390e6de6bb854f68e8af5d29642177e63b3c58ef4caa512312",
-      "source": "The Guardian",
-      "title": "North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup",
-      "url": "https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy",
-      "published": "2026-12-23T05:12:59+00:00"
-    },
-    {
-      "id": "ba70e9acecaacf85a004baa4d146c04bdeca22e5b35a8fd5599d3ac6cc3a24ef",
-      "source": "Deadline",
-      "title": "‘Avengers: Doomsday’ $355M+ Promo Campaign Sets Record, Surpassing ‘Spider-Man: Brand New Day’",
-      "url": "https://deadline.com/2026/12/avengers-doomsday-marketing-campaign-record-1237255848/",
-      "published": "2026-12-23T05:02:17+00:00"
-    },
-    {
-      "id": "cf0c95b50ee39154d602fb52d80542692d0c66ea4a27ae3b40a246dca9718289",
+      "id": "8c16b793534c1b94c2cf22691e7dc21e173c0ed729e3f72bbcd30be81cc5f0be",
       "source": "BBC News",
-      "title": "'He was Hollywood': Showbiz mourns Clint Eastwood after his death at 96",
-      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-23T04:51:32+00:00"
+      "title": "Mother of Henry Nowak's killer refused major deportation appeal",
+      "url": "https://www.bbc.co.uk/news/articles/crd66qdx25e7o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23T13:38:37+00:00"
     },
     {
-      "id": "eac344d97d6eea5981c19a64e1bdceb295f8eb26bf6a0314b286198ad7584f3f",
+      "id": "5600293d04d4c9aae15153d8ce35befbe2fe603601091f9843bd751b06a7a25c",
       "source": "BBC News",
-      "title": "Coffee, cake and 'terrified' cats: Former Kitty Cafe staff speak out",
-      "url": "https://www.bbc.co.uk/news/articles/c935ry5zke5o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-23T04:11:17+00:00"
+      "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23T13:37:26+00:00"
+    },
+    {
+      "id": "6701506f50de890bbe96c17b025d84e3c8d444db8d7b829f1e4a8d8d5ac01bd8",
+      "source": "Bon Appetit",
+      "title": "The Little Swedish Candy I Can’t Stop Keeping Around",
+      "url": "https://www.bonappetit.com/story/bonbon-swedish-candy-highly-recommend",
+      "published": "2026-12-23T13:30:00+00:00"
+    },
+    {
+      "id": "c19910914306447f30c995cb28fac312a158b9fea6cdd2c7c46f4c12356dbd8a",
+      "source": "The Guardian",
+      "title": "Home Bargains pays out nearly £60m to one of wealthiest families in Britain",
+      "url": "https://www.theguardian.com/business/2026/dec/23/home-bargains-morris-divdend-payout-retail",
+      "published": "2026-12-23T13:28:20+00:00"
+    },
+    {
+      "id": "811334d607ca11573b595b5ca623788f55989c47e97f78c69e51ae8c0abac93d",
+      "source": "The Guardian",
+      "title": "Mistletoe claims world record for largest genome ever assembled",
+      "url": "https://www.theguardian.com/science/2026/dec/23/mistletoe-claims-the-world-record-for-largest-genome-ever-assembled",
+      "published": "2026-12-23T13:20:10+00:00"
+    },
+    {
+      "id": "aa7323f052ceb16aa890e91db5d993a6561311befc71e72875bdc12360e0a387",
+      "source": "The Conversation",
+      "title": "Leadership changes, defections, sleaze and big proposals: 2026 in politics",
+      "url": "https://theconversation.com/leadership-changes-defections-sleaze-and-big-proposals-2026-in-politics-299468",
+      "published": "2026-12-23T13:06:41+00:00"
+    },
+    {
+      "id": "05e455c5eea9db867060ea80cb3473e2f6398ce2afcd0398a78a213c0d070922",
+      "source": "Nautilus",
+      "title": "The Best Images from the James Webb Space Telescope",
+      "url": "https://nautil.us/the-best-images-from-the-james-webb-space-telescope-1287840/",
+      "published": "2026-12-23T13:00:00+00:00"
+    },
+    {
+      "id": "f55640c9666d2b07e196346500f049d00866369c0bceef06e9e4681cf1bb4099",
+      "source": "Deadline",
+      "title": "BBC Appeals To UN Over “Military Target” Label From Iran",
+      "url": "https://deadline.com/2026/12/bbc-appeals-un-iran-military-target-label-harassment-1237257256/",
+      "published": "2026-12-23T12:57:53+00:00"
+    },
+    {
+      "id": "afade0c4b8b9e45189a430e84285e32dbc52710cfe2f3620aafa7b2cc8b4c474",
+      "source": "The Conversation",
+      "title": "Five ways climate change could affect your teeth and gums",
+      "url": "https://theconversation.com/five-ways-climate-change-could-affect-your-teeth-and-gums-297802",
+      "published": "2026-12-23T12:31:25+00:00"
+    },
+    {
+      "id": "ad118dc142fcbe4d253e232bdd8909de53f9c81f1c644046be021cd9ded88462",
+      "source": "Ars Technica",
+      "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
+      "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
+      "published": "2026-12-23T12:00:55+00:00"
+    },
+    {
+      "id": "a08bb94bc525a0a4effa0811fa5a8f062bb499e14794759d3f44119b7dc4422d",
+      "source": "Ars Technica",
+      "title": "Ars Technica's top video games of 2026",
+      "url": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
+      "published": "2026-12-23T12:00:48+00:00"
+    },
+    {
+      "id": "8cf7da958ed724a2d2ac9c77c71d5aecf3aa48802fb6ff5aff49bb9b20b720f0",
+      "source": "Bon Appetit",
+      "title": "Seattle Restaurants Think Big by Going Small",
+      "url": "https://www.bonappetit.com/story/small-seattle-restaurants-alley-bars",
+      "published": "2026-12-23T12:00:00+00:00"
+    },
+    {
+      "id": "0f53ba6999bc6ee1e7a19ae05ba45ecadc4719a8595b00ca42ea28eb3d06d6c0",
+      "source": "New Scientist",
+      "title": "A long-standing myth about giant planets may finally be proved wrong",
+      "url": "https://www.newscientist.com/article/2605657-a-long-standing-myth-about-giant-planets-may-finally-be-proved-wrong/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
+      "published": "2026-12-23T12:00:00+00:00"
+    },
+    {
+      "id": "961cb58fe02a6ea3875438ecd1fcd9b970c91fe71e8c3c9949b804fee1e7e256",
+      "source": "Deadline",
+      "title": "Swedish Filmmaker Alex Schulman, Whose ‘Adult Supervision’ Was Recently Oscar-Longlisted, Lines Up Family Drama Next",
+      "url": "https://deadline.com/2026/12/alex-schulman-adult-supervision-director-writes-family-drama-1237257248/",
+      "published": "2026-12-23T11:57:41+00:00"
+    },
+    {
+      "id": "7e4c5cc096967107a5eb631a9de1db88981dec08170542505ba400102e4f6fd2",
+      "source": "Open Culture",
+      "title": "The Ancient School Where Aristotle Taught Alexander the Great Has Been Unearthed in Greece",
+      "url": "https://www.openculture.com/2026/12/the-ancient-school-where-aristotle-taught-alexander-the-great-has-been-unearthed-in-greece.html",
+      "published": "2026-12-23T09:00:52+00:00"
+    },
+    {
+      "id": "15f3252e1297236ad0415cfdae2883948d4ccdeb0761865e9067d4736415961e",
+      "source": "Hacker Noon",
+      "title": "SerpApi vs. DataForSEO vs. Oxylabs vs. Bright Data",
+      "url": "https://hackernoon.com/serpapi-vs-dataforseo-vs-oxylabs-vs-bright-data?source=rss",
+      "published": "2026-12-23T08:20:58+00:00"
+    },
+    {
+      "id": "18d66a5b71c553f3f5043876d06caaefeb1002dbdc5ad3c342abaa174f57c3e2",
+      "source": "Hacker Noon",
+      "title": "A Cheaper Search API Isn't Always a Cheaper Migration",
+      "url": "https://hackernoon.com/a-cheaper-search-api-isnt-always-a-cheaper-migration?source=rss",
+      "published": "2026-12-23T08:19:56+00:00"
+    },
+    {
+      "id": "6c18c2b7fa59b56124f4a0b8c0b75883d6985025ec4eb0af7e1f1e91171ac33c",
+      "source": "Psychogeographic Review",
+      "title": "LUCIFERNUM – A Film by Rubèn Cottenjé de Dauphin",
+      "url": "https://psychogeographicreview.com/lucifernum-a-film-by-ruben-cottenje-de-dauphin/",
+      "published": "2026-12-23T08:14:46+00:00"
+    },
+    {
+      "id": "6f68a5de5e00daf6f378f20858d0c911ef38149cd8a13f5312e0c5a8460b0fb1",
+      "source": "New Scientist",
+      "title": "Batteries will soon be providing much of the power you use at home",
+      "url": "https://www.newscientist.com/article/2601148-2027-will-be-the-year-batteries-start-providing-much-of-your-power/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
+      "published": "2026-12-23T08:00:00+00:00"
+    },
+    {
+      "id": "84d1d9bf826a6c3b01b35e7654c68c792dc7948cd35fd33d1876616934e9ef07",
+      "source": "BigThink",
+      "title": "The strongest evidence against dark matter just evaporated",
+      "url": "https://bigthink.com/starts-with-a-bang/evidence-against-dark-matter-evaporated/",
+      "published": "2026-12-23T07:00:00+00:00"
+    },
+    {
+      "id": "9299ee48a9d708b87b44769312882468ab2d359b6090e4ff297b6e305711daec",
+      "source": "The Daily Grail",
+      "title": "News Briefs 23-12-2026",
+      "url": "https://www.dailygrail.com/2026/12/news-briefs-23-12-2026/",
+      "published": "2026-12-23T06:35:57+00:00"
     },
     {
       "id": "93d7865738c8c82472d3bf92107cc1749af1208fcea34414e163722668e517a3",
@@ -71,48 +176,6 @@
       "title": "What I've Learned: Clint Eastwood",
       "url": "https://www.esquire.com/entertainment/interviews/a5408/clint-eastwood-quotes-0109/",
       "published": "2026-12-23T02:36:27+00:00"
-    },
-    {
-      "id": "a95fa9e6cf4c27c0e97e47b28b68c02daccc8d26921b55fc49f5541a0a8a5d29",
-      "source": "Bon Appetit",
-      "title": "Fresh Meal Plan Review: How Does the Prepared Meal Delivery Service Taste? (2026)",
-      "url": "https://www.bonappetit.com/story/fresh-meal-plan-review",
-      "published": "2026-12-23T01:18:48+00:00"
-    },
-    {
-      "id": "63d7387801a4560f4bb54dd777b9697ec128967f8ea5779085aee72443ecd4c8",
-      "source": "New Scientist",
-      "title": "The inside of the human womb may be as bright as moonlight",
-      "url": "https://www.newscientist.com/article/2605827-the-inside-of-the-human-womb-may-be-as-bright-as-moonlight/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
-      "published": "2026-12-23T00:01:00+00:00"
-    },
-    {
-      "id": "bdd5d59ed025f1b69558bad8617affbf4fbd0e822b2f12ba5a030bac13aaecb7",
-      "source": "New Scientist",
-      "title": "How koalas are forcing us to rethink why some animals have cat-like pupils",
-      "url": "https://www.newscientist.com/article/2605923-vertical-pupils-arent-a-special-adaptation-for-predators-after-all/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
-      "published": "2026-12-23T00:01:00+00:00"
-    },
-    {
-      "id": "ddbbdc7122db77e09dcb506db963eaf0b3eaeb6794669b9f5aa8cfd95c09b986",
-      "source": "Ars Technica",
-      "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
-      "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
-      "published": "2026-12-22T23:14:44+00:00"
-    },
-    {
-      "id": "05a46d3cc6d17faca51acbcf5c759827bfdf2c2274a6258134d16a2cf97e6b71",
-      "source": "Bon Appetit",
-      "title": "43 Best Soup Recipes for Every Season",
-      "url": "https://www.bonappetit.com/gallery/soup-recipes-ideas",
-      "published": "2026-12-22T22:51:28+00:00"
-    },
-    {
-      "id": "aac9ac2416e8adc2832ff32413dd0a614035461240a7986bfa2fac23323a69f5",
-      "source": "Ars Technica",
-      "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
-      "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
-      "published": "2026-12-22T22:30:19+00:00"
     },
     {
       "id": "a9e7537bd023a9b54dcd8167e7acc815e88b736bc9a1d10b7e6e9b5fbda6b507",
@@ -164,32 +227,11 @@
       "published": "2026-12-22T19:16:29+00:00"
     },
     {
-      "id": "720163f4440085d97426907c10c96edd25d0989a0755bf2ce10ae01c5d9e539f",
-      "source": "Hacker Noon",
-      "title": "Why Your JavaScript Loading Indicator Never Appears",
-      "url": "https://hackernoon.com/why-your-javascript-loading-indicator-never-appears?source=rss",
-      "published": "2026-12-22T19:00:02+00:00"
-    },
-    {
-      "id": "0130066fe4f74754b99dfc0bd6a35b1845eb3190acc31317f210468e146a2e78",
-      "source": "Nautilus",
-      "title": "The Milky Way’s Last Galactic Collision Let Loose a Stellar Firework",
-      "url": "https://nautil.us/the-milky-ways-last-galactic-collision-let-loose-a-stellar-firework-1287833/",
-      "published": "2026-12-22T19:00:00+00:00"
-    },
-    {
       "id": "22186fa472c42d96848a7c808393bae35566f57a9535253daaa9ca72998e01ed",
       "source": "Atlas Obscura",
       "title": "Enoura Observatory in Odawara, Japan",
       "url": "https://www.atlasobscura.com/places/enoura-observatory",
       "published": "2026-12-22T19:00:00+00:00"
-    },
-    {
-      "id": "1ee807b389e375b76cf24f5ab893567821e9bffb9eae7eeb4da77202fb0e31e1",
-      "source": "Hacker Noon",
-      "title": "VPERP Raises $15M and Launches Public Testnet for Native Post-Quantum L1 Perpetuals Trading",
-      "url": "https://hackernoon.com/vperp-raises-$15m-and-launches-public-testnet-for-native-post-quantum-l1-perpetuals-trading?source=rss",
-      "published": "2026-12-22T18:32:49+00:00"
     },
     {
       "id": "3674be107f788d151a66f24d73591a37444de0270657dedf16d5a0d8fb8f9bf7",
@@ -206,20 +248,6 @@
       "published": "2026-12-22T16:37:33+00:00"
     },
     {
-      "id": "54f90bdaa1d2ae53006ae699160d48579ece2945a0656aa77d7c0b20d93e0c00",
-      "source": "The Conversation",
-      "title": "Avengers: Doomsday makes huge changes to Doctor Doom –  expert explains what they mean",
-      "url": "https://theconversation.com/avengers-doomsday-makes-huge-changes-to-doctor-doom-expert-explains-what-they-mean-299560",
-      "published": "2026-12-22T14:44:42+00:00"
-    },
-    {
-      "id": "be278980fcd457154a7d1f3f1f4da447a263b827231dbf0bd16105114abd44da",
-      "source": "The Conversation",
-      "title": "An Alice in Wonderland immersive show may be a Christmas treat, but reading the book is the original immersive experience",
-      "url": "https://theconversation.com/an-alice-in-wonderland-immersive-show-may-be-a-christmas-treat-but-reading-the-book-is-the-original-immersive-experience-296372",
-      "published": "2026-12-22T14:15:03+00:00"
-    },
-    {
       "id": "40c573aa20c5045672775da57809df0f1273e9753053f0a599d4244cb0642492",
       "source": "Open Culture",
       "title": "The Brooklyn Bridge Should Have Been Impossible in 1870: The Extraordinary Engineering Feat That Changed New York",
@@ -234,25 +262,11 @@
       "published": "2026-12-22T07:26:32+00:00"
     },
     {
-      "id": "2695593be3c6cfd36865812a4779d3ff8ddbb47a64b35530d168281671f6a27c",
-      "source": "BigThink",
-      "title": "Will the most pristine galaxy finally lead us to the first stars?",
-      "url": "https://bigthink.com/starts-with-a-bang/most-pristine-galaxy-first-stars/",
-      "published": "2026-12-22T07:00:00+00:00"
-    },
-    {
       "id": "4e6d8d8bb83752395a205139aec8dc7ee0aed56b7623cc0658c1e47c0b059ffd",
       "source": "Folk Horror Revival",
       "title": "☀️❄️Fireside Folklore❄️☀️Solstice Charity Donation 2026",
       "url": "https://folkhorrorrevival.com/2026/12/21/%e2%98%80%ef%b8%8f%e2%9d%84%ef%b8%8ffireside-folklore%e2%9d%84%ef%b8%8f%e2%98%80%ef%b8%8fsolstice-charity-donation-2026/",
       "published": "2026-12-21T16:02:18+00:00"
-    },
-    {
-      "id": "a3c53e7e3168c60f6c8226db3ee016511c3e4edbdbd6e0fa503bf041385fbd7e",
-      "source": "Open Culture",
-      "title": "Vince Guaraldi’s A Charlie Brown Christmas Has Become the Best-Selling Jazz Album of All Time",
-      "url": "https://www.openculture.com/2026/12/vince-guaraldis-a-charlie-brown-christmas-has-become-the-best-selling-jazz-album-of-all-time.html",
-      "published": "2026-12-21T10:00:03+00:00"
     },
     {
       "id": "d443bf75be54928fd8ec46a01a0dd7c514785d80d8d696f4a29333ab50fa5e1e",
@@ -267,13 +281,6 @@
       "title": "Ruinous and Radiant Metamorphoses",
       "url": "https://strangehorizons.com/wordpress/fiction/ruinous-and-radiant-metamorphoses/",
       "published": "2026-12-21T06:30:00+00:00"
-    },
-    {
-      "id": "c1c3f7d0596f455942e6a0623a51f79d7776aced6c5fcc9711eb9086560ef2f9",
-      "source": "The Daily Grail",
-      "title": "News Briefs 21-12-2026",
-      "url": "https://www.dailygrail.com/2026/12/news-briefs-21-12-2026/",
-      "published": "2026-12-21T05:50:17+00:00"
     },
     {
       "id": "8816fd910cd58bc5dc27812aab3cf8bd44ece8243fdb72384afca2ed5ff64adb",
@@ -568,13 +575,6 @@
       "title": "Octopus Anatomy: External and Internal Body Parts of the Octopus",
       "url": "https://octonation.com/octopus-anatomy/",
       "published": "2026-05-01T20:57:14+00:00"
-    },
-    {
-      "id": "6305cabc97b3177e5da3f061f49f7919921e7048a85d0d2432bef37a0bb1ea8e",
-      "source": "Psychogeographic Review",
-      "title": "The Cracker Factory by Joyce Rebeta-Burditt",
-      "url": "https://psychogeographicreview.com/the-cracker-factory-by-joyce-rebeta-burditt/",
-      "published": "2026-03-17T13:50:01+00:00"
     },
     {
       "id": "361e1129b4aeee8d38cfbbd519b6cbf022aa95b0f9fb4017d4a6bf2ecaec768d",

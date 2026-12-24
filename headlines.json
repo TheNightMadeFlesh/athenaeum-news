@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T19:57:50.502559+00:00",
-  "count": 88,
+  "updated": "2026-12-24T00:19:43.186790+00:00",
+  "count": 78,
   "articles": [
     {
       "id": "e5e24ae72722b0438dcdf8c712c4a6634f26c3288f5117cdf839dac6e4efbb64",
@@ -10,53 +10,109 @@
       "published": "2027-02-09T16:00:00+00:00"
     },
     {
-      "id": "f47712807e66e58b152fbc3283b2b80ed8e02f767f2b1bb7733eeaafdea09f5f",
-      "source": "MarLIN News",
-      "title": "Welcome to the new website",
-      "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-23T19:57:47.015792+00:00"
-    },
-    {
-      "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
-      "source": "MarLIN News",
-      "title": "Updates January 2016",
-      "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-23T19:57:47.015787+00:00"
-    },
-    {
-      "id": "95543b89df33cd12d2708fcfc10d6e3a3b25c286135d448ca97ca4b009dd715c",
-      "source": "The Guardian",
-      "title": "Federal judge temporarily blocks Trump administration’s effort to deport Somali refugees – live",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest",
-      "published": "2026-12-23T19:40:40+00:00"
-    },
-    {
-      "id": "fb280501ed7f32eced0787520819e54acc73f096073b5c6c4b2fc0ea89886797",
+      "id": "bbb0f8247825833f5951ab5e739c4daeab5b42a68edae5abde7a3d05eb9a9863",
       "source": "Deadline",
-      "title": "Skydance CEOs Say “More Change Ahead” At Company, Thank Staffers In Year-End Letter",
-      "url": "https://deadline.com/2026/12/skydance-ceos-say-more-change-ahead-at-company-thank-staffers-in-year-end-letter-1237257534/",
-      "published": "2026-12-23T19:40:00+00:00"
+      "title": "‘Frisco King’ Launches As Best Paramount+ Original Since ‘Dutton Ranch’",
+      "url": "https://deadline.com/2026/12/frisco-king-premiere-viewership-paramount-record-1237257735/",
+      "published": "2026-12-24T00:14:17+00:00"
     },
     {
-      "id": "5adb2f1012046ad75d5e2291151cb031960e00558b58afd40509b7b5084f38cf",
+      "id": "b2bb0aa6c959ab0b56d7dbd1e4948704343d1f9ff75d380fb6f9e06aa53c98ea",
       "source": "BBC News",
-      "title": "BBC appeals to UN against Iran after being called 'military target'",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yy3yleev6o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-23T19:38:54+00:00"
+      "title": "Notable deaths 2026",
+      "url": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T00:09:06+00:00"
     },
     {
-      "id": "3bbccb90d12761bc87cf7ea02326f9bca9d2b4eab31208b41e8191d1d6327e95",
+      "id": "3a0d10212f0535377f8d5244be0fca091c74544495324e25a4df82348bc14cc7",
       "source": "The Guardian",
-      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
-      "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
-      "published": "2026-12-23T19:28:27+00:00"
+      "title": "Burnham puts homelessness pledge at heart of first Christmas message",
+      "url": "https://www.theguardian.com/society/2026/dec/24/burnham-homelessness-pledge-first-christmas-message",
+      "published": "2026-12-24T00:01:46+00:00"
     },
     {
-      "id": "00c25e07155cb8e23e8d601ae758ec1bc1c3f459b04f13607f4adca79837e639",
+      "id": "e445ad7a3d812f6aa4ddbd93a15794ce4b224b4f05531227c7861c14efc55a1c",
+      "source": "BBC News",
+      "title": "Drone restrictions introduced at over 150 UK defence sites",
+      "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T00:00:08+00:00"
+    },
+    {
+      "id": "03a881948c9367fbbc9025a7f21fd1b80889741c0c681ee6e681c6c583413397",
+      "source": "The Guardian",
+      "title": "This year I’m letting go: Christmas will be made by others, and I will merely be another guest at the table | Virginia Trioli",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/24/christmas-events-letting-go-control-virginia-trioli-comment",
+      "published": "2026-12-23T23:34:05+00:00"
+    },
+    {
+      "id": "75f7637f734c045432474c3baa3deeb2023285db0fccbd5c14d54d96a3e9ae38",
       "source": "Ars Technica",
-      "title": "One of the most intricate planetary missions ever stung by its own complexity",
-      "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
-      "published": "2026-12-23T19:00:10+00:00"
+      "title": "In Memoriam: Clint Eastwood",
+      "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+      "published": "2026-12-23T23:10:59+00:00"
+    },
+    {
+      "id": "8d1b33658391923c18e8e1a878dcc92c815c952c85316d55b62d2218d236e76e",
+      "source": "The Wild Hunt",
+      "title": "What the Hounds? Demons, Witches, Speaking in Tongues, and Mothman Travel Complications",
+      "url": "https://wildhunt.org/2026/12/what-the-hounds-demons-witches-speaking-in-tongues-and-mothman-travel-complications.html?utm_source=rss&utm_medium=rss&utm_campaign=what-the-hounds-demons-witches-speaking-in-tongues-and-mothman-travel-complications",
+      "published": "2026-12-23T22:28:02+00:00"
+    },
+    {
+      "id": "4efe51adae518e63eca6b74ea322510d7fa884e38ea437016d94906b7550b23c",
+      "source": "Nautilus",
+      "title": "This Massive Triceratops Could Have Held Its Own Against the Fearsome Tyrannosaurus Rex",
+      "url": "https://nautil.us/this-massive-triceratops-could-have-held-its-own-against-the-fearsome-tyrannosaurus-rex-1287883/",
+      "published": "2026-12-23T22:00:00+00:00"
+    },
+    {
+      "id": "a729b834d45f1de296d9e50b3da53764a99325afd85841dc34ac460632e358a7",
+      "source": "Deadline",
+      "title": "Meryl Streep Remembers Her ‘Bridges Of Madison County’ Co-Star & Director Clint Eastwood As “Singularly American Giant”",
+      "url": "https://deadline.com/2026/12/meryl-streep-clint-eastwood-tribute-bridges-of-madison-county-1237257618/",
+      "published": "2026-12-23T21:45:12+00:00"
+    },
+    {
+      "id": "48aa3a61bb19605f0800b81e6fc303451253071e83456abad0cfa8b4340ee559",
+      "source": "Ars Technica",
+      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+      "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+      "published": "2026-12-23T21:00:50+00:00"
+    },
+    {
+      "id": "50ecdf2cb1b202315eb018bd40a3f3e3968c8e75bf7278d688f613723c8720fe",
+      "source": "Nautilus",
+      "title": "Can Monitoring Sweating Help Fine-Tune Anesthesia?",
+      "url": "https://nautil.us/can-monitoring-sweating-help-fine-tune-anesthesia-1287880/",
+      "published": "2026-12-23T21:00:00+00:00"
+    },
+    {
+      "id": "d6d505192fa52bf9c0e5cc3937cbc31599a23117a0e6c0b8eaab1da4c6f548cd",
+      "source": "Atlas Obscura",
+      "title": "Balboa Island Ferry in Newport Beach, California",
+      "url": "https://www.atlasobscura.com/places/balboa-island-ferry",
+      "published": "2026-12-23T21:00:00+00:00"
+    },
+    {
+      "id": "3f80744d822670b06626e6093cb0d8715a65b5a03b902c23f9fa8bd8936b6040",
+      "source": "Hacker Noon",
+      "title": "SimpleSwap Launches Gem Hunter, a Token Research Tool That Penalizes Pump-Style Price Spikes",
+      "url": "https://hackernoon.com/simpleswap-launches-gem-hunter-a-token-research-tool-that-penalizes-pump-style-price-spikes?source=rss",
+      "published": "2026-12-23T20:23:24+00:00"
+    },
+    {
+      "id": "9fad54396b720c9d13d0861899dc54796ec0c6641b09287869f67b9fe1af855f",
+      "source": "Dark Readings",
+      "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+      "published": "2026-12-23T20:00:16+00:00"
+    },
+    {
+      "id": "4e4994dafb8bf52515caf01bf19b3ca5df574ef81b8d4a6c869f2b154fb5d022",
+      "source": "Hacker Noon",
+      "title": "Deferred Revenue for People Who Aren't Accountants",
+      "url": "https://hackernoon.com/deferred-revenue-for-people-who-arent-accountants?source=rss",
+      "published": "2026-12-23T20:00:02+00:00"
     },
     {
       "id": "af066ddf5aca59120ed6dc3eef62b111187d80e61833af7b1769697f25cbca06",
@@ -64,27 +120,6 @@
       "title": "Salzburg Witch Tower Memorial in Salzburg, Austria",
       "url": "https://www.atlasobscura.com/places/salzburg-witch-tower-memorial",
       "published": "2026-12-23T19:00:00+00:00"
-    },
-    {
-      "id": "dadbfce17ed4116e42f7199a8287bfabb7bf0158b5ad181e71d98bbea8e9f515",
-      "source": "Deadline",
-      "title": "‘Clarissa’: Read The Screenplay That Found A Sublime Home For Mrs. Dalloway In Nigeria",
-      "url": "https://deadline.com/2026/12/clarissa-script-read-the-screenplay-chuko-esiri-1237256012/",
-      "published": "2026-12-23T18:45:00+00:00"
-    },
-    {
-      "id": "5600293d04d4c9aae15153d8ce35befbe2fe603601091f9843bd751b06a7a25c",
-      "source": "BBC News",
-      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-23T18:43:15+00:00"
-    },
-    {
-      "id": "0c03e5f7c0aca42bceb1201dabd1c8bc13a0f494f373574bd6f6151c827ed886",
-      "source": "Ars Technica",
-      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-      "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-      "published": "2026-12-23T18:30:32+00:00"
     },
     {
       "id": "f062f7d072551df4466baea919996852754ffeb9dfca94211bcc4b411dab943c",
@@ -99,34 +134,6 @@
       "title": "Marcus Du Sautoy: AI is rewriting what it means to be a mathematician",
       "url": "https://www.newscientist.com/video/2606085-marcus-du-sautoy-ai-is-rewriting-what-it-means-to-be-a-mathematician/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
       "published": "2026-12-23T18:00:00+00:00"
-    },
-    {
-      "id": "f23dc8a2ef45375cf11cbf90832d399ece6fb985b4b750d4c0996ba9e556de9c",
-      "source": "Dark Readings",
-      "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
-      "url": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
-      "published": "2026-12-23T17:05:31+00:00"
-    },
-    {
-      "id": "692d0ca42a557c7c284604945af16f1e698967da33e773f6f4f2ccf7f4c6bc26",
-      "source": "Hacker Noon",
-      "title": "Firebase Studio Is Shutting Down on March 22, 2027",
-      "url": "https://hackernoon.com/firebase-studio-is-shutting-down-on-march-22-2027?source=rss",
-      "published": "2026-12-23T17:00:02+00:00"
-    },
-    {
-      "id": "ca0dca9bbc92cab1052e68d1caf0f744653f6557e231130d5859b372356629eb",
-      "source": "Nautilus",
-      "title": "El Niño Only Drove Part of 2026’s Extraordinary Heat and Storms",
-      "url": "https://nautil.us/el-nino-only-drove-part-of-2026s-extraordinary-heat-and-storms-1287864/",
-      "published": "2026-12-23T17:00:00+00:00"
-    },
-    {
-      "id": "beff58be632a86d21a3c1af6bc6795ae849622904de5e9c14c76a5a1e112493f",
-      "source": "Atlas Obscura",
-      "title": "Heaven Skate Park in Hartford, Connecticut",
-      "url": "https://www.atlasobscura.com/places/heaven-skate-park",
-      "published": "2026-12-23T17:00:00+00:00"
     },
     {
       "id": "0100edec8f4936d1fc991dc82bb898fa95548b65f6661de2502920dae5782b04",
@@ -150,13 +157,6 @@
       "published": "2026-12-23T16:27:15+00:00"
     },
     {
-      "id": "cd7267efd47777a66a37f04120bfa313012c87b398fa97ca169051db2556ddb5",
-      "source": "Hacker Noon",
-      "title": "The HackerNoon Newsletter: We Were Watching the Wrong Clock (12/23/2026)",
-      "url": "https://hackernoon.com/12-23-2026-newsletter?source=rss",
-      "published": "2026-12-23T16:02:42+00:00"
-    },
-    {
       "id": "409ee9fba629203b49160de52526a7414921b0f1560d9a60553434e62f78dfad",
       "source": "Esquire",
       "title": "Michael Che Addresses Shane Gillis’s <i><em>SNL</em></i> Controversy",
@@ -169,13 +169,6 @@
       "title": "Steven Spielberg, Hilary Swank, and More Mourn Clint Eastwood",
       "url": "https://www.esquire.com/entertainment/movies/a64567617/hollywood-tributes-clint-eastwood/",
       "published": "2026-12-23T15:42:20+00:00"
-    },
-    {
-      "id": "4edc234532477822c96dad4c1eb837b78712314465c47049472b09e85baf26f8",
-      "source": "Nautilus",
-      "title": "The Ancient Genetics of the Real-Life ‘Dune’ Sandworms",
-      "url": "https://nautil.us/the-ancient-genetics-of-the-real-life-dune-sandworms-1287837/",
-      "published": "2026-12-23T15:00:00+00:00"
     },
     {
       "id": "d6e57e4e63ef4973f219c5039f4d9e20d76475d5190d6d40802a2e88cbb0cba0",
@@ -297,13 +290,6 @@
       "published": "2026-12-21T06:30:00+00:00"
     },
     {
-      "id": "8816fd910cd58bc5dc27812aab3cf8bd44ece8243fdb72384afca2ed5ff64adb",
-      "source": "The Wild Hunt",
-      "title": "Solstice Blessings from The Wild Hunt!",
-      "url": "https://wildhunt.org/2026/12/solstice-blessings-from-the-wild-hunt-5.html?utm_source=rss&utm_medium=rss&utm_campaign=solstice-blessings-from-the-wild-hunt-5",
-      "published": "2026-12-21T05:05:51+00:00"
-    },
-    {
       "id": "026217912200e3d46067e1b7e9bf55c9d081c72364d5a2bdb68f621645367ee2",
       "source": "Sea Shepherd Conservation Society",
       "title": "The Fight for Antarctica Is Coming to a Store Near You",
@@ -316,13 +302,6 @@
       "title": "An Exhibition of White Paintings",
       "url": "https://orbific.com/an-exhibition-of-white-paintings/",
       "published": "2026-12-19T06:42:59+00:00"
-    },
-    {
-      "id": "96bdf1febbfc3afc19e79750c1ccbac05ab8a7981ab24503aff110ee62c23f25",
-      "source": "Marine Conservation Institute",
-      "title": "MPAtlas in Review: 2026 Edition",
-      "url": "https://marine-conservation.org/on-the-tide/mpatlas-2026/",
-      "published": "2026-12-18T21:44:29+00:00"
     },
     {
       "id": "e1e8be43499e5a7e02e845a31fac54c22264caff39f13da4de298597b6376c5f",
@@ -374,18 +353,11 @@
       "published": "2026-12-15T10:50:04+00:00"
     },
     {
-      "id": "2b8a6c1a9d92093aa749ad6072b5c90f74c6a57d27e05c20c9ae42a16e56c8f3",
-      "source": "Hopeless Vendetta",
-      "title": "The Brigadier’s Lucubrations",
-      "url": "https://hopeless-maine.co.uk/2026/12/15/the-brigadiers-lucubrations/",
-      "published": "2026-12-15T09:00:00+00:00"
-    },
-    {
-      "id": "48b83f5c83961bff913893e95e1df56076f95e2a8266cba6075f80babe6f43b2",
-      "source": "Marine Conservation Institute",
-      "title": "Meet the 2027 Blue Park Award Nominees",
-      "url": "https://marine-conservation.org/on-the-tide/2027-blue-park-award-nominees/",
-      "published": "2026-12-10T18:39:02+00:00"
+      "id": "d18a4e50b900de2119c4f2ac9894f5911f836e1cb11ff0501b35a2d37c7da9f3",
+      "source": "British Museum - Blog",
+      "title": "<a href=\"https://www.britishmuseum.org/blog/how-cook-medieval-feast-11-recipes-middle-ages\" hreflang=\"en\"><span>How to cook a medieval feast: 11 recipes from the Middle Ages</span></a>",
+      "url": "https://www.britishmuseum.org/blog/how-cook-medieval-feast-11-recipes-middle-ages",
+      "published": "2026-12-10T12:00:00+00:00"
     },
     {
       "id": "a1167c20c6a946cace74ef5fb8ea22a886b767541994d3be7e1bf6d505d9a25f",
@@ -393,13 +365,6 @@
       "title": "Sheet-Pan Sausage, Greens, and Croutons",
       "url": "https://www.epicurious.com/recipes/food/views/ba-syn-sheet-pan-sausage-greens-croutons",
       "published": "2026-12-08T11:00:00+00:00"
-    },
-    {
-      "id": "c3bd8b906ea16607954215b5fce51d574117f70b9b656ad5d27d9427276bc8b3",
-      "source": "Hopeless Vendetta",
-      "title": "A Question of Judgement",
-      "url": "https://hopeless-maine.co.uk/2026/12/08/a-question-of-judgement/",
-      "published": "2026-12-08T09:05:00+00:00"
     },
     {
       "id": "f97e3295b603e4e3b5ce0d28968196849007ce5c743626c8392268d1041be0ee",
@@ -472,6 +437,13 @@
       "published": "2026-11-08T13:33:24+00:00"
     },
     {
+      "id": "cb374e166f5f13b02465d7cef578e1abf62c899d1cc60d85e6ac7ec073a1cdb8",
+      "source": "British Museum - Blog",
+      "title": "<a href=\"https://www.britishmuseum.org/blog/morocco-coast-england-secrets-sunken-treasure-ship-revealed\" hreflang=\"en\"><span>From Morocco to the coast of England: the secrets of a sunken treasure ship revealed</span></a>",
+      "url": "https://www.britishmuseum.org/blog/morocco-coast-england-secrets-sunken-treasure-ship-revealed",
+      "published": "2026-10-30T12:00:00+00:00"
+    },
+    {
       "id": "55d725d636395de2af5b0d57d89d14e51542f6803a030a3d9ef0602574fdbe9a",
       "source": "National Marine Aquarium - Blog",
       "title": "The National Marine Aquarium achieves mark of excellence",
@@ -479,25 +451,11 @@
       "published": "2026-10-26T13:52:54+00:00"
     },
     {
-      "id": "e2563508beb5eb6135ab769ee0fdae46f54b24162d210e48b49a9c453b4b57ba",
-      "source": "Octopus Foundation",
-      "title": "Media coverage – Eagle’s wreck",
-      "url": "https://octopusfoundation.org/en/media-coverage-eagles-wreck/",
-      "published": "2026-10-26T09:55:29+00:00"
-    },
-    {
       "id": "048db12258fefb4ba1de7f9c63c5f3e4400b1ae1b6c1146aa25ec92f0da32c81",
       "source": "Wicked Obscura",
       "title": "The Hunter's Moon in Taurus: Grounding Magic Beneath the Halloween Sky",
       "url": "https://www.wickedobscura.com/blog/hunters-moon-taurus-2026-meaning-rituals",
       "published": "2026-10-25T06:06:28+00:00"
-    },
-    {
-      "id": "a74995bd88a9ace4293d3ccf0444c38f3de3f97bd01fcb7938d80729a8655f3a",
-      "source": "Octopus Foundation",
-      "title": "Scientific article: Terrestrial Locomotion in Extant Marine Tetrapods with Flippers",
-      "url": "https://octopusfoundation.org/en/scientific-article-terrestrial-locomotion-extant-marine-tetrapods-flippers/",
-      "published": "2026-10-20T09:49:15+00:00"
     },
     {
       "id": "7daf0fbc2a5f2bc3976ef56cf9e52464fc24f11ab8c292394a0e498240eb29e6",
@@ -528,25 +486,11 @@
       "published": "2026-09-09T13:23:02+00:00"
     },
     {
-      "id": "f22741573d2d1ab9dccc0ee3b8ea9498629cc449c084341b4d524860f96c36b0",
-      "source": "Octonation",
-      "title": "Can an Octopus Imagine? Creativity in Deception and Problem-Solving",
-      "url": "https://octonation.com/can-an-octopus-imagine/",
-      "published": "2026-09-08T18:11:07+00:00"
-    },
-    {
       "id": "6fd99d65214da0c9c3c29e18c2cbb438a02a8d3c6af56319f549354d723629bc",
       "source": "Occult Libary - Blog",
       "title": "A Cauldron Conversation with Ben Pitcher",
       "url": "https://www.occultlibrary.org/blog/september-2026-1",
       "published": "2026-09-01T05:00:53+00:00"
-    },
-    {
-      "id": "e30827664d218e5fc7b7c2f0237bc4ff68d9c0bd880283d9e576eb4b0ddc27f9",
-      "source": "Museum of Witchcraft & Magic",
-      "title": "NO PARKING AT MUSEUM",
-      "url": "https://museumofwitchcraftandmagic.co.uk/news/no-parking-at-museum/#utm_source=rss&utm_medium=rss",
-      "published": "2026-07-26T10:45:35+00:00"
     },
     {
       "id": "f72c358a4360e540f98007f292da0c8cd49ee9546c37b38d9dc6f7088ab79866",
@@ -570,25 +514,11 @@
       "published": "2026-05-31T17:06:40+00:00"
     },
     {
-      "id": "0776a6fb19fd6acaf9a4b3b6fdadaa769306acebe15d675f89c41609601b088a",
-      "source": "Octonation",
-      "title": "Octopus Anatomy: External and Internal Body Parts of the Octopus",
-      "url": "https://octonation.com/octopus-anatomy/",
-      "published": "2026-05-01T20:57:14+00:00"
-    },
-    {
       "id": "361e1129b4aeee8d38cfbbd519b6cbf022aa95b0f9fb4017d4a6bf2ecaec768d",
       "source": "Folk Horror Revival",
       "title": "☀️❄️Species Recovery ❄️☀️Solstice Charity Donation 2025",
       "url": "https://folkhorrorrevival.com/2025/12/22/%e2%98%80%ef%b8%8f%e2%9d%84%ef%b8%8fspecies-recovery-%e2%9d%84%ef%b8%8f%e2%98%80%ef%b8%8fsolstice-charity-donation-2025/",
       "published": "2025-12-22T17:17:14+00:00"
-    },
-    {
-      "id": "b036b9d20867b05acaed3bd0ba8c37cbeedda20605c2c3fa4a41f9be87a8e59f",
-      "source": "Museum of Witchcraft & Magic",
-      "title": "Protected: WhiteFeather Hunter",
-      "url": "https://museumofwitchcraftandmagic.co.uk/news/whitefeather/#utm_source=rss&utm_medium=rss",
-      "published": "2022-10-14T12:54:52+00:00"
     },
     {
       "id": "7379228c4ce728f85929655db6b9e6572110065493b4354042400fec0aa4f7af",

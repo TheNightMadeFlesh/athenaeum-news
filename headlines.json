@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T15:41:21.979573+00:00",
+  "updated": "2026-12-24T21:17:47.092988+00:00",
   "count": 90,
   "articles": [
     {
@@ -14,42 +14,126 @@
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-24T15:41:17.988173+00:00"
+      "published": "2026-12-24T21:17:43.482149+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-24T15:41:17.988168+00:00"
+      "published": "2026-12-24T21:17:43.482144+00:00"
     },
     {
-      "id": "dd5c620e952592f86a1b7b04aaefb8205e7ab703241fab499f4d7cbe54c1cb39",
-      "source": "The Guardian",
-      "title": "The 100 best footballers of 2026: our football team are answering your questions – live",
-      "url": "https://www.theguardian.com/football/live/2026/dec/23/100-best-footballers-2026-ask-guardian-football-team",
-      "published": "2026-12-24T15:33:55+00:00"
+      "id": "0de8e5abbddaa49bdaa267e887488a2d06fb4baabbc7b6aed90a2d8436e4c277",
+      "source": "Atlas Obscura",
+      "title": "Basilica of the Sacred Heart in Notre Dame, Indiana",
+      "url": "https://www.atlasobscura.com/places/basilica-of-the-sacred-heart",
+      "published": "2026-12-24T21:00:00+00:00"
     },
     {
-      "id": "b87f615ace2a4207b1d3fbf7ff3ca985eb8878f47baf9de0c6366226b76d9d5f",
+      "id": "8b73124f5049c6892ba7e1a6c8f88257f22b9dfa9eeac205cf4d8270fc9260ee",
+      "source": "Deadline",
+      "title": "‘Emily In Paris’ Boss Darren Star Breaks Down Season 6’s “Difficult” New Romance & Bids Adieu To French Soap Series",
+      "url": "https://deadline.com/2026/12/emily-in-paris-season-6-darren-star-interview-ending-1237257728/",
+      "published": "2026-12-24T21:00:00+00:00"
+    },
+    {
+      "id": "70eb0f6769e0e96b2f3bf1b3c016c761a7545c8fea28a0d9add32d22ba423c65",
+      "source": "Deadline",
+      "title": "Curry Barker’s ‘Anything But Ghosts’ Trailer Becomes Focus Features’ Biggest Debut Of All Time",
+      "url": "https://deadline.com/2026/12/curry-barker-anything-but-ghosts-trailer-record-1237258265/",
+      "published": "2026-12-24T20:58:52+00:00"
+    },
+    {
+      "id": "33e154471c26a3fbc6cbe44a2797541c158f0c5bc121ecc0983e4603dd3b5cae",
       "source": "BBC News",
-      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T15:31:12+00:00"
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T20:56:02+00:00"
     },
     {
-      "id": "a57f4acfde25c07aeea621973c16d0786eb895209df550787c1fe356c633d0c8",
+      "id": "74e34fb1e46e8024b9757a4e81059d379af5ad1770fa14161a7d15bdee5988ad",
       "source": "The Guardian",
-      "title": "Santa rally lifts Wall Street after London stock market hits two-week closing high – business live",
-      "url": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
-      "published": "2026-12-24T15:31:09+00:00"
+      "title": "Pedestrian, 18, dies after being hit by marked police car in south London",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/24/pedestrian-18-dies-after-being-hit-by-marked-police-car-in-south-london",
+      "published": "2026-12-24T20:47:19+00:00"
     },
     {
-      "id": "22df9d878eef14e7f23eb4fbe095c07e308a9e7f9e3ac882d9be17711f3999ae",
+      "id": "469af2606cf88c0eee2de703cb38370cdc18494f0e410d2a761458851c386f43",
+      "source": "The Guardian",
+      "title": "Jack Draper to miss Australian Open as he continues recovery from arm injury",
+      "url": "https://www.theguardian.com/sport/2026/dec/24/tennis-jack-draper-misses-australian-open-arm-injury",
+      "published": "2026-12-24T20:45:53+00:00"
+    },
+    {
+      "id": "3c1e55df11c2e76da5aa1a57eddeaabce9083087125dfadeb77fbbffdce110fb",
+      "source": "Nautilus",
+      "title": "A Biologist on Collaborating with Anthropic on the Claude Conjectures",
+      "url": "https://nautil.us/a-biologist-on-collaborating-with-anthropic-on-the-claude-conjectures-1287909/",
+      "published": "2026-12-24T20:00:00+00:00"
+    },
+    {
+      "id": "927b54d824e30828076b6e198d048cbe836945b8ccc3a4bc7ce3f18369df414b",
       "source": "BBC News",
-      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T15:28:06+00:00"
+      "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T19:16:27+00:00"
+    },
+    {
+      "id": "155b928274ef938219caee00e8900be8e155476ed1cca4f40c9aa4fb0688e44a",
+      "source": "Nautilus",
+      "title": "How Leg Feathers in Birds Have Come and Gone Since the Jurassic",
+      "url": "https://nautil.us/how-leg-feathers-in-birds-have-come-and-gone-since-the-jurassic-1287906/",
+      "published": "2026-12-24T19:00:00+00:00"
+    },
+    {
+      "id": "53cbc8ceffee5bae40225435405e8b891d5f7dbd43b4982d6eb6044ec670a1e7",
+      "source": "Atlas Obscura",
+      "title": "The Cordero Coat of Arms in Madrid, Spain",
+      "url": "https://www.atlasobscura.com/places/the-cordero-coat-of-arms",
+      "published": "2026-12-24T19:00:00+00:00"
+    },
+    {
+      "id": "de8b1ed54f509748d66167c67308e8dab6f8086875378deb6837659c762af608",
+      "source": "Ars Technica",
+      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+      "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+      "published": "2026-12-24T18:44:38+00:00"
+    },
+    {
+      "id": "7224d37c5fa93762617e463ede16d57c88176c0f51ce9d77ec5f0787ebab5db7",
+      "source": "The Conversation",
+      "title": "Where Catherine Pollard’s appointment as caretaker secretary-general leaves the UN",
+      "url": "https://theconversation.com/where-catherine-pollards-appointment-as-caretaker-secretary-general-leaves-the-un-299549",
+      "published": "2026-12-24T17:59:41+00:00"
+    },
+    {
+      "id": "1dfb786592a10bea007071e5c72980a20a2e529d9dee82a3c05b0b4790558432",
+      "source": "Hacker Noon",
+      "title": "Three Numbers Decide Your LLM Bill — and None of Them Is the Input Price",
+      "url": "https://hackernoon.com/three-numbers-decide-your-llm-bill-and-none-of-them-is-the-input-price?source=rss",
+      "published": "2026-12-24T17:00:03+00:00"
+    },
+    {
+      "id": "3d9887af954e89fe788e68d5c76067640b987754df1616f75b8b17cdb91d2586",
+      "source": "Tiny Buddha",
+      "title": "Why Giving Someone Space Can Be a Powerful Act of Love",
+      "url": "https://tinybuddha.com/blog/why-giving-someone-space-can-be-a-powerful-act-of-love/",
+      "published": "2026-12-24T16:22:48+00:00"
+    },
+    {
+      "id": "20a90e5f70979c7178bf5d577c022b9db2b05f04ef8f7e251d8d6609177a4f7e",
+      "source": "Esquire",
+      "title": "The 10 Best Christmas Movies to Stream on Netflix Right Now",
+      "url": "https://www.esquire.com/entertainment/movies/a74790335/christmas-movies-to-stream-on-netflix/",
+      "published": "2026-12-24T16:21:12+00:00"
+    },
+    {
+      "id": "211c995ad22844d029f00b8f33b5613874ccabdd330a2aad55d83c7ac7dbe4a6",
+      "source": "Hacker Noon",
+      "title": "The HackerNoon Newsletter: Deferred Revenue for People Who Arent Accountants (12/24/2026)",
+      "url": "https://hackernoon.com/12-24-2026-newsletter?source=rss",
+      "published": "2026-12-24T16:02:11+00:00"
     },
     {
       "id": "57b6119322c91891dd57f7b99639fae0166abc682886db08097d6ae55342690e",
@@ -59,39 +143,11 @@
       "published": "2026-12-24T15:00:23+00:00"
     },
     {
-      "id": "4a9bc5407323b6ed8b751d75da4c5f6a71552d541d2c0b5d3626b5925b811c67",
-      "source": "Atlas Obscura",
-      "title": "Monument to Human Rights in Paris, France",
-      "url": "https://www.atlasobscura.com/places/monument-to-human-rights",
-      "published": "2026-12-24T15:00:00+00:00"
-    },
-    {
-      "id": "8d6d62fc6fdb3a8b783adb14ee8055810704810939f9cc96cca341a39fc9f83e",
-      "source": "Deadline",
-      "title": "L.A. Lakers Sued By Charter Communications In Fight Over TV Network Spectrum SportsNet",
-      "url": "https://deadline.com/2026/12/los-angeles-lakers-charter-spectrum-sportsnet-lawsuit-bob-iger-1237258086/",
-      "published": "2026-12-24T14:59:40+00:00"
-    },
-    {
-      "id": "27929c4d4a348310e20e4a17300c981d0fc599e9dda17c89ad339ad2215637ea",
-      "source": "Deadline",
-      "title": "James Graham Explains How His Intimate Stage Play ‘Ink’ Became A “Punky And Loud” Danny Boyle Movie",
-      "url": "https://deadline.com/2026/12/ink-writer-james-graham-interview-1237235054/",
-      "published": "2026-12-24T14:45:00+00:00"
-    },
-    {
       "id": "df67dc72eeb4a57801be42a98561d14896ba05cf0880cdf4736257f1443401ff",
       "source": "Dark Readings",
       "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
       "url": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
       "published": "2026-12-24T14:30:00+00:00"
-    },
-    {
-      "id": "b674bae6cf69338374d45eb9b74adc015093373b8510b1341176cc6259f75fc4",
-      "source": "Ars Technica",
-      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
-      "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
-      "published": "2026-12-24T13:00:41+00:00"
     },
     {
       "id": "8e7574b2d148ce3cda41ea579c4aec98d7d1c79e70b1b7006f2e667b14e9dbf0",
@@ -108,25 +164,11 @@
       "published": "2026-12-24T13:00:00+00:00"
     },
     {
-      "id": "2098699e0feb1385c7453b164432253ec6e4a763cf87a89b6e20ea7fd6d4f1dd",
-      "source": "Esquire",
-      "title": "Forget the Crappy Franchise Sequels. This Christmas, Go See <i><em>Mr. Irrelevant.</em></i>",
-      "url": "https://www.esquire.com/entertainment/movies/a64540884/go-see-mr-irrelevant-christmas/",
-      "published": "2026-12-24T12:00:00+00:00"
-    },
-    {
       "id": "0af79b229d18249a0602723c6ca8f6e939fce093f10e1679a910eec6cc3096e8",
       "source": "Bon Appetit",
       "title": "Best Protein Bars for 2027: Healthy, Fueling & Actually Tasty",
       "url": "https://www.bonappetit.com/story/best-protein-bars",
       "published": "2026-12-24T11:30:00+00:00"
-    },
-    {
-      "id": "c251400f64c04ff7b04a8c50ee4cff8e549eff972d1da3f828d5fc02da1be775",
-      "source": "Hacker Noon",
-      "title": "Loop Engineering: Your Issues and Your Roadmap Are Telling Two Different Stories",
-      "url": "https://hackernoon.com/loop-engineering-your-issues-and-your-roadmap-are-telling-two-different-stories?source=rss",
-      "published": "2026-12-24T09:30:52+00:00"
     },
     {
       "id": "ccd3eb0eb0cb4e5a00964970dcf56dac15e4f83df6306802088df597f1720f05",
@@ -157,39 +199,11 @@
       "published": "2026-12-24T06:00:00+00:00"
     },
     {
-      "id": "79bc8b03474a795e2df931d868c6dd2949fb63c4ea8f1f61a2669bf2167bcc4a",
-      "source": "Hacker Noon",
-      "title": "Hiring More Engineers Won’t Fix Your Delivery Bottlenecks",
-      "url": "https://hackernoon.com/hiring-more-engineers-wont-fix-your-delivery-bottlenecks?source=rss",
-      "published": "2026-12-24T05:15:02+00:00"
-    },
-    {
       "id": "8d1b33658391923c18e8e1a878dcc92c815c952c85316d55b62d2218d236e76e",
       "source": "The Wild Hunt",
       "title": "What the Hounds? Demons, Witches, Speaking in Tongues, and Mothman Travel Complications",
       "url": "https://wildhunt.org/2026/12/what-the-hounds-demons-witches-speaking-in-tongues-and-mothman-travel-complications.html?utm_source=rss&utm_medium=rss&utm_campaign=what-the-hounds-demons-witches-speaking-in-tongues-and-mothman-travel-complications",
       "published": "2026-12-23T22:28:02+00:00"
-    },
-    {
-      "id": "4efe51adae518e63eca6b74ea322510d7fa884e38ea437016d94906b7550b23c",
-      "source": "Nautilus",
-      "title": "This Massive Triceratops Could Have Held Its Own Against the Fearsome Tyrannosaurus Rex",
-      "url": "https://nautil.us/this-massive-triceratops-could-have-held-its-own-against-the-fearsome-tyrannosaurus-rex-1287883/",
-      "published": "2026-12-23T22:00:00+00:00"
-    },
-    {
-      "id": "50ecdf2cb1b202315eb018bd40a3f3e3968c8e75bf7278d688f613723c8720fe",
-      "source": "Nautilus",
-      "title": "Can Monitoring Sweating Help Fine-Tune Anesthesia?",
-      "url": "https://nautil.us/can-monitoring-sweating-help-fine-tune-anesthesia-1287880/",
-      "published": "2026-12-23T21:00:00+00:00"
-    },
-    {
-      "id": "d6d505192fa52bf9c0e5cc3937cbc31599a23117a0e6c0b8eaab1da4c6f548cd",
-      "source": "Atlas Obscura",
-      "title": "Balboa Island Ferry in Newport Beach, California",
-      "url": "https://www.atlasobscura.com/places/balboa-island-ferry",
-      "published": "2026-12-23T21:00:00+00:00"
     },
     {
       "id": "f062f7d072551df4466baea919996852754ffeb9dfca94211bcc4b411dab943c",
@@ -234,13 +248,6 @@
       "published": "2026-12-23T13:00:00+00:00"
     },
     {
-      "id": "afade0c4b8b9e45189a430e84285e32dbc52710cfe2f3620aafa7b2cc8b4c474",
-      "source": "The Conversation",
-      "title": "Five ways climate change could affect your teeth and gums",
-      "url": "https://theconversation.com/five-ways-climate-change-could-affect-your-teeth-and-gums-297802",
-      "published": "2026-12-23T12:31:25+00:00"
-    },
-    {
       "id": "7e4c5cc096967107a5eb631a9de1db88981dec08170542505ba400102e4f6fd2",
       "source": "Open Culture",
       "title": "The Ancient School Where Aristotle Taught Alexander the Great Has Been Unearthed in Greece",
@@ -281,13 +288,6 @@
       "title": "Remembering Lance Henriksen",
       "url": "https://seashepherd.org/2026/12/22/remembering-lance-henriksen/",
       "published": "2026-12-22T17:07:57+00:00"
-    },
-    {
-      "id": "6006d25f9d06e7ac1986b2ef6e88f039e74ae4b69c1e1ad1a2515b6c074a0c9e",
-      "source": "Tiny Buddha",
-      "title": "Still Learning How to Be Myself at 72 (The Courage to Grow My Beard)",
-      "url": "https://tinybuddha.com/blog/still-learning-how-to-be-myself-at-72-the-courage-to-grow-my-beard/",
-      "published": "2026-12-22T16:37:33+00:00"
     },
     {
       "id": "4e6d8d8bb83752395a205139aec8dc7ee0aed56b7623cc0658c1e47c0b059ffd",

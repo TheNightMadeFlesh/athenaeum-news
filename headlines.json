@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T07:25:10.172049+00:00",
+  "updated": "2026-12-24T15:41:21.979573+00:00",
   "count": 90,
   "articles": [
     {
@@ -14,35 +14,133 @@
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-24T07:25:04.535601+00:00"
+      "published": "2026-12-24T15:41:17.988173+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-24T07:25:04.535595+00:00"
+      "published": "2026-12-24T15:41:17.988168+00:00"
     },
     {
-      "id": "95b1e193f1cfa7f62a1dcd8873dc6904ad84d83e94593dfaced943758992ef4a",
+      "id": "dd5c620e952592f86a1b7b04aaefb8205e7ab703241fab499f4d7cbe54c1cb39",
+      "source": "The Guardian",
+      "title": "The 100 best footballers of 2026: our football team are answering your questions – live",
+      "url": "https://www.theguardian.com/football/live/2026/dec/23/100-best-footballers-2026-ask-guardian-football-team",
+      "published": "2026-12-24T15:33:55+00:00"
+    },
+    {
+      "id": "b87f615ace2a4207b1d3fbf7ff3ca985eb8878f47baf9de0c6366226b76d9d5f",
       "source": "BBC News",
-      "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-      "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T07:09:37+00:00"
+      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T15:31:12+00:00"
     },
     {
-      "id": "cbaa35fc25a9c7d6399aaf548b5bd29769d99702ffb8f88aa79b534167485762",
+      "id": "a57f4acfde25c07aeea621973c16d0786eb895209df550787c1fe356c633d0c8",
       "source": "The Guardian",
-      "title": "Around the world in 50 cities: the big Christmas travel quiz",
-      "url": "https://www.theguardian.com/travel/2026/dec/24/christmas-travel-quiz-world-cities",
-      "published": "2026-12-24T07:00:58+00:00"
+      "title": "Santa rally lifts Wall Street after London stock market hits two-week closing high – business live",
+      "url": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
+      "published": "2026-12-24T15:31:09+00:00"
     },
     {
-      "id": "7d10c1e687809409ced3542e1b1486846f3d39816ddabbd9a56ecd9ab990864c",
-      "source": "The Guardian",
-      "title": "The best year: A diva so great they called her ‘the fourth pyramid’ played Cairo in 1959 – I would love to have been there | Mona Eltahawy",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/24/the-best-year-umm-kulthum-cairo-1959",
-      "published": "2026-12-24T07:00:58+00:00"
+      "id": "22df9d878eef14e7f23eb4fbe095c07e308a9e7f9e3ac882d9be17711f3999ae",
+      "source": "BBC News",
+      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T15:28:06+00:00"
+    },
+    {
+      "id": "57b6119322c91891dd57f7b99639fae0166abc682886db08097d6ae55342690e",
+      "source": "Ars Technica",
+      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+      "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+      "published": "2026-12-24T15:00:23+00:00"
+    },
+    {
+      "id": "4a9bc5407323b6ed8b751d75da4c5f6a71552d541d2c0b5d3626b5925b811c67",
+      "source": "Atlas Obscura",
+      "title": "Monument to Human Rights in Paris, France",
+      "url": "https://www.atlasobscura.com/places/monument-to-human-rights",
+      "published": "2026-12-24T15:00:00+00:00"
+    },
+    {
+      "id": "8d6d62fc6fdb3a8b783adb14ee8055810704810939f9cc96cca341a39fc9f83e",
+      "source": "Deadline",
+      "title": "L.A. Lakers Sued By Charter Communications In Fight Over TV Network Spectrum SportsNet",
+      "url": "https://deadline.com/2026/12/los-angeles-lakers-charter-spectrum-sportsnet-lawsuit-bob-iger-1237258086/",
+      "published": "2026-12-24T14:59:40+00:00"
+    },
+    {
+      "id": "27929c4d4a348310e20e4a17300c981d0fc599e9dda17c89ad339ad2215637ea",
+      "source": "Deadline",
+      "title": "James Graham Explains How His Intimate Stage Play ‘Ink’ Became A “Punky And Loud” Danny Boyle Movie",
+      "url": "https://deadline.com/2026/12/ink-writer-james-graham-interview-1237235054/",
+      "published": "2026-12-24T14:45:00+00:00"
+    },
+    {
+      "id": "df67dc72eeb4a57801be42a98561d14896ba05cf0880cdf4736257f1443401ff",
+      "source": "Dark Readings",
+      "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
+      "url": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
+      "published": "2026-12-24T14:30:00+00:00"
+    },
+    {
+      "id": "b674bae6cf69338374d45eb9b74adc015093373b8510b1341176cc6259f75fc4",
+      "source": "Ars Technica",
+      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+      "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+      "published": "2026-12-24T13:00:41+00:00"
+    },
+    {
+      "id": "8e7574b2d148ce3cda41ea579c4aec98d7d1c79e70b1b7006f2e667b14e9dbf0",
+      "source": "Esquire",
+      "title": "The Story Behind the Most Devastating Christmas Movie Ever Made",
+      "url": "https://www.esquire.com/entertainment/movies/a74773214/a-midnight-clear-making-of-christmas-movie/",
+      "published": "2026-12-24T13:00:00+00:00"
+    },
+    {
+      "id": "515722cad46718f0e85e550f4b864bc2987ad63878b236f5c740e816a0e221ba",
+      "source": "New Scientist",
+      "title": "We finally know which neurons trigger the release of breast milk",
+      "url": "https://www.newscientist.com/article/2606104-we-finally-know-which-neurons-trigger-the-release-of-breast-milk/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
+      "published": "2026-12-24T13:00:00+00:00"
+    },
+    {
+      "id": "2098699e0feb1385c7453b164432253ec6e4a763cf87a89b6e20ea7fd6d4f1dd",
+      "source": "Esquire",
+      "title": "Forget the Crappy Franchise Sequels. This Christmas, Go See <i><em>Mr. Irrelevant.</em></i>",
+      "url": "https://www.esquire.com/entertainment/movies/a64540884/go-see-mr-irrelevant-christmas/",
+      "published": "2026-12-24T12:00:00+00:00"
+    },
+    {
+      "id": "0af79b229d18249a0602723c6ca8f6e939fce093f10e1679a910eec6cc3096e8",
+      "source": "Bon Appetit",
+      "title": "Best Protein Bars for 2027: Healthy, Fueling & Actually Tasty",
+      "url": "https://www.bonappetit.com/story/best-protein-bars",
+      "published": "2026-12-24T11:30:00+00:00"
+    },
+    {
+      "id": "c251400f64c04ff7b04a8c50ee4cff8e549eff972d1da3f828d5fc02da1be775",
+      "source": "Hacker Noon",
+      "title": "Loop Engineering: Your Issues and Your Roadmap Are Telling Two Different Stories",
+      "url": "https://hackernoon.com/loop-engineering-your-issues-and-your-roadmap-are-telling-two-different-stories?source=rss",
+      "published": "2026-12-24T09:30:52+00:00"
+    },
+    {
+      "id": "ccd3eb0eb0cb4e5a00964970dcf56dac15e4f83df6306802088df597f1720f05",
+      "source": "Open Culture",
+      "title": "How Charles Dickens Revived Christmas with A Christmas Carol (1843)",
+      "url": "https://www.openculture.com/2026/12/how-charles-dickens-revived-christmas-with-a-christmas-carol-1843.html",
+      "published": "2026-12-24T09:00:30+00:00"
+    },
+    {
+      "id": "a8723655f2a02dea5c01e3a9f6c71cdd30693db2db442b65a495687c86f5712f",
+      "source": "New Scientist",
+      "title": "We’ll soon find out if banning social media boosts children’s mental health",
+      "url": "https://www.newscientist.com/article/2602885-well-soon-find-out-if-banning-social-media-boosts-childrens-mental-health/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
+      "published": "2026-12-24T08:00:00+00:00"
     },
     {
       "id": "835105eced0d31f44f3f8871aef3780030e116c4892fc276ce563c6bb3efa118",
@@ -52,13 +150,6 @@
       "published": "2026-12-24T07:00:00+00:00"
     },
     {
-      "id": "dc4daef7f8f728ed30cfcff662e01dd08bb1d52ce81aeeafd02f9df88de3cefa",
-      "source": "BBC News",
-      "title": "Take on BBC Sport's Christmas crossword",
-      "url": "https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T06:27:38+00:00"
-    },
-    {
       "id": "bc298af83a5ab27a38b4c565d91a05bbdce1c951840ea7d51f8cce7551b679d8",
       "source": "The Daily Grail",
       "title": "News Briefs 24-12-2026",
@@ -66,25 +157,11 @@
       "published": "2026-12-24T06:00:00+00:00"
     },
     {
-      "id": "22bc86a53376042cea556fad7599c750e2f110122fddc4e40d51f734f9af0af4",
-      "source": "Deadline",
-      "title": "‘Emily in Paris’ Stars Tease There’s “Always The Potential For More” After Final Season: “We’re Open To It”",
-      "url": "https://deadline.com/2026/12/emily-in-paris-stars-tease-always-potential-more-1237257817/",
-      "published": "2026-12-24T03:22:15+00:00"
-    },
-    {
-      "id": "e51d2a007e0412f9459be40e846df91493c2e8de0a82024b4dc662c2d8ff5b19",
-      "source": "Deadline",
-      "title": "All Five ‘Twilight Saga’ Films Starring New Bond Robert Pattinson Set For China Release; ‘Dune 3’ Tickets Still On Sale",
-      "url": "https://deadline.com/2026/12/twilight-saga-dune-3-robert-pattinson-china-film-group-1237257810/",
-      "published": "2026-12-24T03:21:07+00:00"
-    },
-    {
-      "id": "75f7637f734c045432474c3baa3deeb2023285db0fccbd5c14d54d96a3e9ae38",
-      "source": "Ars Technica",
-      "title": "In Memoriam: Clint Eastwood",
-      "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
-      "published": "2026-12-23T23:10:59+00:00"
+      "id": "79bc8b03474a795e2df931d868c6dd2949fb63c4ea8f1f61a2669bf2167bcc4a",
+      "source": "Hacker Noon",
+      "title": "Hiring More Engineers Won’t Fix Your Delivery Bottlenecks",
+      "url": "https://hackernoon.com/hiring-more-engineers-wont-fix-your-delivery-bottlenecks?source=rss",
+      "published": "2026-12-24T05:15:02+00:00"
     },
     {
       "id": "8d1b33658391923c18e8e1a878dcc92c815c952c85316d55b62d2218d236e76e",
@@ -101,13 +178,6 @@
       "published": "2026-12-23T22:00:00+00:00"
     },
     {
-      "id": "48aa3a61bb19605f0800b81e6fc303451253071e83456abad0cfa8b4340ee559",
-      "source": "Ars Technica",
-      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-      "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
-      "published": "2026-12-23T21:00:50+00:00"
-    },
-    {
       "id": "50ecdf2cb1b202315eb018bd40a3f3e3968c8e75bf7278d688f613723c8720fe",
       "source": "Nautilus",
       "title": "Can Monitoring Sweating Help Fine-Tune Anesthesia?",
@@ -122,46 +192,11 @@
       "published": "2026-12-23T21:00:00+00:00"
     },
     {
-      "id": "3f80744d822670b06626e6093cb0d8715a65b5a03b902c23f9fa8bd8936b6040",
-      "source": "Hacker Noon",
-      "title": "SimpleSwap Launches Gem Hunter, a Token Research Tool That Penalizes Pump-Style Price Spikes",
-      "url": "https://hackernoon.com/simpleswap-launches-gem-hunter-a-token-research-tool-that-penalizes-pump-style-price-spikes?source=rss",
-      "published": "2026-12-23T20:23:24+00:00"
-    },
-    {
-      "id": "9fad54396b720c9d13d0861899dc54796ec0c6641b09287869f67b9fe1af855f",
-      "source": "Dark Readings",
-      "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
-      "published": "2026-12-23T20:00:16+00:00"
-    },
-    {
-      "id": "4e4994dafb8bf52515caf01bf19b3ca5df574ef81b8d4a6c869f2b154fb5d022",
-      "source": "Hacker Noon",
-      "title": "Deferred Revenue for People Who Aren't Accountants",
-      "url": "https://hackernoon.com/deferred-revenue-for-people-who-arent-accountants?source=rss",
-      "published": "2026-12-23T20:00:02+00:00"
-    },
-    {
-      "id": "af066ddf5aca59120ed6dc3eef62b111187d80e61833af7b1769697f25cbca06",
-      "source": "Atlas Obscura",
-      "title": "Salzburg Witch Tower Memorial in Salzburg, Austria",
-      "url": "https://www.atlasobscura.com/places/salzburg-witch-tower-memorial",
-      "published": "2026-12-23T19:00:00+00:00"
-    },
-    {
       "id": "f062f7d072551df4466baea919996852754ffeb9dfca94211bcc4b411dab943c",
       "source": "BigThink",
       "title": "We asked every Big Think expert the same question for a year",
       "url": "https://bigthink.com/series/the-big-think-interview/experts-purpose-life/",
       "published": "2026-12-23T18:03:52+00:00"
-    },
-    {
-      "id": "1b3cb1bf0df409ff9712c28feb87faae3b98b17fa9195adb3ba17f3d83a540bb",
-      "source": "New Scientist",
-      "title": "Marcus Du Sautoy: AI is rewriting what it means to be a mathematician",
-      "url": "https://www.newscientist.com/video/2606085-marcus-du-sautoy-ai-is-rewriting-what-it-means-to-be-a-mathematician/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
-      "published": "2026-12-23T18:00:00+00:00"
     },
     {
       "id": "0100edec8f4936d1fc991dc82bb898fa95548b65f6661de2502920dae5782b04",
@@ -178,27 +213,6 @@
       "published": "2026-12-23T16:36:04+00:00"
     },
     {
-      "id": "409ee9fba629203b49160de52526a7414921b0f1560d9a60553434e62f78dfad",
-      "source": "Esquire",
-      "title": "Michael Che Addresses Shane Gillis’s <i><em>SNL</em></i> Controversy",
-      "url": "https://www.esquire.com/entertainment/tv/a74773004/michael-che-shane-gillis-response/",
-      "published": "2026-12-23T15:50:39+00:00"
-    },
-    {
-      "id": "ece19aaa8f19d8b875ec4f9281172af48fe3fcded550f4c373b9ac51668d8b06",
-      "source": "Esquire",
-      "title": "Steven Spielberg, Hilary Swank, and More Mourn Clint Eastwood",
-      "url": "https://www.esquire.com/entertainment/movies/a64567617/hollywood-tributes-clint-eastwood/",
-      "published": "2026-12-23T15:42:20+00:00"
-    },
-    {
-      "id": "d6e57e4e63ef4973f219c5039f4d9e20d76475d5190d6d40802a2e88cbb0cba0",
-      "source": "New Scientist",
-      "title": "Some genes have memories – and we are learning how to manipulate them",
-      "url": "https://www.newscientist.com/article/2606011-some-genes-have-memories-and-were-learning-how-to-manipulate-them/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
-      "published": "2026-12-23T14:00:00+00:00"
-    },
-    {
       "id": "6701506f50de890bbe96c17b025d84e3c8d444db8d7b829f1e4a8d8d5ac01bd8",
       "source": "Bon Appetit",
       "title": "The Little Swedish Candy I Can’t Stop Keeping Around",
@@ -213,18 +227,18 @@
       "published": "2026-12-23T13:06:41+00:00"
     },
     {
+      "id": "2cfd09a0e3f9645f44f8421c9e4e2f0526842b0ac6a1a5a5d93adb2534aeff70",
+      "source": "Strange Horizons",
+      "title": "The Renovation by Kenan Orhan",
+      "url": "https://strangehorizons.com/wordpress/non-fiction/the-renovation-by-kenan-orhan/",
+      "published": "2026-12-23T13:00:00+00:00"
+    },
+    {
       "id": "afade0c4b8b9e45189a430e84285e32dbc52710cfe2f3620aafa7b2cc8b4c474",
       "source": "The Conversation",
       "title": "Five ways climate change could affect your teeth and gums",
       "url": "https://theconversation.com/five-ways-climate-change-could-affect-your-teeth-and-gums-297802",
       "published": "2026-12-23T12:31:25+00:00"
-    },
-    {
-      "id": "8cf7da958ed724a2d2ac9c77c71d5aecf3aa48802fb6ff5aff49bb9b20b720f0",
-      "source": "Bon Appetit",
-      "title": "Seattle Restaurants Think Big by Going Small",
-      "url": "https://www.bonappetit.com/story/small-seattle-restaurants-alley-bars",
-      "published": "2026-12-23T12:00:00+00:00"
     },
     {
       "id": "7e4c5cc096967107a5eb631a9de1db88981dec08170542505ba400102e4f6fd2",
@@ -276,13 +290,6 @@
       "published": "2026-12-22T16:37:33+00:00"
     },
     {
-      "id": "40c573aa20c5045672775da57809df0f1273e9753053f0a599d4244cb0642492",
-      "source": "Open Culture",
-      "title": "The Brooklyn Bridge Should Have Been Impossible in 1870: The Extraordinary Engineering Feat That Changed New York",
-      "url": "https://www.openculture.com/2026/12/the-brooklyn-bridge-should-have-been-impossible-in-1870.html",
-      "published": "2026-12-22T10:00:11+00:00"
-    },
-    {
       "id": "4e6d8d8bb83752395a205139aec8dc7ee0aed56b7623cc0658c1e47c0b059ffd",
       "source": "Folk Horror Revival",
       "title": "☀️❄️Fireside Folklore❄️☀️Solstice Charity Donation 2026",
@@ -294,13 +301,6 @@
       "source": "Strange Horizons",
       "title": "The Witness Is Gone: On Joel Lane’s Weird Fiction",
       "url": "https://strangehorizons.com/wordpress/non-fiction/the-witness-is-gone-on-joel-lanes-weird-fiction/",
-      "published": "2026-12-21T06:30:00+00:00"
-    },
-    {
-      "id": "1d755acfe2cb49970b50d820e6ec39799865aa82ebcec29101425e107f6d62d4",
-      "source": "Strange Horizons",
-      "title": "Ruinous and Radiant Metamorphoses",
-      "url": "https://strangehorizons.com/wordpress/fiction/ruinous-and-radiant-metamorphoses/",
       "published": "2026-12-21T06:30:00+00:00"
     },
     {

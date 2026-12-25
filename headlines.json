@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T10:25:24.837105+00:00",
+  "updated": "2026-12-25T17:42:28.114215+00:00",
   "count": 91,
   "articles": [
     {
@@ -14,49 +14,105 @@
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-25T10:25:21.088921+00:00"
+      "published": "2026-12-25T17:42:24.248951+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-25T10:25:21.088916+00:00"
+      "published": "2026-12-25T17:42:24.248947+00:00"
     },
     {
       "id": "2070867b13ee8ef73574013a154564b39dc2baa05a08084a0a5e97a18012da38",
       "source": "Met Office - UK Severe Weather Warnings",
       "title": "Yellow warning of rain affecting Strathclyde",
       "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-26&id=13d03e05-cfad-487c-9fd9-6937ef6fe918&referrer=rss",
-      "published": "2026-12-25T10:25:05.445464+00:00"
+      "published": "2026-12-25T17:42:07.016189+00:00"
     },
     {
-      "id": "6d6ef387cda325b9de821381359b4f93697fd548f8ae90188bd840a57fcb0018",
+      "id": "d60d2f29b96a8c31b9ed0e94b3d10c6cad0658becf77ae8da1dc93c550fa90f6",
+      "source": "Deadline",
+      "title": "Jeff Headlee Dies: ‘Mountain Monsters’ Cast Member Was 69",
+      "url": "https://deadline.com/2026/12/jeff-headlee-dead-mountain-monsters-1237258611/",
+      "published": "2026-12-25T17:37:56+00:00"
+    },
+    {
+      "id": "1c664f2b5312d48287ef75a75683d7b13fe0d97777964906c0a23feb76e1b8b9",
       "source": "BBC News",
-      "title": "Camilla to miss traditional service at Sandringham due to flu",
-      "url": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-25T10:20:35+00:00"
+      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-25T17:30:13+00:00"
     },
     {
-      "id": "17a417d04bf253c44a9d24b6961c9f1f428509e5f132a3b867bf0d69b74ee628",
+      "id": "2e90022e7fe4e8d3564d9ca00a2f954991579b87f7fdce81d92378d339d32ad3",
       "source": "The Guardian",
-      "title": "Teetering on the edge of an abyss? It’s Dominik Diamond’s gaming review of 2026",
-      "url": "https://www.theguardian.com/games/2026/dec/25/dominik-diamond-gaming-review-of-2026",
-      "published": "2026-12-25T10:00:49+00:00"
+      "title": "The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human",
+      "published": "2026-12-25T17:30:01+00:00"
     },
     {
-      "id": "f02c2b94c2552cc657c974d45633e68c54ddb8160a24de44e2d2ca3a24ffca9b",
+      "id": "75e52bf72b46c7325e568764e9b297202135de7e52f52518b9480f721662788f",
       "source": "BBC News",
-      "title": "UK records its mildest Christmas Day morning on record",
-      "url": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-25T09:58:08+00:00"
+      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-25T17:00:53+00:00"
     },
     {
-      "id": "961eaf4f58c2d4640ae1795a98a329f6c6e59c731150fb50322587d900056b12",
+      "id": "27ee7fccf7f2e5e99c4413ed0adfde587d88deab084c86f9d24c0335fef5a341",
+      "source": "Hacker Noon",
+      "title": "The Two-Row Test That Fooled Me",
+      "url": "https://hackernoon.com/the-two-row-test-that-fooled-me?source=rss",
+      "published": "2026-12-25T17:00:03+00:00"
+    },
+    {
+      "id": "97c836651fc11f2610f68110760b4c67e0f873a77b3d39158af0833909a932fc",
       "source": "The Guardian",
-      "title": "Several UK festive swims cancelled over new water safety guidelines",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/24/several-uk-festive-swims-cancelled-over-new-water-safety-guidelines",
-      "published": "2026-12-25T09:45:58+00:00"
+      "title": "The real vs the phoney: in a frightening year, sport mattered more than ever | Barney Ronay",
+      "url": "https://www.theguardian.com/sport/2026/dec/25/frightening-year-sport-mattered-more-than-ever",
+      "published": "2026-12-25T17:00:01+00:00"
+    },
+    {
+      "id": "1cb0b824bf102cd03117e41c23cb18e4db5870c37d7bf0461850f5e1192e7cb8",
+      "source": "Nautilus",
+      "title": "Check Out the World’s Largest Telescope Dome Perform Its First Ever Half-Turn",
+      "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912/",
+      "published": "2026-12-25T17:00:00+00:00"
+    },
+    {
+      "id": "12561d4edf666f13855c6ed8190c2cb50a50100069edfd6e6c4d2f018b2880b2",
+      "source": "Deadline",
+      "title": "‘Doomsday’ Ties With ‘Brand New Day’ As Fastest To Half Billion At Domestic B.O. After $24M+ 2nd Best Christmas Eve; ‘Jumanji’ Leads Previews",
+      "url": "https://deadline.com/2026/12/box-office-doomsday-spider-man-brand-new-day-record-1237258127/",
+      "published": "2026-12-25T16:38:00+00:00"
+    },
+    {
+      "id": "6cdc73a89942974f7c74005002ad76edc4766c1e6e19f30b1f7ef95a5ff50994",
+      "source": "Hacker Noon",
+      "title": "The HackerNoon Newsletter: Your API Knows Your App: Does It Know Your AI Agents? (12/25/2026)",
+      "url": "https://hackernoon.com/12-25-2026-newsletter?source=rss",
+      "published": "2026-12-25T16:02:22+00:00"
+    },
+    {
+      "id": "b009a75971f79243f549978841246da7018339c916631948debfce52fe85d68a",
+      "source": "Nautilus",
+      "title": "The Ultra-Rare, All-White Giant Panda Has Finally Been Captured on Camera",
+      "url": "https://nautil.us/the-ultra-rare-all-white-giant-panda-has-finally-been-captured-on-camera-1287922/",
+      "published": "2026-12-25T15:00:00+00:00"
+    },
+    {
+      "id": "f19935cb3a3ad5a55947f38579348645cd3cde29710753dbcf1e50f01d69633c",
+      "source": "Esquire",
+      "title": "<i><em>The Further Mis-Adventures of Cliff Booth </em></i>Nails the Lost Art of Not Bragging",
+      "url": "https://www.esquire.com/entertainment/movies/a74774144/cliff-booth-brad-pitt-humility-confidence/",
+      "published": "2026-12-25T12:00:00+00:00"
+    },
+    {
+      "id": "5342842e274e1eb22fe92127c4311f7f9da3ad415c156f32d36ab9d44d8ba0d9",
+      "source": "Ars Technica",
+      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+      "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+      "published": "2026-12-25T11:00:28+00:00"
     },
     {
       "id": "3c2cd02304aa993a2c3d81f09ad8d7a3f93fe2b3c7b5105187435dad0be41f37",
@@ -73,25 +129,11 @@
       "published": "2026-12-25T07:00:00+00:00"
     },
     {
-      "id": "1b7a50d30320d5a4b16532e39861371bc34989463ab230f1e7607dc19b22ffe2",
-      "source": "Deadline",
-      "title": "Scott Eastwood Thanks Fans For Outpouring Of Love Following Dad Clint’s Death",
-      "url": "https://deadline.com/2026/12/scott-eastwood-reaction-clint-death-thanks-1237258526/",
-      "published": "2026-12-25T06:14:40+00:00"
-    },
-    {
       "id": "aedfa85304d7568870bfca347bec3b1d939c7bd692622ece455b165d4e17d12b",
       "source": "BigThink",
       "title": "The paradox of choice ruining modern romance",
       "url": "https://bigthink.com/series/full-interview/modern-dating-emba/",
       "published": "2026-12-25T05:00:00+00:00"
-    },
-    {
-      "id": "5a18d709fb5e294a1f2681ba0265d065458162b67f6f963d71ead5018caf8692",
-      "source": "Deadline",
-      "title": "Brittany Snow On Why She Prefers Filming Intimate Scenes With Women: “You Feel Protected”",
-      "url": "https://deadline.com/2026/12/brittany-snow-prefers-filming-intimate-scenes-women-1237258460/",
-      "published": "2026-12-25T01:37:09+00:00"
     },
     {
       "id": "5f92b33181c2785d43f5527984719a9208acfa216b46eec9276536cf373f80b9",
@@ -108,27 +150,6 @@
       "published": "2026-12-24T21:00:00+00:00"
     },
     {
-      "id": "3c1e55df11c2e76da5aa1a57eddeaabce9083087125dfadeb77fbbffdce110fb",
-      "source": "Nautilus",
-      "title": "A Biologist on Collaborating with Anthropic on the Claude Conjectures",
-      "url": "https://nautil.us/a-biologist-on-collaborating-with-anthropic-on-the-claude-conjectures-1287909/",
-      "published": "2026-12-24T20:00:00+00:00"
-    },
-    {
-      "id": "6f3f63ef313d8a6a631c979f655c29de8c044e85a4736892203f99ff09296b36",
-      "source": "Hacker Noon",
-      "title": "10,000 Fake AI Agent Skills Hijacked Vercel's skills.sh to Push Malware",
-      "url": "https://hackernoon.com/10000-fake-ai-agent-skills-hijacked-vercels-skillssh-to-push-malware?source=rss",
-      "published": "2026-12-24T19:24:59+00:00"
-    },
-    {
-      "id": "155b928274ef938219caee00e8900be8e155476ed1cca4f40c9aa4fb0688e44a",
-      "source": "Nautilus",
-      "title": "How Leg Feathers in Birds Have Come and Gone Since the Jurassic",
-      "url": "https://nautil.us/how-leg-feathers-in-birds-have-come-and-gone-since-the-jurassic-1287906/",
-      "published": "2026-12-24T19:00:00+00:00"
-    },
-    {
       "id": "53cbc8ceffee5bae40225435405e8b891d5f7dbd43b4982d6eb6044ec670a1e7",
       "source": "Atlas Obscura",
       "title": "The Cordero Coat of Arms in Madrid, Spain",
@@ -141,13 +162,6 @@
       "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
       "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
       "published": "2026-12-24T18:44:38+00:00"
-    },
-    {
-      "id": "67c7b000f146246338cbab71151623c52cefdb8a7329bb6e2014ef7eb41ed02d",
-      "source": "Hacker Noon",
-      "title": "Your Data, Your Model's Paycheck: Paying Contributors Every Time Their Data Gets Used",
-      "url": "https://hackernoon.com/your-data-your-models-paycheck-paying-contributors-every-time-their-data-gets-used?source=rss",
-      "published": "2026-12-24T18:00:03+00:00"
     },
     {
       "id": "7224d37c5fa93762617e463ede16d57c88176c0f51ce9d77ec5f0787ebab5db7",
@@ -171,25 +185,11 @@
       "published": "2026-12-24T16:21:12+00:00"
     },
     {
-      "id": "57b6119322c91891dd57f7b99639fae0166abc682886db08097d6ae55342690e",
-      "source": "Ars Technica",
-      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-      "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
-      "published": "2026-12-24T15:00:23+00:00"
-    },
-    {
       "id": "df67dc72eeb4a57801be42a98561d14896ba05cf0880cdf4736257f1443401ff",
       "source": "Dark Readings",
       "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
       "url": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
       "published": "2026-12-24T14:30:00+00:00"
-    },
-    {
-      "id": "8e7574b2d148ce3cda41ea579c4aec98d7d1c79e70b1b7006f2e667b14e9dbf0",
-      "source": "Esquire",
-      "title": "The Story Behind the Most Devastating Christmas Movie Ever Made",
-      "url": "https://www.esquire.com/entertainment/movies/a74773214/a-midnight-clear-making-of-christmas-movie/",
-      "published": "2026-12-24T13:00:00+00:00"
     },
     {
       "id": "515722cad46718f0e85e550f4b864bc2987ad63878b236f5c740e816a0e221ba",

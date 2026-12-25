@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T17:42:28.114215+00:00",
+  "updated": "2026-12-25T22:50:39.660053+00:00",
   "count": 91,
   "articles": [
     {
@@ -14,49 +14,63 @@
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-25T17:42:24.248951+00:00"
+      "published": "2026-12-25T22:50:35.255248+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-25T17:42:24.248947+00:00"
+      "published": "2026-12-25T22:50:35.255243+00:00"
     },
     {
       "id": "2070867b13ee8ef73574013a154564b39dc2baa05a08084a0a5e97a18012da38",
       "source": "Met Office - UK Severe Weather Warnings",
       "title": "Yellow warning of rain affecting Strathclyde",
       "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-26&id=13d03e05-cfad-487c-9fd9-6937ef6fe918&referrer=rss",
-      "published": "2026-12-25T17:42:07.016189+00:00"
+      "published": "2026-12-25T22:50:08.833401+00:00"
     },
     {
-      "id": "d60d2f29b96a8c31b9ed0e94b3d10c6cad0658becf77ae8da1dc93c550fa90f6",
+      "id": "2a59bfc55bd41b1effaaf67b758223d371ee29328a5f18e07c1b88802fae4d6f",
       "source": "Deadline",
-      "title": "Jeff Headlee Dies: ‘Mountain Monsters’ Cast Member Was 69",
-      "url": "https://deadline.com/2026/12/jeff-headlee-dead-mountain-monsters-1237258611/",
-      "published": "2026-12-25T17:37:56+00:00"
+      "title": "Robert Downey Jr. Shares Doctor Doom’s Christmas List, Which May Hint At Superheroes Set To Join ‘Secret Wars’",
+      "url": "https://deadline.com/2026/12/robert-downey-jr-list-secret-wars-characters-1237258677/",
+      "published": "2026-12-25T22:41:04+00:00"
+    },
+    {
+      "id": "0ede2b035f5ad08d5b7b63a80733b8e82bb9192a842bc55b2db6c755ab56f148",
+      "source": "The Guardian",
+      "title": "Australia v New Zealand: third men’s cricket Test, day one – live",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/26/australia-v-new-zealand-third-test-boxing-day-one-cricket-mcg-live-updates",
+      "published": "2026-12-25T22:39:04+00:00"
+    },
+    {
+      "id": "bfce7edbcb6dd4fc2a77c321abbc04c0cfd09ef20161fab76dcbe90f15435f3d",
+      "source": "The Guardian",
+      "title": "De Zerbi says Tottenham must spend in January to keep up with competition",
+      "url": "https://www.theguardian.com/football/2026/dec/25/de-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition",
+      "published": "2026-12-25T22:30:05+00:00"
+    },
+    {
+      "id": "1a50a51f4c0107d9313bfe04c3ebc68685329321f5c490609d379d68a1651afb",
+      "source": "BBC News",
+      "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-25T22:23:34+00:00"
+    },
+    {
+      "id": "6adb38d8cafde3f1e7808830c262c52943379e1869db961dc9cb318718db0883",
+      "source": "Deadline",
+      "title": "Ted Grossman Dies: Stuntman, Actor In ‘Jaws,’ Indiana Jones Pics & Others Who Worked Often With Spielberg Was 95",
+      "url": "https://deadline.com/2026/12/ted-grossman-dead-stuntman-jaws-spielberg-1237258667/",
+      "published": "2026-12-25T21:33:15+00:00"
     },
     {
       "id": "1c664f2b5312d48287ef75a75683d7b13fe0d97777964906c0a23feb76e1b8b9",
       "source": "BBC News",
-      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
       "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-25T17:30:13+00:00"
-    },
-    {
-      "id": "2e90022e7fe4e8d3564d9ca00a2f954991579b87f7fdce81d92378d339d32ad3",
-      "source": "The Guardian",
-      "title": "The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human",
-      "published": "2026-12-25T17:30:01+00:00"
-    },
-    {
-      "id": "75e52bf72b46c7325e568764e9b297202135de7e52f52518b9480f721662788f",
-      "source": "BBC News",
-      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-25T17:00:53+00:00"
+      "published": "2026-12-25T21:15:05+00:00"
     },
     {
       "id": "27ee7fccf7f2e5e99c4413ed0adfde587d88deab084c86f9d24c0335fef5a341",
@@ -66,25 +80,11 @@
       "published": "2026-12-25T17:00:03+00:00"
     },
     {
-      "id": "97c836651fc11f2610f68110760b4c67e0f873a77b3d39158af0833909a932fc",
-      "source": "The Guardian",
-      "title": "The real vs the phoney: in a frightening year, sport mattered more than ever | Barney Ronay",
-      "url": "https://www.theguardian.com/sport/2026/dec/25/frightening-year-sport-mattered-more-than-ever",
-      "published": "2026-12-25T17:00:01+00:00"
-    },
-    {
       "id": "1cb0b824bf102cd03117e41c23cb18e4db5870c37d7bf0461850f5e1192e7cb8",
       "source": "Nautilus",
       "title": "Check Out the World’s Largest Telescope Dome Perform Its First Ever Half-Turn",
       "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912/",
       "published": "2026-12-25T17:00:00+00:00"
-    },
-    {
-      "id": "12561d4edf666f13855c6ed8190c2cb50a50100069edfd6e6c4d2f018b2880b2",
-      "source": "Deadline",
-      "title": "‘Doomsday’ Ties With ‘Brand New Day’ As Fastest To Half Billion At Domestic B.O. After $24M+ 2nd Best Christmas Eve; ‘Jumanji’ Leads Previews",
-      "url": "https://deadline.com/2026/12/box-office-doomsday-spider-man-brand-new-day-record-1237258127/",
-      "published": "2026-12-25T16:38:00+00:00"
     },
     {
       "id": "6cdc73a89942974f7c74005002ad76edc4766c1e6e19f30b1f7ef95a5ff50994",

@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T02:32:57.856545+00:00",
-  "count": 80,
+  "updated": "2026-12-25T10:25:24.837105+00:00",
+  "count": 91,
   "articles": [
     {
       "id": "e5e24ae72722b0438dcdf8c712c4a6634f26c3288f5117cdf839dac6e4efbb64",
@@ -10,25 +10,81 @@
       "published": "2027-02-09T16:00:00+00:00"
     },
     {
-      "id": "c878c06895e0265295c9d22262fc8187604751e6ac22eb42f90c2538d496da85",
-      "source": "BBC News",
-      "title": "A huge dinner, secret Santa and... penguins: How I'm spending Christmas in Antarctica",
-      "url": "https://www.bbc.co.uk/news/articles/cr3wg7yq36x7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-25T02:05:23+00:00"
+      "id": "f47712807e66e58b152fbc3283b2b80ed8e02f767f2b1bb7733eeaafdea09f5f",
+      "source": "MarLIN News",
+      "title": "Welcome to the new website",
+      "url": "https://www.marlin.ac.uk/news/article/101",
+      "published": "2026-12-25T10:25:21.088921+00:00"
+    },
+    {
+      "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
+      "source": "MarLIN News",
+      "title": "Updates January 2016",
+      "url": "https://www.marlin.ac.uk/news/article/102",
+      "published": "2026-12-25T10:25:21.088916+00:00"
+    },
+    {
+      "id": "2070867b13ee8ef73574013a154564b39dc2baa05a08084a0a5e97a18012da38",
+      "source": "Met Office - UK Severe Weather Warnings",
+      "title": "Yellow warning of rain affecting Strathclyde",
+      "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-26&id=13d03e05-cfad-487c-9fd9-6937ef6fe918&referrer=rss",
+      "published": "2026-12-25T10:25:05.445464+00:00"
     },
     {
       "id": "6d6ef387cda325b9de821381359b4f93697fd548f8ae90188bd840a57fcb0018",
       "source": "BBC News",
-      "title": "Royal Family to attend traditional Christmas service at Sandringham",
+      "title": "Camilla to miss traditional service at Sandringham due to flu",
       "url": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-25T01:59:32+00:00"
+      "published": "2026-12-25T10:20:35+00:00"
     },
     {
-      "id": "d9561ec468b3c19c6615af6287c8941d7b361b0ee60e4f1780e2c99cba78dfa2",
+      "id": "17a417d04bf253c44a9d24b6961c9f1f428509e5f132a3b867bf0d69b74ee628",
       "source": "The Guardian",
-      "title": "Two men found dead after bodies of three children located in search for missing boat off Tasmania",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/25/brothers-dead-bodies-of-three-children-located-search-missing-boat-bicheno-tasmania-ntwnfb",
-      "published": "2026-12-25T01:41:05+00:00"
+      "title": "Teetering on the edge of an abyss? It’s Dominik Diamond’s gaming review of 2026",
+      "url": "https://www.theguardian.com/games/2026/dec/25/dominik-diamond-gaming-review-of-2026",
+      "published": "2026-12-25T10:00:49+00:00"
+    },
+    {
+      "id": "f02c2b94c2552cc657c974d45633e68c54ddb8160a24de44e2d2ca3a24ffca9b",
+      "source": "BBC News",
+      "title": "UK records its mildest Christmas Day morning on record",
+      "url": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-25T09:58:08+00:00"
+    },
+    {
+      "id": "961eaf4f58c2d4640ae1795a98a329f6c6e59c731150fb50322587d900056b12",
+      "source": "The Guardian",
+      "title": "Several UK festive swims cancelled over new water safety guidelines",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/24/several-uk-festive-swims-cancelled-over-new-water-safety-guidelines",
+      "published": "2026-12-25T09:45:58+00:00"
+    },
+    {
+      "id": "3c2cd02304aa993a2c3d81f09ad8d7a3f93fe2b3c7b5105187435dad0be41f37",
+      "source": "Open Culture",
+      "title": "The Weird Christmas Cards of Victorian England: A Mouse Riding a Lobster, a Frog Fleeing a Crime Scene & More",
+      "url": "https://www.openculture.com/2026/12/the-weird-christmas-cards-of-victorian-england.html",
+      "published": "2026-12-25T09:00:10+00:00"
+    },
+    {
+      "id": "ea197bfc5a00be94c4345d0449ff908c49e6c8b9a132104220b4141032ff0b5c",
+      "source": "BigThink",
+      "title": "Ask Ethan: Does the Multiverse contain infinite copies of us?",
+      "url": "https://bigthink.com/starts-with-a-bang/how-many-copies-in-the-multiverse/",
+      "published": "2026-12-25T07:00:00+00:00"
+    },
+    {
+      "id": "1b7a50d30320d5a4b16532e39861371bc34989463ab230f1e7607dc19b22ffe2",
+      "source": "Deadline",
+      "title": "Scott Eastwood Thanks Fans For Outpouring Of Love Following Dad Clint’s Death",
+      "url": "https://deadline.com/2026/12/scott-eastwood-reaction-clint-death-thanks-1237258526/",
+      "published": "2026-12-25T06:14:40+00:00"
+    },
+    {
+      "id": "aedfa85304d7568870bfca347bec3b1d939c7bd692622ece455b165d4e17d12b",
+      "source": "BigThink",
+      "title": "The paradox of choice ruining modern romance",
+      "url": "https://bigthink.com/series/full-interview/modern-dating-emba/",
+      "published": "2026-12-25T05:00:00+00:00"
     },
     {
       "id": "5a18d709fb5e294a1f2681ba0265d065458162b67f6f963d71ead5018caf8692",
@@ -36,20 +92,6 @@
       "title": "Brittany Snow On Why She Prefers Filming Intimate Scenes With Women: “You Feel Protected”",
       "url": "https://deadline.com/2026/12/brittany-snow-prefers-filming-intimate-scenes-women-1237258460/",
       "published": "2026-12-25T01:37:09+00:00"
-    },
-    {
-      "id": "4d974084dd17d7f66608875dc3b5efb80b917ebdd3bdda3b5eedcf5a84c91072",
-      "source": "Deadline",
-      "title": "‘Artificial’s Ike Barinholtz Explains His Elon Musk Portrayal Is Not “A Straight Impression”",
-      "url": "https://deadline.com/2026/12/artificial-ike-barinholtz-elon-musk-portrayal-not-impression-1237258457/",
-      "published": "2026-12-25T01:08:00+00:00"
-    },
-    {
-      "id": "45580a9cf3c23b7ca267416d307760be0f1fce0ce7fae8d447142b03cc9fb38f",
-      "source": "The Guardian",
-      "title": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather",
-      "published": "2026-12-25T00:36:33+00:00"
     },
     {
       "id": "5f92b33181c2785d43f5527984719a9208acfa216b46eec9276536cf373f80b9",
@@ -178,13 +220,6 @@
       "published": "2026-12-24T08:00:00+00:00"
     },
     {
-      "id": "835105eced0d31f44f3f8871aef3780030e116c4892fc276ce563c6bb3efa118",
-      "source": "BigThink",
-      "title": "Quantum computers: useless until quantum advantage arrives",
-      "url": "https://bigthink.com/starts-with-a-bang/quantum-supremacy-explained/",
-      "published": "2026-12-24T07:00:00+00:00"
-    },
-    {
       "id": "bc298af83a5ab27a38b4c565d91a05bbdce1c951840ea7d51f8cce7551b679d8",
       "source": "The Daily Grail",
       "title": "News Briefs 24-12-2026",
@@ -197,13 +232,6 @@
       "title": "What the Hounds? Demons, Witches, Speaking in Tongues, and Mothman Travel Complications",
       "url": "https://wildhunt.org/2026/12/what-the-hounds-demons-witches-speaking-in-tongues-and-mothman-travel-complications.html?utm_source=rss&utm_medium=rss&utm_campaign=what-the-hounds-demons-witches-speaking-in-tongues-and-mothman-travel-complications",
       "published": "2026-12-23T22:28:02+00:00"
-    },
-    {
-      "id": "f062f7d072551df4466baea919996852754ffeb9dfca94211bcc4b411dab943c",
-      "source": "BigThink",
-      "title": "We asked every Big Think expert the same question for a year",
-      "url": "https://bigthink.com/series/the-big-think-interview/experts-purpose-life/",
-      "published": "2026-12-23T18:03:52+00:00"
     },
     {
       "id": "0100edec8f4936d1fc991dc82bb898fa95548b65f6661de2502920dae5782b04",
@@ -239,13 +267,6 @@
       "title": "The Renovation by Kenan Orhan",
       "url": "https://strangehorizons.com/wordpress/non-fiction/the-renovation-by-kenan-orhan/",
       "published": "2026-12-23T13:00:00+00:00"
-    },
-    {
-      "id": "7e4c5cc096967107a5eb631a9de1db88981dec08170542505ba400102e4f6fd2",
-      "source": "Open Culture",
-      "title": "The Ancient School Where Aristotle Taught Alexander the Great Has Been Unearthed in Greece",
-      "url": "https://www.openculture.com/2026/12/the-ancient-school-where-aristotle-taught-alexander-the-great-has-been-unearthed-in-greece.html",
-      "published": "2026-12-23T09:00:52+00:00"
     },
     {
       "id": "6c18c2b7fa59b56124f4a0b8c0b75883d6985025ec4eb0af7e1f1e91171ac33c",
@@ -304,6 +325,13 @@
       "published": "2026-12-19T06:42:59+00:00"
     },
     {
+      "id": "96bdf1febbfc3afc19e79750c1ccbac05ab8a7981ab24503aff110ee62c23f25",
+      "source": "Marine Conservation Institute",
+      "title": "MPAtlas in Review: 2026 Edition",
+      "url": "https://marine-conservation.org/on-the-tide/mpatlas-2026/",
+      "published": "2026-12-18T21:44:29+00:00"
+    },
+    {
       "id": "e1e8be43499e5a7e02e845a31fac54c22264caff39f13da4de298597b6376c5f",
       "source": "The Digital Ambler",
       "title": "Gathering on the Way: The Pompless Gleam of Old Things Made New",
@@ -353,11 +381,18 @@
       "published": "2026-12-15T10:50:04+00:00"
     },
     {
-      "id": "d18a4e50b900de2119c4f2ac9894f5911f836e1cb11ff0501b35a2d37c7da9f3",
-      "source": "British Museum - Blog",
-      "title": "<a href=\"https://www.britishmuseum.org/blog/how-cook-medieval-feast-11-recipes-middle-ages\" hreflang=\"en\"><span>How to cook a medieval feast: 11 recipes from the Middle Ages</span></a>",
-      "url": "https://www.britishmuseum.org/blog/how-cook-medieval-feast-11-recipes-middle-ages",
-      "published": "2026-12-10T12:00:00+00:00"
+      "id": "2b8a6c1a9d92093aa749ad6072b5c90f74c6a57d27e05c20c9ae42a16e56c8f3",
+      "source": "Hopeless Vendetta",
+      "title": "The Brigadier’s Lucubrations",
+      "url": "https://hopeless-maine.co.uk/2026/12/15/the-brigadiers-lucubrations/",
+      "published": "2026-12-15T09:00:00+00:00"
+    },
+    {
+      "id": "48b83f5c83961bff913893e95e1df56076f95e2a8266cba6075f80babe6f43b2",
+      "source": "Marine Conservation Institute",
+      "title": "Meet the 2027 Blue Park Award Nominees",
+      "url": "https://marine-conservation.org/on-the-tide/2027-blue-park-award-nominees/",
+      "published": "2026-12-10T18:39:02+00:00"
     },
     {
       "id": "a1167c20c6a946cace74ef5fb8ea22a886b767541994d3be7e1bf6d505d9a25f",
@@ -365,6 +400,13 @@
       "title": "Sheet-Pan Sausage, Greens, and Croutons",
       "url": "https://www.epicurious.com/recipes/food/views/ba-syn-sheet-pan-sausage-greens-croutons",
       "published": "2026-12-08T11:00:00+00:00"
+    },
+    {
+      "id": "c3bd8b906ea16607954215b5fce51d574117f70b9b656ad5d27d9427276bc8b3",
+      "source": "Hopeless Vendetta",
+      "title": "A Question of Judgement",
+      "url": "https://hopeless-maine.co.uk/2026/12/08/a-question-of-judgement/",
+      "published": "2026-12-08T09:05:00+00:00"
     },
     {
       "id": "f97e3295b603e4e3b5ce0d28968196849007ce5c743626c8392268d1041be0ee",
@@ -437,13 +479,6 @@
       "published": "2026-11-08T13:33:24+00:00"
     },
     {
-      "id": "cb374e166f5f13b02465d7cef578e1abf62c899d1cc60d85e6ac7ec073a1cdb8",
-      "source": "British Museum - Blog",
-      "title": "<a href=\"https://www.britishmuseum.org/blog/morocco-coast-england-secrets-sunken-treasure-ship-revealed\" hreflang=\"en\"><span>From Morocco to the coast of England: the secrets of a sunken treasure ship revealed</span></a>",
-      "url": "https://www.britishmuseum.org/blog/morocco-coast-england-secrets-sunken-treasure-ship-revealed",
-      "published": "2026-10-30T12:00:00+00:00"
-    },
-    {
       "id": "55d725d636395de2af5b0d57d89d14e51542f6803a030a3d9ef0602574fdbe9a",
       "source": "National Marine Aquarium - Blog",
       "title": "The National Marine Aquarium achieves mark of excellence",
@@ -500,11 +535,25 @@
       "published": "2026-09-09T13:23:02+00:00"
     },
     {
+      "id": "f22741573d2d1ab9dccc0ee3b8ea9498629cc449c084341b4d524860f96c36b0",
+      "source": "Octonation",
+      "title": "Can an Octopus Imagine? Creativity in Deception and Problem-Solving",
+      "url": "https://octonation.com/can-an-octopus-imagine/",
+      "published": "2026-09-08T18:11:07+00:00"
+    },
+    {
       "id": "6fd99d65214da0c9c3c29e18c2cbb438a02a8d3c6af56319f549354d723629bc",
       "source": "Occult Libary - Blog",
       "title": "A Cauldron Conversation with Ben Pitcher",
       "url": "https://www.occultlibrary.org/blog/september-2026-1",
       "published": "2026-09-01T05:00:53+00:00"
+    },
+    {
+      "id": "e30827664d218e5fc7b7c2f0237bc4ff68d9c0bd880283d9e576eb4b0ddc27f9",
+      "source": "Museum of Witchcraft & Magic",
+      "title": "NO PARKING AT MUSEUM",
+      "url": "https://museumofwitchcraftandmagic.co.uk/news/no-parking-at-museum/#utm_source=rss&utm_medium=rss",
+      "published": "2026-07-26T10:45:35+00:00"
     },
     {
       "id": "f72c358a4360e540f98007f292da0c8cd49ee9546c37b38d9dc6f7088ab79866",
@@ -528,11 +577,25 @@
       "published": "2026-05-31T17:06:40+00:00"
     },
     {
+      "id": "0776a6fb19fd6acaf9a4b3b6fdadaa769306acebe15d675f89c41609601b088a",
+      "source": "Octonation",
+      "title": "Octopus Anatomy: External and Internal Body Parts of the Octopus",
+      "url": "https://octonation.com/octopus-anatomy/",
+      "published": "2026-05-01T20:57:14+00:00"
+    },
+    {
       "id": "361e1129b4aeee8d38cfbbd519b6cbf022aa95b0f9fb4017d4a6bf2ecaec768d",
       "source": "Folk Horror Revival",
       "title": "☀️❄️Species Recovery ❄️☀️Solstice Charity Donation 2025",
       "url": "https://folkhorrorrevival.com/2025/12/22/%e2%98%80%ef%b8%8f%e2%9d%84%ef%b8%8fspecies-recovery-%e2%9d%84%ef%b8%8f%e2%98%80%ef%b8%8fsolstice-charity-donation-2025/",
       "published": "2025-12-22T17:17:14+00:00"
+    },
+    {
+      "id": "b036b9d20867b05acaed3bd0ba8c37cbeedda20605c2c3fa4a41f9be87a8e59f",
+      "source": "Museum of Witchcraft & Magic",
+      "title": "Protected: WhiteFeather Hunter",
+      "url": "https://museumofwitchcraftandmagic.co.uk/news/whitefeather/#utm_source=rss&utm_medium=rss",
+      "published": "2022-10-14T12:54:52+00:00"
     },
     {
       "id": "7379228c4ce728f85929655db6b9e6572110065493b4354042400fec0aa4f7af",
@@ -556,11 +619,25 @@
       "published": "2022-05-27T09:15:42+00:00"
     },
     {
+      "id": "5869ecd271c8883510de29c0e958958a35ede19b7cefc7343ae7e56fa8938f38",
+      "source": "Technoccult",
+      "title": "Review: Hurts So Good: The Science and Culture of Pain on Purpose, by Leigh Cowart",
+      "url": "https://www.technoccult.net/2021/11/13/review-hurts-so-good-leigh-cowart/",
+      "published": "2021-11-13T23:38:09+00:00"
+    },
+    {
       "id": "2c973977b6506b102b36eabb2b649692f68f649b67814924719929e2045b78e0",
       "source": "The Old Weird Albion",
       "title": "News & Events",
       "url": "https://oldweirdalbion.wordpress.com/2021/05/20/news-events/",
       "published": "2021-05-20T09:32:16+00:00"
+    },
+    {
+      "id": "1f024d0ed1b17eb81d067ef650db96696ebd710b6299f580afa7b6800fa2334a",
+      "source": "Technoccult",
+      "title": "Affect and Artificial Intelligence and The Fetish Revisited",
+      "url": "https://www.technoccult.net/2020/03/31/affect-and-artificial-intelligence-and-the-fetish-revisited/",
+      "published": "2020-03-31T14:42:22+00:00"
     }
   ]
 }

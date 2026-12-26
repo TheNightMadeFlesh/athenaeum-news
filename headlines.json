@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T02:57:58.891627+00:00",
-  "count": 91,
+  "updated": "2026-12-26T09:52:55.191137+00:00",
+  "count": 87,
   "articles": [
     {
       "id": "e5e24ae72722b0438dcdf8c712c4a6634f26c3288f5117cdf839dac6e4efbb64",
@@ -14,42 +14,63 @@
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-26T02:57:55.449732+00:00"
+      "published": "2026-12-26T09:52:27.922099+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-26T02:57:55.449726+00:00"
+      "published": "2026-12-26T09:52:27.922094+00:00"
     },
     {
       "id": "2070867b13ee8ef73574013a154564b39dc2baa05a08084a0a5e97a18012da38",
       "source": "Met Office - UK Severe Weather Warnings",
       "title": "Yellow warning of rain affecting Strathclyde",
       "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-26&id=13d03e05-cfad-487c-9fd9-6937ef6fe918&referrer=rss",
-      "published": "2026-12-26T02:57:37.388398+00:00"
+      "published": "2026-12-26T09:51:59.822056+00:00"
     },
     {
-      "id": "0ede2b035f5ad08d5b7b63a80733b8e82bb9192a842bc55b2db6c755ab56f148",
+      "id": "354ca589d32ea93e4842edb7e26e888888a4b855f9c2b2cbf09f7f5d256cbdec",
       "source": "The Guardian",
-      "title": "Australia v New Zealand: third men’s cricket Test, day one – live",
-      "url": "https://www.theguardian.com/sport/live/2026/dec/26/australia-v-new-zealand-third-test-boxing-day-one-cricket-mcg-live-updates",
-      "published": "2026-12-26T02:41:41+00:00"
+      "title": "South Africa v England: second men’s cricket Test, day one – live",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/26/south-africa-v-england-second-mens-cricket-test-day-one-live",
+      "published": "2026-12-26T09:40:51+00:00"
     },
     {
-      "id": "0ffde5abb8a7c6d6aeec46a4c7301ab0b43e6b09835efbcd5f8a383fb9649201",
+      "id": "3e4a66d8ba5b21b0baea7960e7b85b3b0c43a918830f4eef26fe9b44a5767a82",
       "source": "The Guardian",
-      "title": "Iran designates Australian Navy as terrorist organisation in political retaliation",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
-      "published": "2026-12-26T02:14:08+00:00"
+      "title": "Boxing Day buildup to Premier League, Championship and more – matchday live",
+      "url": "https://www.theguardian.com/football/live/2026/dec/26/boxing-day-buildup-to-premier-league-championship-and-more-matchday-live",
+      "published": "2026-12-26T09:35:57+00:00"
     },
     {
       "id": "1a50a51f4c0107d9313bfe04c3ebc68685329321f5c490609d379d68a1651afb",
       "source": "BBC News",
-      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T02:03:46+00:00"
+      "published": "2026-12-26T09:35:19+00:00"
+    },
+    {
+      "id": "7e950ea9d223cc2f8584ac06aaf7fac9b1275d2be7fe6a6bb854d86d9d9a3eda",
+      "source": "BBC News",
+      "title": "'It felt like the backyard' - LeBron and Bronny make father-son history",
+      "url": "https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T08:53:15+00:00"
+    },
+    {
+      "id": "336b02900048e687440ecd5e9338a2e2abd74629d327af1cf491ebcbbc6d0dee",
+      "source": "Deadline",
+      "title": "Francesca Eastwood Joins Siblings In Paying Tribute To Dad Clint",
+      "url": "https://deadline.com/2026/12/francesca-eastwood-tribute-dad-clint-1237258713/",
+      "published": "2026-12-26T06:50:22+00:00"
+    },
+    {
+      "id": "8dc527a3156a233efe501cfa4c0d706f3886051bf2e8eecf5dffb5cc4123323e",
+      "source": "The Wild Hunt",
+      "title": "The Mothman Theologies",
+      "url": "https://wildhunt.org/2026/12/the-mothman-theologies.html?utm_source=rss&utm_medium=rss&utm_campaign=the-mothman-theologies",
+      "published": "2026-12-26T02:58:59+00:00"
     },
     {
       "id": "ffb7993d6701cf34710af95a920ceacd8912536e0e5540ef166b51f1f618cc39",
@@ -57,20 +78,6 @@
       "title": "Mandatory Wood Burning Ban In LA County & Beyond Extended Through Midnight",
       "url": "https://deadline.com/2026/12/mandatory-wood-burning-ban-in-la-county-through-christmas-1237258704/",
       "published": "2026-12-26T01:48:55+00:00"
-    },
-    {
-      "id": "8848a0120791f8a25608256d1cf8ca7e0bb580a2d23a7102a9aa952e6aab689d",
-      "source": "BBC News",
-      "title": "German voice actors fear being dubbed out of existence by AI",
-      "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T00:15:05+00:00"
-    },
-    {
-      "id": "7dd8c2e3f05883968543bdf18ad89081882a25d50a22d147b663439971613520",
-      "source": "Deadline",
-      "title": "Jamie Lee Curtis Shares Holiday Message Inspired By Her Troubled Character on ‘The Bear’: “Try To Stay Clear Of The Chaos”",
-      "url": "https://deadline.com/2026/12/jamie-lee-curtis-shares-holiday-message-the-bear-donna-1237258693/",
-      "published": "2026-12-25T23:46:33+00:00"
     },
     {
       "id": "54c462bfd8c0c284469d718ea338fcdf81fb46accb37cd2099c3037e0c284fca",
@@ -227,13 +234,6 @@
       "published": "2026-12-24T06:00:00+00:00"
     },
     {
-      "id": "8d1b33658391923c18e8e1a878dcc92c815c952c85316d55b62d2218d236e76e",
-      "source": "The Wild Hunt",
-      "title": "What the Hounds? Demons, Witches, Speaking in Tongues, and Mothman Travel Complications",
-      "url": "https://wildhunt.org/2026/12/what-the-hounds-demons-witches-speaking-in-tongues-and-mothman-travel-complications.html?utm_source=rss&utm_medium=rss&utm_campaign=what-the-hounds-demons-witches-speaking-in-tongues-and-mothman-travel-complications",
-      "published": "2026-12-23T22:28:02+00:00"
-    },
-    {
       "id": "0100edec8f4936d1fc991dc82bb898fa95548b65f6661de2502920dae5782b04",
       "source": "Tiny Buddha",
       "title": "How I Learned to See the Value Others Saw in Me",
@@ -260,13 +260,6 @@
       "title": "Leadership changes, defections, sleaze and big proposals: 2026 in politics",
       "url": "https://theconversation.com/leadership-changes-defections-sleaze-and-big-proposals-2026-in-politics-299468",
       "published": "2026-12-23T13:06:41+00:00"
-    },
-    {
-      "id": "2cfd09a0e3f9645f44f8421c9e4e2f0526842b0ac6a1a5a5d93adb2534aeff70",
-      "source": "Strange Horizons",
-      "title": "The Renovation by Kenan Orhan",
-      "url": "https://strangehorizons.com/wordpress/non-fiction/the-renovation-by-kenan-orhan/",
-      "published": "2026-12-23T13:00:00+00:00"
     },
     {
       "id": "6c18c2b7fa59b56124f4a0b8c0b75883d6985025ec4eb0af7e1f1e91171ac33c",
@@ -302,13 +295,6 @@
       "title": "☀️❄️Fireside Folklore❄️☀️Solstice Charity Donation 2026",
       "url": "https://folkhorrorrevival.com/2026/12/21/%e2%98%80%ef%b8%8f%e2%9d%84%ef%b8%8ffireside-folklore%e2%9d%84%ef%b8%8f%e2%98%80%ef%b8%8fsolstice-charity-donation-2026/",
       "published": "2026-12-21T16:02:18+00:00"
-    },
-    {
-      "id": "d443bf75be54928fd8ec46a01a0dd7c514785d80d8d696f4a29333ab50fa5e1e",
-      "source": "Strange Horizons",
-      "title": "The Witness Is Gone: On Joel Lane’s Weird Fiction",
-      "url": "https://strangehorizons.com/wordpress/non-fiction/the-witness-is-gone-on-joel-lanes-weird-fiction/",
-      "published": "2026-12-21T06:30:00+00:00"
     },
     {
       "id": "026217912200e3d46067e1b7e9bf55c9d081c72364d5a2bdb68f621645367ee2",
@@ -465,13 +451,6 @@
       "published": "2026-11-12T15:36:04+00:00"
     },
     {
-      "id": "e8a0c4b26a16611917152f76f5bb4f2223c07feddaeff83313ba3b81d7b7ddca",
-      "source": "Illuminates of Thanateros - British Isles",
-      "title": "Tributes to Nikki Wyrd",
-      "url": "https://iotbritishisles.com/2026/11/11/tributes-to-nikki-wyrd/",
-      "published": "2026-11-11T10:00:00+00:00"
-    },
-    {
       "id": "f505f3087f62d7fdcdbda24825c482d19d50ebe22df79200c99d4da078cd0398",
       "source": "Wicked Obscura",
       "title": "Friday the 13th & the Scorpio New Moon: A Time for Shadow Work, Protection & New Beginnings",
@@ -568,13 +547,6 @@
       "title": "Real Wrexham: Becoming the City by Sara Erddig",
       "url": "https://psychogeographicreview.com/real-wrexham-becoming-the-city-by-sara-erddig/",
       "published": "2026-06-29T10:40:00+00:00"
-    },
-    {
-      "id": "30edf1046859287baaba57b9865441c2df8feddef62e5521c0313687051d0a7f",
-      "source": "Illuminates of Thanateros - British Isles",
-      "title": "Homage to the Chancellor",
-      "url": "https://iotbritishisles.com/2026/05/31/homage-to-the-chancellor/",
-      "published": "2026-05-31T17:06:40+00:00"
     },
     {
       "id": "0776a6fb19fd6acaf9a4b3b6fdadaa769306acebe15d675f89c41609601b088a",

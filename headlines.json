@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T09:52:55.191137+00:00",
-  "count": 87,
+  "updated": "2026-12-26T16:20:30.357193+00:00",
+  "count": 90,
   "articles": [
     {
       "id": "e5e24ae72722b0438dcdf8c712c4a6634f26c3288f5117cdf839dac6e4efbb64",
@@ -14,56 +14,84 @@
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-26T09:52:27.922099+00:00"
+      "published": "2026-12-26T16:20:26.295189+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-26T09:52:27.922094+00:00"
+      "published": "2026-12-26T16:20:26.295183+00:00"
     },
     {
-      "id": "2070867b13ee8ef73574013a154564b39dc2baa05a08084a0a5e97a18012da38",
-      "source": "Met Office - UK Severe Weather Warnings",
-      "title": "Yellow warning of rain affecting Strathclyde",
-      "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-26&id=13d03e05-cfad-487c-9fd9-6937ef6fe918&referrer=rss",
-      "published": "2026-12-26T09:51:59.822056+00:00"
-    },
-    {
-      "id": "354ca589d32ea93e4842edb7e26e888888a4b855f9c2b2cbf09f7f5d256cbdec",
-      "source": "The Guardian",
-      "title": "South Africa v England: second men’s cricket Test, day one – live",
-      "url": "https://www.theguardian.com/sport/live/2026/dec/26/south-africa-v-england-second-mens-cricket-test-day-one-live",
-      "published": "2026-12-26T09:40:51+00:00"
-    },
-    {
-      "id": "3e4a66d8ba5b21b0baea7960e7b85b3b0c43a918830f4eef26fe9b44a5767a82",
-      "source": "The Guardian",
-      "title": "Boxing Day buildup to Premier League, Championship and more – matchday live",
-      "url": "https://www.theguardian.com/football/live/2026/dec/26/boxing-day-buildup-to-premier-league-championship-and-more-matchday-live",
-      "published": "2026-12-26T09:35:57+00:00"
-    },
-    {
-      "id": "1a50a51f4c0107d9313bfe04c3ebc68685329321f5c490609d379d68a1651afb",
-      "source": "BBC News",
-      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T09:35:19+00:00"
-    },
-    {
-      "id": "7e950ea9d223cc2f8584ac06aaf7fac9b1275d2be7fe6a6bb854d86d9d9a3eda",
-      "source": "BBC News",
-      "title": "'It felt like the backyard' - LeBron and Bronny make father-son history",
-      "url": "https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T08:53:15+00:00"
-    },
-    {
-      "id": "336b02900048e687440ecd5e9338a2e2abd74629d327af1cf491ebcbbc6d0dee",
+      "id": "8b55b69eceeca150988fa743fd9020400e955f39156acebcf822c3f70d3df75f",
       "source": "Deadline",
-      "title": "Francesca Eastwood Joins Siblings In Paying Tribute To Dad Clint",
-      "url": "https://deadline.com/2026/12/francesca-eastwood-tribute-dad-clint-1237258713/",
-      "published": "2026-12-26T06:50:22+00:00"
+      "title": "‘Doomsday’ At $120M+ Leading Near Record Holiday Frame; ‘Jumanji’ Posts Record $25M+ Christmas Day Bow",
+      "url": "https://deadline.com/2026/12/box-office-christmas-doomsday-jumanji-werwulf-1237258800/",
+      "published": "2026-12-26T16:16:27+00:00"
+    },
+    {
+      "id": "959a731aa62335461252bd25e6fa278751fbb23571e07f804c134c2c7f2a57f6",
+      "source": "BBC News",
+      "title": "Heavy rain and strong winds to disrupt Boxing Day plans",
+      "url": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T16:14:45+00:00"
+    },
+    {
+      "id": "458577b4eab5d0f276e06c8a34d09aaf5b4501ee9b7ea0737d7ce0b4ba3282b5",
+      "source": "BBC News",
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T16:14:23+00:00"
+    },
+    {
+      "id": "494e3821651d1e31f5b69a200fb64802b0b3875679a43ca3be57152769fb164d",
+      "source": "The Guardian",
+      "title": "Tottenham v Bournemouth, Everton v Sunderland and more: Boxing Day football – live",
+      "url": "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
+      "published": "2026-12-26T16:10:50+00:00"
+    },
+    {
+      "id": "85d2ceb4ba771f2f51dbb2179c02a40ee610d5ccbdce5517e61bfb0d501068ca",
+      "source": "The Guardian",
+      "title": "Drugs are a drain on Britain’s economy. Politicians must tackle the issue head on",
+      "url": "https://www.theguardian.com/business/2026/dec/26/drugs-britain-economy-burnham-10-year-plan",
+      "published": "2026-12-26T16:00:26+00:00"
+    },
+    {
+      "id": "c7635c7285ef5784d9b7a7f9aac913b459b5574522d1a6a3e08f55d03d27b781",
+      "source": "Bon Appetit",
+      "title": "2027’s Best Meal Delivery Services That Are Worth Your Money",
+      "url": "https://www.bonappetit.com/story/best-meal-delivery-services",
+      "published": "2026-12-26T14:00:00+00:00"
+    },
+    {
+      "id": "ad96e0858cb0e2ddc6fac1507b37efdad1a3816f4459e85243c8c5dbfce31601",
+      "source": "Deadline",
+      "title": "The Biggest Stories Set To Dominate The International Film & TV Biz In 2027",
+      "url": "https://deadline.com/2026/12/biggest-international-media-stories-2027-predictions-1237250583/",
+      "published": "2026-12-26T14:00:00+00:00"
+    },
+    {
+      "id": "0144d72384c15154c8ef4d8c0208fbaa6abf8fb4f9a07e7b9bf5cf1b6fc761ff",
+      "source": "Nautilus",
+      "title": "750-Year-Old Key Lime Found in Ancient Cave",
+      "url": "https://nautil.us/750-year-old-key-lime-found-in-ancient-cave-1287874/",
+      "published": "2026-12-26T13:00:00+00:00"
+    },
+    {
+      "id": "a50c29ff2ecf06a0e02a803608758f0b14b2d947e9abecda07d2c00258e59c0d",
+      "source": "Hacker Noon",
+      "title": "Why Detectors Trained on GANs Miss Sora and Veo Videos",
+      "url": "https://hackernoon.com/why-detectors-trained-on-gans-miss-sora-and-veo-videos?source=rss",
+      "published": "2026-12-26T11:00:02+00:00"
+    },
+    {
+      "id": "e37c3fecf3aad897a4fbff40c751603f27450b812530c8035f9d4ad427629aa8",
+      "source": "Hacker Noon",
+      "title": "Haiku, Sonnet or Opus? I Ran All Three on the Same 12 Coding Tasks With Hidden Tests",
+      "url": "https://hackernoon.com/haiku-sonnet-or-opus-i-ran-all-three-on-the-same-12-coding-tasks-with-hidden-tests?source=rss",
+      "published": "2026-12-26T10:07:57+00:00"
     },
     {
       "id": "8dc527a3156a233efe501cfa4c0d706f3886051bf2e8eecf5dffb5cc4123323e",
@@ -73,27 +101,6 @@
       "published": "2026-12-26T02:58:59+00:00"
     },
     {
-      "id": "ffb7993d6701cf34710af95a920ceacd8912536e0e5540ef166b51f1f618cc39",
-      "source": "Deadline",
-      "title": "Mandatory Wood Burning Ban In LA County & Beyond Extended Through Midnight",
-      "url": "https://deadline.com/2026/12/mandatory-wood-burning-ban-in-la-county-through-christmas-1237258704/",
-      "published": "2026-12-26T01:48:55+00:00"
-    },
-    {
-      "id": "54c462bfd8c0c284469d718ea338fcdf81fb46accb37cd2099c3037e0c284fca",
-      "source": "Hacker Noon",
-      "title": "So Your Playwright Tests Are Failing for All the Wrong Reasons",
-      "url": "https://hackernoon.com/so-your-playwright-tests-are-failing-for-all-the-wrong-reasons?source=rss",
-      "published": "2026-12-25T20:00:03+00:00"
-    },
-    {
-      "id": "62e288a5d41064b07582c32e7930c389997fae3ea669f4df353a073aab4d362f",
-      "source": "Hacker Noon",
-      "title": "AI Coding Tip 043 - Stop Speeding Up the Wrong Step",
-      "url": "https://hackernoon.com/ai-coding-tip-043-stop-speeding-up-the-wrong-step?source=rss",
-      "published": "2026-12-25T18:00:03+00:00"
-    },
-    {
       "id": "1cb0b824bf102cd03117e41c23cb18e4db5870c37d7bf0461850f5e1192e7cb8",
       "source": "Nautilus",
       "title": "Check Out the World’s Largest Telescope Dome Perform Its First Ever Half-Turn",
@@ -101,11 +108,11 @@
       "published": "2026-12-25T17:00:00+00:00"
     },
     {
-      "id": "b009a75971f79243f549978841246da7018339c916631948debfce52fe85d68a",
-      "source": "Nautilus",
-      "title": "The Ultra-Rare, All-White Giant Panda Has Finally Been Captured on Camera",
-      "url": "https://nautil.us/the-ultra-rare-all-white-giant-panda-has-finally-been-captured-on-camera-1287922/",
-      "published": "2026-12-25T15:00:00+00:00"
+      "id": "ba0af0e7cb60f9320fab0105341b5fa3b98829b4f1be17a07839651c725fc76b",
+      "source": "Strange Horizons",
+      "title": "J. K. Rowling and the Anti-Trans Panic by Gina Gwenffrewi",
+      "url": "https://strangehorizons.com/wordpress/non-fiction/j-k-rowling-and-the-anti-trans-panic-by-gina-gwenffrewi/",
+      "published": "2026-12-25T13:00:00+00:00"
     },
     {
       "id": "f19935cb3a3ad5a55947f38579348645cd3cde29710753dbcf1e50f01d69633c",
@@ -248,18 +255,18 @@
       "published": "2026-12-23T16:36:04+00:00"
     },
     {
-      "id": "6701506f50de890bbe96c17b025d84e3c8d444db8d7b829f1e4a8d8d5ac01bd8",
-      "source": "Bon Appetit",
-      "title": "The Little Swedish Candy I Can’t Stop Keeping Around",
-      "url": "https://www.bonappetit.com/story/bonbon-swedish-candy-highly-recommend",
-      "published": "2026-12-23T13:30:00+00:00"
-    },
-    {
       "id": "aa7323f052ceb16aa890e91db5d993a6561311befc71e72875bdc12360e0a387",
       "source": "The Conversation",
       "title": "Leadership changes, defections, sleaze and big proposals: 2026 in politics",
       "url": "https://theconversation.com/leadership-changes-defections-sleaze-and-big-proposals-2026-in-politics-299468",
       "published": "2026-12-23T13:06:41+00:00"
+    },
+    {
+      "id": "2cfd09a0e3f9645f44f8421c9e4e2f0526842b0ac6a1a5a5d93adb2534aeff70",
+      "source": "Strange Horizons",
+      "title": "The Renovation by Kenan Orhan",
+      "url": "https://strangehorizons.com/wordpress/non-fiction/the-renovation-by-kenan-orhan/",
+      "published": "2026-12-23T13:00:00+00:00"
     },
     {
       "id": "6c18c2b7fa59b56124f4a0b8c0b75883d6985025ec4eb0af7e1f1e91171ac33c",
@@ -451,6 +458,13 @@
       "published": "2026-11-12T15:36:04+00:00"
     },
     {
+      "id": "e8a0c4b26a16611917152f76f5bb4f2223c07feddaeff83313ba3b81d7b7ddca",
+      "source": "Illuminates of Thanateros - British Isles",
+      "title": "Tributes to Nikki Wyrd",
+      "url": "https://iotbritishisles.com/2026/11/11/tributes-to-nikki-wyrd/",
+      "published": "2026-11-11T10:00:00+00:00"
+    },
+    {
       "id": "f505f3087f62d7fdcdbda24825c482d19d50ebe22df79200c99d4da078cd0398",
       "source": "Wicked Obscura",
       "title": "Friday the 13th & the Scorpio New Moon: A Time for Shadow Work, Protection & New Beginnings",
@@ -547,6 +561,13 @@
       "title": "Real Wrexham: Becoming the City by Sara Erddig",
       "url": "https://psychogeographicreview.com/real-wrexham-becoming-the-city-by-sara-erddig/",
       "published": "2026-06-29T10:40:00+00:00"
+    },
+    {
+      "id": "30edf1046859287baaba57b9865441c2df8feddef62e5521c0313687051d0a7f",
+      "source": "Illuminates of Thanateros - British Isles",
+      "title": "Homage to the Chancellor",
+      "url": "https://iotbritishisles.com/2026/05/31/homage-to-the-chancellor/",
+      "published": "2026-05-31T17:06:40+00:00"
     },
     {
       "id": "0776a6fb19fd6acaf9a4b3b6fdadaa769306acebe15d675f89c41609601b088a",

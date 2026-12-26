@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T16:20:30.357193+00:00",
-  "count": 90,
+  "updated": "2026-12-26T20:51:23.796753+00:00",
+  "count": 88,
   "articles": [
     {
       "id": "e5e24ae72722b0438dcdf8c712c4a6634f26c3288f5117cdf839dac6e4efbb64",
@@ -14,49 +14,77 @@
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-26T16:20:26.295189+00:00"
+      "published": "2026-12-26T20:51:20.350290+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-26T16:20:26.295183+00:00"
+      "published": "2026-12-26T20:51:20.350285+00:00"
     },
     {
-      "id": "8b55b69eceeca150988fa743fd9020400e955f39156acebcf822c3f70d3df75f",
-      "source": "Deadline",
-      "title": "‘Doomsday’ At $120M+ Leading Near Record Holiday Frame; ‘Jumanji’ Posts Record $25M+ Christmas Day Bow",
-      "url": "https://deadline.com/2026/12/box-office-christmas-doomsday-jumanji-werwulf-1237258800/",
-      "published": "2026-12-26T16:16:27+00:00"
+      "id": "a0c3d31fea72fdaaeff8912f9cae85aa06c200ad5c7105f0ced5b46ee0593982",
+      "source": "BBC News",
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T20:45:16+00:00"
+    },
+    {
+      "id": "6ff3eebc2cadf269ef7a7c656a42f43d5e5c9cc5dc20ebbb4b6aa0cc3c3a6b11",
+      "source": "The Guardian",
+      "title": "Newcastle United v Manchester City: Premier League – live",
+      "url": "https://www.theguardian.com/football/live/2026/dec/26/newcastle-united-v-manchester-city-premier-league-live",
+      "published": "2026-12-26T20:40:45+00:00"
     },
     {
       "id": "959a731aa62335461252bd25e6fa278751fbb23571e07f804c134c2c7f2a57f6",
       "source": "BBC News",
-      "title": "Heavy rain and strong winds to disrupt Boxing Day plans",
+      "title": "Heavy rain and strong winds sweep in on Boxing Day",
       "url": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T16:14:45+00:00"
+      "published": "2026-12-26T20:38:06+00:00"
     },
     {
-      "id": "458577b4eab5d0f276e06c8a34d09aaf5b4501ee9b7ea0737d7ce0b4ba3282b5",
-      "source": "BBC News",
-      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T16:14:23+00:00"
-    },
-    {
-      "id": "494e3821651d1e31f5b69a200fb64802b0b3875679a43ca3be57152769fb164d",
+      "id": "dd99e54346d63350cb9e0b4979ac230b389d9042c5ef29a18e3d0ae3d791ba60",
       "source": "The Guardian",
-      "title": "Tottenham v Bournemouth, Everton v Sunderland and more: Boxing Day football – live",
-      "url": "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
-      "published": "2026-12-26T16:10:50+00:00"
+      "title": "Gloucester roar into top four after red mist descends on Sale",
+      "url": "https://www.theguardian.com/sport/2026/dec/26/sale-gloucester-prem-rugby-union-match-report",
+      "published": "2026-12-26T20:30:36+00:00"
     },
     {
-      "id": "85d2ceb4ba771f2f51dbb2179c02a40ee610d5ccbdce5517e61bfb0d501068ca",
-      "source": "The Guardian",
-      "title": "Drugs are a drain on Britain’s economy. Politicians must tackle the issue head on",
-      "url": "https://www.theguardian.com/business/2026/dec/26/drugs-britain-economy-burnham-10-year-plan",
-      "published": "2026-12-26T16:00:26+00:00"
+      "id": "1a7a803700b0a160681ce0d293f9490daeb13ee6705f1348f405ca9aa5075db5",
+      "source": "Deadline",
+      "title": "‘Harry Potter’ Conjures Up Biggest UK Audience For An HBO Series Since ‘Game Of Thrones’ Finale",
+      "url": "https://deadline.com/2026/12/harry-potter-uk-rating-hbo-biggest-game-of-thrones-finale-1237258849/",
+      "published": "2026-12-26T17:57:33+00:00"
+    },
+    {
+      "id": "39622ec6ca6ebded8e66bf07c3577344ea8a4f071e3768f31dddb1cf38358377",
+      "source": "Hacker Noon",
+      "title": "React Compiler Flagged Hundreds of Problems in Our Next.js App: Here's How We're Cutting Them Down",
+      "url": "https://hackernoon.com/react-compiler-flagged-hundreds-of-problems-in-our-nextjs-app-heres-how-were-cutting-them-down?source=rss",
+      "published": "2026-12-26T17:00:02+00:00"
+    },
+    {
+      "id": "96db702d9ac7501d2476228005c874e03060b654c4d813728bc8783fbca6545e",
+      "source": "BigThink",
+      "title": "AI is making everything sound the same",
+      "url": "https://bigthink.com/history-society/ai-is-making-everything-sound-the-same/",
+      "published": "2026-12-26T17:00:00+00:00"
+    },
+    {
+      "id": "8b55b69eceeca150988fa743fd9020400e955f39156acebcf822c3f70d3df75f",
+      "source": "Deadline",
+      "title": "‘Doomsday’ At $120M+ Leading Near-Record Holiday Frame; ‘Jumanji’ Posts Record $25M+ Christmas Day Bow – Saturday AM Box Office",
+      "url": "https://deadline.com/2026/12/box-office-christmas-doomsday-jumanji-werwulf-1237258800/",
+      "published": "2026-12-26T16:16:27+00:00"
+    },
+    {
+      "id": "bd138a7c5195238178b16312c8a0db10efe7311eaa3fcec9cf4ddf5af6beb255",
+      "source": "Hacker Noon",
+      "title": "The HackerNoon Newsletter: Why Detectors Trained on GANs Miss Sora and Veo Videos (12/26/2026)",
+      "url": "https://hackernoon.com/12-26-2026-newsletter?source=rss",
+      "published": "2026-12-26T16:02:33+00:00"
     },
     {
       "id": "c7635c7285ef5784d9b7a7f9aac913b459b5574522d1a6a3e08f55d03d27b781",
@@ -66,32 +94,11 @@
       "published": "2026-12-26T14:00:00+00:00"
     },
     {
-      "id": "ad96e0858cb0e2ddc6fac1507b37efdad1a3816f4459e85243c8c5dbfce31601",
-      "source": "Deadline",
-      "title": "The Biggest Stories Set To Dominate The International Film & TV Biz In 2027",
-      "url": "https://deadline.com/2026/12/biggest-international-media-stories-2027-predictions-1237250583/",
-      "published": "2026-12-26T14:00:00+00:00"
-    },
-    {
       "id": "0144d72384c15154c8ef4d8c0208fbaa6abf8fb4f9a07e7b9bf5cf1b6fc761ff",
       "source": "Nautilus",
       "title": "750-Year-Old Key Lime Found in Ancient Cave",
       "url": "https://nautil.us/750-year-old-key-lime-found-in-ancient-cave-1287874/",
       "published": "2026-12-26T13:00:00+00:00"
-    },
-    {
-      "id": "a50c29ff2ecf06a0e02a803608758f0b14b2d947e9abecda07d2c00258e59c0d",
-      "source": "Hacker Noon",
-      "title": "Why Detectors Trained on GANs Miss Sora and Veo Videos",
-      "url": "https://hackernoon.com/why-detectors-trained-on-gans-miss-sora-and-veo-videos?source=rss",
-      "published": "2026-12-26T11:00:02+00:00"
-    },
-    {
-      "id": "e37c3fecf3aad897a4fbff40c751603f27450b812530c8035f9d4ad427629aa8",
-      "source": "Hacker Noon",
-      "title": "Haiku, Sonnet or Opus? I Ran All Three on the Same 12 Coding Tasks With Hidden Tests",
-      "url": "https://hackernoon.com/haiku-sonnet-or-opus-i-ran-all-three-on-the-same-12-coding-tasks-with-hidden-tests?source=rss",
-      "published": "2026-12-26T10:07:57+00:00"
     },
     {
       "id": "8dc527a3156a233efe501cfa4c0d706f3886051bf2e8eecf5dffb5cc4123323e",
@@ -141,13 +148,6 @@
       "title": "Ask Ethan: Does the Multiverse contain infinite copies of us?",
       "url": "https://bigthink.com/starts-with-a-bang/how-many-copies-in-the-multiverse/",
       "published": "2026-12-25T07:00:00+00:00"
-    },
-    {
-      "id": "aedfa85304d7568870bfca347bec3b1d939c7bd692622ece455b165d4e17d12b",
-      "source": "BigThink",
-      "title": "The paradox of choice ruining modern romance",
-      "url": "https://bigthink.com/series/full-interview/modern-dating-emba/",
-      "published": "2026-12-25T05:00:00+00:00"
     },
     {
       "id": "5f92b33181c2785d43f5527984719a9208acfa216b46eec9276536cf373f80b9",
@@ -612,25 +612,11 @@
       "published": "2022-05-27T09:15:42+00:00"
     },
     {
-      "id": "5869ecd271c8883510de29c0e958958a35ede19b7cefc7343ae7e56fa8938f38",
-      "source": "Technoccult",
-      "title": "Review: Hurts So Good: The Science and Culture of Pain on Purpose, by Leigh Cowart",
-      "url": "https://www.technoccult.net/2021/11/13/review-hurts-so-good-leigh-cowart/",
-      "published": "2021-11-13T23:38:09+00:00"
-    },
-    {
       "id": "2c973977b6506b102b36eabb2b649692f68f649b67814924719929e2045b78e0",
       "source": "The Old Weird Albion",
       "title": "News & Events",
       "url": "https://oldweirdalbion.wordpress.com/2021/05/20/news-events/",
       "published": "2021-05-20T09:32:16+00:00"
-    },
-    {
-      "id": "1f024d0ed1b17eb81d067ef650db96696ebd710b6299f580afa7b6800fa2334a",
-      "source": "Technoccult",
-      "title": "Affect and Artificial Intelligence and The Fetish Revisited",
-      "url": "https://www.technoccult.net/2020/03/31/affect-and-artificial-intelligence-and-the-fetish-revisited/",
-      "published": "2020-03-31T14:42:22+00:00"
     }
   ]
 }

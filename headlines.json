@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T20:51:23.796753+00:00",
-  "count": 88,
+  "updated": "2026-12-27T00:42:53.354459+00:00",
+  "count": 90,
   "articles": [
     {
       "id": "e5e24ae72722b0438dcdf8c712c4a6634f26c3288f5117cdf839dac6e4efbb64",
@@ -14,49 +14,63 @@
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-26T20:51:20.350290+00:00"
+      "published": "2026-12-27T00:42:49.987205+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-26T20:51:20.350285+00:00"
+      "published": "2026-12-27T00:42:49.987201+00:00"
     },
     {
-      "id": "a0c3d31fea72fdaaeff8912f9cae85aa06c200ad5c7105f0ced5b46ee0593982",
+      "id": "c6caf96f59b1a3418f4ad4ec0659c288267a78cb1219d2dc2cbbd1eb4be6c94e",
       "source": "BBC News",
-      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T20:45:16+00:00"
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T00:38:41+00:00"
     },
     {
-      "id": "6ff3eebc2cadf269ef7a7c656a42f43d5e5c9cc5dc20ebbb4b6aa0cc3c3a6b11",
-      "source": "The Guardian",
-      "title": "Newcastle United v Manchester City: Premier League – live",
-      "url": "https://www.theguardian.com/football/live/2026/dec/26/newcastle-united-v-manchester-city-premier-league-live",
-      "published": "2026-12-26T20:40:45+00:00"
-    },
-    {
-      "id": "959a731aa62335461252bd25e6fa278751fbb23571e07f804c134c2c7f2a57f6",
+      "id": "ce1d2447d2b83cd1463cdad82df792893c3b956903b0472a16b53df86a3b026a",
       "source": "BBC News",
-      "title": "Heavy rain and strong winds sweep in on Boxing Day",
-      "url": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T20:38:06+00:00"
+      "title": "The Papers: 'Pope Leo plans historic visit' and 'Russia hacks GPS of UK flights'",
+      "url": "https://www.bbc.co.uk/news/articles/c6x22ywwq58eo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T00:30:37+00:00"
     },
     {
-      "id": "dd99e54346d63350cb9e0b4979ac230b389d9042c5ef29a18e3d0ae3d791ba60",
+      "id": "f57de8d9d82ae4ceb120372e8acd20c3288d9f51bae075ecfaca8a9a0ce33c5d",
       "source": "The Guardian",
-      "title": "Gloucester roar into top four after red mist descends on Sale",
-      "url": "https://www.theguardian.com/sport/2026/dec/26/sale-gloucester-prem-rugby-union-match-report",
-      "published": "2026-12-26T20:30:36+00:00"
+      "title": "Australia v New Zealand: third men’s Test, day two – live",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/27/australia-v-new-zealand-third-test-boxing-day-two-cricket-mcg-live-updates",
+      "published": "2026-12-27T00:28:39+00:00"
     },
     {
-      "id": "1a7a803700b0a160681ce0d293f9490daeb13ee6705f1348f405ca9aa5075db5",
+      "id": "285ee030316fc314e7f408ca60b5896c663c704fd7c11e374f131eb8851e78bf",
       "source": "Deadline",
-      "title": "‘Harry Potter’ Conjures Up Biggest UK Audience For An HBO Series Since ‘Game Of Thrones’ Finale",
-      "url": "https://deadline.com/2026/12/harry-potter-uk-rating-hbo-biggest-game-of-thrones-finale-1237258849/",
-      "published": "2026-12-26T17:57:33+00:00"
+      "title": "J.K. Rowling Sparks Backlash Over Response To Trans Parody Account",
+      "url": "https://deadline.com/2026/12/jk-rowling-backlash-response-trans-parody-account-1237258919/",
+      "published": "2026-12-27T00:13:43+00:00"
+    },
+    {
+      "id": "63f0e7479ef03f50f1018cf3fd1a4ca9d79e56f097f577f162724bdafce81909",
+      "source": "The Wild Hunt",
+      "title": "New edition of Erra Epic deepens understanding of Mesopotamian religion",
+      "url": "https://wildhunt.org/2026/12/a-new-edition-of-the-erra-epic-deepens-understanding-of-ancient-mesopotamian-religion.html?utm_source=rss&utm_medium=rss&utm_campaign=a-new-edition-of-the-erra-epic-deepens-understanding-of-ancient-mesopotamian-religion",
+      "published": "2026-12-26T23:03:09+00:00"
+    },
+    {
+      "id": "35b56697a1885d7ae9fb84b8c9a24df66286170f20b068e0a9f617f94be10095",
+      "source": "Deadline",
+      "title": "‘Yellowjackets’ Director Aisha Tyler On The “Pure Unadulterated Horror” In Wilderness Origin Scene: “I Got To Pay Off So Much Of The Lore”",
+      "url": "https://deadline.com/2026/12/yellowjackets-director-wilderness-origin-pay-off-so-much-lore-1237258913/",
+      "published": "2026-12-26T23:01:33+00:00"
+    },
+    {
+      "id": "832c04157f61bd250378c4091a2148d821028361bd92a15c68de11407a1c0fe9",
+      "source": "The Guardian",
+      "title": "US lawmakers sound alarm as Trump hints attack on Cuba could be imminent",
+      "url": "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers",
+      "published": "2026-12-26T22:47:40+00:00"
     },
     {
       "id": "39622ec6ca6ebded8e66bf07c3577344ea8a4f071e3768f31dddb1cf38358377",
@@ -71,13 +85,6 @@
       "title": "AI is making everything sound the same",
       "url": "https://bigthink.com/history-society/ai-is-making-everything-sound-the-same/",
       "published": "2026-12-26T17:00:00+00:00"
-    },
-    {
-      "id": "8b55b69eceeca150988fa743fd9020400e955f39156acebcf822c3f70d3df75f",
-      "source": "Deadline",
-      "title": "‘Doomsday’ At $120M+ Leading Near-Record Holiday Frame; ‘Jumanji’ Posts Record $25M+ Christmas Day Bow – Saturday AM Box Office",
-      "url": "https://deadline.com/2026/12/box-office-christmas-doomsday-jumanji-werwulf-1237258800/",
-      "published": "2026-12-26T16:16:27+00:00"
     },
     {
       "id": "bd138a7c5195238178b16312c8a0db10efe7311eaa3fcec9cf4ddf5af6beb255",
@@ -148,13 +155,6 @@
       "title": "Ask Ethan: Does the Multiverse contain infinite copies of us?",
       "url": "https://bigthink.com/starts-with-a-bang/how-many-copies-in-the-multiverse/",
       "published": "2026-12-25T07:00:00+00:00"
-    },
-    {
-      "id": "5f92b33181c2785d43f5527984719a9208acfa216b46eec9276536cf373f80b9",
-      "source": "The Wild Hunt",
-      "title": "Pagan Community Notes: Week of December 24, 2026",
-      "url": "https://wildhunt.org/2026/12/pagan-community-notes-week-of-december-24-2026.html?utm_source=rss&utm_medium=rss&utm_campaign=pagan-community-notes-week-of-december-24-2026",
-      "published": "2026-12-24T23:19:41+00:00"
     },
     {
       "id": "0de8e5abbddaa49bdaa267e887488a2d06fb4baabbc7b6aed90a2d8436e4c277",
@@ -612,11 +612,25 @@
       "published": "2022-05-27T09:15:42+00:00"
     },
     {
+      "id": "5869ecd271c8883510de29c0e958958a35ede19b7cefc7343ae7e56fa8938f38",
+      "source": "Technoccult",
+      "title": "Review: Hurts So Good: The Science and Culture of Pain on Purpose, by Leigh Cowart",
+      "url": "https://www.technoccult.net/2021/11/13/review-hurts-so-good-leigh-cowart/",
+      "published": "2021-11-13T23:38:09+00:00"
+    },
+    {
       "id": "2c973977b6506b102b36eabb2b649692f68f649b67814924719929e2045b78e0",
       "source": "The Old Weird Albion",
       "title": "News & Events",
       "url": "https://oldweirdalbion.wordpress.com/2021/05/20/news-events/",
       "published": "2021-05-20T09:32:16+00:00"
+    },
+    {
+      "id": "1f024d0ed1b17eb81d067ef650db96696ebd710b6299f580afa7b6800fa2334a",
+      "source": "Technoccult",
+      "title": "Affect and Artificial Intelligence and The Fetish Revisited",
+      "url": "https://www.technoccult.net/2020/03/31/affect-and-artificial-intelligence-and-the-fetish-revisited/",
+      "published": "2020-03-31T14:42:22+00:00"
     }
   ]
 }

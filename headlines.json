@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T19:43:42.826454+00:00",
+  "updated": "2026-12-27T23:49:45.111427+00:00",
   "count": 90,
   "articles": [
     {
@@ -14,49 +14,70 @@
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-27T19:43:40.028765+00:00"
+      "published": "2026-12-27T23:49:41.472711+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-27T19:43:40.028762+00:00"
+      "published": "2026-12-27T23:49:41.472706+00:00"
     },
     {
-      "id": "46fa97f7b6164861f7443b9853bb97b29535a9c68381f9b38bb3733e8e0c72c7",
+      "id": "595779b4d9ee55cd43254cfd598defdfdfb75efd582c8c533746b30b8d0d7047",
       "source": "BBC News",
-      "title": "Two police motorcyclists seriously injured in M40 crash",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T19:30:25+00:00"
+      "title": "Greaves makes history with win to reach last 16",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T23:45:03+00:00"
     },
     {
-      "id": "3f73da3aab01ebd2a4c3a2f840672974c2f3068ef87bbe5b421001db6d10ff22",
-      "source": "BBC News",
-      "title": "Polls close in Serbia's election for new president weeks after Vučić ousted",
-      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T19:30:03+00:00"
-    },
-    {
-      "id": "b875fc48b8a23a153c6a26f738ae1efe812f1a36ee8a91747de2d3ab73ce4bb4",
+      "id": "450e53ae16fde7c95806e124a24aa15543f5b9c6cd68a27b4b2337d4ca72cf3d",
       "source": "The Guardian",
-      "title": "Crystal Palace v Arsenal: Premier League – live",
-      "url": "https://www.theguardian.com/football/live/2026/dec/27/crystal-palace-v-arsenal-premier-league-live",
-      "published": "2026-12-27T19:29:48+00:00"
+      "title": "Australia v New Zealand: third men’s Test, day three – live",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/28/australia-v-new-zealand-third-test-boxing-day-three-cricket-mcg-live-updates",
+      "published": "2026-12-27T23:44:35+00:00"
     },
     {
       "id": "d3b7354f9de4be8cfe48181bb1c0c3d082f8424fffd8d325b1b4888971568698",
       "source": "The Guardian",
-      "title": "PDC World Darts third round: Beau Greaves and Luke Littler in action – live",
+      "title": "PDC world darts: Beau Greaves becomes first-ever woman to reach last-16, Luke Littler advances – as it happened",
       "url": "https://www.theguardian.com/sport/live/2026/dec/27/pdc-world-championship-darts-luke-littler-beau-greaves-scott-williams-jack-drayton",
-      "published": "2026-12-27T19:29:34+00:00"
+      "published": "2026-12-27T23:25:57+00:00"
     },
     {
-      "id": "e7827ab4e1805c0c9594a2f43d3b04abd8d755400632bd5fcdfe7daab5455790",
+      "id": "a7da0289d4f1898f3c852a5b683b05a6b1990a5f83693f59a6c277ea14e04d07",
+      "source": "BBC News",
+      "title": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T23:21:56+00:00"
+    },
+    {
+      "id": "f3d20b652a238b6af7fd833a564c930984ab66950ed8e93df7d7e13062f305e6",
       "source": "Deadline",
-      "title": "Michael Johnston “Felt Crazy” Working With Brendan Fraser As Fan Of ‘The Mummy’, Forgot His Lines",
-      "url": "https://deadline.com/2026/12/michael-johnston-forgot-lines-brendan-fraser-the-mummy-1237259017/",
-      "published": "2026-12-27T19:15:19+00:00"
+      "title": "Emma Watson Graduates From Oxford With Creative Writing Master’s, Launches Poetry Substack",
+      "url": "https://deadline.com/2026/12/emma-watson-graduates-oxford-creative-writing-launches-substack-1237259082/",
+      "published": "2026-12-27T22:01:38+00:00"
+    },
+    {
+      "id": "5efc97feedcaab1ca2c9f20d1301dd3649f7053c22ffdfcdf0fe47dc33632292",
+      "source": "Deadline",
+      "title": "Horror Movies’ Next Wave: What’s Coming In 2027, From Auteur Nightmares To Indie Breakouts",
+      "url": "https://deadline.com/2026/12/horror-movies-2027-release-dates-1236690410/",
+      "published": "2026-12-27T21:30:00+00:00"
+    },
+    {
+      "id": "8571a2c0b6ee71423ec7b9d206bdbf9399d1ea089fe2999e5e9942781301c201",
+      "source": "Hacker Noon",
+      "title": "Venkata Tirupathi Raju Bhupathi Raju Redefines Machine Vision Through Registered Design Innovation",
+      "url": "https://hackernoon.com/venkata-tirupathi-raju-bhupathi-raju-redefines-machine-vision-through-registered-design-innovation?source=rss",
+      "published": "2026-12-27T20:18:14+00:00"
+    },
+    {
+      "id": "22d2c4ce855a7a6eddcd58685168cadc885161270c1d9003a0b64643474afad2",
+      "source": "Hacker Noon",
+      "title": "How a Modern Prop Firm Checks a Trader Before Funding Them",
+      "url": "https://hackernoon.com/how-a-modern-prop-firm-checks-a-trader-before-funding-them?source=rss",
+      "published": "2026-12-27T20:00:02+00:00"
     },
     {
       "id": "d1cc2ac832f092ed0211a2ceac602fe0d39a6b2eeb48933b0fae663c197bce9c",
@@ -64,27 +85,6 @@
       "title": "Sunday Funnies: Dirty Santa",
       "url": "https://www.dailygrail.com/2026/12/sunday-funnies-dirty-santa/",
       "published": "2026-12-27T18:39:21+00:00"
-    },
-    {
-      "id": "28d5a71c21d07ba4fee060686c5e14d6046011a6511650d3a20e5eafb268d207",
-      "source": "Deadline",
-      "title": "‘Doomsday’ Rises To $1.5B; ‘Dune 3’ Worms Way To Near $400M; ‘Jumanji: Open World’ $114M Bow – Global Box Office",
-      "url": "https://deadline.com/2026/12/box-office-global-doomsday-dune-3-jumanji-1237259034/",
-      "published": "2026-12-27T18:36:41+00:00"
-    },
-    {
-      "id": "4f6c50d47632dfdd9a6ccc17b925233f68d530f8702eefd0e9d7b05f5ce90435",
-      "source": "Hacker Noon",
-      "title": "Meta’s Muse Charm Is a $299 Exercise in Redundancy",
-      "url": "https://hackernoon.com/metas-muse-charm-is-a-$299-exercise-in-redundancy?source=rss",
-      "published": "2026-12-27T16:06:51+00:00"
-    },
-    {
-      "id": "9d2b46e3afdb06c801e04df39fb752a7acb26c8c600cb1ff249419d69b8cedca",
-      "source": "Hacker Noon",
-      "title": "The HackerNoon Newsletter: Build a Clause-Level Policy Change Log Before Writing the Summary (12/27/2026)",
-      "url": "https://hackernoon.com/12-27-2026-newsletter?source=rss",
-      "published": "2026-12-27T16:02:03+00:00"
     },
     {
       "id": "7c552d3895d5ac6378baa17da0b05c3e58399dfd2044fd93c59272d180f33a2a",

@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27T07:10:07.816882+00:00",
-  "count": 80,
+  "updated": "2026-12-27T14:30:58.585965+00:00",
+  "count": 90,
   "articles": [
     {
       "id": "e5e24ae72722b0438dcdf8c712c4a6634f26c3288f5117cdf839dac6e4efbb64",
@@ -10,32 +10,95 @@
       "published": "2027-02-09T16:00:00+00:00"
     },
     {
-      "id": "f57de8d9d82ae4ceb120372e8acd20c3288d9f51bae075ecfaca8a9a0ce33c5d",
+      "id": "f47712807e66e58b152fbc3283b2b80ed8e02f767f2b1bb7733eeaafdea09f5f",
+      "source": "MarLIN News",
+      "title": "Welcome to the new website",
+      "url": "https://www.marlin.ac.uk/news/article/101",
+      "published": "2026-12-27T14:30:56.156430+00:00"
+    },
+    {
+      "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
+      "source": "MarLIN News",
+      "title": "Updates January 2016",
+      "url": "https://www.marlin.ac.uk/news/article/102",
+      "published": "2026-12-27T14:30:56.156425+00:00"
+    },
+    {
+      "id": "25006756bd941b6bb3e9dd70bcf2da5bd997422e17a5cb5487c5277e3fd9cbf7",
+      "source": "Deadline",
+      "title": "Deadline’s International Disruptors: A Look Back At 2026’s Most Dynamic Global Execs",
+      "url": "https://deadline.com/2026/12/international-disruptors-2026-jo-nesbo-mercedes-ron-1237257486/",
+      "published": "2026-12-27T14:15:00+00:00"
+    },
+    {
+      "id": "b1ab513edea27672ddcde18b5230958b88108396f1b684a1f56970322bc4088f",
       "source": "The Guardian",
-      "title": "Australia v New Zealand: third men’s Test, day two – live",
-      "url": "https://www.theguardian.com/sport/live/2026/dec/27/australia-v-new-zealand-third-test-boxing-day-two-cricket-mcg-live-updates",
-      "published": "2026-12-27T06:56:12+00:00"
+      "title": "South Africa v England: second Test, day two – live",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/27/south-africa-v-england-second-test-day-two-live",
+      "published": "2026-12-27T14:14:58+00:00"
     },
     {
-      "id": "c6caf96f59b1a3418f4ad4ec0659c288267a78cb1219d2dc2cbbd1eb4be6c94e",
-      "source": "BBC News",
-      "title": "Hezbollah's top military commander killed in Israeli air strike",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T06:48:17+00:00"
-    },
-    {
-      "id": "e4a54b128e68482ee96d2a910c050b648f388af8933b6f7bcf607fd1638f9853",
-      "source": "BBC News",
-      "title": "'She's world class' - Greaves' stock continues to rise",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T06:23:46+00:00"
-    },
-    {
-      "id": "49ddcd7ee5ae20cdb27c0754a01f6ab0abeac4f1106990ed6b3a5feac85e3067",
+      "id": "caa8e949b0c95182f23e641bfd8f183dd3494fcc211265fa417a7437a0a8765f",
       "source": "The Guardian",
-      "title": "TV tonight: Mirren Mack and Kit Harington star in a fiery, thrilling Dickens adaptation",
-      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/27/tv-tonight-mirren-mack-and-kit-harington-star-in-a-fiery-thrilling-dickens-adaptation",
-      "published": "2026-12-27T06:15:42+00:00"
+      "title": "Festive action continues with big races from Kempton and Leopardstown: horse racing – live",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/27/festive-horse-racing-kempton-leopardstown-latest-updates-news",
+      "published": "2026-12-27T14:14:55+00:00"
+    },
+    {
+      "id": "100d83b27df883002f98a8b5b1325dd340ec4f50f474d2c8d4379e1b2dfd7233",
+      "source": "BBC News",
+      "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+      "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T14:00:47+00:00"
+    },
+    {
+      "id": "003845e95fe127b960c13069b89672e353d2ab243af3d32002bcd0e387ffa438",
+      "source": "BBC News",
+      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T13:34:38+00:00"
+    },
+    {
+      "id": "12e61618f07b48778c788894ef075f5622b793e5bfbc01cd9502cee3c2a4f31e",
+      "source": "Nautilus",
+      "title": "Diplocaulus, the Boomerang-Headed Amphibian, Wasn’t An Ancient Predator After All",
+      "url": "https://nautil.us/diplocaulus-the-boomerang-headed-amphibian-wasnt-an-ancient-predator-after-all-1287934/",
+      "published": "2026-12-27T13:00:00+00:00"
+    },
+    {
+      "id": "7c67648dc01fbbdd0d982d9a4fd7c19e05032f80fb92f1ea349f149cdf5fc286",
+      "source": "BigThink",
+      "title": "A 2027 Epicurean resolution: 3 questions to ask yourself every morning",
+      "url": "https://bigthink.com/mini-philosophy/a-2027-epicurean-resolution-3-questions-to-ask-yourself-every-morning/",
+      "published": "2026-12-27T10:59:45+00:00"
+    },
+    {
+      "id": "84509ef8ab631728eab4402194baaa0ac22e9a10fe4d6f364c0ab47cd6e4a843",
+      "source": "Hacker Noon",
+      "title": "Comparing 8 Google AI Overview and AI Mode APIs",
+      "url": "https://hackernoon.com/comparing-8-google-ai-overview-and-ai-mode-apis?source=rss",
+      "published": "2026-12-27T10:00:02+00:00"
+    },
+    {
+      "id": "3d8608e1858896cfe8c55b966dc8316bdff0672294a77e815531aa4147e2996c",
+      "source": "Hacker Noon",
+      "title": "Just Because AI Can Do It Doesn't Mean You Should Let It",
+      "url": "https://hackernoon.com/just-because-ai-can-do-it-doesnt-mean-you-should-let-it?source=rss",
+      "published": "2026-12-27T08:45:02+00:00"
+    },
+    {
+      "id": "192177873eee7b36cec6484c11420fe7d4e7d2c105a833ef41dff86244362c80",
+      "source": "The Conversation",
+      "title": "2026 the deadliest year for Russian soldiers but Ukrainian civilians are paying a heavy price",
+      "url": "https://theconversation.com/2026-the-deadliest-year-for-russian-soldiers-but-ukrainian-civilians-are-paying-a-heavy-price-295874",
+      "published": "2026-12-27T08:12:54+00:00"
+    },
+    {
+      "id": "5c90784a4de4661b8205af4d4f669bb2c7ef1b06b05075be20c249cafaf2d858",
+      "source": "The Conversation",
+      "title": "Did you get a gift card for Christmas? You should spend it sooner rather than later",
+      "url": "https://theconversation.com/did-you-get-a-gift-card-for-christmas-you-should-spend-it-sooner-rather-than-later-299035",
+      "published": "2026-12-27T08:12:25+00:00"
     },
     {
       "id": "611e08d50d477fb87ed3801a1ac59a11463618834ec7fff5113a7fce156db90b",
@@ -52,13 +115,6 @@
       "published": "2026-12-27T04:30:52+00:00"
     },
     {
-      "id": "0704065a7b4d0f8d569c12028594545a6064430bbc0c4ad1905cbb19f17a8b2a",
-      "source": "Deadline",
-      "title": "‘Harry Potter’ Voldemort Hand Actor Teases Makeup Process In Behind-The-Scenes Post",
-      "url": "https://deadline.com/2026/12/harry-potter-voldemort-hand-actor-makeup-process-1237258940/",
-      "published": "2026-12-27T02:51:15+00:00"
-    },
-    {
       "id": "63f0e7479ef03f50f1018cf3fd1a4ca9d79e56f097f577f162724bdafce81909",
       "source": "The Wild Hunt",
       "title": "New edition of Erra Epic deepens understanding of Mesopotamian religion",
@@ -66,25 +122,11 @@
       "published": "2026-12-26T23:03:09+00:00"
     },
     {
-      "id": "39622ec6ca6ebded8e66bf07c3577344ea8a4f071e3768f31dddb1cf38358377",
-      "source": "Hacker Noon",
-      "title": "React Compiler Flagged Hundreds of Problems in Our Next.js App: Here's How We're Cutting Them Down",
-      "url": "https://hackernoon.com/react-compiler-flagged-hundreds-of-problems-in-our-nextjs-app-heres-how-were-cutting-them-down?source=rss",
-      "published": "2026-12-26T17:00:02+00:00"
-    },
-    {
       "id": "96db702d9ac7501d2476228005c874e03060b654c4d813728bc8783fbca6545e",
       "source": "BigThink",
       "title": "AI is making everything sound the same",
       "url": "https://bigthink.com/history-society/ai-is-making-everything-sound-the-same/",
       "published": "2026-12-26T17:00:00+00:00"
-    },
-    {
-      "id": "bd138a7c5195238178b16312c8a0db10efe7311eaa3fcec9cf4ddf5af6beb255",
-      "source": "Hacker Noon",
-      "title": "The HackerNoon Newsletter: Why Detectors Trained on GANs Miss Sora and Veo Videos (12/26/2026)",
-      "url": "https://hackernoon.com/12-26-2026-newsletter?source=rss",
-      "published": "2026-12-26T16:02:33+00:00"
     },
     {
       "id": "c7635c7285ef5784d9b7a7f9aac913b459b5574522d1a6a3e08f55d03d27b781",
@@ -106,13 +148,6 @@
       "title": "The Mothman Theologies",
       "url": "https://wildhunt.org/2026/12/the-mothman-theologies.html?utm_source=rss&utm_medium=rss&utm_campaign=the-mothman-theologies",
       "published": "2026-12-26T02:58:59+00:00"
-    },
-    {
-      "id": "1cb0b824bf102cd03117e41c23cb18e4db5870c37d7bf0461850f5e1192e7cb8",
-      "source": "Nautilus",
-      "title": "Check Out the World’s Largest Telescope Dome Perform Its First Ever Half-Turn",
-      "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912/",
-      "published": "2026-12-25T17:00:00+00:00"
     },
     {
       "id": "ba0af0e7cb60f9320fab0105341b5fa3b98829b4f1be17a07839651c725fc76b",
@@ -143,13 +178,6 @@
       "published": "2026-12-25T09:00:10+00:00"
     },
     {
-      "id": "ea197bfc5a00be94c4345d0449ff908c49e6c8b9a132104220b4141032ff0b5c",
-      "source": "BigThink",
-      "title": "Ask Ethan: Does the Multiverse contain infinite copies of us?",
-      "url": "https://bigthink.com/starts-with-a-bang/how-many-copies-in-the-multiverse/",
-      "published": "2026-12-25T07:00:00+00:00"
-    },
-    {
       "id": "0de8e5abbddaa49bdaa267e887488a2d06fb4baabbc7b6aed90a2d8436e4c277",
       "source": "Atlas Obscura",
       "title": "Basilica of the Sacred Heart in Notre Dame, Indiana",
@@ -169,13 +197,6 @@
       "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
       "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
       "published": "2026-12-24T18:44:38+00:00"
-    },
-    {
-      "id": "7224d37c5fa93762617e463ede16d57c88176c0f51ce9d77ec5f0787ebab5db7",
-      "source": "The Conversation",
-      "title": "Where Catherine Pollard’s appointment as caretaker secretary-general leaves the UN",
-      "url": "https://theconversation.com/where-catherine-pollards-appointment-as-caretaker-secretary-general-leaves-the-un-299549",
-      "published": "2026-12-24T17:59:41+00:00"
     },
     {
       "id": "3d9887af954e89fe788e68d5c76067640b987754df1616f75b8b17cdb91d2586",
@@ -241,13 +262,6 @@
       "published": "2026-12-23T16:36:04+00:00"
     },
     {
-      "id": "aa7323f052ceb16aa890e91db5d993a6561311befc71e72875bdc12360e0a387",
-      "source": "The Conversation",
-      "title": "Leadership changes, defections, sleaze and big proposals: 2026 in politics",
-      "url": "https://theconversation.com/leadership-changes-defections-sleaze-and-big-proposals-2026-in-politics-299468",
-      "published": "2026-12-23T13:06:41+00:00"
-    },
-    {
       "id": "2cfd09a0e3f9645f44f8421c9e4e2f0526842b0ac6a1a5a5d93adb2534aeff70",
       "source": "Strange Horizons",
       "title": "The Renovation by Kenan Orhan",
@@ -304,6 +318,13 @@
       "published": "2026-12-19T06:42:59+00:00"
     },
     {
+      "id": "96bdf1febbfc3afc19e79750c1ccbac05ab8a7981ab24503aff110ee62c23f25",
+      "source": "Marine Conservation Institute",
+      "title": "MPAtlas in Review: 2026 Edition",
+      "url": "https://marine-conservation.org/on-the-tide/mpatlas-2026/",
+      "published": "2026-12-18T21:44:29+00:00"
+    },
+    {
       "id": "e1e8be43499e5a7e02e845a31fac54c22264caff39f13da4de298597b6376c5f",
       "source": "The Digital Ambler",
       "title": "Gathering on the Way: The Pompless Gleam of Old Things Made New",
@@ -353,11 +374,18 @@
       "published": "2026-12-15T10:50:04+00:00"
     },
     {
-      "id": "d18a4e50b900de2119c4f2ac9894f5911f836e1cb11ff0501b35a2d37c7da9f3",
-      "source": "British Museum - Blog",
-      "title": "<a href=\"https://www.britishmuseum.org/blog/how-cook-medieval-feast-11-recipes-middle-ages\" hreflang=\"en\"><span>How to cook a medieval feast: 11 recipes from the Middle Ages</span></a>",
-      "url": "https://www.britishmuseum.org/blog/how-cook-medieval-feast-11-recipes-middle-ages",
-      "published": "2026-12-10T12:00:00+00:00"
+      "id": "2b8a6c1a9d92093aa749ad6072b5c90f74c6a57d27e05c20c9ae42a16e56c8f3",
+      "source": "Hopeless Vendetta",
+      "title": "The Brigadier’s Lucubrations",
+      "url": "https://hopeless-maine.co.uk/2026/12/15/the-brigadiers-lucubrations/",
+      "published": "2026-12-15T09:00:00+00:00"
+    },
+    {
+      "id": "48b83f5c83961bff913893e95e1df56076f95e2a8266cba6075f80babe6f43b2",
+      "source": "Marine Conservation Institute",
+      "title": "Meet the 2027 Blue Park Award Nominees",
+      "url": "https://marine-conservation.org/on-the-tide/2027-blue-park-award-nominees/",
+      "published": "2026-12-10T18:39:02+00:00"
     },
     {
       "id": "a1167c20c6a946cace74ef5fb8ea22a886b767541994d3be7e1bf6d505d9a25f",
@@ -365,6 +393,13 @@
       "title": "Sheet-Pan Sausage, Greens, and Croutons",
       "url": "https://www.epicurious.com/recipes/food/views/ba-syn-sheet-pan-sausage-greens-croutons",
       "published": "2026-12-08T11:00:00+00:00"
+    },
+    {
+      "id": "c3bd8b906ea16607954215b5fce51d574117f70b9b656ad5d27d9427276bc8b3",
+      "source": "Hopeless Vendetta",
+      "title": "A Question of Judgement",
+      "url": "https://hopeless-maine.co.uk/2026/12/08/a-question-of-judgement/",
+      "published": "2026-12-08T09:05:00+00:00"
     },
     {
       "id": "f97e3295b603e4e3b5ce0d28968196849007ce5c743626c8392268d1041be0ee",
@@ -437,13 +472,6 @@
       "published": "2026-11-08T13:33:24+00:00"
     },
     {
-      "id": "cb374e166f5f13b02465d7cef578e1abf62c899d1cc60d85e6ac7ec073a1cdb8",
-      "source": "British Museum - Blog",
-      "title": "<a href=\"https://www.britishmuseum.org/blog/morocco-coast-england-secrets-sunken-treasure-ship-revealed\" hreflang=\"en\"><span>From Morocco to the coast of England: the secrets of a sunken treasure ship revealed</span></a>",
-      "url": "https://www.britishmuseum.org/blog/morocco-coast-england-secrets-sunken-treasure-ship-revealed",
-      "published": "2026-10-30T12:00:00+00:00"
-    },
-    {
       "id": "55d725d636395de2af5b0d57d89d14e51542f6803a030a3d9ef0602574fdbe9a",
       "source": "National Marine Aquarium - Blog",
       "title": "The National Marine Aquarium achieves mark of excellence",
@@ -500,11 +528,25 @@
       "published": "2026-09-09T13:23:02+00:00"
     },
     {
+      "id": "f22741573d2d1ab9dccc0ee3b8ea9498629cc449c084341b4d524860f96c36b0",
+      "source": "Octonation",
+      "title": "Can an Octopus Imagine? Creativity in Deception and Problem-Solving",
+      "url": "https://octonation.com/can-an-octopus-imagine/",
+      "published": "2026-09-08T18:11:07+00:00"
+    },
+    {
       "id": "6fd99d65214da0c9c3c29e18c2cbb438a02a8d3c6af56319f549354d723629bc",
       "source": "Occult Libary - Blog",
       "title": "A Cauldron Conversation with Ben Pitcher",
       "url": "https://www.occultlibrary.org/blog/september-2026-1",
       "published": "2026-09-01T05:00:53+00:00"
+    },
+    {
+      "id": "e30827664d218e5fc7b7c2f0237bc4ff68d9c0bd880283d9e576eb4b0ddc27f9",
+      "source": "Museum of Witchcraft & Magic",
+      "title": "NO PARKING AT MUSEUM",
+      "url": "https://museumofwitchcraftandmagic.co.uk/news/no-parking-at-museum/#utm_source=rss&utm_medium=rss",
+      "published": "2026-07-26T10:45:35+00:00"
     },
     {
       "id": "f72c358a4360e540f98007f292da0c8cd49ee9546c37b38d9dc6f7088ab79866",
@@ -528,11 +570,25 @@
       "published": "2026-05-31T17:06:40+00:00"
     },
     {
+      "id": "0776a6fb19fd6acaf9a4b3b6fdadaa769306acebe15d675f89c41609601b088a",
+      "source": "Octonation",
+      "title": "Octopus Anatomy: External and Internal Body Parts of the Octopus",
+      "url": "https://octonation.com/octopus-anatomy/",
+      "published": "2026-05-01T20:57:14+00:00"
+    },
+    {
       "id": "361e1129b4aeee8d38cfbbd519b6cbf022aa95b0f9fb4017d4a6bf2ecaec768d",
       "source": "Folk Horror Revival",
       "title": "☀️❄️Species Recovery ❄️☀️Solstice Charity Donation 2025",
       "url": "https://folkhorrorrevival.com/2025/12/22/%e2%98%80%ef%b8%8f%e2%9d%84%ef%b8%8fspecies-recovery-%e2%9d%84%ef%b8%8f%e2%98%80%ef%b8%8fsolstice-charity-donation-2025/",
       "published": "2025-12-22T17:17:14+00:00"
+    },
+    {
+      "id": "b036b9d20867b05acaed3bd0ba8c37cbeedda20605c2c3fa4a41f9be87a8e59f",
+      "source": "Museum of Witchcraft & Magic",
+      "title": "Protected: WhiteFeather Hunter",
+      "url": "https://museumofwitchcraftandmagic.co.uk/news/whitefeather/#utm_source=rss&utm_medium=rss",
+      "published": "2022-10-14T12:54:52+00:00"
     },
     {
       "id": "7379228c4ce728f85929655db6b9e6572110065493b4354042400fec0aa4f7af",
@@ -556,11 +612,25 @@
       "published": "2022-05-27T09:15:42+00:00"
     },
     {
+      "id": "5869ecd271c8883510de29c0e958958a35ede19b7cefc7343ae7e56fa8938f38",
+      "source": "Technoccult",
+      "title": "Review: Hurts So Good: The Science and Culture of Pain on Purpose, by Leigh Cowart",
+      "url": "https://www.technoccult.net/2021/11/13/review-hurts-so-good-leigh-cowart/",
+      "published": "2021-11-13T23:38:09+00:00"
+    },
+    {
       "id": "2c973977b6506b102b36eabb2b649692f68f649b67814924719929e2045b78e0",
       "source": "The Old Weird Albion",
       "title": "News & Events",
       "url": "https://oldweirdalbion.wordpress.com/2021/05/20/news-events/",
       "published": "2021-05-20T09:32:16+00:00"
+    },
+    {
+      "id": "1f024d0ed1b17eb81d067ef650db96696ebd710b6299f580afa7b6800fa2334a",
+      "source": "Technoccult",
+      "title": "Affect and Artificial Intelligence and The Fetish Revisited",
+      "url": "https://www.technoccult.net/2020/03/31/affect-and-artificial-intelligence-and-the-fetish-revisited/",
+      "published": "2020-03-31T14:42:22+00:00"
     }
   ]
 }

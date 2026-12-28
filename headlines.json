@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T23:49:45.111427+00:00",
+  "updated": "2026-12-28T06:19:56.394121+00:00",
   "count": 90,
   "articles": [
     {
@@ -14,56 +14,63 @@
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-27T23:49:41.472711+00:00"
+      "published": "2026-12-28T06:19:52.730869+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-27T23:49:41.472706+00:00"
-    },
-    {
-      "id": "595779b4d9ee55cd43254cfd598defdfdfb75efd582c8c533746b30b8d0d7047",
-      "source": "BBC News",
-      "title": "Greaves makes history with win to reach last 16",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T23:45:03+00:00"
+      "published": "2026-12-28T06:19:52.730866+00:00"
     },
     {
       "id": "450e53ae16fde7c95806e124a24aa15543f5b9c6cd68a27b4b2337d4ca72cf3d",
       "source": "The Guardian",
       "title": "Australia v New Zealand: third men’s Test, day three – live",
       "url": "https://www.theguardian.com/sport/live/2026/dec/28/australia-v-new-zealand-third-test-boxing-day-three-cricket-mcg-live-updates",
-      "published": "2026-12-27T23:44:35+00:00"
+      "published": "2026-12-28T06:14:24+00:00"
     },
     {
-      "id": "d3b7354f9de4be8cfe48181bb1c0c3d082f8424fffd8d325b1b4888971568698",
+      "id": "163abb019cb668a436ee0c733776174e207815d98a5b106bb69879fdf528901b",
       "source": "The Guardian",
-      "title": "PDC world darts: Beau Greaves becomes first-ever woman to reach last-16, Luke Littler advances – as it happened",
-      "url": "https://www.theguardian.com/sport/live/2026/dec/27/pdc-world-championship-darts-luke-littler-beau-greaves-scott-williams-jack-drayton",
-      "published": "2026-12-27T23:25:57+00:00"
+      "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+      "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+      "published": "2026-12-28T06:00:34+00:00"
     },
     {
-      "id": "a7da0289d4f1898f3c852a5b683b05a6b1990a5f83693f59a6c277ea14e04d07",
+      "id": "aa6780e2fc4117f0847e65e78f4ad9f7ddd87b38ae214477b0da74160b3c7596",
+      "source": "Deadline",
+      "title": "Norbert Putnam Dies: Muscle Shoals Legend Who Played With Elvis & Produced Joan Baez & Jimmy Buffett Was 84",
+      "url": "https://deadline.com/2026/12/norbert-putnam-musician-dead-bass-player-producer-1237259116/",
+      "published": "2026-12-28T06:00:10+00:00"
+    },
+    {
+      "id": "968637a9213ea736933026e04175d1a050ac883ca52fda075efc3b17c547a4a6",
       "source": "BBC News",
-      "title": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T23:21:56+00:00"
+      "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
+      "url": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-28T05:25:21+00:00"
     },
     {
-      "id": "f3d20b652a238b6af7fd833a564c930984ab66950ed8e93df7d7e13062f305e6",
-      "source": "Deadline",
-      "title": "Emma Watson Graduates From Oxford With Creative Writing Master’s, Launches Poetry Substack",
-      "url": "https://deadline.com/2026/12/emma-watson-graduates-oxford-creative-writing-launches-substack-1237259082/",
-      "published": "2026-12-27T22:01:38+00:00"
+      "id": "6263e927d1d273a53b76326fe2d0bb854482a8e88e1fe4dc6a3bd2450e01b7fd",
+      "source": "BBC News",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-28T04:52:41+00:00"
     },
     {
-      "id": "5efc97feedcaab1ca2c9f20d1301dd3649f7053c22ffdfcdf0fe47dc33632292",
+      "id": "8d61e44f9941901a7692b0306ff4f05a70f84d11139dc61f8568e8ed9e45eb64",
       "source": "Deadline",
-      "title": "Horror Movies’ Next Wave: What’s Coming In 2027, From Auteur Nightmares To Indie Breakouts",
-      "url": "https://deadline.com/2026/12/horror-movies-2027-release-dates-1236690410/",
-      "published": "2026-12-27T21:30:00+00:00"
+      "title": "Joe Russo Explains ‘Doomsday’ End Credits Scene: “Things Are Going To Get Crazy”",
+      "url": "https://deadline.com/2026/12/avengers-doomsday-end-credits-scene-joe-russo-explanation-1237259109/",
+      "published": "2026-12-28T03:30:42+00:00"
+    },
+    {
+      "id": "7138a355ee327441f3d52cbe0e93e7917918b203b552cc14d4ad6ac8cd7865c8",
+      "source": "The Wild Hunt",
+      "title": "The Magic of Small Things: Tea Dragons, Iron, and What We Hand Down",
+      "url": "https://wildhunt.org/2026/12/the-magic-of-small-things-tea-dragons-iron-and-what-we-hand-down.html?utm_source=rss&utm_medium=rss&utm_campaign=the-magic-of-small-things-tea-dragons-iron-and-what-we-hand-down",
+      "published": "2026-12-27T23:43:37+00:00"
     },
     {
       "id": "8571a2c0b6ee71423ec7b9d206bdbf9399d1ea089fe2999e5e9942781301c201",
@@ -148,13 +155,6 @@
       "title": "750-Year-Old Key Lime Found in Ancient Cave",
       "url": "https://nautil.us/750-year-old-key-lime-found-in-ancient-cave-1287874/",
       "published": "2026-12-26T13:00:00+00:00"
-    },
-    {
-      "id": "8dc527a3156a233efe501cfa4c0d706f3886051bf2e8eecf5dffb5cc4123323e",
-      "source": "The Wild Hunt",
-      "title": "The Mothman Theologies",
-      "url": "https://wildhunt.org/2026/12/the-mothman-theologies.html?utm_source=rss&utm_medium=rss&utm_campaign=the-mothman-theologies",
-      "published": "2026-12-26T02:58:59+00:00"
     },
     {
       "id": "ba0af0e7cb60f9320fab0105341b5fa3b98829b4f1be17a07839651c725fc76b",

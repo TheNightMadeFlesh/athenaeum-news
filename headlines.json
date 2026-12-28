@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T06:19:56.394121+00:00",
-  "count": 90,
+  "updated": "2026-12-28T17:45:07.262602+00:00",
+  "count": 88,
   "articles": [
     {
       "id": "e5e24ae72722b0438dcdf8c712c4a6634f26c3288f5117cdf839dac6e4efbb64",
@@ -14,56 +14,189 @@
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-28T06:19:52.730869+00:00"
+      "published": "2026-12-28T17:45:04.476860+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-28T06:19:52.730866+00:00"
+      "published": "2026-12-28T17:45:04.476857+00:00"
     },
     {
-      "id": "450e53ae16fde7c95806e124a24aa15543f5b9c6cd68a27b4b2337d4ca72cf3d",
+      "id": "c67c92dedcc602e47c6a1efa02c34a10ae57885502adcf933cd60e3a567dafc7",
       "source": "The Guardian",
-      "title": "Australia v New Zealand: third men’s Test, day three – live",
-      "url": "https://www.theguardian.com/sport/live/2026/dec/28/australia-v-new-zealand-third-test-boxing-day-three-cricket-mcg-live-updates",
-      "published": "2026-12-28T06:14:24+00:00"
+      "title": "Trump hints at possible further US attacks on Cuba, saying ‘we’re not finished’ amid global condemnation – live",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates",
+      "published": "2026-12-28T17:29:56+00:00"
     },
     {
-      "id": "163abb019cb668a436ee0c733776174e207815d98a5b106bb69879fdf528901b",
+      "id": "791e19611c71e66771ce3400f3807b1d74b6790d87ff456dd404bbed74d6c1c8",
       "source": "The Guardian",
-      "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
-      "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
-      "published": "2026-12-28T06:00:34+00:00"
+      "title": "Iran dismisses leaked US talks proposal as spin before ‘another attack’",
+      "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
+      "published": "2026-12-28T17:16:46+00:00"
     },
     {
-      "id": "aa6780e2fc4117f0847e65e78f4ad9f7ddd87b38ae214477b0da74160b3c7596",
+      "id": "20eb9a14ec68bd1ad870909addac2a8da5a9b61838c5280b9b83043feaee804a",
       "source": "Deadline",
-      "title": "Norbert Putnam Dies: Muscle Shoals Legend Who Played With Elvis & Produced Joan Baez & Jimmy Buffett Was 84",
-      "url": "https://deadline.com/2026/12/norbert-putnam-musician-dead-bass-player-producer-1237259116/",
-      "published": "2026-12-28T06:00:10+00:00"
+      "title": "‘Dune: Part Three’ Fastest In Franchise To Pass Imax $100 Million Mark",
+      "url": "https://deadline.com/2026/12/dune-part-three-fastest-in-franchise-to-pass-imax-100-million-mark-1237259206/",
+      "published": "2026-12-28T17:15:00+00:00"
     },
     {
-      "id": "968637a9213ea736933026e04175d1a050ac883ca52fda075efc3b17c547a4a6",
+      "id": "863cc374b18d12d3ff764d73612f3c79d1fbab2217eec22d97eea3ba79fd0c7b",
       "source": "BBC News",
-      "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
-      "url": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T05:25:21+00:00"
+      "title": "Macron and UN say US strikes on Cuba violated international law",
+      "url": "https://www.bbc.co.uk/news/articles/ckeddn7gq3d1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-28T17:05:14+00:00"
     },
     {
-      "id": "6263e927d1d273a53b76326fe2d0bb854482a8e88e1fe4dc6a3bd2450e01b7fd",
-      "source": "BBC News",
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T04:52:41+00:00"
+      "id": "03a243751a206fe90f2ce22b3ed54b0df308e01cc81d55b724c8d7ac770e8dc7",
+      "source": "Ars Technica",
+      "title": "Why zombie-ant corpses linger longer",
+      "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+      "published": "2026-12-28T17:05:07+00:00"
     },
     {
-      "id": "8d61e44f9941901a7692b0306ff4f05a70f84d11139dc61f8568e8ed9e45eb64",
+      "id": "5ba69f141e6bb3c288df1cefb1cf94bac97b6f9f4b74deecf7be420026035bbc",
+      "source": "Atlas Obscura",
+      "title": "Silurian Mineral Springhouse in Waukesha, Wisconsin",
+      "url": "https://www.atlasobscura.com/places/silurian-mineral-springhouse",
+      "published": "2026-12-28T17:00:00+00:00"
+    },
+    {
+      "id": "714db5dfde1aaa5b8383129dd0975fbe660767a0f23038afb295e90cf0843212",
       "source": "Deadline",
-      "title": "Joe Russo Explains ‘Doomsday’ End Credits Scene: “Things Are Going To Get Crazy”",
-      "url": "https://deadline.com/2026/12/avengers-doomsday-end-credits-scene-joe-russo-explanation-1237259109/",
-      "published": "2026-12-28T03:30:42+00:00"
+      "title": "KevOnStage Set For Honorary Award At Hollywood Confidential’s Inaugural ‘Money Talks’ Event",
+      "url": "https://deadline.com/2026/12/kevonstage-hollywood-confidential-money-talks-1237259174/",
+      "published": "2026-12-28T17:00:00+00:00"
+    },
+    {
+      "id": "7007a78578d7a59ada9d607f7f3b07d5b0f367ea1820374577aba1001567705d",
+      "source": "Hacker Noon",
+      "title": "Websites Now Have Two Audiences, and the Second One Doesn't Click",
+      "url": "https://hackernoon.com/websites-now-have-two-audiences-and-the-second-one-doesnt-click?source=rss",
+      "published": "2026-12-28T16:58:14+00:00"
+    },
+    {
+      "id": "fe028955ff808caee16d0052cd67f0a3703d4a07f4c9b017bbe82feefd75eca0",
+      "source": "BBC News",
+      "title": "'It's bombs, not thunder': Cubans at home and abroad react",
+      "url": "https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-28T16:53:59+00:00"
+    },
+    {
+      "id": "a1330c690b23b85d6885dc7d473ae28571f80a1c8e87ea6a17fb30323dafa6e0",
+      "source": "Hacker Noon",
+      "title": "ROS 2 in the Wild: Architectural Mistakes That Break Production Robotics Systems",
+      "url": "https://hackernoon.com/ros-2-in-the-wild-architectural-mistakes-that-break-production-robotics-systems?source=rss",
+      "published": "2026-12-28T16:53:39+00:00"
+    },
+    {
+      "id": "6d289d1b20c2d6feef861b15710f57c5f75c13355361c3dbf3933d9cd4a6f3ff",
+      "source": "Esquire",
+      "title": "I Spent Years Interviewing Clint Eastwood. He Was Never Who You Assumed He Was.",
+      "url": "https://www.esquire.com/entertainment/movies/a74790317/clint-eastwood-man-behind-dirty-harry/",
+      "published": "2026-12-28T16:36:17+00:00"
+    },
+    {
+      "id": "b762288a7fa0257c71c6b18bf2880bd35062d8aa800bbe907f67c8f4ea3cd522",
+      "source": "Tiny Buddha",
+      "title": "I Wasn’t Lazy: The Truth About My Avoidance",
+      "url": "https://tinybuddha.com/blog/i-wasnt-lazy-the-truth-about-my-avoidance/",
+      "published": "2026-12-28T16:23:50+00:00"
+    },
+    {
+      "id": "d2cd81951b7706a3405cebf4df0c16d07ff2869ec91e845941251bc772a6f7a9",
+      "source": "BigThink",
+      "title": "The surprising benefits of being inconsistent",
+      "url": "https://bigthink.com/mind-behavior/the-surprising-benefits-of-being-inconsistent/",
+      "published": "2026-12-28T16:00:00+00:00"
+    },
+    {
+      "id": "a8a5b10d9ee9313f471bf9808fed74320041ba92a29f38f8d1496b1ddc8ddd3f",
+      "source": "Ars Technica",
+      "title": "Big scientific publisher down for five days due to cybersecurity incident",
+      "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+      "published": "2026-12-28T15:13:05+00:00"
+    },
+    {
+      "id": "737561ad5bd527eb086966dcf334cf990a30742121a70f0432a93fec68f3ce7c",
+      "source": "Atlas Obscura",
+      "title": "Four Tree Island in Portsmouth, New Hampshire",
+      "url": "https://www.atlasobscura.com/places/four-tree-island",
+      "published": "2026-12-28T15:00:00+00:00"
+    },
+    {
+      "id": "43b889b6941f59a7f92cbd697fd33e6de55ccef793080b97e346e195627761bc",
+      "source": "Esquire",
+      "title": "The 10 Best Podcasts of 2026",
+      "url": "https://www.esquire.com/entertainment/a74774949/best-podcasts-2026/",
+      "published": "2026-12-28T14:48:41+00:00"
+    },
+    {
+      "id": "f414adcdde6953ba904f57720a776fcfc5f00776c036a4327ca4cf582006827a",
+      "source": "Dark Readings",
+      "title": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
+      "url": "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation",
+      "published": "2026-12-28T14:00:00+00:00"
+    },
+    {
+      "id": "ee7b8d94bb70fdf4728a027a3a8eaa2e22fd4df3610a9ac3fff84def43e643d6",
+      "source": "Bon Appetit",
+      "title": "The Best Greens Powders That Genuinely Taste Good (2026)",
+      "url": "https://www.bonappetit.com/story/best-greens-powder",
+      "published": "2026-12-28T12:33:00+00:00"
+    },
+    {
+      "id": "33f466ed622e7a88e00ee85b18c1b4b533762b82c1e181092e90477548ad0d3a",
+      "source": "Bon Appetit",
+      "title": "The Restaurant Trends Chefs Love (and Hate) for 2027",
+      "url": "https://www.bonappetit.com/story/restaurant-trends-2027-chefs-predictions",
+      "published": "2026-12-28T12:00:00+00:00"
+    },
+    {
+      "id": "32ecae2f31cb96b426748dd825f6f76b36ad4c67eb3e49c777d7f40fbd871d76",
+      "source": "New Scientist",
+      "title": "The ambitious plan to catalogue all life on Earth through DNA barcoding",
+      "url": "https://www.newscientist.com/article/2604455-the-ambitious-plan-to-catalogue-all-life-on-earth-through-dna-barcoding/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
+      "published": "2026-12-28T12:00:00+00:00"
+    },
+    {
+      "id": "875dd35d50c979b119f2e96fe90520190744d3b072804d35cd06432f52e85587",
+      "source": "The Conversation",
+      "title": "In Darkrooms, artist Gerard Byrne asks: what did we lose when photography went digital?",
+      "url": "https://theconversation.com/in-darkrooms-artist-gerard-byrne-asks-what-did-we-lose-when-photography-went-digital-298953",
+      "published": "2026-12-28T10:43:49+00:00"
+    },
+    {
+      "id": "354ccbf849b44f5b87a4205d2ac8f4fd403de363d48bec5c72ba6e2ba29ec371",
+      "source": "The Conversation",
+      "title": "Travel writing often ruins the places it loves – but it could protect them instead",
+      "url": "https://theconversation.com/travel-writing-often-ruins-the-places-it-loves-but-it-could-protect-them-instead-297873",
+      "published": "2026-12-28T10:43:05+00:00"
+    },
+    {
+      "id": "f52899f77dc8b243762d5b087a315488bf319620d7aacebd0b69e88b28cec9cf",
+      "source": "Open Culture",
+      "title": "Disneyland Was Built in Just One Year: Original Footage Takes You from Start to Finish",
+      "url": "https://www.openculture.com/2026/12/disneyland-was-built-in-just-one-year-original-footage-takes-you-from-start-to-finish.html",
+      "published": "2026-12-28T09:00:58+00:00"
+    },
+    {
+      "id": "902b70c454bebe77845692587ad85fb85e1401d0e29dc825d7047930eca3813b",
+      "source": "New Scientist",
+      "title": "Landmark approvals of psychedelic drugs expected in 2027",
+      "url": "https://www.newscientist.com/article/2604152-landmark-approvals-of-psychedelic-drugs-expected-in-2027/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
+      "published": "2026-12-28T08:00:00+00:00"
+    },
+    {
+      "id": "c6620b1eb18d89d3fcddf79d367b1cf758d228bd5957e3ceeb90d6ea998efa0d",
+      "source": "BigThink",
+      "title": "Over 40 quintillion black holes exist in our Universe",
+      "url": "https://bigthink.com/starts-with-a-bang/40-quintillion-black-holes-in-universe/",
+      "published": "2026-12-28T07:00:00+00:00"
     },
     {
       "id": "7138a355ee327441f3d52cbe0e93e7917918b203b552cc14d4ad6ac8cd7865c8",
@@ -73,32 +206,11 @@
       "published": "2026-12-27T23:43:37+00:00"
     },
     {
-      "id": "8571a2c0b6ee71423ec7b9d206bdbf9399d1ea089fe2999e5e9942781301c201",
-      "source": "Hacker Noon",
-      "title": "Venkata Tirupathi Raju Bhupathi Raju Redefines Machine Vision Through Registered Design Innovation",
-      "url": "https://hackernoon.com/venkata-tirupathi-raju-bhupathi-raju-redefines-machine-vision-through-registered-design-innovation?source=rss",
-      "published": "2026-12-27T20:18:14+00:00"
-    },
-    {
-      "id": "22d2c4ce855a7a6eddcd58685168cadc885161270c1d9003a0b64643474afad2",
-      "source": "Hacker Noon",
-      "title": "How a Modern Prop Firm Checks a Trader Before Funding Them",
-      "url": "https://hackernoon.com/how-a-modern-prop-firm-checks-a-trader-before-funding-them?source=rss",
-      "published": "2026-12-27T20:00:02+00:00"
-    },
-    {
       "id": "d1cc2ac832f092ed0211a2ceac602fe0d39a6b2eeb48933b0fae663c197bce9c",
       "source": "The Daily Grail",
       "title": "Sunday Funnies: Dirty Santa",
       "url": "https://www.dailygrail.com/2026/12/sunday-funnies-dirty-santa/",
       "published": "2026-12-27T18:39:21+00:00"
-    },
-    {
-      "id": "7c552d3895d5ac6378baa17da0b05c3e58399dfd2044fd93c59272d180f33a2a",
-      "source": "BigThink",
-      "title": "How the video essay became the internet’s favorite intellectual pastime",
-      "url": "https://bigthink.com/high-culture/the-video-essay/",
-      "published": "2026-12-27T16:00:00+00:00"
     },
     {
       "id": "12e61618f07b48778c788894ef075f5622b793e5bfbc01cd9502cee3c2a4f31e",
@@ -108,46 +220,11 @@
       "published": "2026-12-27T13:00:00+00:00"
     },
     {
-      "id": "7c67648dc01fbbdd0d982d9a4fd7c19e05032f80fb92f1ea349f149cdf5fc286",
-      "source": "BigThink",
-      "title": "A 2027 Epicurean resolution: 3 questions to ask yourself every morning",
-      "url": "https://bigthink.com/mini-philosophy/a-2027-epicurean-resolution-3-questions-to-ask-yourself-every-morning/",
-      "published": "2026-12-27T10:59:45+00:00"
-    },
-    {
-      "id": "192177873eee7b36cec6484c11420fe7d4e7d2c105a833ef41dff86244362c80",
-      "source": "The Conversation",
-      "title": "2026 the deadliest year for Russian soldiers but Ukrainian civilians are paying a heavy price",
-      "url": "https://theconversation.com/2026-the-deadliest-year-for-russian-soldiers-but-ukrainian-civilians-are-paying-a-heavy-price-295874",
-      "published": "2026-12-27T08:12:54+00:00"
-    },
-    {
-      "id": "5c90784a4de4661b8205af4d4f669bb2c7ef1b06b05075be20c249cafaf2d858",
-      "source": "The Conversation",
-      "title": "Did you get a gift card for Christmas? You should spend it sooner rather than later",
-      "url": "https://theconversation.com/did-you-get-a-gift-card-for-christmas-you-should-spend-it-sooner-rather-than-later-299035",
-      "published": "2026-12-27T08:12:25+00:00"
-    },
-    {
-      "id": "611e08d50d477fb87ed3801a1ac59a11463618834ec7fff5113a7fce156db90b",
-      "source": "New Scientist",
-      "title": "AI vs encryption – will our data be safe in 2027?",
-      "url": "https://www.newscientist.com/article/2605808-ai-vs-encryption-will-our-data-be-safe-in-2027/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
-      "published": "2026-12-27T06:00:00+00:00"
-    },
-    {
       "id": "63f0e7479ef03f50f1018cf3fd1a4ca9d79e56f097f577f162724bdafce81909",
       "source": "The Wild Hunt",
       "title": "New edition of Erra Epic deepens understanding of Mesopotamian religion",
       "url": "https://wildhunt.org/2026/12/a-new-edition-of-the-erra-epic-deepens-understanding-of-ancient-mesopotamian-religion.html?utm_source=rss&utm_medium=rss&utm_campaign=a-new-edition-of-the-erra-epic-deepens-understanding-of-ancient-mesopotamian-religion",
       "published": "2026-12-26T23:03:09+00:00"
-    },
-    {
-      "id": "c7635c7285ef5784d9b7a7f9aac913b459b5574522d1a6a3e08f55d03d27b781",
-      "source": "Bon Appetit",
-      "title": "2027’s Best Meal Delivery Services That Are Worth Your Money",
-      "url": "https://www.bonappetit.com/story/best-meal-delivery-services",
-      "published": "2026-12-26T14:00:00+00:00"
     },
     {
       "id": "0144d72384c15154c8ef4d8c0208fbaa6abf8fb4f9a07e7b9bf5cf1b6fc761ff",
@@ -164,46 +241,11 @@
       "published": "2026-12-25T13:00:00+00:00"
     },
     {
-      "id": "f19935cb3a3ad5a55947f38579348645cd3cde29710753dbcf1e50f01d69633c",
-      "source": "Esquire",
-      "title": "<i><em>The Further Mis-Adventures of Cliff Booth </em></i>Nails the Lost Art of Not Bragging",
-      "url": "https://www.esquire.com/entertainment/movies/a74774144/cliff-booth-brad-pitt-humility-confidence/",
-      "published": "2026-12-25T12:00:00+00:00"
-    },
-    {
-      "id": "5342842e274e1eb22fe92127c4311f7f9da3ad415c156f32d36ab9d44d8ba0d9",
-      "source": "Ars Technica",
-      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
-      "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
-      "published": "2026-12-25T11:00:28+00:00"
-    },
-    {
       "id": "3c2cd02304aa993a2c3d81f09ad8d7a3f93fe2b3c7b5105187435dad0be41f37",
       "source": "Open Culture",
       "title": "The Weird Christmas Cards of Victorian England: A Mouse Riding a Lobster, a Frog Fleeing a Crime Scene & More",
       "url": "https://www.openculture.com/2026/12/the-weird-christmas-cards-of-victorian-england.html",
       "published": "2026-12-25T09:00:10+00:00"
-    },
-    {
-      "id": "0de8e5abbddaa49bdaa267e887488a2d06fb4baabbc7b6aed90a2d8436e4c277",
-      "source": "Atlas Obscura",
-      "title": "Basilica of the Sacred Heart in Notre Dame, Indiana",
-      "url": "https://www.atlasobscura.com/places/basilica-of-the-sacred-heart",
-      "published": "2026-12-24T21:00:00+00:00"
-    },
-    {
-      "id": "53cbc8ceffee5bae40225435405e8b891d5f7dbd43b4982d6eb6044ec670a1e7",
-      "source": "Atlas Obscura",
-      "title": "The Cordero Coat of Arms in Madrid, Spain",
-      "url": "https://www.atlasobscura.com/places/the-cordero-coat-of-arms",
-      "published": "2026-12-24T19:00:00+00:00"
-    },
-    {
-      "id": "de8b1ed54f509748d66167c67308e8dab6f8086875378deb6837659c762af608",
-      "source": "Ars Technica",
-      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
-      "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
-      "published": "2026-12-24T18:44:38+00:00"
     },
     {
       "id": "3d9887af954e89fe788e68d5c76067640b987754df1616f75b8b17cdb91d2586",
@@ -213,53 +255,11 @@
       "published": "2026-12-24T16:22:48+00:00"
     },
     {
-      "id": "20a90e5f70979c7178bf5d577c022b9db2b05f04ef8f7e251d8d6609177a4f7e",
-      "source": "Esquire",
-      "title": "The 10 Best Christmas Movies to Stream on Netflix Right Now",
-      "url": "https://www.esquire.com/entertainment/movies/a74790335/christmas-movies-to-stream-on-netflix/",
-      "published": "2026-12-24T16:21:12+00:00"
-    },
-    {
-      "id": "df67dc72eeb4a57801be42a98561d14896ba05cf0880cdf4736257f1443401ff",
-      "source": "Dark Readings",
-      "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
-      "url": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
-      "published": "2026-12-24T14:30:00+00:00"
-    },
-    {
-      "id": "515722cad46718f0e85e550f4b864bc2987ad63878b236f5c740e816a0e221ba",
-      "source": "New Scientist",
-      "title": "We finally know which neurons trigger the release of breast milk",
-      "url": "https://www.newscientist.com/article/2606104-we-finally-know-which-neurons-trigger-the-release-of-breast-milk/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
-      "published": "2026-12-24T13:00:00+00:00"
-    },
-    {
-      "id": "0af79b229d18249a0602723c6ca8f6e939fce093f10e1679a910eec6cc3096e8",
-      "source": "Bon Appetit",
-      "title": "Best Protein Bars for 2027: Healthy, Fueling & Actually Tasty",
-      "url": "https://www.bonappetit.com/story/best-protein-bars",
-      "published": "2026-12-24T11:30:00+00:00"
-    },
-    {
-      "id": "ccd3eb0eb0cb4e5a00964970dcf56dac15e4f83df6306802088df597f1720f05",
-      "source": "Open Culture",
-      "title": "How Charles Dickens Revived Christmas with A Christmas Carol (1843)",
-      "url": "https://www.openculture.com/2026/12/how-charles-dickens-revived-christmas-with-a-christmas-carol-1843.html",
-      "published": "2026-12-24T09:00:30+00:00"
-    },
-    {
       "id": "bc298af83a5ab27a38b4c565d91a05bbdce1c951840ea7d51f8cce7551b679d8",
       "source": "The Daily Grail",
       "title": "News Briefs 24-12-2026",
       "url": "https://www.dailygrail.com/2026/12/news-briefs-24-12-2026/",
       "published": "2026-12-24T06:00:00+00:00"
-    },
-    {
-      "id": "0100edec8f4936d1fc991dc82bb898fa95548b65f6661de2502920dae5782b04",
-      "source": "Tiny Buddha",
-      "title": "How I Learned to See the Value Others Saw in Me",
-      "url": "https://tinybuddha.com/blog/how-i-learned-to-see-the-value-others-saw-in-me/",
-      "published": "2026-12-23T16:38:41+00:00"
     },
     {
       "id": "859cf9181cc4489091879f406b236058c18f607fb213c3a8fb23773dc13ec3f6",
@@ -612,25 +612,11 @@
       "published": "2022-05-27T09:15:42+00:00"
     },
     {
-      "id": "5869ecd271c8883510de29c0e958958a35ede19b7cefc7343ae7e56fa8938f38",
-      "source": "Technoccult",
-      "title": "Review: Hurts So Good: The Science and Culture of Pain on Purpose, by Leigh Cowart",
-      "url": "https://www.technoccult.net/2021/11/13/review-hurts-so-good-leigh-cowart/",
-      "published": "2021-11-13T23:38:09+00:00"
-    },
-    {
       "id": "2c973977b6506b102b36eabb2b649692f68f649b67814924719929e2045b78e0",
       "source": "The Old Weird Albion",
       "title": "News & Events",
       "url": "https://oldweirdalbion.wordpress.com/2021/05/20/news-events/",
       "published": "2021-05-20T09:32:16+00:00"
-    },
-    {
-      "id": "1f024d0ed1b17eb81d067ef650db96696ebd710b6299f580afa7b6800fa2334a",
-      "source": "Technoccult",
-      "title": "Affect and Artificial Intelligence and The Fetish Revisited",
-      "url": "https://www.technoccult.net/2020/03/31/affect-and-artificial-intelligence-and-the-fetish-revisited/",
-      "published": "2020-03-31T14:42:22+00:00"
     }
   ]
 }

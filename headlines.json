@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T09:30:11.440102+00:00",
-  "count": 90,
+  "updated": "2026-12-29T17:58:05.216771+00:00",
+  "count": 91,
   "articles": [
     {
       "id": "e5e24ae72722b0438dcdf8c712c4a6634f26c3288f5117cdf839dac6e4efbb64",
@@ -14,42 +14,196 @@
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-29T09:30:05.566016+00:00"
+      "published": "2026-12-29T17:58:00.817128+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-29T09:30:05.566010+00:00"
+      "published": "2026-12-29T17:58:00.817124+00:00"
     },
     {
-      "id": "f66123b8de980adf9d048e91c6bcfd5a885c37dd2ce4c7533df174cf3f5b6b71",
+      "id": "999d6753378a77bf734e93e0ba999d2aec7c20b6e7bc1156b43a3a25fb03433f",
+      "source": "Met Office - UK Severe Weather Warnings",
+      "title": "Yellow warning of snow, ice affecting Strathclyde",
+      "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-30&id=25cbbf1b-ccea-4e85-9b1f-32991bd4b1b2&referrer=rss",
+      "published": "2026-12-29T17:57:35.879756+00:00"
+    },
+    {
+      "id": "a86f4ec29fa005f9a57658fb1a952f756a38ec678c035162170884fcbc3fb548",
       "source": "The Guardian",
-      "title": "South Africa set England target of 409 to win second men’s cricket Test, day four – live",
-      "url": "https://www.theguardian.com/sport/live/2026/dec/29/south-africa-v-england-second-mens-cricket-test-day-four-live",
-      "published": "2026-12-29T09:17:40+00:00"
+      "title": "US doubles down on claim Cuba attack was ‘to protect American homeland’ as UN chief, Russia and China condemn strikes – live",
+      "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+      "published": "2026-12-29T17:47:36+00:00"
     },
     {
-      "id": "e5a7922554fce0f0805ad1c8076d7993e183cdf93f15aa47b9e13d0842d13308",
-      "source": "BBC News",
-      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-      "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-29T09:13:04+00:00"
-    },
-    {
-      "id": "7fefb317f804fefe3d257b4d61ddbad4fe21f3e987ae2dcd79f18a8d8e293781",
+      "id": "82d52c0333665cff40255498562171eb8cb642dec1a8fa8667d26a030efb31c4",
       "source": "The Guardian",
-      "title": "Are banking hubs doing enough to fill the gap left by shuttered bank branches?",
-      "url": "https://www.theguardian.com/business/2026/dec/29/banking-hubs-bank-branch-closures-uk-high-street",
-      "published": "2026-12-29T09:00:45+00:00"
+      "title": "Micha Bar-Am obituary",
+      "url": "https://www.theguardian.com/artanddesign/2026/dec/29/micha-bar-am-obituary",
+      "published": "2026-12-29T17:46:45+00:00"
     },
     {
-      "id": "97e57eb51beccfd4f322301dfe226ea2e759893d2378773c209728506265a0c3",
+      "id": "b0bb2b9bdbe28577edc4324da37501ec625c9fe8878ec7e7d2cf1205c394ddfb",
+      "source": "Deadline",
+      "title": "Francesca Eastwood Shares Final Photo She Took Of Her Dad Clint Eastwood Before His Death",
+      "url": "https://deadline.com/2026/12/francesca-eastwood-last-photo-clint-eastwood-kyle-eastwood-1237259602/",
+      "published": "2026-12-29T17:42:34+00:00"
+    },
+    {
+      "id": "9571a2f336cd3a0e7b6239ac1f94104848be79dfb14e5763536211a37d171d84",
+      "source": "Deadline",
+      "title": "TV Casting Conundrums: From ‘Star Trek’ To ‘Warcraft’, ‘Clueless’ To ‘Glee’, The Biggest Roles To Be Filled In 2027",
+      "url": "https://deadline.com/2026/12/tv-casting-2027-star-trek-warcraft-glee-clueless-1237256420/",
+      "published": "2026-12-29T17:30:00+00:00"
+    },
+    {
+      "id": "86c2683b514381ac77d106f41128b8617903862fd3874386bb4c673f56bf820c",
       "source": "BBC News",
-      "title": "From dream debut to Vegas heartbreak - Lindblad's first F1 season",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/c9y7rrpyyzlmo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-29T08:59:30+00:00"
+      "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T17:09:57+00:00"
+    },
+    {
+      "id": "3f4f04d7463ece945548a9dc4151af031a7db576f2d0fc984d9d030d546a5e25",
+      "source": "BBC News",
+      "title": "Bunting sends Barney packing as Chisnall wins again",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T17:03:54+00:00"
+    },
+    {
+      "id": "245a54b1cb59e8875a801ad9ea47724500f593a6d3bc7e0ce413c92da93c9c05",
+      "source": "Atlas Obscura",
+      "title": "Topiary Man of Pearl Alley in Columbus, Ohio",
+      "url": "https://www.atlasobscura.com/places/topiary-man-of-pearl-alley",
+      "published": "2026-12-29T17:00:00+00:00"
+    },
+    {
+      "id": "8aa7840dc53b4c0eb4773af82b1bfcae0e105d67f16617f7c46849f9a324daa1",
+      "source": "Hacker Noon",
+      "title": "AI, Cryptography and the Digital Transformation Nobody Wants to Pay For",
+      "url": "https://hackernoon.com/ai-cryptography-and-the-digital-transformation-nobody-wants-to-pay-for?source=rss",
+      "published": "2026-12-29T16:41:25+00:00"
+    },
+    {
+      "id": "910817126ebcfc255a04315b47acf0236dade5791eb3d36f431a1f8bfc39bca9",
+      "source": "Tiny Buddha",
+      "title": "How to Enjoy Your Life When Someone You Love Is Struggling",
+      "url": "https://tinybuddha.com/blog/how-to-enjoy-your-life-when-someone-you-love-is-struggling/",
+      "published": "2026-12-29T16:39:50+00:00"
+    },
+    {
+      "id": "1f0c3e3ae70c9926ca8564956790f95d714e4a72981ade04a113774eaad20cfd",
+      "source": "Hacker Noon",
+      "title": "Stop Turning a Blind Eye. Psychic Mediums and The Art of Hacking Human Trust",
+      "url": "https://hackernoon.com/stop-turning-a-blind-eye-psychic-mediums-and-the-art-of-hacking-human-trust?source=rss",
+      "published": "2026-12-29T16:34:26+00:00"
+    },
+    {
+      "id": "9e8dd05a9541d8b91c05f24e446be21189ead4237eaf8479d6024b1e16221e5b",
+      "source": "Esquire",
+      "title": "The Best Sci-Fi Movies of 2026",
+      "url": "https://www.esquire.com/entertainment/movies/a74810444/best-new-sci-fi-movies-2026/",
+      "published": "2026-12-29T16:08:28+00:00"
+    },
+    {
+      "id": "92c52e334b6b418c8cd694526f68056e6c5e0de674e104accb2b30e232953bd0",
+      "source": "Nautilus",
+      "title": "An Anthropologist on a New Way to Slow Down and Change How We Live",
+      "url": "https://nautil.us/an-anthropologist-on-a-new-way-to-slow-down-and-change-how-we-live-1287973/",
+      "published": "2026-12-29T16:00:00+00:00"
+    },
+    {
+      "id": "b52b7e44a604b6b319540cdc5f3a477c30c928e278efb4a7bd0da00352c5e416",
+      "source": "BigThink",
+      "title": "5 of the best philosophical TV shows and movies this year",
+      "url": "https://bigthink.com/mini-philosophy/5-of-the-best-philosophical-tv-shows-and-movies-this-year/",
+      "published": "2026-12-29T15:49:56+00:00"
+    },
+    {
+      "id": "825d75ac2ebd900276e653a2b52a56057c36e97c9c1e6a469ff2f2bcf4ddf122",
+      "source": "Esquire",
+      "title": "The Best Sex Movies of 2026",
+      "url": "https://www.esquire.com/entertainment/movies/a74773931/2026-best-sex-movies/",
+      "published": "2026-12-29T15:37:40+00:00"
+    },
+    {
+      "id": "839938433ad3ea54d1969ba42d1000170f1d9c8b66b0ac375af43ade080558ca",
+      "source": "BigThink",
+      "title": "One philosopher’s vision of utopia became Silicon Valley’s blueprint for the future",
+      "url": "https://bigthink.com/books/nick-bostrom-accelerationism/",
+      "published": "2026-12-29T15:30:00+00:00"
+    },
+    {
+      "id": "1d3a4c1d7bd9df3066af26bb092c1112d1a117a7139eef0b53eba21f2a6244c8",
+      "source": "Atlas Obscura",
+      "title": "Romney Manor in Old Road Town, Saint Kitts and Nevis",
+      "url": "https://www.atlasobscura.com/places/romney-manor",
+      "published": "2026-12-29T15:00:00+00:00"
+    },
+    {
+      "id": "a32c9f589b9f800f1e42f9b4c4eb228fcb6d0e87da922d8e45b76c99b32d61a9",
+      "source": "Dark Readings",
+      "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
+      "url": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
+      "published": "2026-12-29T14:30:00+00:00"
+    },
+    {
+      "id": "7f963afa77f0713033a40d0c44ac6d6a96426158f01ea3e6c9acddea4f72b7e0",
+      "source": "Bon Appetit",
+      "title": "Best Vegan Protein Powder: 7 Tasty Plant-Based Options (2026)",
+      "url": "https://www.bonappetit.com/story/best-vegan-protein-powder",
+      "published": "2026-12-29T14:17:00+00:00"
+    },
+    {
+      "id": "37b7c787d55b20ed8bc6f9474c312d1e77fcf272d9a82ff3ebb540d87b70c126",
+      "source": "Ars Technica",
+      "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
+      "url": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
+      "published": "2026-12-29T13:00:18+00:00"
+    },
+    {
+      "id": "a2b4f1b68fce0cee4836952bed3c91a3bc6066a8011bd87bc05930a678bb259c",
+      "source": "Nautilus",
+      "title": "Fitness Trackers Substitute Scores for Health Goals—Stressing You Out and Undermining Your Judgment",
+      "url": "https://nautil.us/fitness-trackers-substitute-scores-for-health-goals-stressing-you-out-and-undermining-your-judgment-1287954/",
+      "published": "2026-12-29T13:00:00+00:00"
+    },
+    {
+      "id": "197790bfb527e37fb06de874cec59df971096f93244ebb478237bed3fa96b175",
+      "source": "Ars Technica",
+      "title": "Film Technica: Our top picks for the best films of 2026",
+      "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
+      "published": "2026-12-29T12:00:15+00:00"
+    },
+    {
+      "id": "d4c382d7c4e8b7fb9ef71ecfaaed097a3e718fc25916d0e52b38587abb3bedac",
+      "source": "New Scientist",
+      "title": "The first in-body CRISPR treatment is expected to be approved soon",
+      "url": "https://www.newscientist.com/article/2604176-the-first-in-body-crispr-treatment-is-expected-to-be-approved-soon/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
+      "published": "2026-12-29T12:00:00+00:00"
+    },
+    {
+      "id": "8fdb07d59cdcff9636a5a72779dedcee93cdcab39a5a5eb2cc118df0ba63fc79",
+      "source": "The Conversation",
+      "title": "Why do we ignore the people right in front of us to look at our phones?",
+      "url": "https://theconversation.com/why-do-we-ignore-the-people-right-in-front-of-us-to-look-at-our-phones-297722",
+      "published": "2026-12-29T10:08:23+00:00"
+    },
+    {
+      "id": "1d058d74c988c7caaf79177cf79bdf707dd8aeb246cd278a8d1a39198b4700c7",
+      "source": "The Conversation",
+      "title": "Ten unusual ways to die in early modern London – and what they reveal about how people explained death",
+      "url": "https://theconversation.com/ten-unusual-ways-to-die-in-early-modern-london-and-what-they-reveal-about-how-people-explained-death-297770",
+      "published": "2026-12-29T10:07:11+00:00"
+    },
+    {
+      "id": "5c7e7564913626dafa2812e06a7b69febe096697c9c246e98303328b284929a7",
+      "source": "The Daily Grail",
+      "title": "News Briefs 29-12-2026",
+      "url": "https://www.dailygrail.com/2026/12/news-briefs-29-12-2026/",
+      "published": "2026-12-29T09:32:30+00:00"
     },
     {
       "id": "9aff5ee7c848bbe0427540f132266184ceaeeb4250814a2ff3e89a1f374c19c9",
@@ -59,74 +213,11 @@
       "published": "2026-12-29T07:51:59+00:00"
     },
     {
-      "id": "2934d985ffabe9bd990afd91a48ccaa10103173d7668cccdf2c148c07b058bae",
-      "source": "BigThink",
-      "title": "Planetary rings only arise from a violent past",
-      "url": "https://bigthink.com/starts-with-a-bang/planetary-rings/",
-      "published": "2026-12-29T07:00:00+00:00"
-    },
-    {
-      "id": "0c107aae24c009364a37aa12bb7686fd00b94dd4014b632be6c86e9bfcb3535f",
-      "source": "Deadline",
-      "title": "Everything We Know About Netflix’s ‘The Corrections’ Adaptation So Far",
-      "url": "https://deadline.com/feature/the-corrections-series-adaptation-netflix-news-updates-1237259473/",
-      "published": "2026-12-29T02:11:05+00:00"
-    },
-    {
-      "id": "7e826de4a48346f274c5b5d04e7d33c7d391cb414d75f6b569c227318fd00f4f",
-      "source": "Deadline",
-      "title": "Jeff Deutchman Exiting President Post At Neon",
-      "url": "https://deadline.com/2026/12/jeff-deutchman-neon-exit-nearly-10-years-1237259474/",
-      "published": "2026-12-29T02:10:27+00:00"
-    },
-    {
-      "id": "9d43348a901cd9dc99812cd3e84dd36893bbb08609f7e61b33d9bd329bf9f927",
-      "source": "Nautilus",
-      "title": "More People Keep Their New Year’s Resolutions Than You Might Think",
-      "url": "https://nautil.us/more-people-keep-their-new-years-resolutions-than-you-might-think-1287962/",
-      "published": "2026-12-28T23:30:00+00:00"
-    },
-    {
-      "id": "18fc98c333c02aede205ae6f87aeeead1312a685cf533aa758f331fe6a8cbad8",
-      "source": "Nautilus",
-      "title": "Why Did We Put Canaries in Coal Mines?",
-      "url": "https://nautil.us/why-did-we-put-canaries-in-coal-mines-1287959/",
-      "published": "2026-12-28T22:30:00+00:00"
-    },
-    {
       "id": "3ab2f486f601296f21510528173f7ba16e6cc6f26252eff1c284271c9ee08273",
       "source": "The Wild Hunt",
       "title": "Covenant of the Goddess joins coalition challenging Florida’s terrorist designation of Muslim organization",
       "url": "https://wildhunt.org/2026/12/covenant-of-the-goddess-joins-coalition-challenging-floridas-terrorist-designation-of-muslim-organization.html?utm_source=rss&utm_medium=rss&utm_campaign=covenant-of-the-goddess-joins-coalition-challenging-floridas-terrorist-designation-of-muslim-organization",
       "published": "2026-12-28T22:06:34+00:00"
-    },
-    {
-      "id": "f348a95526f80240feff58ca2c7d48d5b48e3dac82cd0cf399c88420f090c730",
-      "source": "Ars Technica",
-      "title": "Trump's attempts to prop up coal aren't working",
-      "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
-      "published": "2026-12-28T21:06:04+00:00"
-    },
-    {
-      "id": "69feb8de159b389c264578b37d3c2ddf7519ddb14e36a2c2e907d6d62db9d820",
-      "source": "Hacker Noon",
-      "title": "ARTEX and the Rise of Attacks That Remember",
-      "url": "https://hackernoon.com/artex-and-the-rise-of-attacks-that-remember?source=rss",
-      "published": "2026-12-28T20:24:48+00:00"
-    },
-    {
-      "id": "39ccc240f217b125da5b3811a698c9aaa91d5578a4f9afb072bcdf3213d5e9b8",
-      "source": "Hacker Noon",
-      "title": "The Cost of Curiosity",
-      "url": "https://hackernoon.com/the-cost-of-curiosity?source=rss",
-      "published": "2026-12-28T19:50:19+00:00"
-    },
-    {
-      "id": "b6d56cd2c3f3a451dc1e0deaa2a3836c706adbe6f4463d559fa9bc8aded037f0",
-      "source": "Ars Technica",
-      "title": "Scientists turned fish cells into lasers",
-      "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
-      "published": "2026-12-28T19:35:02+00:00"
     },
     {
       "id": "c234371fefd9e5d32f4944e2899a1c3c92577f4798d08e41f7d18fb1f7772c2d",
@@ -136,53 +227,11 @@
       "published": "2026-12-28T19:14:12+00:00"
     },
     {
-      "id": "149624b3502fff7223f2795c8ecaeda2f65295dd855206fd5534859a5ba1a49b",
-      "source": "Esquire",
-      "title": "The 10 Best Action Movies of 2026",
-      "url": "https://www.esquire.com/entertainment/movies/a74804388/best-new-action-movies-to-watch-2026/",
-      "published": "2026-12-28T18:04:55+00:00"
-    },
-    {
-      "id": "5ba69f141e6bb3c288df1cefb1cf94bac97b6f9f4b74deecf7be420026035bbc",
-      "source": "Atlas Obscura",
-      "title": "Silurian Mineral Springhouse in Waukesha, Wisconsin",
-      "url": "https://www.atlasobscura.com/places/silurian-mineral-springhouse",
-      "published": "2026-12-28T17:00:00+00:00"
-    },
-    {
-      "id": "6d289d1b20c2d6feef861b15710f57c5f75c13355361c3dbf3933d9cd4a6f3ff",
-      "source": "Esquire",
-      "title": "I Spent Years Interviewing Clint Eastwood. He Was Never Who You Assumed He Was.",
-      "url": "https://www.esquire.com/entertainment/movies/a74790317/clint-eastwood-man-behind-dirty-harry/",
-      "published": "2026-12-28T16:36:17+00:00"
-    },
-    {
       "id": "b762288a7fa0257c71c6b18bf2880bd35062d8aa800bbe907f67c8f4ea3cd522",
       "source": "Tiny Buddha",
       "title": "I Wasn’t Lazy: The Truth About My Avoidance",
       "url": "https://tinybuddha.com/blog/i-wasnt-lazy-the-truth-about-my-avoidance/",
       "published": "2026-12-28T16:23:50+00:00"
-    },
-    {
-      "id": "d2cd81951b7706a3405cebf4df0c16d07ff2869ec91e845941251bc772a6f7a9",
-      "source": "BigThink",
-      "title": "The surprising benefits of being inconsistent",
-      "url": "https://bigthink.com/mind-behavior/the-surprising-benefits-of-being-inconsistent/",
-      "published": "2026-12-28T16:00:00+00:00"
-    },
-    {
-      "id": "737561ad5bd527eb086966dcf334cf990a30742121a70f0432a93fec68f3ce7c",
-      "source": "Atlas Obscura",
-      "title": "Four Tree Island in Portsmouth, New Hampshire",
-      "url": "https://www.atlasobscura.com/places/four-tree-island",
-      "published": "2026-12-28T15:00:00+00:00"
-    },
-    {
-      "id": "e7b7152fc30cc9562450cf33cef98554a3e5468d54ffe846bd9a97e3507eaa97",
-      "source": "Dark Readings",
-      "title": "A Tour of Hacktivism in the United States",
-      "url": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
-      "published": "2026-12-28T14:30:00+00:00"
     },
     {
       "id": "ee7b8d94bb70fdf4728a027a3a8eaa2e22fd4df3610a9ac3fff84def43e643d6",
@@ -192,13 +241,6 @@
       "published": "2026-12-28T12:33:00+00:00"
     },
     {
-      "id": "33f466ed622e7a88e00ee85b18c1b4b533762b82c1e181092e90477548ad0d3a",
-      "source": "Bon Appetit",
-      "title": "The Restaurant Trends Chefs Love (and Hate) for 2027",
-      "url": "https://www.bonappetit.com/story/restaurant-trends-2027-chefs-predictions",
-      "published": "2026-12-28T12:00:00+00:00"
-    },
-    {
       "id": "32ecae2f31cb96b426748dd825f6f76b36ad4c67eb3e49c777d7f40fbd871d76",
       "source": "New Scientist",
       "title": "The ambitious plan to catalogue all life on Earth through DNA barcoding",
@@ -206,32 +248,11 @@
       "published": "2026-12-28T12:00:00+00:00"
     },
     {
-      "id": "875dd35d50c979b119f2e96fe90520190744d3b072804d35cd06432f52e85587",
-      "source": "The Conversation",
-      "title": "In Darkrooms, artist Gerard Byrne asks: what did we lose when photography went digital?",
-      "url": "https://theconversation.com/in-darkrooms-artist-gerard-byrne-asks-what-did-we-lose-when-photography-went-digital-298953",
-      "published": "2026-12-28T10:43:49+00:00"
-    },
-    {
-      "id": "354ccbf849b44f5b87a4205d2ac8f4fd403de363d48bec5c72ba6e2ba29ec371",
-      "source": "The Conversation",
-      "title": "Travel writing often ruins the places it loves – but it could protect them instead",
-      "url": "https://theconversation.com/travel-writing-often-ruins-the-places-it-loves-but-it-could-protect-them-instead-297873",
-      "published": "2026-12-28T10:43:05+00:00"
-    },
-    {
       "id": "f52899f77dc8b243762d5b087a315488bf319620d7aacebd0b69e88b28cec9cf",
       "source": "Open Culture",
       "title": "Disneyland Was Built in Just One Year: Original Footage Takes You from Start to Finish",
       "url": "https://www.openculture.com/2026/12/disneyland-was-built-in-just-one-year-original-footage-takes-you-from-start-to-finish.html",
       "published": "2026-12-28T09:00:58+00:00"
-    },
-    {
-      "id": "902b70c454bebe77845692587ad85fb85e1401d0e29dc825d7047930eca3813b",
-      "source": "New Scientist",
-      "title": "Landmark approvals of psychedelic drugs expected in 2027",
-      "url": "https://www.newscientist.com/article/2604152-landmark-approvals-of-psychedelic-drugs-expected-in-2027/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
-      "published": "2026-12-28T08:00:00+00:00"
     },
     {
       "id": "7138a355ee327441f3d52cbe0e93e7917918b203b552cc14d4ad6ac8cd7865c8",
@@ -253,20 +274,6 @@
       "title": "J. K. Rowling and the Anti-Trans Panic by Gina Gwenffrewi",
       "url": "https://strangehorizons.com/wordpress/non-fiction/j-k-rowling-and-the-anti-trans-panic-by-gina-gwenffrewi/",
       "published": "2026-12-25T13:00:00+00:00"
-    },
-    {
-      "id": "3d9887af954e89fe788e68d5c76067640b987754df1616f75b8b17cdb91d2586",
-      "source": "Tiny Buddha",
-      "title": "Why Giving Someone Space Can Be a Powerful Act of Love",
-      "url": "https://tinybuddha.com/blog/why-giving-someone-space-can-be-a-powerful-act-of-love/",
-      "published": "2026-12-24T16:22:48+00:00"
-    },
-    {
-      "id": "bc298af83a5ab27a38b4c565d91a05bbdce1c951840ea7d51f8cce7551b679d8",
-      "source": "The Daily Grail",
-      "title": "News Briefs 24-12-2026",
-      "url": "https://www.dailygrail.com/2026/12/news-briefs-24-12-2026/",
-      "published": "2026-12-24T06:00:00+00:00"
     },
     {
       "id": "859cf9181cc4489091879f406b236058c18f607fb213c3a8fb23773dc13ec3f6",

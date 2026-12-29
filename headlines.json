@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T17:45:07.262602+00:00",
+  "updated": "2026-12-29T01:51:00.914927+00:00",
   "count": 88,
   "articles": [
     {
@@ -14,49 +14,119 @@
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-28T17:45:04.476860+00:00"
+      "published": "2026-12-29T01:50:57.872573+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-28T17:45:04.476857+00:00"
+      "published": "2026-12-29T01:50:57.872569+00:00"
     },
     {
-      "id": "c67c92dedcc602e47c6a1efa02c34a10ae57885502adcf933cd60e3a567dafc7",
-      "source": "The Guardian",
-      "title": "Trump hints at possible further US attacks on Cuba, saying ‘we’re not finished’ amid global condemnation – live",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates",
-      "published": "2026-12-28T17:29:56+00:00"
-    },
-    {
-      "id": "791e19611c71e66771ce3400f3807b1d74b6790d87ff456dd404bbed74d6c1c8",
-      "source": "The Guardian",
-      "title": "Iran dismisses leaked US talks proposal as spin before ‘another attack’",
-      "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
-      "published": "2026-12-28T17:16:46+00:00"
-    },
-    {
-      "id": "20eb9a14ec68bd1ad870909addac2a8da5a9b61838c5280b9b83043feaee804a",
-      "source": "Deadline",
-      "title": "‘Dune: Part Three’ Fastest In Franchise To Pass Imax $100 Million Mark",
-      "url": "https://deadline.com/2026/12/dune-part-three-fastest-in-franchise-to-pass-imax-100-million-mark-1237259206/",
-      "published": "2026-12-28T17:15:00+00:00"
-    },
-    {
-      "id": "863cc374b18d12d3ff764d73612f3c79d1fbab2217eec22d97eea3ba79fd0c7b",
+      "id": "c6b098d3d3ffa2034f17e08b505d85f62b430f539053ad6e4108ab6fb0964fdb",
       "source": "BBC News",
-      "title": "Macron and UN say US strikes on Cuba violated international law",
-      "url": "https://www.bbc.co.uk/news/articles/ckeddn7gq3d1o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T17:05:14+00:00"
+      "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+      "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T01:44:59+00:00"
     },
     {
-      "id": "03a243751a206fe90f2ce22b3ed54b0df308e01cc81d55b724c8d7ac770e8dc7",
+      "id": "441ebc0adb878ed7e4b1c11a534127297854db21096cb520dc5c06c4bed673de",
+      "source": "The Guardian",
+      "title": "Australia v New Zealand: third men’s Test, day four – live",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/29/australia-v-new-zealand-third-test-boxing-day-four-cricket-mcg-live-updates",
+      "published": "2026-12-29T01:39:07+00:00"
+    },
+    {
+      "id": "dc1793d3e6e4d55cf501857f1387a1ea6177c0f8a3af5989568f6b875ac6021c",
+      "source": "The Guardian",
+      "title": "Ukraine war briefing: Putin admits Russian missile entered Finland in ‘unintentional incident’",
+      "url": "https://www.theguardian.com/world/2026/dec/29/ukraine-war-briefing-putin-apology-cruise-missile-finland",
+      "published": "2026-12-29T01:01:16+00:00"
+    },
+    {
+      "id": "8039344b91c6e5b2ecd121da5494cf0a0a55e8791f5cd35e490b84ef3d934636",
+      "source": "Deadline",
+      "title": "Book-To-Movie Adaptations Coming Out In 2027",
+      "url": "https://deadline.com/feature/book-to-movie-adaptations-1236035322/",
+      "published": "2026-12-29T00:40:53+00:00"
+    },
+    {
+      "id": "80787b264e9098e953053574f35185c6335d7de390067617260fb1c9498df844",
+      "source": "BBC News",
+      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T00:02:30+00:00"
+    },
+    {
+      "id": "5f564af77ac5a22e787a801c770a55409ff961ebbca2ae2dea13509fbecb41dd",
+      "source": "Deadline",
+      "title": "Hooray Hogwarts! David Ellison Lauds ‘Harry Potter’ TV Series Debut Success: “Can’t Wait For You To See The Rest Of The Season”",
+      "url": "https://deadline.com/2026/12/harry-potter-david-ellison-congratulations-1237259392/",
+      "published": "2026-12-28T23:44:14+00:00"
+    },
+    {
+      "id": "9d43348a901cd9dc99812cd3e84dd36893bbb08609f7e61b33d9bd329bf9f927",
+      "source": "Nautilus",
+      "title": "More People Keep Their New Year’s Resolutions Than You Might Think",
+      "url": "https://nautil.us/more-people-keep-their-new-years-resolutions-than-you-might-think-1287962/",
+      "published": "2026-12-28T23:30:00+00:00"
+    },
+    {
+      "id": "18fc98c333c02aede205ae6f87aeeead1312a685cf533aa758f331fe6a8cbad8",
+      "source": "Nautilus",
+      "title": "Why Did We Put Canaries in Coal Mines?",
+      "url": "https://nautil.us/why-did-we-put-canaries-in-coal-mines-1287959/",
+      "published": "2026-12-28T22:30:00+00:00"
+    },
+    {
+      "id": "3ab2f486f601296f21510528173f7ba16e6cc6f26252eff1c284271c9ee08273",
+      "source": "The Wild Hunt",
+      "title": "Covenant of the Goddess joins coalition challenging Florida’s terrorist designation of Muslim organization",
+      "url": "https://wildhunt.org/2026/12/covenant-of-the-goddess-joins-coalition-challenging-floridas-terrorist-designation-of-muslim-organization.html?utm_source=rss&utm_medium=rss&utm_campaign=covenant-of-the-goddess-joins-coalition-challenging-floridas-terrorist-designation-of-muslim-organization",
+      "published": "2026-12-28T22:06:34+00:00"
+    },
+    {
+      "id": "f348a95526f80240feff58ca2c7d48d5b48e3dac82cd0cf399c88420f090c730",
       "source": "Ars Technica",
-      "title": "Why zombie-ant corpses linger longer",
-      "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
-      "published": "2026-12-28T17:05:07+00:00"
+      "title": "Trump's attempts to prop up coal aren't working",
+      "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+      "published": "2026-12-28T21:06:04+00:00"
+    },
+    {
+      "id": "69feb8de159b389c264578b37d3c2ddf7519ddb14e36a2c2e907d6d62db9d820",
+      "source": "Hacker Noon",
+      "title": "ARTEX and the Rise of Attacks That Remember",
+      "url": "https://hackernoon.com/artex-and-the-rise-of-attacks-that-remember?source=rss",
+      "published": "2026-12-28T20:24:48+00:00"
+    },
+    {
+      "id": "39ccc240f217b125da5b3811a698c9aaa91d5578a4f9afb072bcdf3213d5e9b8",
+      "source": "Hacker Noon",
+      "title": "The Cost of Curiosity",
+      "url": "https://hackernoon.com/the-cost-of-curiosity?source=rss",
+      "published": "2026-12-28T19:50:19+00:00"
+    },
+    {
+      "id": "b6d56cd2c3f3a451dc1e0deaa2a3836c706adbe6f4463d559fa9bc8aded037f0",
+      "source": "Ars Technica",
+      "title": "Scientists turned fish cells into lasers",
+      "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+      "published": "2026-12-28T19:35:02+00:00"
+    },
+    {
+      "id": "c234371fefd9e5d32f4944e2899a1c3c92577f4798d08e41f7d18fb1f7772c2d",
+      "source": "Sea Shepherd Conservation Society",
+      "title": "Powering the Cleanup of the Florida Keys Mangroves",
+      "url": "https://seashepherd.org/2026/12/28/conch-republic-marine-army-florida-keys-cleanup/",
+      "published": "2026-12-28T19:14:12+00:00"
+    },
+    {
+      "id": "149624b3502fff7223f2795c8ecaeda2f65295dd855206fd5534859a5ba1a49b",
+      "source": "Esquire",
+      "title": "The 10 Best Action Movies of 2026",
+      "url": "https://www.esquire.com/entertainment/movies/a74804388/best-new-action-movies-to-watch-2026/",
+      "published": "2026-12-28T18:04:55+00:00"
     },
     {
       "id": "5ba69f141e6bb3c288df1cefb1cf94bac97b6f9f4b74deecf7be420026035bbc",
@@ -64,34 +134,6 @@
       "title": "Silurian Mineral Springhouse in Waukesha, Wisconsin",
       "url": "https://www.atlasobscura.com/places/silurian-mineral-springhouse",
       "published": "2026-12-28T17:00:00+00:00"
-    },
-    {
-      "id": "714db5dfde1aaa5b8383129dd0975fbe660767a0f23038afb295e90cf0843212",
-      "source": "Deadline",
-      "title": "KevOnStage Set For Honorary Award At Hollywood Confidential’s Inaugural ‘Money Talks’ Event",
-      "url": "https://deadline.com/2026/12/kevonstage-hollywood-confidential-money-talks-1237259174/",
-      "published": "2026-12-28T17:00:00+00:00"
-    },
-    {
-      "id": "7007a78578d7a59ada9d607f7f3b07d5b0f367ea1820374577aba1001567705d",
-      "source": "Hacker Noon",
-      "title": "Websites Now Have Two Audiences, and the Second One Doesn't Click",
-      "url": "https://hackernoon.com/websites-now-have-two-audiences-and-the-second-one-doesnt-click?source=rss",
-      "published": "2026-12-28T16:58:14+00:00"
-    },
-    {
-      "id": "fe028955ff808caee16d0052cd67f0a3703d4a07f4c9b017bbe82feefd75eca0",
-      "source": "BBC News",
-      "title": "'It's bombs, not thunder': Cubans at home and abroad react",
-      "url": "https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T16:53:59+00:00"
-    },
-    {
-      "id": "a1330c690b23b85d6885dc7d473ae28571f80a1c8e87ea6a17fb30323dafa6e0",
-      "source": "Hacker Noon",
-      "title": "ROS 2 in the Wild: Architectural Mistakes That Break Production Robotics Systems",
-      "url": "https://hackernoon.com/ros-2-in-the-wild-architectural-mistakes-that-break-production-robotics-systems?source=rss",
-      "published": "2026-12-28T16:53:39+00:00"
     },
     {
       "id": "6d289d1b20c2d6feef861b15710f57c5f75c13355361c3dbf3933d9cd4a6f3ff",
@@ -115,13 +157,6 @@
       "published": "2026-12-28T16:00:00+00:00"
     },
     {
-      "id": "a8a5b10d9ee9313f471bf9808fed74320041ba92a29f38f8d1496b1ddc8ddd3f",
-      "source": "Ars Technica",
-      "title": "Big scientific publisher down for five days due to cybersecurity incident",
-      "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
-      "published": "2026-12-28T15:13:05+00:00"
-    },
-    {
       "id": "737561ad5bd527eb086966dcf334cf990a30742121a70f0432a93fec68f3ce7c",
       "source": "Atlas Obscura",
       "title": "Four Tree Island in Portsmouth, New Hampshire",
@@ -129,18 +164,11 @@
       "published": "2026-12-28T15:00:00+00:00"
     },
     {
-      "id": "43b889b6941f59a7f92cbd697fd33e6de55ccef793080b97e346e195627761bc",
-      "source": "Esquire",
-      "title": "The 10 Best Podcasts of 2026",
-      "url": "https://www.esquire.com/entertainment/a74774949/best-podcasts-2026/",
-      "published": "2026-12-28T14:48:41+00:00"
-    },
-    {
-      "id": "f414adcdde6953ba904f57720a776fcfc5f00776c036a4327ca4cf582006827a",
+      "id": "e7b7152fc30cc9562450cf33cef98554a3e5468d54ffe846bd9a97e3507eaa97",
       "source": "Dark Readings",
-      "title": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
-      "url": "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation",
-      "published": "2026-12-28T14:00:00+00:00"
+      "title": "A Tour of Hacktivism in the United States",
+      "url": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
+      "published": "2026-12-28T14:30:00+00:00"
     },
     {
       "id": "ee7b8d94bb70fdf4728a027a3a8eaa2e22fd4df3610a9ac3fff84def43e643d6",
@@ -213,27 +241,6 @@
       "published": "2026-12-27T18:39:21+00:00"
     },
     {
-      "id": "12e61618f07b48778c788894ef075f5622b793e5bfbc01cd9502cee3c2a4f31e",
-      "source": "Nautilus",
-      "title": "Diplocaulus, the Boomerang-Headed Amphibian, Wasn’t An Ancient Predator After All",
-      "url": "https://nautil.us/diplocaulus-the-boomerang-headed-amphibian-wasnt-an-ancient-predator-after-all-1287934/",
-      "published": "2026-12-27T13:00:00+00:00"
-    },
-    {
-      "id": "63f0e7479ef03f50f1018cf3fd1a4ca9d79e56f097f577f162724bdafce81909",
-      "source": "The Wild Hunt",
-      "title": "New edition of Erra Epic deepens understanding of Mesopotamian religion",
-      "url": "https://wildhunt.org/2026/12/a-new-edition-of-the-erra-epic-deepens-understanding-of-ancient-mesopotamian-religion.html?utm_source=rss&utm_medium=rss&utm_campaign=a-new-edition-of-the-erra-epic-deepens-understanding-of-ancient-mesopotamian-religion",
-      "published": "2026-12-26T23:03:09+00:00"
-    },
-    {
-      "id": "0144d72384c15154c8ef4d8c0208fbaa6abf8fb4f9a07e7b9bf5cf1b6fc761ff",
-      "source": "Nautilus",
-      "title": "750-Year-Old Key Lime Found in Ancient Cave",
-      "url": "https://nautil.us/750-year-old-key-lime-found-in-ancient-cave-1287874/",
-      "published": "2026-12-26T13:00:00+00:00"
-    },
-    {
       "id": "ba0af0e7cb60f9320fab0105341b5fa3b98829b4f1be17a07839651c725fc76b",
       "source": "Strange Horizons",
       "title": "J. K. Rowling and the Anti-Trans Panic by Gina Gwenffrewi",
@@ -304,13 +311,6 @@
       "published": "2026-12-21T16:02:18+00:00"
     },
     {
-      "id": "026217912200e3d46067e1b7e9bf55c9d081c72364d5a2bdb68f621645367ee2",
-      "source": "Sea Shepherd Conservation Society",
-      "title": "The Fight for Antarctica Is Coming to a Store Near You",
-      "url": "https://seashepherd.org/2026/12/20/fight-for-antarctica-store-near-you/",
-      "published": "2026-12-20T14:57:39+00:00"
-    },
-    {
       "id": "3a07a81c551680c9b1dc6f33556bfe6663a46d2c877f2ef280a4de98ea1e803f",
       "source": "Orbific Weblog",
       "title": "An Exhibition of White Paintings",
@@ -374,13 +374,6 @@
       "published": "2026-12-15T10:50:04+00:00"
     },
     {
-      "id": "2b8a6c1a9d92093aa749ad6072b5c90f74c6a57d27e05c20c9ae42a16e56c8f3",
-      "source": "Hopeless Vendetta",
-      "title": "The Brigadier’s Lucubrations",
-      "url": "https://hopeless-maine.co.uk/2026/12/15/the-brigadiers-lucubrations/",
-      "published": "2026-12-15T09:00:00+00:00"
-    },
-    {
       "id": "48b83f5c83961bff913893e95e1df56076f95e2a8266cba6075f80babe6f43b2",
       "source": "Marine Conservation Institute",
       "title": "Meet the 2027 Blue Park Award Nominees",
@@ -393,13 +386,6 @@
       "title": "Sheet-Pan Sausage, Greens, and Croutons",
       "url": "https://www.epicurious.com/recipes/food/views/ba-syn-sheet-pan-sausage-greens-croutons",
       "published": "2026-12-08T11:00:00+00:00"
-    },
-    {
-      "id": "c3bd8b906ea16607954215b5fce51d574117f70b9b656ad5d27d9427276bc8b3",
-      "source": "Hopeless Vendetta",
-      "title": "A Question of Judgement",
-      "url": "https://hopeless-maine.co.uk/2026/12/08/a-question-of-judgement/",
-      "published": "2026-12-08T09:05:00+00:00"
     },
     {
       "id": "f97e3295b603e4e3b5ce0d28968196849007ce5c743626c8392268d1041be0ee",
@@ -612,11 +598,25 @@
       "published": "2022-05-27T09:15:42+00:00"
     },
     {
+      "id": "5869ecd271c8883510de29c0e958958a35ede19b7cefc7343ae7e56fa8938f38",
+      "source": "Technoccult",
+      "title": "Review: Hurts So Good: The Science and Culture of Pain on Purpose, by Leigh Cowart",
+      "url": "https://www.technoccult.net/2021/11/13/review-hurts-so-good-leigh-cowart/",
+      "published": "2021-11-13T23:38:09+00:00"
+    },
+    {
       "id": "2c973977b6506b102b36eabb2b649692f68f649b67814924719929e2045b78e0",
       "source": "The Old Weird Albion",
       "title": "News & Events",
       "url": "https://oldweirdalbion.wordpress.com/2021/05/20/news-events/",
       "published": "2021-05-20T09:32:16+00:00"
+    },
+    {
+      "id": "1f024d0ed1b17eb81d067ef650db96696ebd710b6299f580afa7b6800fa2334a",
+      "source": "Technoccult",
+      "title": "Affect and Artificial Intelligence and The Fetish Revisited",
+      "url": "https://www.technoccult.net/2020/03/31/affect-and-artificial-intelligence-and-the-fetish-revisited/",
+      "published": "2020-03-31T14:42:22+00:00"
     }
   ]
 }

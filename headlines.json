@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T17:58:05.216771+00:00",
+  "updated": "2026-12-29T23:33:11.931439+00:00",
   "count": 91,
   "articles": [
     {
@@ -14,63 +14,98 @@
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-29T17:58:00.817128+00:00"
+      "published": "2026-12-29T23:33:08.848542+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-29T17:58:00.817124+00:00"
+      "published": "2026-12-29T23:33:08.848539+00:00"
     },
     {
       "id": "999d6753378a77bf734e93e0ba999d2aec7c20b6e7bc1156b43a3a25fb03433f",
       "source": "Met Office - UK Severe Weather Warnings",
       "title": "Yellow warning of snow, ice affecting Strathclyde",
       "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-30&id=25cbbf1b-ccea-4e85-9b1f-32991bd4b1b2&referrer=rss",
-      "published": "2026-12-29T17:57:35.879756+00:00"
+      "published": "2026-12-29T23:32:48.767018+00:00"
     },
     {
-      "id": "a86f4ec29fa005f9a57658fb1a952f756a38ec678c035162170884fcbc3fb548",
-      "source": "The Guardian",
-      "title": "US doubles down on claim Cuba attack was ‘to protect American homeland’ as UN chief, Russia and China condemn strikes – live",
-      "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-      "published": "2026-12-29T17:47:36+00:00"
-    },
-    {
-      "id": "82d52c0333665cff40255498562171eb8cb642dec1a8fa8667d26a030efb31c4",
-      "source": "The Guardian",
-      "title": "Micha Bar-Am obituary",
-      "url": "https://www.theguardian.com/artanddesign/2026/dec/29/micha-bar-am-obituary",
-      "published": "2026-12-29T17:46:45+00:00"
-    },
-    {
-      "id": "b0bb2b9bdbe28577edc4324da37501ec625c9fe8878ec7e7d2cf1205c394ddfb",
-      "source": "Deadline",
-      "title": "Francesca Eastwood Shares Final Photo She Took Of Her Dad Clint Eastwood Before His Death",
-      "url": "https://deadline.com/2026/12/francesca-eastwood-last-photo-clint-eastwood-kyle-eastwood-1237259602/",
-      "published": "2026-12-29T17:42:34+00:00"
-    },
-    {
-      "id": "9571a2f336cd3a0e7b6239ac1f94104848be79dfb14e5763536211a37d171d84",
-      "source": "Deadline",
-      "title": "TV Casting Conundrums: From ‘Star Trek’ To ‘Warcraft’, ‘Clueless’ To ‘Glee’, The Biggest Roles To Be Filled In 2027",
-      "url": "https://deadline.com/2026/12/tv-casting-2027-star-trek-warcraft-glee-clueless-1237256420/",
-      "published": "2026-12-29T17:30:00+00:00"
-    },
-    {
-      "id": "86c2683b514381ac77d106f41128b8617903862fd3874386bb4c673f56bf820c",
+      "id": "12ff6ab68431eb537be875aef9a8e6a0d27f15b0a935188342cc4aeaa7af4c29",
       "source": "BBC News",
-      "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
-      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-29T17:09:57+00:00"
+      "title": "Spurs on the up but De Zerbi must fix obvious striker flaw",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T23:23:18+00:00"
     },
     {
-      "id": "3f4f04d7463ece945548a9dc4151af031a7db576f2d0fc984d9d030d546a5e25",
+      "id": "58f29fc93dbb6c2703604f9822738bcc9ed7aa1df8dd33e32dada754aaf29028",
+      "source": "The Guardian",
+      "title": "Australia v New Zealand: third men’s Test, day five – live",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/30/australia-v-new-zealand-third-test-boxing-day-five-cricket-mcg-live-updates",
+      "published": "2026-12-29T23:18:14+00:00"
+    },
+    {
+      "id": "14738793786b6dacece720cda52f636d056cc91bb712ce1dc221cdf38d410e3d",
+      "source": "Deadline",
+      "title": "‘Coyote Vs. Acme’: Read The Screenplay For Samy Burch’s Take On Looney Tunes Meets ‘The Insider’",
+      "url": "https://deadline.com/2026/12/coyote-vs-acme-script-read-the-screenplay-samy-burch-1237259754/",
+      "published": "2026-12-29T23:15:00+00:00"
+    },
+    {
+      "id": "862daf91ff58d573af65083360da7e26a68bd85a6cbeb3f94cc9547fbb8ffe12",
       "source": "BBC News",
-      "title": "Bunting sends Barney packing as Chisnall wins again",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-29T17:03:54+00:00"
+      "title": "Leeds in dreamland as Farke 'inspired' by 'massive club'",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T23:12:26+00:00"
+    },
+    {
+      "id": "b906e4fcfa6e698d7117f64d6eb285791177c6508901773edbacef1cc54bde3a",
+      "source": "Deadline",
+      "title": "Marlin “Boots” Southerland’s Cause Of Death Revealed; ‘Yellowstone’ Actor Was 80",
+      "url": "https://deadline.com/2026/12/marlin-southerland-cause-of-death-yellowstone-actor-1237259871/",
+      "published": "2026-12-29T23:08:39+00:00"
+    },
+    {
+      "id": "fea5b2c1586e71c38ceb105e8ae2d0f5da578c32c1746f0f20bcf43a359cc76b",
+      "source": "The Guardian",
+      "title": "Onwards and Sideways review – Rhys Ifans and Laura Linney have a real spark in this Parkinson’s romcom",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/29/onwards-and-sideways-review-rhys-ifans-laura-linney-parkinsons-romcom",
+      "published": "2026-12-29T22:50:03+00:00"
+    },
+    {
+      "id": "01e8ed95cf82d39b0135ec017ea872710ea0e21868a7626b2703b095ed753e06",
+      "source": "The Wild Hunt",
+      "title": "Uncovering the Past: From Medusa’s Smile to Hecate Reclaiming Her Temple – A Year in Review",
+      "url": "https://wildhunt.org/2026/12/uncovering-the-past-from-medusas-smile-to-hecate-reclaiming-her-temple-a-year-in-review.html?utm_source=rss&utm_medium=rss&utm_campaign=uncovering-the-past-from-medusas-smile-to-hecate-reclaiming-her-temple-a-year-in-review",
+      "published": "2026-12-29T21:46:41+00:00"
+    },
+    {
+      "id": "38040d73283bf2e401261b248323c5a8d89fa4275bc42e88f366448905088546",
+      "source": "Unique Things",
+      "title": "2026 Needful Things (A Best-Of List)",
+      "url": "https://unquietthings.com/2026-needful-things-a-best-of-list/",
+      "published": "2026-12-29T21:32:50+00:00"
+    },
+    {
+      "id": "27fc28df53624caf404ec1fc7bfd283c05a8988e856969bbb482e64bd01a72e8",
+      "source": "Ars Technica",
+      "title": "Politics overrules personal experience: partisanship and antidepressants",
+      "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+      "published": "2026-12-29T20:41:40+00:00"
+    },
+    {
+      "id": "1f697e5588004a0874a5893c06578dae585e570c6e76e33fdfcc8481a9e548a5",
+      "source": "Nautilus",
+      "title": "A Tiny Gender-Bending Worm Proves Even Stranger Than Expected",
+      "url": "https://nautil.us/a-tiny-gender-bending-worm-proves-even-stranger-than-expected-1288069/",
+      "published": "2026-12-29T19:00:00+00:00"
+    },
+    {
+      "id": "c72f9d0df8ea6cc2ebbc65c94ef4b40d83fedb60354e0990caee2c4bdc5a514c",
+      "source": "Ars Technica",
+      "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+      "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+      "published": "2026-12-29T18:10:01+00:00"
     },
     {
       "id": "245a54b1cb59e8875a801ad9ea47724500f593a6d3bc7e0ce413c92da93c9c05",
@@ -157,27 +192,6 @@
       "published": "2026-12-29T14:17:00+00:00"
     },
     {
-      "id": "37b7c787d55b20ed8bc6f9474c312d1e77fcf272d9a82ff3ebb540d87b70c126",
-      "source": "Ars Technica",
-      "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
-      "url": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
-      "published": "2026-12-29T13:00:18+00:00"
-    },
-    {
-      "id": "a2b4f1b68fce0cee4836952bed3c91a3bc6066a8011bd87bc05930a678bb259c",
-      "source": "Nautilus",
-      "title": "Fitness Trackers Substitute Scores for Health Goals—Stressing You Out and Undermining Your Judgment",
-      "url": "https://nautil.us/fitness-trackers-substitute-scores-for-health-goals-stressing-you-out-and-undermining-your-judgment-1287954/",
-      "published": "2026-12-29T13:00:00+00:00"
-    },
-    {
-      "id": "197790bfb527e37fb06de874cec59df971096f93244ebb478237bed3fa96b175",
-      "source": "Ars Technica",
-      "title": "Film Technica: Our top picks for the best films of 2026",
-      "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
-      "published": "2026-12-29T12:00:15+00:00"
-    },
-    {
       "id": "d4c382d7c4e8b7fb9ef71ecfaaed097a3e718fc25916d0e52b38587abb3bedac",
       "source": "New Scientist",
       "title": "The first in-body CRISPR treatment is expected to be approved soon",
@@ -253,13 +267,6 @@
       "title": "Disneyland Was Built in Just One Year: Original Footage Takes You from Start to Finish",
       "url": "https://www.openculture.com/2026/12/disneyland-was-built-in-just-one-year-original-footage-takes-you-from-start-to-finish.html",
       "published": "2026-12-28T09:00:58+00:00"
-    },
-    {
-      "id": "7138a355ee327441f3d52cbe0e93e7917918b203b552cc14d4ad6ac8cd7865c8",
-      "source": "The Wild Hunt",
-      "title": "The Magic of Small Things: Tea Dragons, Iron, and What We Hand Down",
-      "url": "https://wildhunt.org/2026/12/the-magic-of-small-things-tea-dragons-iron-and-what-we-hand-down.html?utm_source=rss&utm_medium=rss&utm_campaign=the-magic-of-small-things-tea-dragons-iron-and-what-we-hand-down",
-      "published": "2026-12-27T23:43:37+00:00"
     },
     {
       "id": "d1cc2ac832f092ed0211a2ceac602fe0d39a6b2eeb48933b0fae663c197bce9c",
@@ -365,13 +372,6 @@
       "title": "NEWS: Yale University Press publish \"Weird: A Life of Arthur Machen in Six Unearthly Books\" by Felix John Taylor.",
       "url": "https://wyrdbritain.blogspot.com/2026/12/news-news-yale-university-press-publish.html",
       "published": "2026-12-15T23:26:52+00:00"
-    },
-    {
-      "id": "da320c64d1856a3aa87680758c63d68a1904ef7709746ca19e6fb5bb5c38a5e6",
-      "source": "Unique Things",
-      "title": "Have you ever purchased a perfume I’ve written about?",
-      "url": "https://unquietthings.com/have-you-ever-purchased-a-perfume-ive-written-about/",
-      "published": "2026-12-15T16:47:08+00:00"
     },
     {
       "id": "7bce178f4cc5f50078251a67c71cad472acd7abdae52846b6e7fc542dbc46432",

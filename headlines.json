@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T01:51:00.914927+00:00",
-  "count": 88,
+  "updated": "2026-12-29T09:30:11.440102+00:00",
+  "count": 90,
   "articles": [
     {
       "id": "e5e24ae72722b0438dcdf8c712c4a6634f26c3288f5117cdf839dac6e4efbb64",
@@ -14,56 +14,70 @@
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-29T01:50:57.872573+00:00"
+      "published": "2026-12-29T09:30:05.566016+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-29T01:50:57.872569+00:00"
+      "published": "2026-12-29T09:30:05.566010+00:00"
     },
     {
-      "id": "c6b098d3d3ffa2034f17e08b505d85f62b430f539053ad6e4108ab6fb0964fdb",
-      "source": "BBC News",
-      "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
-      "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-29T01:44:59+00:00"
-    },
-    {
-      "id": "441ebc0adb878ed7e4b1c11a534127297854db21096cb520dc5c06c4bed673de",
+      "id": "f66123b8de980adf9d048e91c6bcfd5a885c37dd2ce4c7533df174cf3f5b6b71",
       "source": "The Guardian",
-      "title": "Australia v New Zealand: third men’s Test, day four – live",
-      "url": "https://www.theguardian.com/sport/live/2026/dec/29/australia-v-new-zealand-third-test-boxing-day-four-cricket-mcg-live-updates",
-      "published": "2026-12-29T01:39:07+00:00"
+      "title": "South Africa set England target of 409 to win second men’s cricket Test, day four – live",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/29/south-africa-v-england-second-mens-cricket-test-day-four-live",
+      "published": "2026-12-29T09:17:40+00:00"
     },
     {
-      "id": "dc1793d3e6e4d55cf501857f1387a1ea6177c0f8a3af5989568f6b875ac6021c",
-      "source": "The Guardian",
-      "title": "Ukraine war briefing: Putin admits Russian missile entered Finland in ‘unintentional incident’",
-      "url": "https://www.theguardian.com/world/2026/dec/29/ukraine-war-briefing-putin-apology-cruise-missile-finland",
-      "published": "2026-12-29T01:01:16+00:00"
-    },
-    {
-      "id": "8039344b91c6e5b2ecd121da5494cf0a0a55e8791f5cd35e490b84ef3d934636",
-      "source": "Deadline",
-      "title": "Book-To-Movie Adaptations Coming Out In 2027",
-      "url": "https://deadline.com/feature/book-to-movie-adaptations-1236035322/",
-      "published": "2026-12-29T00:40:53+00:00"
-    },
-    {
-      "id": "80787b264e9098e953053574f35185c6335d7de390067617260fb1c9498df844",
+      "id": "e5a7922554fce0f0805ad1c8076d7993e183cdf93f15aa47b9e13d0842d13308",
       "source": "BBC News",
-      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-      "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-29T00:02:30+00:00"
+      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+      "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T09:13:04+00:00"
     },
     {
-      "id": "5f564af77ac5a22e787a801c770a55409ff961ebbca2ae2dea13509fbecb41dd",
+      "id": "7fefb317f804fefe3d257b4d61ddbad4fe21f3e987ae2dcd79f18a8d8e293781",
+      "source": "The Guardian",
+      "title": "Are banking hubs doing enough to fill the gap left by shuttered bank branches?",
+      "url": "https://www.theguardian.com/business/2026/dec/29/banking-hubs-bank-branch-closures-uk-high-street",
+      "published": "2026-12-29T09:00:45+00:00"
+    },
+    {
+      "id": "97e57eb51beccfd4f322301dfe226ea2e759893d2378773c209728506265a0c3",
+      "source": "BBC News",
+      "title": "From dream debut to Vegas heartbreak - Lindblad's first F1 season",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/c9y7rrpyyzlmo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T08:59:30+00:00"
+    },
+    {
+      "id": "9aff5ee7c848bbe0427540f132266184ceaeeb4250814a2ff3e89a1f374c19c9",
+      "source": "Open Culture",
+      "title": "What Happened to the Seven Wonders of the Ancient World — and What They Looked Like During Their Glory Days",
+      "url": "https://www.openculture.com/2026/12/what-happened-to-the-seven-wonders-of-the-ancient-world.html",
+      "published": "2026-12-29T07:51:59+00:00"
+    },
+    {
+      "id": "2934d985ffabe9bd990afd91a48ccaa10103173d7668cccdf2c148c07b058bae",
+      "source": "BigThink",
+      "title": "Planetary rings only arise from a violent past",
+      "url": "https://bigthink.com/starts-with-a-bang/planetary-rings/",
+      "published": "2026-12-29T07:00:00+00:00"
+    },
+    {
+      "id": "0c107aae24c009364a37aa12bb7686fd00b94dd4014b632be6c86e9bfcb3535f",
       "source": "Deadline",
-      "title": "Hooray Hogwarts! David Ellison Lauds ‘Harry Potter’ TV Series Debut Success: “Can’t Wait For You To See The Rest Of The Season”",
-      "url": "https://deadline.com/2026/12/harry-potter-david-ellison-congratulations-1237259392/",
-      "published": "2026-12-28T23:44:14+00:00"
+      "title": "Everything We Know About Netflix’s ‘The Corrections’ Adaptation So Far",
+      "url": "https://deadline.com/feature/the-corrections-series-adaptation-netflix-news-updates-1237259473/",
+      "published": "2026-12-29T02:11:05+00:00"
+    },
+    {
+      "id": "7e826de4a48346f274c5b5d04e7d33c7d391cb414d75f6b569c227318fd00f4f",
+      "source": "Deadline",
+      "title": "Jeff Deutchman Exiting President Post At Neon",
+      "url": "https://deadline.com/2026/12/jeff-deutchman-neon-exit-nearly-10-years-1237259474/",
+      "published": "2026-12-29T02:10:27+00:00"
     },
     {
       "id": "9d43348a901cd9dc99812cd3e84dd36893bbb08609f7e61b33d9bd329bf9f927",
@@ -220,13 +234,6 @@
       "published": "2026-12-28T08:00:00+00:00"
     },
     {
-      "id": "c6620b1eb18d89d3fcddf79d367b1cf758d228bd5957e3ceeb90d6ea998efa0d",
-      "source": "BigThink",
-      "title": "Over 40 quintillion black holes exist in our Universe",
-      "url": "https://bigthink.com/starts-with-a-bang/40-quintillion-black-holes-in-universe/",
-      "published": "2026-12-28T07:00:00+00:00"
-    },
-    {
       "id": "7138a355ee327441f3d52cbe0e93e7917918b203b552cc14d4ad6ac8cd7865c8",
       "source": "The Wild Hunt",
       "title": "The Magic of Small Things: Tea Dragons, Iron, and What We Hand Down",
@@ -246,13 +253,6 @@
       "title": "J. K. Rowling and the Anti-Trans Panic by Gina Gwenffrewi",
       "url": "https://strangehorizons.com/wordpress/non-fiction/j-k-rowling-and-the-anti-trans-panic-by-gina-gwenffrewi/",
       "published": "2026-12-25T13:00:00+00:00"
-    },
-    {
-      "id": "3c2cd02304aa993a2c3d81f09ad8d7a3f93fe2b3c7b5105187435dad0be41f37",
-      "source": "Open Culture",
-      "title": "The Weird Christmas Cards of Victorian England: A Mouse Riding a Lobster, a Frog Fleeing a Crime Scene & More",
-      "url": "https://www.openculture.com/2026/12/the-weird-christmas-cards-of-victorian-england.html",
-      "published": "2026-12-25T09:00:10+00:00"
     },
     {
       "id": "3d9887af954e89fe788e68d5c76067640b987754df1616f75b8b17cdb91d2586",
@@ -374,6 +374,13 @@
       "published": "2026-12-15T10:50:04+00:00"
     },
     {
+      "id": "2b8a6c1a9d92093aa749ad6072b5c90f74c6a57d27e05c20c9ae42a16e56c8f3",
+      "source": "Hopeless Vendetta",
+      "title": "The Brigadier’s Lucubrations",
+      "url": "https://hopeless-maine.co.uk/2026/12/15/the-brigadiers-lucubrations/",
+      "published": "2026-12-15T09:00:00+00:00"
+    },
+    {
       "id": "48b83f5c83961bff913893e95e1df56076f95e2a8266cba6075f80babe6f43b2",
       "source": "Marine Conservation Institute",
       "title": "Meet the 2027 Blue Park Award Nominees",
@@ -386,6 +393,13 @@
       "title": "Sheet-Pan Sausage, Greens, and Croutons",
       "url": "https://www.epicurious.com/recipes/food/views/ba-syn-sheet-pan-sausage-greens-croutons",
       "published": "2026-12-08T11:00:00+00:00"
+    },
+    {
+      "id": "c3bd8b906ea16607954215b5fce51d574117f70b9b656ad5d27d9427276bc8b3",
+      "source": "Hopeless Vendetta",
+      "title": "A Question of Judgement",
+      "url": "https://hopeless-maine.co.uk/2026/12/08/a-question-of-judgement/",
+      "published": "2026-12-08T09:05:00+00:00"
     },
     {
       "id": "f97e3295b603e4e3b5ce0d28968196849007ce5c743626c8392268d1041be0ee",

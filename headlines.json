@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T23:33:11.931439+00:00",
+  "updated": "2026-12-30T06:15:23.688712+00:00",
   "count": 91,
   "articles": [
     {
@@ -14,63 +14,70 @@
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-29T23:33:08.848542+00:00"
+      "published": "2026-12-30T06:15:19.845842+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-29T23:33:08.848539+00:00"
+      "published": "2026-12-30T06:15:19.845838+00:00"
     },
     {
       "id": "999d6753378a77bf734e93e0ba999d2aec7c20b6e7bc1156b43a3a25fb03433f",
       "source": "Met Office - UK Severe Weather Warnings",
       "title": "Yellow warning of snow, ice affecting Strathclyde",
       "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-30&id=25cbbf1b-ccea-4e85-9b1f-32991bd4b1b2&referrer=rss",
-      "published": "2026-12-29T23:32:48.767018+00:00"
+      "published": "2026-12-30T06:14:54.176029+00:00"
     },
     {
-      "id": "12ff6ab68431eb537be875aef9a8e6a0d27f15b0a935188342cc4aeaa7af4c29",
+      "id": "679ad0282bbca6f0164ab0dd56f70e0524c1e2e1068003ddb58389307f0a7d8b",
       "source": "BBC News",
-      "title": "Spurs on the up but De Zerbi must fix obvious striker flaw",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-29T23:23:18+00:00"
+      "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+      "url": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T06:10:02+00:00"
+    },
+    {
+      "id": "957574ad63e8308f12aef1620a159c8d5f627c1a20098bc8a3b5c92fa4e3b3c3",
+      "source": "BBC News",
+      "title": "'The space mission that's kept me awake at night'",
+      "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T06:05:25+00:00"
+    },
+    {
+      "id": "a7ba407d7aabfd020870770e5542ea1a21662c38afda180af5877b0ebf88d230",
+      "source": "The Guardian",
+      "title": "US isolated as UN security council members condemn attack on Cuba",
+      "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+      "published": "2026-12-30T06:05:02+00:00"
     },
     {
       "id": "58f29fc93dbb6c2703604f9822738bcc9ed7aa1df8dd33e32dada754aaf29028",
       "source": "The Guardian",
       "title": "Australia v New Zealand: third men’s Test, day five – live",
       "url": "https://www.theguardian.com/sport/live/2026/dec/30/australia-v-new-zealand-third-test-boxing-day-five-cricket-mcg-live-updates",
-      "published": "2026-12-29T23:18:14+00:00"
+      "published": "2026-12-30T06:02:36+00:00"
     },
     {
-      "id": "14738793786b6dacece720cda52f636d056cc91bb712ce1dc221cdf38d410e3d",
+      "id": "6ce1b1e8ebfcb858d0a2a496075071d5961d31c6c974a0792c3fe14fb26d54b4",
       "source": "Deadline",
-      "title": "‘Coyote Vs. Acme’: Read The Screenplay For Samy Burch’s Take On Looney Tunes Meets ‘The Insider’",
-      "url": "https://deadline.com/2026/12/coyote-vs-acme-script-read-the-screenplay-samy-burch-1237259754/",
-      "published": "2026-12-29T23:15:00+00:00"
+      "title": "Bomb Cyclone Forecast To Dump More Than Half A Year’s Worth Of Rain On L.A. In Just A Few Days",
+      "url": "https://deadline.com/2026/12/los-angeles-bomb-cyclone-rain-1237259916/",
+      "published": "2026-12-30T03:04:56+00:00"
     },
     {
-      "id": "862daf91ff58d573af65083360da7e26a68bd85a6cbeb3f94cc9547fbb8ffe12",
-      "source": "BBC News",
-      "title": "Leeds in dreamland as Farke 'inspired' by 'massive club'",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-29T23:12:26+00:00"
+      "id": "f082ecd6a78ef947120a4481d2079fc4456803ce35705185909c134fbc23faa8",
+      "source": "Dark Readings",
+      "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
+      "url": "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac",
+      "published": "2026-12-30T02:00:00+00:00"
     },
     {
-      "id": "b906e4fcfa6e698d7117f64d6eb285791177c6508901773edbacef1cc54bde3a",
+      "id": "e0b71015426e4fdb7ef3aad45b8126fa9dfa9a3aab5c3d7e6ed6a28fbfe69598",
       "source": "Deadline",
-      "title": "Marlin “Boots” Southerland’s Cause Of Death Revealed; ‘Yellowstone’ Actor Was 80",
-      "url": "https://deadline.com/2026/12/marlin-southerland-cause-of-death-yellowstone-actor-1237259871/",
-      "published": "2026-12-29T23:08:39+00:00"
-    },
-    {
-      "id": "fea5b2c1586e71c38ceb105e8ae2d0f5da578c32c1746f0f20bcf43a359cc76b",
-      "source": "The Guardian",
-      "title": "Onwards and Sideways review – Rhys Ifans and Laura Linney have a real spark in this Parkinson’s romcom",
-      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/29/onwards-and-sideways-review-rhys-ifans-laura-linney-parkinsons-romcom",
-      "published": "2026-12-29T22:50:03+00:00"
+      "title": "With NFL Playoff Field Nearly Set, Final Weekend Of Regular Season May Not Be Must-See TV",
+      "url": "https://deadline.com/2026/12/nfl-week-18-tv-schedule-playoffs-1237259822/",
+      "published": "2026-12-30T00:15:09+00:00"
     },
     {
       "id": "01e8ed95cf82d39b0135ec017ea872710ea0e21868a7626b2703b095ed753e06",
@@ -92,6 +99,13 @@
       "title": "Politics overrules personal experience: partisanship and antidepressants",
       "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
       "published": "2026-12-29T20:41:40+00:00"
+    },
+    {
+      "id": "cd70951755443e9f37c26d459214342d928a9a745a82f0659d848c5ee72877a3",
+      "source": "Hacker Noon",
+      "title": "Why Physics Simulators Are the Biggest Bottleneck in Autonomous Drone Development; and How to Fix It",
+      "url": "https://hackernoon.com/why-physics-simulators-are-the-biggest-bottleneck-in-autonomous-drone-development-and-how-to-fix-it?source=rss",
+      "published": "2026-12-29T19:00:02+00:00"
     },
     {
       "id": "1f697e5588004a0874a5893c06578dae585e570c6e76e33fdfcc8481a9e548a5",
@@ -127,13 +141,6 @@
       "title": "How to Enjoy Your Life When Someone You Love Is Struggling",
       "url": "https://tinybuddha.com/blog/how-to-enjoy-your-life-when-someone-you-love-is-struggling/",
       "published": "2026-12-29T16:39:50+00:00"
-    },
-    {
-      "id": "1f0c3e3ae70c9926ca8564956790f95d714e4a72981ade04a113774eaad20cfd",
-      "source": "Hacker Noon",
-      "title": "Stop Turning a Blind Eye. Psychic Mediums and The Art of Hacking Human Trust",
-      "url": "https://hackernoon.com/stop-turning-a-blind-eye-psychic-mediums-and-the-art-of-hacking-human-trust?source=rss",
-      "published": "2026-12-29T16:34:26+00:00"
     },
     {
       "id": "9e8dd05a9541d8b91c05f24e446be21189ead4237eaf8479d6024b1e16221e5b",
@@ -176,13 +183,6 @@
       "title": "Romney Manor in Old Road Town, Saint Kitts and Nevis",
       "url": "https://www.atlasobscura.com/places/romney-manor",
       "published": "2026-12-29T15:00:00+00:00"
-    },
-    {
-      "id": "a32c9f589b9f800f1e42f9b4c4eb228fcb6d0e87da922d8e45b76c99b32d61a9",
-      "source": "Dark Readings",
-      "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
-      "url": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
-      "published": "2026-12-29T14:30:00+00:00"
     },
     {
       "id": "7f963afa77f0713033a40d0c44ac6d6a96426158f01ea3e6c9acddea4f72b7e0",

@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T14:21:48.148503+00:00",
-  "count": 90,
+  "updated": "2026-12-30T21:19:50.242997+00:00",
+  "count": 92,
   "articles": [
     {
       "id": "e5e24ae72722b0438dcdf8c712c4a6634f26c3288f5117cdf839dac6e4efbb64",
@@ -14,42 +14,175 @@
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-30T14:21:42.888751+00:00"
+      "published": "2026-12-30T21:19:45.031634+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-30T14:21:42.888748+00:00"
+      "published": "2026-12-30T21:19:45.031630+00:00"
     },
     {
       "id": "c58c39c435fae37834d4686bb95ead0223adc30650447beced3bb0a874a6df87",
       "source": "Met Office - UK Severe Weather Warnings",
       "title": "Yellow warning of snow, ice affecting Strathclyde",
       "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-31&id=292a109e-74dd-422a-ba63-0466c6c92787&referrer=rss",
-      "published": "2026-12-30T14:21:05.720649+00:00"
+      "published": "2026-12-30T21:19:24.861722+00:00"
     },
     {
       "id": "999d6753378a77bf734e93e0ba999d2aec7c20b6e7bc1156b43a3a25fb03433f",
       "source": "Met Office - UK Severe Weather Warnings",
       "title": "Yellow warning of snow, ice affecting Strathclyde",
       "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-30&id=25cbbf1b-ccea-4e85-9b1f-32991bd4b1b2&referrer=rss",
-      "published": "2026-12-30T14:21:05.720646+00:00"
+      "published": "2026-12-30T21:19:24.861717+00:00"
     },
     {
-      "id": "b37c2c7645d9020c91f91f56dff896c135f5bfd1c29eaea6da908494e63ffb16",
-      "source": "The Guardian",
-      "title": "There is a sense of Australian cricket falling apart after miserable year to forget | Geoff Lemon",
-      "url": "https://www.theguardian.com/sport/2026/dec/30/australia-new-zealand-cricket-analysis",
-      "published": "2026-12-30T14:00:26+00:00"
+      "id": "4eaa315f1edc2f78f4c1a55e002d952d72b4ed973ff7f8c403723e50025c0d06",
+      "source": "Ars Technica",
+      "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+      "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+      "published": "2026-12-30T21:07:58+00:00"
     },
     {
-      "id": "d2c9160aa7f4bc64cb40e4a1ac445c7a9fde656641a9b366b4e81bd67ece397f",
+      "id": "d9a317a347d3c946d206e5db221eae18a09e82bb36a12679a6810c3da988e6d2",
       "source": "The Guardian",
-      "title": "Tarot, witchcraft, a vampire ball: how occult religion took over the US",
-      "url": "https://www.theguardian.com/books/2026/dec/30/occult-magic-new-age-spirituality-culture",
-      "published": "2026-12-30T14:00:25+00:00"
+      "title": "Manchester United v Sunderland, Fulham v Arsenal, and more: Premier League – live",
+      "url": "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live",
+      "published": "2026-12-30T21:06:11+00:00"
+    },
+    {
+      "id": "4dd1abd5eeef545f404e45a810912c050e68a76e95933f37cd0b169c55eb1072",
+      "source": "The Guardian",
+      "title": "Aston Villa v Liverpool: Premier League – live",
+      "url": "https://www.theguardian.com/football/live/2026/dec/30/aston-villa-v-liverpool-premier-league-live-score-updates",
+      "published": "2026-12-30T21:05:43+00:00"
+    },
+    {
+      "id": "4ac98e53006750fd798b24b36315a26e261832ed553807ff8097206fae71858c",
+      "source": "BBC News",
+      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T21:03:27+00:00"
+    },
+    {
+      "id": "6110b5a40f0a3e82127cc85e936accdda8ca575c48411d634fbc66ff3166b0e3",
+      "source": "Bon Appetit",
+      "title": "I've Tried Every Healthy Meal Delivery Service, and These Are the Best for Easy Feel-Good Food (2026)",
+      "url": "https://www.bonappetit.com/story/best-healthy-meal-delivery-services",
+      "published": "2026-12-30T20:28:12+00:00"
+    },
+    {
+      "id": "bfd0d9f3573e26266a7c0c7d819de1a33f0f8fe8e3b4a1e172095cb24c0aef26",
+      "source": "BBC News",
+      "title": "Storm Eric to bring New Year's Day snow to parts of England and Wales",
+      "url": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T20:19:05+00:00"
+    },
+    {
+      "id": "0d58acfc7ce44a8e69d734f1561694c120c821e1aa7355fc31c766880fbd93d8",
+      "source": "Deadline",
+      "title": "Box Office In 2027 Will Ease From This Year’s Post-Covid High, But Don’t Blame It All On The Paramount-WB Merger",
+      "url": "https://deadline.com/2026/12/box-office-2027-preview-1237259239/",
+      "published": "2026-12-30T20:15:00+00:00"
+    },
+    {
+      "id": "868c8629587b9d9c32afdccc2e0e91e49c5b074e074ef5759fd8cbf998c3f443",
+      "source": "Ars Technica",
+      "title": "The Trump Administration doesn't have a science policy; it has four",
+      "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
+      "published": "2026-12-30T20:12:33+00:00"
+    },
+    {
+      "id": "b09888d70055b78d00147eb38d6f3e76d15d8648476e0a214c5222f3944626cc",
+      "source": "Deadline",
+      "title": "Italian Box Office Jumps 32% In 2026 As ‘The Odyssey’ Tops Chart",
+      "url": "https://deadline.com/2026/12/italy-2026-box-office-odyssey-1237260261/",
+      "published": "2026-12-30T19:55:44+00:00"
+    },
+    {
+      "id": "ea92f9de55d27c0bc8043bce308d42ad5d5604d8d17c6d02083d42c18169a275",
+      "source": "Esquire",
+      "title": "The Best TV Episodes of 2026",
+      "url": "https://www.esquire.com/entertainment/tv/a74818541/best-tv-episodes-to-watch-2026/",
+      "published": "2026-12-30T19:08:02+00:00"
+    },
+    {
+      "id": "05adafcfe566ca3d4a2fa0732362bdb66165eb51426b88e406b52fff93448175",
+      "source": "Esquire",
+      "title": "The 11 Best Movies to Watch on New Year’s Eve",
+      "url": "https://www.esquire.com/entertainment/movies/a74817997/best-new-years-eve-movies/",
+      "published": "2026-12-30T17:36:07+00:00"
+    },
+    {
+      "id": "efca77aa51efdfe1f18c301c60bea5a5ebe4c583ad503e375e4bfdbd30a253b3",
+      "source": "Nautilus",
+      "title": "Are Humans Getting More Intelligent—or Less?",
+      "url": "https://nautil.us/are-humans-getting-more-intelligent-or-less-1288093/",
+      "published": "2026-12-30T17:00:00+00:00"
+    },
+    {
+      "id": "88fcf614d180f9a720b6ba13c0efe1fc428dff26aec04547e6bb9c40c7bb94b4",
+      "source": "Atlas Obscura",
+      "title": "Piaza Navona 34 Face in Roma, Italy",
+      "url": "https://www.atlasobscura.com/places/piaza-navona-34-face",
+      "published": "2026-12-30T17:00:00+00:00"
+    },
+    {
+      "id": "b034c3c885f52e13c932164d0830576d3555bd49f217667ce2cafc867a25b6d6",
+      "source": "The Digital Ambler",
+      "title": "Gathering on the Way: God as Godhead, God as Aiōn, God as Maybe Kinda Both",
+      "url": "https://digitalambler.com/2026/12/30/gathering-on-the-way-god-as-godhead-god-as-aion-god-as-maybe-kinda-both/",
+      "published": "2026-12-30T16:36:14+00:00"
+    },
+    {
+      "id": "5fb03b5b03405eeb54d69382032e59edf8a1e49dd3c487fc59df4549259a6f2a",
+      "source": "Tiny Buddha",
+      "title": "How to Make Your Worries Feel Smaller with One Simple Trick",
+      "url": "https://tinybuddha.com/blog/how-to-make-your-worries-feel-smaller-with-one-simple-trick/",
+      "published": "2026-12-30T16:27:27+00:00"
+    },
+    {
+      "id": "a9524f2e0f0616b416035d6de1c23e1cdab2c04e40e148a4e618cdfd5b38f748",
+      "source": "Hacker Noon",
+      "title": "Google Finds Year-Old Root Backdoor In Debian’s Anacron, Also Hitting Ubuntu And Kali",
+      "url": "https://hackernoon.com/google-finds-year-old-root-backdoor-in-debians-anacron-also-hitting-ubuntu-and-kali?source=rss",
+      "published": "2026-12-30T16:15:02+00:00"
+    },
+    {
+      "id": "8d9f1bfb68cd138ae4ae4c5c84c11a8660b80f9fe5be6a96d5c374a5f3c926dd",
+      "source": "Hacker Noon",
+      "title": "The HackerNoon Newsletter: I Hid Instructions in Web Pages. My Claude Agent Obeyed 0 of 69 Times (12/30/2026)",
+      "url": "https://hackernoon.com/12-30-2026-newsletter?source=rss",
+      "published": "2026-12-30T16:02:07+00:00"
+    },
+    {
+      "id": "b40bc0f7c88a78410e90b19677c41806a48511d1002ae1099ac2c223303808fa",
+      "source": "BigThink",
+      "title": "You are underestimating your “self”",
+      "url": "https://bigthink.com/mind-behavior/you-are-underestimating-your-self/",
+      "published": "2026-12-30T16:00:00+00:00"
+    },
+    {
+      "id": "405b86b5170a44d21a16e2708e5cf75ec7b0b875bfcfd14c8b29f4f0ff04f1d8",
+      "source": "BigThink",
+      "title": "What 250 years of profanity reveals about the American character",
+      "url": "https://bigthink.com/books/profanity-american-character/",
+      "published": "2026-12-30T15:30:00+00:00"
+    },
+    {
+      "id": "b09dd8a2c1180ab32d91159e2da579d315fcc38e5669e0af74f73bdd2ae379ad",
+      "source": "Nautilus",
+      "title": "Mammals May Have More Blueprints for Limb Regeneration Than Previously Thought",
+      "url": "https://nautil.us/mammals-may-have-more-blueprints-for-limb-regeneration-than-previously-thought-1288088/",
+      "published": "2026-12-30T15:00:00+00:00"
+    },
+    {
+      "id": "7e564a879fe782304fe5ab81e6d64eef72ecc9a2931337e85cbe992118e9254e",
+      "source": "Atlas Obscura",
+      "title": "Fort Louis in Marigot, Saint Martin",
+      "url": "https://www.atlasobscura.com/places/fort-louis",
+      "published": "2026-12-30T15:00:00+00:00"
     },
     {
       "id": "694fa6073bd07961adfda0b8200c77fe4134133446ffdf3556f9ca9bc29af53c",
@@ -59,46 +192,18 @@
       "published": "2026-12-30T14:00:00+00:00"
     },
     {
-      "id": "0ba83895f38b1782160b34551b9d6e8aaecfd6eba1219fb02a7045eab6a6614b",
-      "source": "Deadline",
-      "title": "Paul Mescal, John Malkovich, Lesley Manville, Rosalind Eleazar, Hannah Waddingham & Lashana Lynch Among Stars Set To Hit The West End In 2027",
-      "url": "https://deadline.com/2026/12/west-end-theater-2027-preview-1237259866/",
-      "published": "2026-12-30T14:00:00+00:00"
+      "id": "3a61de3ad1774df9af45a31af2309f093de49e92b97f75a0c6e3120238aa5d05",
+      "source": "The Conversation",
+      "title": "‘The brutal truth’: the climate legacy of António Guterres, the UN’s outgoing secretary-general",
+      "url": "https://theconversation.com/the-brutal-truth-the-climate-legacy-of-antonio-guterres-the-uns-outgoing-secretary-general-296726",
+      "published": "2026-12-30T13:58:01+00:00"
     },
     {
-      "id": "ecbd58b4b41f8106f99df10fe34686ffbab989d8822007d0b3381d8c0de1ac75",
-      "source": "Deadline",
-      "title": "‘Dune: Part Three’ Set For China Cinema Release After Dalai Lama Controversy",
-      "url": "https://deadline.com/2026/12/dune-part-three-china-release-dalai-lama-controversy-1237260084/",
-      "published": "2026-12-30T13:57:07+00:00"
-    },
-    {
-      "id": "4319bac856ad056e1654ecce42f02102ed31d177f47779294d625ba60e6554f0",
-      "source": "BBC News",
-      "title": "Family sentenced for keeping 84 dogs in squalid house likened to 'horror film'",
-      "url": "https://www.bbc.co.uk/news/articles/c9vg2z41vn68o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-30T13:37:22+00:00"
-    },
-    {
-      "id": "67fc646fc510c30f47cfb782776cdd29a2672bfcba52d19175e27a25b3386171",
-      "source": "BBC News",
-      "title": "'It seems to be turning' - trailblazer Greaves inspiring both boys and girls",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/cry44l41xyygo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-30T13:36:29+00:00"
-    },
-    {
-      "id": "43df610a2608fcd6f897f8bcc8827e60c4629bde3a5fdace09be7ce128748d6d",
-      "source": "Ars Technica",
-      "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
-      "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
-      "published": "2026-12-30T13:00:27+00:00"
-    },
-    {
-      "id": "cf0c5687936e41a6361a6ffcb25cb40b193c89c2af2b25636044326be689cd11",
-      "source": "Nautilus",
-      "title": "How Scientists Turned a Fish into a Laser",
-      "url": "https://nautil.us/how-scientists-turned-a-fish-into-a-laser-1288082/",
-      "published": "2026-12-30T13:00:00+00:00"
+      "id": "cc46ff9fc2e97ea21bd877f8afbeee52e26fffb093dc8841b470fc3a799eb14d",
+      "source": "The Conversation",
+      "title": "The medium is the monster: how the video tape became a trope of the horror genre",
+      "url": "https://theconversation.com/the-medium-is-the-monster-how-the-video-tape-became-a-trope-of-the-horror-genre-295764",
+      "published": "2026-12-30T13:55:31+00:00"
     },
     {
       "id": "e0e8bf88b573e4a83c5b440e31015652e88bf64161a1be98cb9649720ce90a2f",
@@ -108,39 +213,11 @@
       "published": "2026-12-30T12:30:00+00:00"
     },
     {
-      "id": "da75935d44115504efcc6accd04dbce43aa5a7a7eb213c3d2e6f91b1e7cbffd9",
-      "source": "Ars Technica",
-      "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
-      "published": "2026-12-30T12:00:04+00:00"
-    },
-    {
-      "id": "c425edd20ffdf3d0032569367eb9a628413a2c7c20fd8a2731e3b69c2867f454",
-      "source": "Bon Appetit",
-      "title": "21 Easy Weeknight Dinners for January",
-      "url": "https://www.bonappetit.com/gallery/easy-weeknight-dinner-recipes",
-      "published": "2026-12-30T11:00:00+00:00"
-    },
-    {
-      "id": "008358a520c96679f02bc2a21c842e88190428bebd8928f1e71ee397fda79d41",
-      "source": "Hacker Noon",
-      "title": "I Measured How Location and Device Affect Google's Local Pack and Organic Search Results",
-      "url": "https://hackernoon.com/i-measured-how-location-and-device-affect-googles-local-pack-and-organic-search-results?source=rss",
-      "published": "2026-12-30T10:32:51+00:00"
-    },
-    {
       "id": "48e09d4becd4701adf5a1b8a1cbd4d195aa93a5b053dd6669d97a6d3114c8b54",
       "source": "Open Culture",
       "title": "What’s Entering the Public Domain in 2027: Classic Dracula and Frankenstein Films, Babar, the Marx Brothers, Charlie Chaplin & More",
       "url": "https://www.openculture.com/2026/12/whats-entering-the-public-domain-in-2027.html",
       "published": "2026-12-30T09:00:22+00:00"
-    },
-    {
-      "id": "0645d7f4f1201f246856e8c541fcd7327ca5666af9d535f0540846dcae502157",
-      "source": "Hacker Noon",
-      "title": "How to Measure Brand Visibility in AI Answers: Metrics, Sample Sizes and Share of Voice",
-      "url": "https://hackernoon.com/how-to-measure-brand-visibility-in-ai-answers-metrics-sample-sizes-and-share-of-voice?source=rss",
-      "published": "2026-12-30T09:00:02+00:00"
     },
     {
       "id": "67811ca91377972f7a8d098975e2c0182870609b5bbb2d9bca66f312e0adc824",
@@ -154,13 +231,6 @@
       "source": "New Scientist",
       "title": "AI super-hackers will make masses of small attacks possible in 2027",
       "url": "https://www.newscientist.com/article/2595175-ai-superhackers-will-make-masses-of-small-attacks-possible-in-2027/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
-      "published": "2026-12-30T07:00:00+00:00"
-    },
-    {
-      "id": "4b7bd337b49b61fb6e55119ac6f7bb44100538548c4d17667130078a7815d2c9",
-      "source": "BigThink",
-      "title": "Yes, scientific experts really do know what non-experts don’t",
-      "url": "https://bigthink.com/starts-with-a-bang/scientific-experts-non-experts/",
       "published": "2026-12-30T07:00:00+00:00"
     },
     {
@@ -178,20 +248,6 @@
       "published": "2026-12-29T21:32:50+00:00"
     },
     {
-      "id": "1f697e5588004a0874a5893c06578dae585e570c6e76e33fdfcc8481a9e548a5",
-      "source": "Nautilus",
-      "title": "A Tiny Gender-Bending Worm Proves Even Stranger Than Expected",
-      "url": "https://nautil.us/a-tiny-gender-bending-worm-proves-even-stranger-than-expected-1288069/",
-      "published": "2026-12-29T19:00:00+00:00"
-    },
-    {
-      "id": "245a54b1cb59e8875a801ad9ea47724500f593a6d3bc7e0ce413c92da93c9c05",
-      "source": "Atlas Obscura",
-      "title": "Topiary Man of Pearl Alley in Columbus, Ohio",
-      "url": "https://www.atlasobscura.com/places/topiary-man-of-pearl-alley",
-      "published": "2026-12-29T17:00:00+00:00"
-    },
-    {
       "id": "910817126ebcfc255a04315b47acf0236dade5791eb3d36f431a1f8bfc39bca9",
       "source": "Tiny Buddha",
       "title": "How to Enjoy Your Life When Someone You Love Is Struggling",
@@ -199,53 +255,11 @@
       "published": "2026-12-29T16:39:50+00:00"
     },
     {
-      "id": "9e8dd05a9541d8b91c05f24e446be21189ead4237eaf8479d6024b1e16221e5b",
-      "source": "Esquire",
-      "title": "The Best Sci-Fi Movies of 2026",
-      "url": "https://www.esquire.com/entertainment/movies/a74810444/best-new-sci-fi-movies-2026/",
-      "published": "2026-12-29T16:08:28+00:00"
-    },
-    {
-      "id": "b52b7e44a604b6b319540cdc5f3a477c30c928e278efb4a7bd0da00352c5e416",
-      "source": "BigThink",
-      "title": "5 of the best philosophical TV shows and movies this year",
-      "url": "https://bigthink.com/mini-philosophy/5-of-the-best-philosophical-tv-shows-and-movies-this-year/",
-      "published": "2026-12-29T15:49:56+00:00"
-    },
-    {
-      "id": "825d75ac2ebd900276e653a2b52a56057c36e97c9c1e6a469ff2f2bcf4ddf122",
-      "source": "Esquire",
-      "title": "The Best Sex Movies of 2026",
-      "url": "https://www.esquire.com/entertainment/movies/a74773931/2026-best-sex-movies/",
-      "published": "2026-12-29T15:37:40+00:00"
-    },
-    {
-      "id": "1d3a4c1d7bd9df3066af26bb092c1112d1a117a7139eef0b53eba21f2a6244c8",
-      "source": "Atlas Obscura",
-      "title": "Romney Manor in Old Road Town, Saint Kitts and Nevis",
-      "url": "https://www.atlasobscura.com/places/romney-manor",
-      "published": "2026-12-29T15:00:00+00:00"
-    },
-    {
       "id": "d4c382d7c4e8b7fb9ef71ecfaaed097a3e718fc25916d0e52b38587abb3bedac",
       "source": "New Scientist",
       "title": "The first in-body CRISPR treatment is expected to be approved soon",
       "url": "https://www.newscientist.com/article/2604176-the-first-in-body-crispr-treatment-is-expected-to-be-approved-soon/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
       "published": "2026-12-29T12:00:00+00:00"
-    },
-    {
-      "id": "8fdb07d59cdcff9636a5a72779dedcee93cdcab39a5a5eb2cc118df0ba63fc79",
-      "source": "The Conversation",
-      "title": "Why do we ignore the people right in front of us to look at our phones?",
-      "url": "https://theconversation.com/why-do-we-ignore-the-people-right-in-front-of-us-to-look-at-our-phones-297722",
-      "published": "2026-12-29T10:08:23+00:00"
-    },
-    {
-      "id": "1d058d74c988c7caaf79177cf79bdf707dd8aeb246cd278a8d1a39198b4700c7",
-      "source": "The Conversation",
-      "title": "Ten unusual ways to die in early modern London – and what they reveal about how people explained death",
-      "url": "https://theconversation.com/ten-unusual-ways-to-die-in-early-modern-london-and-what-they-reveal-about-how-people-explained-death-297770",
-      "published": "2026-12-29T10:07:11+00:00"
     },
     {
       "id": "5c7e7564913626dafa2812e06a7b69febe096697c9c246e98303328b284929a7",
@@ -274,13 +288,6 @@
       "title": "Powering the Cleanup of the Florida Keys Mangroves",
       "url": "https://seashepherd.org/2026/12/28/conch-republic-marine-army-florida-keys-cleanup/",
       "published": "2026-12-28T19:14:12+00:00"
-    },
-    {
-      "id": "b762288a7fa0257c71c6b18bf2880bd35062d8aa800bbe907f67c8f4ea3cd522",
-      "source": "Tiny Buddha",
-      "title": "I Wasn’t Lazy: The Truth About My Avoidance",
-      "url": "https://tinybuddha.com/blog/i-wasnt-lazy-the-truth-about-my-avoidance/",
-      "published": "2026-12-28T16:23:50+00:00"
     },
     {
       "id": "ba0af0e7cb60f9320fab0105341b5fa3b98829b4f1be17a07839651c725fc76b",
@@ -344,13 +351,6 @@
       "title": "MPAtlas in Review: 2026 Edition",
       "url": "https://marine-conservation.org/on-the-tide/mpatlas-2026/",
       "published": "2026-12-18T21:44:29+00:00"
-    },
-    {
-      "id": "e1e8be43499e5a7e02e845a31fac54c22264caff39f13da4de298597b6376c5f",
-      "source": "The Digital Ambler",
-      "title": "Gathering on the Way: The Pompless Gleam of Old Things Made New",
-      "url": "https://digitalambler.com/2026/12/18/gathering-on-the-way-the-pompless-gleam-of-old-things-made-new/",
-      "published": "2026-12-18T16:36:36+00:00"
     },
     {
       "id": "f96b89ae5aab28172f33f0c41b67c57829624d95bc03ad9df45650df2a3f776b",
@@ -626,11 +626,25 @@
       "published": "2022-05-27T09:15:42+00:00"
     },
     {
+      "id": "5869ecd271c8883510de29c0e958958a35ede19b7cefc7343ae7e56fa8938f38",
+      "source": "Technoccult",
+      "title": "Review: Hurts So Good: The Science and Culture of Pain on Purpose, by Leigh Cowart",
+      "url": "https://www.technoccult.net/2021/11/13/review-hurts-so-good-leigh-cowart/",
+      "published": "2021-11-13T23:38:09+00:00"
+    },
+    {
       "id": "2c973977b6506b102b36eabb2b649692f68f649b67814924719929e2045b78e0",
       "source": "The Old Weird Albion",
       "title": "News & Events",
       "url": "https://oldweirdalbion.wordpress.com/2021/05/20/news-events/",
       "published": "2021-05-20T09:32:16+00:00"
+    },
+    {
+      "id": "1f024d0ed1b17eb81d067ef650db96696ebd710b6299f580afa7b6800fa2334a",
+      "source": "Technoccult",
+      "title": "Affect and Artificial Intelligence and The Fetish Revisited",
+      "url": "https://www.technoccult.net/2020/03/31/affect-and-artificial-intelligence-and-the-fetish-revisited/",
+      "published": "2020-03-31T14:42:22+00:00"
     }
   ]
 }

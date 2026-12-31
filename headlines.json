@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T21:19:50.242997+00:00",
+  "updated": "2026-12-31T02:38:59.382880+00:00",
   "count": 92,
   "articles": [
     {
@@ -14,28 +14,105 @@
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2026-12-30T21:19:45.031634+00:00"
+      "published": "2026-12-31T02:38:54.972904+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2026-12-30T21:19:45.031630+00:00"
+      "published": "2026-12-31T02:38:54.972898+00:00"
     },
     {
       "id": "c58c39c435fae37834d4686bb95ead0223adc30650447beced3bb0a874a6df87",
       "source": "Met Office - UK Severe Weather Warnings",
       "title": "Yellow warning of snow, ice affecting Strathclyde",
       "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-31&id=292a109e-74dd-422a-ba63-0466c6c92787&referrer=rss",
-      "published": "2026-12-30T21:19:24.861722+00:00"
+      "published": "2026-12-31T02:38:37.094645+00:00"
     },
     {
-      "id": "999d6753378a77bf734e93e0ba999d2aec7c20b6e7bc1156b43a3a25fb03433f",
+      "id": "f641bfcefba14cd60640d05a0f09d2d613c8c6cc636f9b2e5f81f1410fe2584c",
       "source": "Met Office - UK Severe Weather Warnings",
-      "title": "Yellow warning of snow, ice affecting Strathclyde",
-      "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-30&id=25cbbf1b-ccea-4e85-9b1f-32991bd4b1b2&referrer=rss",
-      "published": "2026-12-30T21:19:24.861717+00:00"
+      "title": "Yellow warning of snow affecting West Midlands",
+      "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2027-01-01&id=8f832427-d54c-4678-ac42-d46468e98122&referrer=rss",
+      "published": "2026-12-31T02:38:37.094634+00:00"
+    },
+    {
+      "id": "2f4eed8274e40be083f3b54dc2fbe5964504b2a90e17e2ba1fcdc0dbff25a38e",
+      "source": "The Guardian",
+      "title": "Trump reportedly mulling new attacks on Iran",
+      "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+      "published": "2026-12-31T02:29:02+00:00"
+    },
+    {
+      "id": "7da6b0ecd14f748f740ec95797caff16844dcb39045fb50d1cbde813a8225a19",
+      "source": "The Guardian",
+      "title": "Monkey see, monkey tee: how internet memes become merch ‘within minutes’",
+      "url": "https://www.theguardian.com/fashion/2026/dec/31/how-internet-memes-become-merch-within-minutes-punch-the-monkey-neil-the-seal",
+      "published": "2026-12-31T02:25:54+00:00"
+    },
+    {
+      "id": "f07a8e33ca9e605fd6bb7a27313e892520b34ac46ed620b3722a260059b2114f",
+      "source": "BBC News",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T02:19:56+00:00"
+    },
+    {
+      "id": "1e18339f3ed2eae2b1ecc03146abbff042d16c654a43f7d506debaa8a750af52",
+      "source": "BBC News",
+      "title": "What to line your stomach with if you're drinking tonight - from a hangover scientist",
+      "url": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T02:10:25+00:00"
+    },
+    {
+      "id": "968ee84490c7b6bb40d08d68af5a23ebb9c0d671f2f889ddc66bc2d0f2b2b220",
+      "source": "Deadline",
+      "title": "Streaming Report Cards 2026: As Industry Hits The Black, Some Red Lights Could Soon Flash",
+      "url": "https://deadline.com/2026/12/streaming-service-report-cards-2026-1237259185/",
+      "published": "2026-12-31T00:30:00+00:00"
+    },
+    {
+      "id": "c6ed84d749e5270f0b1949fb5e86536331cd87de3439ea063040d963592fc640",
+      "source": "Deadline",
+      "title": "Rose Parade Postponed For First Time Due To Torrential Rain Pounding L.A.",
+      "url": "https://deadline.com/2026/12/rose-parade-postponed-rain-los-angeles-1237260415/",
+      "published": "2026-12-30T23:49:13+00:00"
+    },
+    {
+      "id": "f66fd8a06d1333eca000f2b4ccf016530119f4b57c23f0420b63c853bc7ee5d9",
+      "source": "The Wild Hunt",
+      "title": "Twelve Cards, Twelve Months: Star’s Tarot Prospectus for 2027",
+      "url": "https://wildhunt.org/2026/12/twelve-cards-twelve-months-stars-tarot-prospectus-for-2027.html?utm_source=rss&utm_medium=rss&utm_campaign=twelve-cards-twelve-months-stars-tarot-prospectus-for-2027",
+      "published": "2026-12-30T22:00:57+00:00"
+    },
+    {
+      "id": "6e06cf8a156842bf684ea374a72f4297fd18e375a898e5c92ce05da616975c2d",
+      "source": "Bon Appetit",
+      "title": "HelloFresh Bon Appétit Pick: One Pan Turkey Enchiladas",
+      "url": "https://www.bonappetit.com/story/hellofresh-enchiladas-verdes",
+      "published": "2026-12-30T21:55:41+00:00"
+    },
+    {
+      "id": "67689c290dd25c4108186bc5786c7fd65af1f6976ec6f7def9f3e43c93cd6e9b",
+      "source": "Hacker Noon",
+      "title": "AI Brain Fry Doesn't End When You Close Your Laptop",
+      "url": "https://hackernoon.com/ai-brain-fry-doesnt-end-when-you-close-your-laptop?source=rss",
+      "published": "2026-12-30T21:51:31+00:00"
+    },
+    {
+      "id": "37d6ce83e32b93cad124f5f590622d7404e70704b1578481de7adce360bcb090",
+      "source": "Atlas Obscura",
+      "title": "New Bolsover Model Village in Bolsover, England",
+      "url": "https://www.atlasobscura.com/places/new-bolsover-model-village",
+      "published": "2026-12-30T21:46:00+00:00"
+    },
+    {
+      "id": "853fc9c7eabe417698264f76f9f2f0cb022fcbcb28e948d686a7180fd9b1c607",
+      "source": "Atlas Obscura",
+      "title": "Mornington Crescent Tube Station in London, England",
+      "url": "https://www.atlasobscura.com/places/mornington-crescent-tube-station-2",
+      "published": "2026-12-30T21:46:00+00:00"
     },
     {
       "id": "4eaa315f1edc2f78f4c1a55e002d952d72b4ed973ff7f8c403723e50025c0d06",
@@ -45,25 +122,11 @@
       "published": "2026-12-30T21:07:58+00:00"
     },
     {
-      "id": "d9a317a347d3c946d206e5db221eae18a09e82bb36a12679a6810c3da988e6d2",
-      "source": "The Guardian",
-      "title": "Manchester United v Sunderland, Fulham v Arsenal, and more: Premier League – live",
-      "url": "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live",
-      "published": "2026-12-30T21:06:11+00:00"
-    },
-    {
-      "id": "4dd1abd5eeef545f404e45a810912c050e68a76e95933f37cd0b169c55eb1072",
-      "source": "The Guardian",
-      "title": "Aston Villa v Liverpool: Premier League – live",
-      "url": "https://www.theguardian.com/football/live/2026/dec/30/aston-villa-v-liverpool-premier-league-live-score-updates",
-      "published": "2026-12-30T21:05:43+00:00"
-    },
-    {
-      "id": "4ac98e53006750fd798b24b36315a26e261832ed553807ff8097206fae71858c",
-      "source": "BBC News",
-      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-30T21:03:27+00:00"
+      "id": "34ea4c2f4e1433578ae62092e11f5b00630e86350ff0ce24cafbbc8a810f96e8",
+      "source": "Hacker Noon",
+      "title": "My Email Setup Passed Every Check Except the One That Mattered",
+      "url": "https://hackernoon.com/my-email-setup-passed-every-check-except-the-one-that-mattered?source=rss",
+      "published": "2026-12-30T20:49:03+00:00"
     },
     {
       "id": "6110b5a40f0a3e82127cc85e936accdda8ca575c48411d634fbc66ff3166b0e3",
@@ -73,32 +136,11 @@
       "published": "2026-12-30T20:28:12+00:00"
     },
     {
-      "id": "bfd0d9f3573e26266a7c0c7d819de1a33f0f8fe8e3b4a1e172095cb24c0aef26",
-      "source": "BBC News",
-      "title": "Storm Eric to bring New Year's Day snow to parts of England and Wales",
-      "url": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-30T20:19:05+00:00"
-    },
-    {
-      "id": "0d58acfc7ce44a8e69d734f1561694c120c821e1aa7355fc31c766880fbd93d8",
-      "source": "Deadline",
-      "title": "Box Office In 2027 Will Ease From This Year’s Post-Covid High, But Don’t Blame It All On The Paramount-WB Merger",
-      "url": "https://deadline.com/2026/12/box-office-2027-preview-1237259239/",
-      "published": "2026-12-30T20:15:00+00:00"
-    },
-    {
       "id": "868c8629587b9d9c32afdccc2e0e91e49c5b074e074ef5759fd8cbf998c3f443",
       "source": "Ars Technica",
       "title": "The Trump Administration doesn't have a science policy; it has four",
       "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
       "published": "2026-12-30T20:12:33+00:00"
-    },
-    {
-      "id": "b09888d70055b78d00147eb38d6f3e76d15d8648476e0a214c5222f3944626cc",
-      "source": "Deadline",
-      "title": "Italian Box Office Jumps 32% In 2026 As ‘The Odyssey’ Tops Chart",
-      "url": "https://deadline.com/2026/12/italy-2026-box-office-odyssey-1237260261/",
-      "published": "2026-12-30T19:55:44+00:00"
     },
     {
       "id": "ea92f9de55d27c0bc8043bce308d42ad5d5604d8d17c6d02083d42c18169a275",
@@ -122,13 +164,6 @@
       "published": "2026-12-30T17:00:00+00:00"
     },
     {
-      "id": "88fcf614d180f9a720b6ba13c0efe1fc428dff26aec04547e6bb9c40c7bb94b4",
-      "source": "Atlas Obscura",
-      "title": "Piaza Navona 34 Face in Roma, Italy",
-      "url": "https://www.atlasobscura.com/places/piaza-navona-34-face",
-      "published": "2026-12-30T17:00:00+00:00"
-    },
-    {
       "id": "b034c3c885f52e13c932164d0830576d3555bd49f217667ce2cafc867a25b6d6",
       "source": "The Digital Ambler",
       "title": "Gathering on the Way: God as Godhead, God as Aiōn, God as Maybe Kinda Both",
@@ -141,20 +176,6 @@
       "title": "How to Make Your Worries Feel Smaller with One Simple Trick",
       "url": "https://tinybuddha.com/blog/how-to-make-your-worries-feel-smaller-with-one-simple-trick/",
       "published": "2026-12-30T16:27:27+00:00"
-    },
-    {
-      "id": "a9524f2e0f0616b416035d6de1c23e1cdab2c04e40e148a4e618cdfd5b38f748",
-      "source": "Hacker Noon",
-      "title": "Google Finds Year-Old Root Backdoor In Debian’s Anacron, Also Hitting Ubuntu And Kali",
-      "url": "https://hackernoon.com/google-finds-year-old-root-backdoor-in-debians-anacron-also-hitting-ubuntu-and-kali?source=rss",
-      "published": "2026-12-30T16:15:02+00:00"
-    },
-    {
-      "id": "8d9f1bfb68cd138ae4ae4c5c84c11a8660b80f9fe5be6a96d5c374a5f3c926dd",
-      "source": "Hacker Noon",
-      "title": "The HackerNoon Newsletter: I Hid Instructions in Web Pages. My Claude Agent Obeyed 0 of 69 Times (12/30/2026)",
-      "url": "https://hackernoon.com/12-30-2026-newsletter?source=rss",
-      "published": "2026-12-30T16:02:07+00:00"
     },
     {
       "id": "b40bc0f7c88a78410e90b19677c41806a48511d1002ae1099ac2c223303808fa",
@@ -178,13 +199,6 @@
       "published": "2026-12-30T15:00:00+00:00"
     },
     {
-      "id": "7e564a879fe782304fe5ab81e6d64eef72ecc9a2931337e85cbe992118e9254e",
-      "source": "Atlas Obscura",
-      "title": "Fort Louis in Marigot, Saint Martin",
-      "url": "https://www.atlasobscura.com/places/fort-louis",
-      "published": "2026-12-30T15:00:00+00:00"
-    },
-    {
       "id": "694fa6073bd07961adfda0b8200c77fe4134133446ffdf3556f9ca9bc29af53c",
       "source": "Dark Readings",
       "title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
@@ -204,13 +218,6 @@
       "title": "The medium is the monster: how the video tape became a trope of the horror genre",
       "url": "https://theconversation.com/the-medium-is-the-monster-how-the-video-tape-became-a-trope-of-the-horror-genre-295764",
       "published": "2026-12-30T13:55:31+00:00"
-    },
-    {
-      "id": "e0e8bf88b573e4a83c5b440e31015652e88bf64161a1be98cb9649720ce90a2f",
-      "source": "Bon Appetit",
-      "title": "A Fantastic New Coffee Scale, Weekend-Worthy Pancake Mix, and More Things BA Editors Loved in December",
-      "url": "https://www.bonappetit.com/story/december-editors-picks-2026",
-      "published": "2026-12-30T12:30:00+00:00"
     },
     {
       "id": "48e09d4becd4701adf5a1b8a1cbd4d195aa93a5b053dd6669d97a6d3114c8b54",
@@ -274,13 +281,6 @@
       "title": "What Happened to the Seven Wonders of the Ancient World — and What They Looked Like During Their Glory Days",
       "url": "https://www.openculture.com/2026/12/what-happened-to-the-seven-wonders-of-the-ancient-world.html",
       "published": "2026-12-29T07:51:59+00:00"
-    },
-    {
-      "id": "3ab2f486f601296f21510528173f7ba16e6cc6f26252eff1c284271c9ee08273",
-      "source": "The Wild Hunt",
-      "title": "Covenant of the Goddess joins coalition challenging Florida’s terrorist designation of Muslim organization",
-      "url": "https://wildhunt.org/2026/12/covenant-of-the-goddess-joins-coalition-challenging-floridas-terrorist-designation-of-muslim-organization.html?utm_source=rss&utm_medium=rss&utm_campaign=covenant-of-the-goddess-joins-coalition-challenging-floridas-terrorist-designation-of-muslim-organization",
-      "published": "2026-12-28T22:06:34+00:00"
     },
     {
       "id": "c234371fefd9e5d32f4944e2899a1c3c92577f4798d08e41f7d18fb1f7772c2d",

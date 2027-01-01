@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T00:29:56.270876+00:00",
+  "updated": "2027-01-01T08:13:14.525181+00:00",
   "count": 92,
   "articles": [
     {
@@ -14,70 +14,91 @@
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2027-01-01T00:29:53.165844+00:00"
+      "published": "2027-01-01T08:13:11.379030+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2027-01-01T00:29:53.165839+00:00"
+      "published": "2027-01-01T08:13:11.379026+00:00"
     },
     {
       "id": "f35890a1aeadd09d798a4e00c3dffa50d2aff34a0a52908eae50aa3feb45590d",
       "source": "Met Office - UK Severe Weather Warnings",
       "title": "Yellow warning of ice affecting Strathclyde",
       "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-31&id=fa3e6afc-c121-4561-9edf-b12bb3b34597&referrer=rss",
-      "published": "2027-01-01T00:29:33.098303+00:00"
+      "published": "2027-01-01T08:12:51.750303+00:00"
     },
     {
       "id": "f641bfcefba14cd60640d05a0f09d2d613c8c6cc636f9b2e5f81f1410fe2584c",
       "source": "Met Office - UK Severe Weather Warnings",
       "title": "Yellow warning of snow affecting West Midlands",
       "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2027-01-01&id=8f832427-d54c-4678-ac42-d46468e98122&referrer=rss",
-      "published": "2027-01-01T00:29:33.098285+00:00"
+      "published": "2027-01-01T08:12:51.750294+00:00"
     },
     {
-      "id": "7c8b238591528d958cd849541b87002f0b2e56d23feb8588f7327e828118f631",
+      "id": "174385392d9621a8f14d00605a75986d7a9e8052bf19133f2ce0fcad17d13e9e",
       "source": "BBC News",
-      "title": "Stop young people being 'left behind', archbishop to say in new year speech",
-      "url": "https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo?at_medium=RSS&at_campaign=rss",
-      "published": "2027-01-01T00:23:20+00:00"
+      "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
+      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T07:50:49+00:00"
     },
     {
-      "id": "02c20568d1a75b44c0232d93e7a29d68eed04477d88218ae6ae00c2d4aaad960",
+      "id": "af6235b8421ba5c5db5ea0118740f8d3814d76b7a65512ca03cc8cbbc90a0639",
       "source": "The Guardian",
-      "title": "UK, Europe, Middle East and Africa welcome in 2027 as world celebrates New Year’s Eve – live",
-      "url": "https://www.theguardian.com/lifeandstyle/live/2026/dec/31/new-years-eve-around-the-world-2027-arrives-latest-news-updates",
-      "published": "2027-01-01T00:15:47+00:00"
+      "title": "The 2027 watchlist: six top rugby union talents on track for breakthrough year",
+      "url": "https://www.theguardian.com/sport/2027/jan/01/2027-watchlist-talents-breakthrough-year-rugby-union-james-pater-james-mcnabney-england-ireland",
+      "published": "2027-01-01T07:50:13+00:00"
     },
     {
-      "id": "c7355635153ae2e0260b26677a287e83fdc3a6ea90ccb334f889af10c297e39b",
+      "id": "a5a2fa50094719ef63523bfff8d27f38d34011c1212d27432b7830ffa61f8911",
+      "source": "The Guardian",
+      "title": "World Blitz chess organisers admit mistake in 11-year-old Sivanandan’s groundbreaking final",
+      "url": "https://www.theguardian.com/sport/2027/jan/01/womens-world-blitz-chess-organisers-admit-mistake-11-year-old-bodhana-sivanandan-groundbreaking-final",
+      "published": "2027-01-01T07:50:13+00:00"
+    },
+    {
+      "id": "e683747af9ea2d330d027a24b9a676906a7c26e4fc240dff4610ac6031287161",
       "source": "BBC News",
-      "title": "Businesses must now make it easier to cancel an unwanted subscription - here's how",
-      "url": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
-      "published": "2027-01-01T00:15:13+00:00"
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T07:43:07+00:00"
     },
     {
-      "id": "d2de74d89d86fc47b81b287e7da3a013b50cff0abad977e10c38b75c4a518803",
-      "source": "The Guardian",
-      "title": "New Traitors contestants include professional poker player and wrestler",
-      "url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/new-traitors-contestants-include-professional-poker-player-and-wrestler",
-      "published": "2027-01-01T00:01:04+00:00"
+      "id": "edd3917441bc5aa5743b9e7464d7c7226af43e2f9c55779be9ec588e20f111ef",
+      "source": "BigThink",
+      "title": "Ask Ethan: What would it mean if ER=EPR were true?",
+      "url": "https://bigthink.com/starts-with-a-bang/er-epr/",
+      "published": "2027-01-01T07:00:00+00:00"
     },
     {
-      "id": "1b2397733e65a3473b41cc2b5f7aa19c87369dafa0fe8936119e58e8c191abbf",
+      "id": "8b235dceb41e9c506d4fea23426037712a5c7268d6e8d2a0d2a898a0a57ab626",
+      "source": "Orbific Weblog",
+      "title": "At the start of 2027",
+      "url": "https://orbific.com/at-the-start-of-2027/",
+      "published": "2027-01-01T06:35:44+00:00"
+    },
+    {
+      "id": "516649c404415d9880e78812f2b4af864f14dbf0a1dee51d44d9d82b06ad1e60",
       "source": "Deadline",
-      "title": "How To Watch Saturday’s Delayed Rose Parade On TV & Streaming",
-      "url": "https://deadline.com/2026/12/how-to-watch-2027-rose-parade-tv-streaming-1237261012/",
-      "published": "2026-12-31T23:21:22+00:00"
+      "title": "Alicia Keys Returns To Host 2027 Grammys On ABC",
+      "url": "https://deadline.com/2026/12/alicia-keys-host-2027-grammys-1237260894/",
+      "published": "2027-01-01T05:20:00+00:00"
     },
     {
-      "id": "5116a42e15ff9587a9e3e48d39ee31af8f4b1c0e575155c56abc3c5dfa6a7a79",
+      "id": "5fc3582052d01a0706268be9a0f098c1991fc454d5b32e7a4e7d070a072258cd",
       "source": "Deadline",
-      "title": "Media Stocks Winners & Losers In 2026: Shares Catch Year-End Break As AI Darlings Stumble",
-      "url": "https://deadline.com/2026/12/media-stocks-2026-winners-losers-1237254329/",
-      "published": "2026-12-31T22:34:51+00:00"
+      "title": "Andy Cohen Slams AI During CNN’s ‘New Year’s Eve Live’: “That B*tch Is Not Our Friend”",
+      "url": "https://deadline.com/2026/12/andy-cohen-slams-ai-cnn-new-years-eve-live-1237261189/",
+      "published": "2027-01-01T05:04:58+00:00"
+    },
+    {
+      "id": "0ed82c5a0081e2e169bd237013fdc7a4544c76eaccc89cf192e21e6e01302782",
+      "source": "BigThink",
+      "title": "Your risk of death doubles every 8 years",
+      "url": "https://bigthink.com/series/full-interview/longevity-science-steele/",
+      "published": "2027-01-01T05:00:00+00:00"
     },
     {
       "id": "884c9efb09a59ebaff7a542c0d942913b5b603ed5f5d62a822c00360c215c135",
@@ -127,13 +148,6 @@
       "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
       "url": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
       "published": "2026-12-31T14:30:54+00:00"
-    },
-    {
-      "id": "1004640db632bfadd810dac8454c9d653120d9bc8b372beac835ee8443ebca0d",
-      "source": "BigThink",
-      "title": "How Wikipedia became a source of truth",
-      "url": "https://bigthink.com/series/conversations/jimmy-wales-on-truth/",
-      "published": "2026-12-31T14:00:00+00:00"
     },
     {
       "id": "dda6366fe930d4fe082aa17c270985292f2bd7a72cc49868f1ff976a15009824",
@@ -197,20 +211,6 @@
       "title": "Pig-organ transplants are gaining momentum like never before",
       "url": "https://www.newscientist.com/article/2601706-pig-organ-transplants-are-gaining-momentum-like-never-before/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
       "published": "2026-12-31T08:00:00+00:00"
-    },
-    {
-      "id": "3f315730e462cb3ae2928bce8a0e169fa67e99ad6679df82cb62e67a41901c2a",
-      "source": "BigThink",
-      "title": "Humanity must learn to be smarter than yeast cells to survive",
-      "url": "https://bigthink.com/starts-with-a-bang/humanity-yeast-cells/",
-      "published": "2026-12-31T08:00:00+00:00"
-    },
-    {
-      "id": "8f280cdbe42fce8c950a099134220d3148a3ca6c92c20b31f2d41675ccc13eea",
-      "source": "Orbific Weblog",
-      "title": "My favourite books of 2026",
-      "url": "https://orbific.com/my-favourite-books-of-2026/",
-      "published": "2026-12-31T06:15:26+00:00"
     },
     {
       "id": "09612593517efca70e553cec64407f622b132c6a7310fbbaddf69281b73e3153",

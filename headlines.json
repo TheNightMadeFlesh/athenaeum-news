@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T16:41:23.050942+00:00",
-  "count": 82,
+  "updated": "2027-01-01T22:43:38.591776+00:00",
+  "count": 92,
   "articles": [
     {
       "id": "e5e24ae72722b0438dcdf8c712c4a6634f26c3288f5117cdf839dac6e4efbb64",
@@ -10,60 +10,123 @@
       "published": "2027-02-09T16:00:00+00:00"
     },
     {
+      "id": "f47712807e66e58b152fbc3283b2b80ed8e02f767f2b1bb7733eeaafdea09f5f",
+      "source": "MarLIN News",
+      "title": "Welcome to the new website",
+      "url": "https://www.marlin.ac.uk/news/article/101",
+      "published": "2027-01-01T22:43:35.077591+00:00"
+    },
+    {
+      "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
+      "source": "MarLIN News",
+      "title": "Updates January 2016",
+      "url": "https://www.marlin.ac.uk/news/article/102",
+      "published": "2027-01-01T22:43:35.077585+00:00"
+    },
+    {
       "id": "b79da4b28c541b361054f81a3abe2882a4b7de8dfbe71391255c623ad67a8d86",
       "source": "Met Office - UK Severe Weather Warnings",
       "title": "Yellow warning of ice affecting Strathclyde",
       "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2027-01-01&id=f66f3133-afe2-4f9b-ac62-26a74783bbb2&referrer=rss",
-      "published": "2027-01-01T16:40:43.569057+00:00"
+      "published": "2027-01-01T22:43:17.402024+00:00"
     },
     {
       "id": "ba6141f017e027e651f8d78a897c41356dfe9d0f396aeca8345e196428366f47",
       "source": "Met Office - UK Severe Weather Warnings",
       "title": "Yellow warning of ice affecting Yorkshire & Humber",
       "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2027-01-01&id=9641f778-d95d-4a7b-8ff3-5476a3f2cd55&referrer=rss",
-      "published": "2027-01-01T16:40:43.569051+00:00"
+      "published": "2027-01-01T22:43:17.402018+00:00"
     },
     {
-      "id": "5cd90ed5de93f89205e40913bcd9b14470185a3c3507d48a30ca326aa4359822",
-      "source": "Deadline",
-      "title": "Louie Pérez Dies: Los Lobos Guitarist & Founding Member Was 73",
-      "url": "https://deadline.com/2027/01/louie-perez-dead-los-lobos-1237261207/",
-      "published": "2027-01-01T16:40:22+00:00"
+      "id": "f6ffd9f37da460f82e59cd22623898ad1761c9e359a1ce7b345c337ebc044e47",
+      "source": "The Guardian",
+      "title": "Doctor Foster review – a weirdly soothing overdose of stupidity and sex",
+      "url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/doctor-foster-review-a-weirdly-soothing-overdose-of-stupidity-and-sex",
+      "published": "2027-01-01T22:30:31+00:00"
     },
     {
       "id": "0f1d1b94c6bded7bab4700537e056c902cc72c5e709fc4af78c5c18f1e4c3f23",
       "source": "BBC News",
-      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
       "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-      "published": "2027-01-01T16:22:45+00:00"
+      "published": "2027-01-01T22:20:53+00:00"
     },
     {
-      "id": "8631616d2d3d0e84613109037bd7630f2c72c34027ff451f8dad7459c9eee872",
-      "source": "Ars Technica",
-      "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
-      "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
-      "published": "2027-01-01T16:21:15+00:00"
+      "id": "33d23e83c2d8d6a5aa4d86190cba9b9257c1dc8a4bc8571b9e9b6facba07b565",
+      "source": "Deadline",
+      "title": "‘Twister’s Sean Whalen Playfully Reprises Role From 1996 Movie Amid Reports Of Tornados In SoCal",
+      "url": "https://deadline.com/2027/01/twisters-sean-whalen-spoofs-role-tornados-1237261255/",
+      "published": "2027-01-01T22:14:18+00:00"
     },
     {
-      "id": "19094abcfd1585069d771a0d40620a860888605868c4d38f679722b1c8b55a44",
+      "id": "9e9cf8705db822aff703f57b051ee6fdb28de11b4a508e98d56e19917da650a0",
       "source": "The Guardian",
-      "title": "Bristol City v West Ham, Middlesbrough v Preston, Gabriel ‘fulfilling dream’: football news – live",
-      "url": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
-      "published": "2027-01-01T16:20:38+00:00"
+      "title": "Calvert-Lewin haunts Everton to move Leeds up to fourth and boost European push",
+      "url": "https://www.theguardian.com/football/2027/jan/01/everton-leeds-premier-league-match-report",
+      "published": "2027-01-01T22:03:05+00:00"
     },
     {
-      "id": "543f050174e853bac70e4e2fab36ceb521fd6f4115c63aef3ef290a1e36bd4ba",
-      "source": "The Guardian",
-      "title": "Icy weather warnings in place across UK as Storm Eric leaves drivers stranded",
-      "url": "https://www.theguardian.com/uk-news/2027/jan/01/storm-eric-ushers-in-uk-new-year-with-snow-ice-and-wind-warnings",
-      "published": "2027-01-01T16:18:14+00:00"
-    },
-    {
-      "id": "b52b5271d41fd7a04b3b02cf9576fa8e00872c1d7782f7a0136bb9eb006f5ccb",
+      "id": "e7f392bb8e6c1acd3799befd5af326283c8a7b4bdc73033c096676e425fe541f",
       "source": "BBC News",
-      "title": "Superb Smith dismantles Anderson to book Joyce semi-final",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss",
-      "published": "2027-01-01T16:12:40+00:00"
+      "title": "Five-year-old boy dies in parents' arms after developing sepsis",
+      "url": "https://www.bbc.co.uk/news/articles/cvwy0dr4rrwko?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T21:48:58+00:00"
+    },
+    {
+      "id": "f2108cedd7956b8870c86765d869f98e4c518b782d7bf5697297c35994d4898a",
+      "source": "Deadline",
+      "title": "2026 U.S. Box Office Ends With $10.6B, +17% From ’25 & Best Since 2019; Disney Led With $2.4B",
+      "url": "https://deadline.com/2027/01/2026-box-office-u-s-final-1237261234/",
+      "published": "2027-01-01T19:50:06+00:00"
+    },
+    {
+      "id": "d69c4eb4108d94bdc43b3572f6305c32ab1c05feb9ddcee52082e4b739613761",
+      "source": "Ars Technica",
+      "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+      "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+      "published": "2027-01-01T19:01:50+00:00"
+    },
+    {
+      "id": "6597a734d9dfad450cb2cf0cddae3375c436310e5cf5002af37346c289d9dd67",
+      "source": "Nautilus",
+      "title": "Mystery Substance in Bacteria Can Reset Our Biological Clocks",
+      "url": "https://nautil.us/mystery-substance-in-bacteria-can-reset-our-biological-clocks-1288079/",
+      "published": "2027-01-01T19:00:00+00:00"
+    },
+    {
+      "id": "dcd35c417b01a4531b7187536931476e85b1a391665dc90a162f3cd060f2142f",
+      "source": "Open Culture",
+      "title": "Carl Sagan’s “Cosmic Calendar” Packs the History of the Universe into One Year: New Year’s Day Begins with the Big Bang",
+      "url": "https://www.openculture.com/2027/01/carl-sagans-cosmic-calendar-packs-the-history-of-the-universe-into-one-year.html",
+      "published": "2027-01-01T18:02:09+00:00"
+    },
+    {
+      "id": "4f8e4f7bf4bd086e6e53a4ff753427b8faf828ed762297fd520d1b47f319748b",
+      "source": "Ars Technica",
+      "title": "Bacterial debris can reset cells' internal clocks",
+      "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+      "published": "2027-01-01T17:01:02+00:00"
+    },
+    {
+      "id": "6219964b354d833895b9e1b9a2f684a3a66a1688ad14371e5536384394d60076",
+      "source": "Hacker Noon",
+      "title": "Activity Metrics Are a Trap. Measure Outcomes Per Activity.",
+      "url": "https://hackernoon.com/activity-metrics-are-a-trap-measure-outcomes-per-activity?source=rss",
+      "published": "2027-01-01T16:45:02+00:00"
+    },
+    {
+      "id": "93d4a855dbbeab319956a61e56b4918ff6caaf21746f12ef49e61d77b5a108b0",
+      "source": "Hacker Noon",
+      "title": "The HackerNoon Newsletter: The Last Human Release of SQLite (1/1/2027)",
+      "url": "https://hackernoon.com/1-1-2027-newsletter?source=rss",
+      "published": "2027-01-01T16:02:37+00:00"
+    },
+    {
+      "id": "5b52165cfe5bcc28fb6396fa2233d8d792304c1bfff042d2a19140e155d48dd1",
+      "source": "Hopeless Vendetta",
+      "title": "God Jul",
+      "url": "https://hopeless-maine.co.uk/2027/01/01/god-jul/",
+      "published": "2027-01-01T15:33:18+00:00"
     },
     {
       "id": "ce09a535074f157adca69d5d68892033174e36bf2ea3c9a88212760eb22500d2",
@@ -78,27 +141,6 @@
       "title": "Five Theories for When Babies First Become Aware",
       "url": "https://nautil.us/five-theories-for-when-babies-first-become-aware-1288117/",
       "published": "2027-01-01T15:00:00+00:00"
-    },
-    {
-      "id": "442b81b634417f3256fc3b6f6769056ecbff28bb690a940861e6d39e34ed4d90",
-      "source": "Deadline",
-      "title": "‘Ink’ Stars Jack O’Connell & Guy Pearce Talk The Birth Of Clickbait, Old Fleet Street & The Magic Of Danny Boyle: “He’s Indefatigable”",
-      "url": "https://deadline.com/2027/01/ink-jack-oconnell-guy-pearce-danny-boyle-interview-1237253433/",
-      "published": "2027-01-01T14:30:00+00:00"
-    },
-    {
-      "id": "c661db02f408c7a173c8ac937db06e2825304926c62af56fc6f31858ff4f30cb",
-      "source": "Ars Technica",
-      "title": "Disney rings in the new year with full trailer for Ahsoka S2",
-      "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
-      "published": "2027-01-01T14:11:07+00:00"
-    },
-    {
-      "id": "3a9aa85a3875fe87a4e47da21d244fb7c291f4b55c51f51daf65c007b81d0c51",
-      "source": "Nautilus",
-      "title": "Tour the World with the Winners of the International Landscape Photographer of the Year Competition",
-      "url": "https://nautil.us/tour-the-world-with-the-winners-of-the-international-landscape-photographer-of-the-year-competition-1288099/",
-      "published": "2027-01-01T13:00:00+00:00"
     },
     {
       "id": "398353ca237d54103346409125d280c6f7fd02bde1050150b0d611a76674d5e2",
@@ -141,20 +183,6 @@
       "title": "At the start of 2027",
       "url": "https://orbific.com/at-the-start-of-2027/",
       "published": "2027-01-01T06:35:44+00:00"
-    },
-    {
-      "id": "1579513d2ae761fcd108b5a74ed67648e9f1e0c920c94d6352d194ecd8f4a0d7",
-      "source": "Hacker Noon",
-      "title": "Learn AI Agent: 308 Blog Posts Ranked by Reader Interest",
-      "url": "https://hackernoon.com/learn-ai-agent-308-blog-posts-ranked-by-reader-interest?source=rss",
-      "published": "2027-01-01T03:00:09+00:00"
-    },
-    {
-      "id": "884c9efb09a59ebaff7a542c0d942913b5b603ed5f5d62a822c00360c215c135",
-      "source": "Hacker Noon",
-      "title": "Learn Agentic AI: 490 Blog Posts Ranked by Reader Interest",
-      "url": "https://hackernoon.com/learn-agentic-ai-490-blog-posts-ranked-by-reader-interest?source=rss",
-      "published": "2026-12-31T21:00:09+00:00"
     },
     {
       "id": "cddce320d56ea632c3cc7cd3f8cb75c740a429d0ef5fab8786e00e4464da278e",
@@ -260,13 +288,6 @@
       "title": "How to Make Your Worries Feel Smaller with One Simple Trick",
       "url": "https://tinybuddha.com/blog/how-to-make-your-worries-feel-smaller-with-one-simple-trick/",
       "published": "2026-12-30T16:27:27+00:00"
-    },
-    {
-      "id": "48e09d4becd4701adf5a1b8a1cbd4d195aa93a5b053dd6669d97a6d3114c8b54",
-      "source": "Open Culture",
-      "title": "What’s Entering the Public Domain in 2027: Classic Dracula and Frankenstein Films, Babar, the Marx Brothers, Charlie Chaplin & More",
-      "url": "https://www.openculture.com/2026/12/whats-entering-the-public-domain-in-2027.html",
-      "published": "2026-12-30T09:00:22+00:00"
     },
     {
       "id": "67811ca91377972f7a8d098975e2c0182870609b5bbb2d9bca66f312e0adc824",
@@ -379,6 +400,13 @@
       "title": "Photobooks of the Year, 2026 – as nominated by the V&A Photography team",
       "url": "https://www.vam.ac.uk/blog/museum-life/photobooks-of-the-year-2026-as-nominated-by-the-va-photography-team",
       "published": "2026-12-15T10:50:04+00:00"
+    },
+    {
+      "id": "2b8a6c1a9d92093aa749ad6072b5c90f74c6a57d27e05c20c9ae42a16e56c8f3",
+      "source": "Hopeless Vendetta",
+      "title": "The Brigadier’s Lucubrations",
+      "url": "https://hopeless-maine.co.uk/2026/12/15/the-brigadiers-lucubrations/",
+      "published": "2026-12-15T09:00:00+00:00"
     },
     {
       "id": "48b83f5c83961bff913893e95e1df56076f95e2a8266cba6075f80babe6f43b2",
@@ -514,11 +542,25 @@
       "published": "2026-09-09T13:23:02+00:00"
     },
     {
+      "id": "f22741573d2d1ab9dccc0ee3b8ea9498629cc449c084341b4d524860f96c36b0",
+      "source": "Octonation",
+      "title": "Can an Octopus Imagine? Creativity in Deception and Problem-Solving",
+      "url": "https://octonation.com/can-an-octopus-imagine/",
+      "published": "2026-09-08T18:11:07+00:00"
+    },
+    {
       "id": "6fd99d65214da0c9c3c29e18c2cbb438a02a8d3c6af56319f549354d723629bc",
       "source": "Occult Libary - Blog",
       "title": "A Cauldron Conversation with Ben Pitcher",
       "url": "https://www.occultlibrary.org/blog/september-2026-1",
       "published": "2026-09-01T05:00:53+00:00"
+    },
+    {
+      "id": "e30827664d218e5fc7b7c2f0237bc4ff68d9c0bd880283d9e576eb4b0ddc27f9",
+      "source": "Museum of Witchcraft & Magic",
+      "title": "NO PARKING AT MUSEUM",
+      "url": "https://museumofwitchcraftandmagic.co.uk/news/no-parking-at-museum/#utm_source=rss&utm_medium=rss",
+      "published": "2026-07-26T10:45:35+00:00"
     },
     {
       "id": "f72c358a4360e540f98007f292da0c8cd49ee9546c37b38d9dc6f7088ab79866",
@@ -542,11 +584,25 @@
       "published": "2026-05-31T17:06:40+00:00"
     },
     {
+      "id": "0776a6fb19fd6acaf9a4b3b6fdadaa769306acebe15d675f89c41609601b088a",
+      "source": "Octonation",
+      "title": "Octopus Anatomy: External and Internal Body Parts of the Octopus",
+      "url": "https://octonation.com/octopus-anatomy/",
+      "published": "2026-05-01T20:57:14+00:00"
+    },
+    {
       "id": "361e1129b4aeee8d38cfbbd519b6cbf022aa95b0f9fb4017d4a6bf2ecaec768d",
       "source": "Folk Horror Revival",
       "title": "☀️❄️Species Recovery ❄️☀️Solstice Charity Donation 2025",
       "url": "https://folkhorrorrevival.com/2025/12/22/%e2%98%80%ef%b8%8f%e2%9d%84%ef%b8%8fspecies-recovery-%e2%9d%84%ef%b8%8f%e2%98%80%ef%b8%8fsolstice-charity-donation-2025/",
       "published": "2025-12-22T17:17:14+00:00"
+    },
+    {
+      "id": "b036b9d20867b05acaed3bd0ba8c37cbeedda20605c2c3fa4a41f9be87a8e59f",
+      "source": "Museum of Witchcraft & Magic",
+      "title": "Protected: WhiteFeather Hunter",
+      "url": "https://museumofwitchcraftandmagic.co.uk/news/whitefeather/#utm_source=rss&utm_medium=rss",
+      "published": "2022-10-14T12:54:52+00:00"
     },
     {
       "id": "7379228c4ce728f85929655db6b9e6572110065493b4354042400fec0aa4f7af",
@@ -570,11 +626,25 @@
       "published": "2022-05-27T09:15:42+00:00"
     },
     {
+      "id": "5869ecd271c8883510de29c0e958958a35ede19b7cefc7343ae7e56fa8938f38",
+      "source": "Technoccult",
+      "title": "Review: Hurts So Good: The Science and Culture of Pain on Purpose, by Leigh Cowart",
+      "url": "https://www.technoccult.net/2021/11/13/review-hurts-so-good-leigh-cowart/",
+      "published": "2021-11-13T23:38:09+00:00"
+    },
+    {
       "id": "2c973977b6506b102b36eabb2b649692f68f649b67814924719929e2045b78e0",
       "source": "The Old Weird Albion",
       "title": "News & Events",
       "url": "https://oldweirdalbion.wordpress.com/2021/05/20/news-events/",
       "published": "2021-05-20T09:32:16+00:00"
+    },
+    {
+      "id": "1f024d0ed1b17eb81d067ef650db96696ebd710b6299f580afa7b6800fa2334a",
+      "source": "Technoccult",
+      "title": "Affect and Artificial Intelligence and The Fetish Revisited",
+      "url": "https://www.technoccult.net/2020/03/31/affect-and-artificial-intelligence-and-the-fetish-revisited/",
+      "published": "2020-03-31T14:42:22+00:00"
     }
   ]
 }

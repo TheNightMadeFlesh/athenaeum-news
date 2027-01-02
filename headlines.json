@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T22:43:38.591776+00:00",
+  "updated": "2027-01-02T03:27:46.542112+00:00",
   "count": 92,
   "articles": [
     {
@@ -14,70 +14,84 @@
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2027-01-01T22:43:35.077591+00:00"
+      "published": "2027-01-02T03:27:42.334052+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2027-01-01T22:43:35.077585+00:00"
+      "published": "2027-01-02T03:27:42.334049+00:00"
     },
     {
       "id": "b79da4b28c541b361054f81a3abe2882a4b7de8dfbe71391255c623ad67a8d86",
       "source": "Met Office - UK Severe Weather Warnings",
       "title": "Yellow warning of ice affecting Strathclyde",
       "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2027-01-01&id=f66f3133-afe2-4f9b-ac62-26a74783bbb2&referrer=rss",
-      "published": "2027-01-01T22:43:17.402024+00:00"
+      "published": "2027-01-02T03:27:05.438660+00:00"
     },
     {
       "id": "ba6141f017e027e651f8d78a897c41356dfe9d0f396aeca8345e196428366f47",
       "source": "Met Office - UK Severe Weather Warnings",
       "title": "Yellow warning of ice affecting Yorkshire & Humber",
       "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2027-01-01&id=9641f778-d95d-4a7b-8ff3-5476a3f2cd55&referrer=rss",
-      "published": "2027-01-01T22:43:17.402018+00:00"
+      "published": "2027-01-02T03:27:05.438656+00:00"
     },
     {
-      "id": "f6ffd9f37da460f82e59cd22623898ad1761c9e359a1ce7b345c337ebc044e47",
+      "id": "1892d19e19364faf63df8057f5c9cc6f74457851e15da6799f06349ed0c9f6cf",
       "source": "The Guardian",
-      "title": "Doctor Foster review – a weirdly soothing overdose of stupidity and sex",
-      "url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/doctor-foster-review-a-weirdly-soothing-overdose-of-stupidity-and-sex",
-      "published": "2027-01-01T22:30:31+00:00"
+      "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; Trump says US conducting major strikes",
+      "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+      "published": "2027-01-02T03:10:07+00:00"
     },
     {
-      "id": "0f1d1b94c6bded7bab4700537e056c902cc72c5e709fc4af78c5c18f1e4c3f23",
+      "id": "86680e51964ad84fdc097917fa1814a3ba63722ba60251c2ec42b6fb36c7b88b",
       "source": "BBC News",
-      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
-      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-      "published": "2027-01-01T22:20:53+00:00"
+      "title": "'Elbows up': How Carney's Canada is pushing back against Trump",
+      "url": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-02T01:47:25+00:00"
     },
     {
-      "id": "33d23e83c2d8d6a5aa4d86190cba9b9257c1dc8a4bc8571b9e9b6facba07b565",
+      "id": "99877ede46d0413c39ba192c804a20a3df71aa483882ca9c8cbd24d1ae0b6555",
       "source": "Deadline",
-      "title": "‘Twister’s Sean Whalen Playfully Reprises Role From 1996 Movie Amid Reports Of Tornados In SoCal",
-      "url": "https://deadline.com/2027/01/twisters-sean-whalen-spoofs-role-tornados-1237261255/",
-      "published": "2027-01-01T22:14:18+00:00"
+      "title": "Fox 11’s Ross Palombo Interviews Hancock Park Man About Storm, Fails To Recognize He’s Talking To Thomas Lennon",
+      "url": "https://deadline.com/2027/01/fox-11-ross-palombo-interviews-thomas-lennon-hancock-park-1237261334/",
+      "published": "2027-01-02T01:44:17+00:00"
     },
     {
-      "id": "9e9cf8705db822aff703f57b051ee6fdb28de11b4a508e98d56e19917da650a0",
+      "id": "fb9634bd7b9aea13c304a4625ff6648f05b3a0d60341b45122195f857471b52b",
+      "source": "BBC News",
+      "title": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
+      "url": "https://www.bbc.co.uk/weather/articles/cj7520xvewpwo?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-02T01:17:07+00:00"
+    },
+    {
+      "id": "c9c34086bda32f8f1a437ce52f3107138fc37943e824dd1060154ea546b7a40d",
+      "source": "Deadline",
+      "title": "‘Small Town Trouble: Texas’ Unexpectedly Pulled From Peacock, Bravo On Demand",
+      "url": "https://deadline.com/2027/01/small-town-trouble-texas-pulled-from-peacock-bravo-1237261327/",
+      "published": "2027-01-02T00:53:01+00:00"
+    },
+    {
+      "id": "e5daeeffbf9b49a6873d69e3ab7abc164ef56b06c289b5fcebd64990d8d391a2",
       "source": "The Guardian",
-      "title": "Calvert-Lewin haunts Everton to move Leeds up to fourth and boost European push",
-      "url": "https://www.theguardian.com/football/2027/jan/01/everton-leeds-premier-league-match-report",
-      "published": "2027-01-01T22:03:05+00:00"
+      "title": "Concrete giants: New Zealand’s divisive brutalist buildings – in pictures",
+      "url": "https://www.theguardian.com/world/2027/jan/02/concrete-giants-new-zealands-divisive-brutalist-buildings-in-pictures",
+      "published": "2027-01-02T00:10:33+00:00"
     },
     {
-      "id": "e7f392bb8e6c1acd3799befd5af326283c8a7b4bdc73033c096676e425fe541f",
-      "source": "BBC News",
-      "title": "Five-year-old boy dies in parents' arms after developing sepsis",
-      "url": "https://www.bbc.co.uk/news/articles/cvwy0dr4rrwko?at_medium=RSS&at_campaign=rss",
-      "published": "2027-01-01T21:48:58+00:00"
+      "id": "9ce5b2e59730388fda6d281c6e217a5926e00af23aee66c0666a0bcea44b3aef",
+      "source": "The Wild Hunt",
+      "title": "Pantheism, Pluralism, and Plants",
+      "url": "https://wildhunt.org/2027/01/pantheism-pluralism-and-plants.html?utm_source=rss&utm_medium=rss&utm_campaign=pantheism-pluralism-and-plants",
+      "published": "2027-01-01T22:49:25+00:00"
     },
     {
-      "id": "f2108cedd7956b8870c86765d869f98e4c518b782d7bf5697297c35994d4898a",
-      "source": "Deadline",
-      "title": "2026 U.S. Box Office Ends With $10.6B, +17% From ’25 & Best Since 2019; Disney Led With $2.4B",
-      "url": "https://deadline.com/2027/01/2026-box-office-u-s-final-1237261234/",
-      "published": "2027-01-01T19:50:06+00:00"
+      "id": "2c12b26bef761eb554c08c44867cbc648c7246d4cf7c587495e20eefe0857574",
+      "source": "Hacker Noon",
+      "title": "Learn AI Applications: 494 Blog Posts Ranked by Reader Interest",
+      "url": "https://hackernoon.com/learn-ai-applications-494-blog-posts-ranked-by-reader-interest?source=rss",
+      "published": "2027-01-01T21:00:09+00:00"
     },
     {
       "id": "d69c4eb4108d94bdc43b3572f6305c32ab1c05feb9ddcee52082e4b739613761",
@@ -113,13 +127,6 @@
       "title": "Activity Metrics Are a Trap. Measure Outcomes Per Activity.",
       "url": "https://hackernoon.com/activity-metrics-are-a-trap-measure-outcomes-per-activity?source=rss",
       "published": "2027-01-01T16:45:02+00:00"
-    },
-    {
-      "id": "93d4a855dbbeab319956a61e56b4918ff6caaf21746f12ef49e61d77b5a108b0",
-      "source": "Hacker Noon",
-      "title": "The HackerNoon Newsletter: The Last Human Release of SQLite (1/1/2027)",
-      "url": "https://hackernoon.com/1-1-2027-newsletter?source=rss",
-      "published": "2027-01-01T16:02:37+00:00"
     },
     {
       "id": "5b52165cfe5bcc28fb6396fa2233d8d792304c1bfff042d2a19140e155d48dd1",
@@ -185,6 +192,13 @@
       "published": "2027-01-01T06:35:44+00:00"
     },
     {
+      "id": "48e09d4becd4701adf5a1b8a1cbd4d195aa93a5b053dd6669d97a6d3114c8b54",
+      "source": "Open Culture",
+      "title": "What’s Entering the Public Domain in 2027: Classic Dracula and Frankenstein Films, Babar, the Marx Brothers, Charlie Chaplin & More",
+      "url": "https://www.openculture.com/2026/12/whats-entering-the-public-domain-in-2027.html",
+      "published": "2026-12-31T19:00:22+00:00"
+    },
+    {
       "id": "cddce320d56ea632c3cc7cd3f8cb75c740a429d0ef5fab8786e00e4464da278e",
       "source": "Esquire",
       "title": "The 10 Best Movie Performances of 2026",
@@ -241,13 +255,6 @@
       "published": "2026-12-31T10:21:08+00:00"
     },
     {
-      "id": "c3025152e708e650a91f6cee93a8ffa06f2ecf378fa409eb10c1df26f86428c0",
-      "source": "Open Culture",
-      "title": "Watch the World’s Most Popular New Year’s Eve Movie: The Soviet Rom-Com The Irony of Fate (1976)",
-      "url": "https://www.openculture.com/2026/12/watch-the-worlds-most-popular-new-years-eve-movie.html",
-      "published": "2026-12-31T09:20:29+00:00"
-    },
-    {
       "id": "18011b9f34725d1514ebabfddffc59544ab97526637039bbfcebacad11a2ee0b",
       "source": "Orbific Weblog",
       "title": "Writing in 2026",
@@ -260,13 +267,6 @@
       "title": "Pagan Community Notes: Week of December 31, 2026",
       "url": "https://wildhunt.org/2026/12/pagan-community-notes-week-of-december-31-2026.html?utm_source=rss&utm_medium=rss&utm_campaign=pagan-community-notes-week-of-december-31-2026",
       "published": "2026-12-31T06:00:44+00:00"
-    },
-    {
-      "id": "f66fd8a06d1333eca000f2b4ccf016530119f4b57c23f0420b63c853bc7ee5d9",
-      "source": "The Wild Hunt",
-      "title": "Twelve Cards, Twelve Months: Star’s Tarot Prospectus for 2027",
-      "url": "https://wildhunt.org/2026/12/twelve-cards-twelve-months-stars-tarot-prospectus-for-2027.html?utm_source=rss&utm_medium=rss&utm_campaign=twelve-cards-twelve-months-stars-tarot-prospectus-for-2027",
-      "published": "2026-12-30T22:00:57+00:00"
     },
     {
       "id": "ea92f9de55d27c0bc8043bce308d42ad5d5604d8d17c6d02083d42c18169a275",

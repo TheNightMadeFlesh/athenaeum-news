@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T03:27:46.542112+00:00",
+  "updated": "2027-01-02T11:26:52.692603+00:00",
   "count": 92,
   "articles": [
     {
@@ -14,42 +14,91 @@
       "source": "MarLIN News",
       "title": "Welcome to the new website",
       "url": "https://www.marlin.ac.uk/news/article/101",
-      "published": "2027-01-02T03:27:42.334052+00:00"
+      "published": "2027-01-02T11:26:49.676878+00:00"
     },
     {
       "id": "17ca4d3086281339e2b070cf64e40c72a786f78d46a09e563167048aff9f311d",
       "source": "MarLIN News",
       "title": "Updates January 2016",
       "url": "https://www.marlin.ac.uk/news/article/102",
-      "published": "2027-01-02T03:27:42.334049+00:00"
+      "published": "2027-01-02T11:26:49.676872+00:00"
     },
     {
-      "id": "b79da4b28c541b361054f81a3abe2882a4b7de8dfbe71391255c623ad67a8d86",
+      "id": "35818ce2f8994bdaa7134a4711e2ffc9e072059430924475f25b8086e3f4f788",
       "source": "Met Office - UK Severe Weather Warnings",
-      "title": "Yellow warning of ice affecting Strathclyde",
-      "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2027-01-01&id=f66f3133-afe2-4f9b-ac62-26a74783bbb2&referrer=rss",
-      "published": "2027-01-02T03:27:05.438660+00:00"
+      "title": "Yellow warning of snow, ice affecting Strathclyde",
+      "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2027-01-02&id=c6a9491f-a930-48d4-8499-88523576ac8f&referrer=rss",
+      "published": "2027-01-02T11:26:27.398112+00:00"
     },
     {
-      "id": "ba6141f017e027e651f8d78a897c41356dfe9d0f396aeca8345e196428366f47",
+      "id": "34f8e69e8f8d2166f7b8588be5f35277fef0a19ae4211ab87cdc24d512b1a6cd",
       "source": "Met Office - UK Severe Weather Warnings",
       "title": "Yellow warning of ice affecting Yorkshire & Humber",
-      "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2027-01-01&id=9641f778-d95d-4a7b-8ff3-5476a3f2cd55&referrer=rss",
-      "published": "2027-01-02T03:27:05.438656+00:00"
+      "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2027-01-03&id=47349f88-1ab7-49dc-8ccb-c48df1c1fa60&referrer=rss",
+      "published": "2027-01-02T11:26:27.398106+00:00"
+    },
+    {
+      "id": "19b5a6ab3344eea7aadf95c6ae0d0688154f7564768a02ec634d5e9936f420bd",
+      "source": "BBC News",
+      "title": "Storm Eric brings snow and ice for parts of the UK",
+      "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-02T11:21:44+00:00"
+    },
+    {
+      "id": "611cd0a1435f12459d62838ec7986f2cbfac874013cf45011d34b6e008a6cf27",
+      "source": "BBC News",
+      "title": "Benitez appointed new Ipswich boss",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-02T11:19:28+00:00"
     },
     {
       "id": "1892d19e19364faf63df8057f5c9cc6f74457851e15da6799f06349ed0c9f6cf",
       "source": "The Guardian",
-      "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; Trump says US conducting major strikes",
+      "title": "Trump says ‘50-50’ chance Iran’s supreme leader killed as US and Israel launch wave of attacks – live",
       "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-      "published": "2027-01-02T03:10:07+00:00"
+      "published": "2027-01-02T11:09:38+00:00"
     },
     {
-      "id": "86680e51964ad84fdc097917fa1814a3ba63722ba60251c2ec42b6fb36c7b88b",
-      "source": "BBC News",
-      "title": "'Elbows up': How Carney's Canada is pushing back against Trump",
-      "url": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss",
-      "published": "2027-01-02T01:47:25+00:00"
+      "id": "46835115dcc037eb2d4ad8adb1f927009f95824db02909bdcb2dffe053577c99",
+      "source": "The Guardian",
+      "title": "Fleetwood say Neal sacked for ‘discriminatory behaviour’; Calvert-Lewin on death threats – matchday live",
+      "url": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-buildup-transfer-news-and-more-matchday-live",
+      "published": "2027-01-02T11:09:30+00:00"
+    },
+    {
+      "id": "b97753d2ec8c9eb1af216067fbcdbda9b0e637931912451549662b632e158abf",
+      "source": "New Scientist",
+      "title": "Biodegradable sunscreen achieves SPF of 76 and stays on skin for days",
+      "url": "https://www.newscientist.com/article/2606225-biodegradable-sunscreen-achieves-spf-of-76-and-stays-on-skin-for-days/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
+      "published": "2027-01-02T09:00:00+00:00"
+    },
+    {
+      "id": "0510b483d5c4f65d483351e54585370e5bfdb23b154396071dc7676240360777",
+      "source": "Open Culture",
+      "title": "Stewart Brand’s List of 76 Books for Rebuilding Civilization",
+      "url": "https://www.openculture.com/2027/01/stewart-brands-list-76-books-for-rebuilding-civilization.html",
+      "published": "2027-01-02T08:25:41+00:00"
+    },
+    {
+      "id": "60e855d97841c67f9936e3ea073c9fbd9f4fedd5929b7a3155b44ed6107073ac",
+      "source": "Orbific Weblog",
+      "title": "Monthnotes: December 2026",
+      "url": "https://orbific.com/monthnotes-december-2026/",
+      "published": "2027-01-02T06:36:06+00:00"
+    },
+    {
+      "id": "9e62f1ebee6f15b1954a1c73c6556a8dac92d7a4e5649fa06a427f85e83b56c0",
+      "source": "Hacker Noon",
+      "title": "Learn AI Coding Agents: 115 Blog Posts Ranked by Reader Interest",
+      "url": "https://hackernoon.com/learn-ai-coding-agents-115-blog-posts-ranked-by-reader-interest?source=rss",
+      "published": "2027-01-02T03:00:06+00:00"
+    },
+    {
+      "id": "9db48f4a8cf4b17e78fe66ffe4203e0bf947be50ae9bdeadb8c755253a9d8b38",
+      "source": "Hacker Noon",
+      "title": "Identity, Authority and AI: The New Frontline of Digital Trust",
+      "url": "https://hackernoon.com/identity-authority-and-ai-the-new-frontline-of-digital-trust?source=rss",
+      "published": "2027-01-02T03:00:03+00:00"
     },
     {
       "id": "99877ede46d0413c39ba192c804a20a3df71aa483882ca9c8cbd24d1ae0b6555",
@@ -59,13 +108,6 @@
       "published": "2027-01-02T01:44:17+00:00"
     },
     {
-      "id": "fb9634bd7b9aea13c304a4625ff6648f05b3a0d60341b45122195f857471b52b",
-      "source": "BBC News",
-      "title": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
-      "url": "https://www.bbc.co.uk/weather/articles/cj7520xvewpwo?at_medium=RSS&at_campaign=rss",
-      "published": "2027-01-02T01:17:07+00:00"
-    },
-    {
       "id": "c9c34086bda32f8f1a437ce52f3107138fc37943e824dd1060154ea546b7a40d",
       "source": "Deadline",
       "title": "‘Small Town Trouble: Texas’ Unexpectedly Pulled From Peacock, Bravo On Demand",
@@ -73,25 +115,11 @@
       "published": "2027-01-02T00:53:01+00:00"
     },
     {
-      "id": "e5daeeffbf9b49a6873d69e3ab7abc164ef56b06c289b5fcebd64990d8d391a2",
-      "source": "The Guardian",
-      "title": "Concrete giants: New Zealand’s divisive brutalist buildings – in pictures",
-      "url": "https://www.theguardian.com/world/2027/jan/02/concrete-giants-new-zealands-divisive-brutalist-buildings-in-pictures",
-      "published": "2027-01-02T00:10:33+00:00"
-    },
-    {
       "id": "9ce5b2e59730388fda6d281c6e217a5926e00af23aee66c0666a0bcea44b3aef",
       "source": "The Wild Hunt",
       "title": "Pantheism, Pluralism, and Plants",
       "url": "https://wildhunt.org/2027/01/pantheism-pluralism-and-plants.html?utm_source=rss&utm_medium=rss&utm_campaign=pantheism-pluralism-and-plants",
       "published": "2027-01-01T22:49:25+00:00"
-    },
-    {
-      "id": "2c12b26bef761eb554c08c44867cbc648c7246d4cf7c587495e20eefe0857574",
-      "source": "Hacker Noon",
-      "title": "Learn AI Applications: 494 Blog Posts Ranked by Reader Interest",
-      "url": "https://hackernoon.com/learn-ai-applications-494-blog-posts-ranked-by-reader-interest?source=rss",
-      "published": "2027-01-01T21:00:09+00:00"
     },
     {
       "id": "d69c4eb4108d94bdc43b3572f6305c32ab1c05feb9ddcee52082e4b739613761",
@@ -120,13 +148,6 @@
       "title": "Bacterial debris can reset cells' internal clocks",
       "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
       "published": "2027-01-01T17:01:02+00:00"
-    },
-    {
-      "id": "6219964b354d833895b9e1b9a2f684a3a66a1688ad14371e5536384394d60076",
-      "source": "Hacker Noon",
-      "title": "Activity Metrics Are a Trap. Measure Outcomes Per Activity.",
-      "url": "https://hackernoon.com/activity-metrics-are-a-trap-measure-outcomes-per-activity?source=rss",
-      "published": "2027-01-01T16:45:02+00:00"
     },
     {
       "id": "5b52165cfe5bcc28fb6396fa2233d8d792304c1bfff042d2a19140e155d48dd1",
@@ -192,13 +213,6 @@
       "published": "2027-01-01T06:35:44+00:00"
     },
     {
-      "id": "48e09d4becd4701adf5a1b8a1cbd4d195aa93a5b053dd6669d97a6d3114c8b54",
-      "source": "Open Culture",
-      "title": "What’s Entering the Public Domain in 2027: Classic Dracula and Frankenstein Films, Babar, the Marx Brothers, Charlie Chaplin & More",
-      "url": "https://www.openculture.com/2026/12/whats-entering-the-public-domain-in-2027.html",
-      "published": "2026-12-31T19:00:22+00:00"
-    },
-    {
       "id": "cddce320d56ea632c3cc7cd3f8cb75c740a429d0ef5fab8786e00e4464da278e",
       "source": "Esquire",
       "title": "The 10 Best Movie Performances of 2026",
@@ -218,13 +232,6 @@
       "title": "Chigusa Records Listening Room in Yokohama, Japan",
       "url": "https://www.atlasobscura.com/places/chigusa-records-listening-room-music-chronicle-yokohama",
       "published": "2026-12-31T15:00:00+00:00"
-    },
-    {
-      "id": "8e71c63607749c70a467d1517516e755a6078a761173d239350519fe0c5cd4d1",
-      "source": "New Scientist",
-      "title": "‘Grand unified theory’ of maths may have been partly solved by AI",
-      "url": "https://www.newscientist.com/article/2606229-grand-unified-theory-of-maths-may-have-been-partly-solved-by-ai/?utm_campaign=RSS|NSNS&utm_content=news&utm_medium=RSS&utm_source=NSNS",
-      "published": "2026-12-31T14:39:29+00:00"
     },
     {
       "id": "cf5d08209ee40424bc199efada1f7f613273ac6ea5ba49c436ab487ef7ac165a",
@@ -253,13 +260,6 @@
       "title": "How some animals use a natural ‘antifreeze’ to survive the bitter cold",
       "url": "https://theconversation.com/how-some-animals-use-a-natural-antifreeze-to-survive-the-bitter-cold-298883",
       "published": "2026-12-31T10:21:08+00:00"
-    },
-    {
-      "id": "18011b9f34725d1514ebabfddffc59544ab97526637039bbfcebacad11a2ee0b",
-      "source": "Orbific Weblog",
-      "title": "Writing in 2026",
-      "url": "https://orbific.com/writing-in-2026/",
-      "published": "2026-12-31T08:09:00+00:00"
     },
     {
       "id": "09612593517efca70e553cec64407f622b132c6a7310fbbaddf69281b73e3153",
